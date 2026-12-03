@@ -91,3 +91,9 @@ birthday on or near 29 Nov; 'Horrofilm Abend' (2026-12-07) is plausibly with Mar
 shared interest, recorded as plausible rather than fact. 'Milena' (2026-11-07) remains
 unidentified.
 
+
+## [2026-12-04] journal | Morning brief (verification run)
+Created [[2026-12-04]]. Calendar clear through 06 Dec; next event Paartherapie 11 Jan 17:00
+(feed parse verified against a known future event). Inbox empty. Carried forward: [[Memex]]
+primary-source ingest and the [[LLM Wiki]] index-scaling question. Date taken from
+Europe/Berlin, not the container's UTC clock.
