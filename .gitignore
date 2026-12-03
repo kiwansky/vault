@@ -1,0 +1,15 @@
+# Obsidian local state — keep the vault portable, don't sync per-device cruft
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Never commit secrets, even by accident
+.env
+*.key
+*.pem
+secrets.*
