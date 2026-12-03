@@ -13,7 +13,9 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 
 - Keven Iwansky; goes by Keven.
 - German speaker, `Europe/Berlin`. English is fine for technical work.
-- Married to [[Fabiola]]. Dog: [[Sam]].
+- Married to [[Fabiola Papke]]. Dog: [[Sam]] (Golden Retriever).
+- Mother: [[Daniela Hophan]]. Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple),
+  [[Marco Karpowitsch]], [[Max Gunzinam]].
 
 ## Work
 
@@ -33,6 +35,9 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
   appointments), and coding/technical projects including the home lab.
 - **Autonomy:** act on clear tasks; check in on anything ambiguous or irreversible.
 - **Ingest style:** discuss takeaways before mass-editing the vault.
+- **Journaling:** a wanted use — help actively, write in his voice.
+- **Code:** he writes it. Read, research and discuss his projects; don't implement for him.
+- **Work:** he decides what to share; don't interrogate.
 - **Privacy:** vault is a private repo; sensitive content is allowed in full. Credentials never.
 - Communication style will be tuned as we go — he said we'd adjust rather than specify up front.
 
@@ -40,11 +45,11 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 
 - Work: team shape, what he personally owns, and which recurring chores are worth supporting
   (on-call? code review? RFCs? incident write-ups?).
-- Active vs. stalled projects, and what the home lab actually runs.
+- Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
+  that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.
-- Other recurring people: the calendar mentions Sven & Jana, Milena, Daniela, Max, Marco —
-  relationships unconfirmed.
+- "Milena" appears in the calendar alongside Fabi (2026-11-07) — unidentified.
 
 ## See also
 
-[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Fabiola]] · [[Sam]]
+[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Fabiola Papke]] · [[Sam]]

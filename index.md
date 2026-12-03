@@ -17,7 +17,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## People
 
-- [[Fabiola]] — Keven's wife.
+- [[Fabiola Papke]] — Keven's wife.
 - [[Sam]] — Keven and Fabiola's dog.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 

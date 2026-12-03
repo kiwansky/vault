@@ -62,11 +62,32 @@ The weekly review will keep surfacing these as open questions.
 Filled in [[About Keven]] from his own account. Pages created: [[Work]] (European cloud provider,
 AI inference platform, Kubernetes + Go), [[Fitness and health]] (quit smoking 2026-11-14, gym
 3x/week, vegetarian), [[3D printing]] (Bambu Lab H2C), [[Reaching 62 F]] (band, bass + piano),
-[[Fabiola]] (wife), [[Sam]] (dog). `index.md` updated.
+[[Fabiola Papke]] (wife), [[Sam]] (dog). `index.md` updated.
 
 This also resolved several previously opaque calendar entries: 'Fabi' is almost certainly
 Fabiola, the 'Sam -> ...' entries and 'Tierarzt' concern the dog, and 'Training' is plausibly
 gym. Recorded as probable, not fact. Sven appears in both '3D Druck Session' and 'Prototypen
 Uebergabe' entries, so he may be a 3D-printing collaborator or client - flagged as an open
 question on [[3D printing]] rather than asserted.
+
+## [2026-12-03] decision | Role boundaries: journaling in, coding out
+Keven set three rules, now in `AGENTS.md` and the `second-brain` skill:
+1. **Journaling is a first-class use** - help actively, write in his voice. (Supersedes the
+   earlier read that he wasn't after a journaling partner.)
+2. **He writes his own code.** For his projects, incl. the home lab: read, research, discuss
+   architecture - no writing, refactoring or committing code, no unrequested implementations.
+   Read access to his projects is to be granted. Vault tooling under /workspace/tools is exempt.
+3. **Work sharing is his call** - discuss and record what he volunteers, never interrogate.
+
+## [2026-12-03] ingest | People
+Pages for [[Fabiola Papke]] (wife), [[Sam]] (dog, Golden Retriever), [[Daniela Hophan]]
+(mother), [[Sven Klein]] + [[Jana Putrenkow]] (friends, a couple), [[Max Gunzinam]] (friend),
+[[Marco Karpowitsch]] (friend, musician, horror-film fan). Retired the partial-name page
+`Fabiola.md` in favour of `Fabiola Papke.md` and repointed its inbound links.
+
+Calendar entries now resolve against real people: 'Essen: Daniela' is his mother; the
+stadtmobil bookings are tied to Max; 'Geburtstagsfeier: Marco Karpowitsch' puts Marco's
+birthday on or near 29 Nov; 'Horrofilm Abend' (2026-12-07) is plausibly with Marco given the
+shared interest, recorded as plausible rather than fact. 'Milena' (2026-11-07) remains
+unidentified.
 

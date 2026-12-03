@@ -4,22 +4,22 @@ type: person
 created: 2026-12-03
 updated: 2026-12-03
 tags: [family, pets, dog]
-confidence: medium
+confidence: high
 ---
 
-Keven and [[Fabiola]]'s **dog**. (Filed under `people/` as a household member; the schema has no
-`pet` type.)
+Keven and [[Fabiola Papke]]'s **dog**. Breed: **Golden Retriever**. (Filed under `people/` as a
+household member; the schema has no `pet` type.)
 
 ## Notes
 
-- Recurring calendar entries like "Sam → Zuhause" and "Sam → Sven & Jana" appear to be
-  drop-off/pick-up or dog-sitting arrangements. `Tierarzt` (vet) entries are presumably his.
+- Calendar entries like "Sam → Zuhause" and "Sam → Sven & Jana" look like drop-off/pick-up or
+  dog-sitting handovers, sometimes involving [[Sven Klein]] and [[Jana Putrenkow]].
+- `Tierarzt` (vet) appointments are presumably his.
 
 ## Open questions
 
-- Breed, age, anything about his care or health worth tracking?
-- Are the "Sam → …" calendar entries dog-sitting handovers?
+- Age, and anything about his care or health worth tracking?
 
 ## See also
 
-[[About Keven]] · [[Fabiola]]
+[[About Keven]] · [[Fabiola Papke]]
