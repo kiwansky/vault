@@ -17,6 +17,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## People
 
+- [[Fabiola]] — Keven's wife.
+- [[Sam]] — Keven and Fabiola's dog.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations
@@ -32,12 +34,14 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Projects
 
-*(none yet)*
+- [[Reaching 62 F]] — Keven's band; he plays bass (also piano).
 
 ## Areas
 
-- [[About Keven]] — who Keven is and how he wants this system to work. `confidence: low`,
-  mostly open questions awaiting his answers.
+- [[About Keven]] — who Keven is and how he wants this system to work. Start here.
+- [[Work]] — software engineer at a European cloud provider; AI inference platform, Kubernetes + Go.
+- [[Fitness and health]] — quit smoking 2026-11-14, gym 3x/week, vegetarian.
+- [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
 
 ## Sources
 

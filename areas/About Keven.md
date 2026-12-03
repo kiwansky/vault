@@ -4,40 +4,47 @@ type: area
 created: 2026-12-03
 updated: 2026-12-03
 tags: [profile, meta]
-confidence: low
+confidence: high
 ---
 
-What the vault knows about Keven himself. Everything here feeds how the assistant works, so it
-is worth keeping current. **Mostly unanswered — this is a scaffold, not a record.**
+Who Keven is and how he wants this system to work. Feeds every interaction, so keep it current.
 
-## Known
+## Basics
 
 - Keven Iwansky; goes by Keven.
-- Software engineer at a European cloud provider.
-- German speaker, based in the Berlin timezone (`Europe/Berlin`). English is fine for
-  technical work.
-- Wants this system for: knowledge work (ingest → wiki → query), life admin (calendar,
-  deadlines, appointments), and coding/technical projects including a home lab.
-- Autonomy preference: act on clear tasks, check in on anything ambiguous or irreversible.
-- Ingest style: discuss takeaways before mass-editing the vault.
-- Vault is a private repo; sensitive content is allowed in full.
+- German speaker, `Europe/Berlin`. English is fine for technical work.
+- Married to [[Fabiola]]. Dog: [[Sam]].
+
+## Work
+
+Software engineer at a European cloud provider, currently on an **AI inference platform**.
+Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
+
+## Life
+
+- [[Fitness and health]] — quit smoking 2026-11-14, building a gym habit, vegetarian.
+- [[Reaching 62 F]] — his band; he plays bass, and also piano.
+- [[3D printing]] — owns a Bambu Lab H2C.
+- Gaming.
+
+## How he wants the assistant to work
+
+- **Purpose:** knowledge work (ingest → wiki → query), life admin (calendar, deadlines,
+  appointments), and coding/technical projects including the home lab.
+- **Autonomy:** act on clear tasks; check in on anything ambiguous or irreversible.
+- **Ingest style:** discuss takeaways before mass-editing the vault.
+- **Privacy:** vault is a private repo; sensitive content is allowed in full. Credentials never.
+- Communication style will be tuned as we go — he said we'd adjust rather than specify up front.
 
 ## Open questions
 
-Asked 2026-12-03; the form timed out before answering. Nothing here should be guessed — ask
-again rather than inferring, and **never infer relationships or health facts from calendar
-entries.**
-
-- **Work detail** — role, team, day-to-day stack, what he owns. Recurring work worth
-  supporting: on-call, code review, RFCs, incident write-ups, documentation?
-- **Current projects** — work and personal, what's active vs. stalled, and what the home lab
-  runs. Each should become a page under `wiki/projects/`.
-- **People** — who recurs and how they relate to him; pets. Calendar entries mention several
-  first names, but relationships there are unknown and must not be assumed.
-- **Health and routines** — anything ongoing he wants tracked.
-- **Goals and interests** — the next year's direction, topics worth going deep on (this drives
-  what's worth ingesting), and what he does for fun.
+- Work: team shape, what he personally owns, and which recurring chores are worth supporting
+  (on-call? code review? RFCs? incident write-ups?).
+- Active vs. stalled projects, and what the home lab actually runs.
+- Goals for the next year, and which topics are worth ingesting deeply.
+- Other recurring people: the calendar mentions Sven & Jana, Milena, Daniela, Max, Marco —
+  relationships unconfirmed.
 
 ## See also
 
-`AGENTS.md` for the schema and conventions.
+[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Fabiola]] · [[Sam]]

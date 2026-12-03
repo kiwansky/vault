@@ -58,3 +58,15 @@ profile questions that went unanswered when the form timed out. Deliberately no 
 calendar first names were NOT turned into people pages, since relationships there are unknown.
 The weekly review will keep surfacing these as open questions.
 
+## [2026-12-03] ingest | Keven's profile (self-reported)
+Filled in [[About Keven]] from his own account. Pages created: [[Work]] (European cloud provider,
+AI inference platform, Kubernetes + Go), [[Fitness and health]] (quit smoking 2026-11-14, gym
+3x/week, vegetarian), [[3D printing]] (Bambu Lab H2C), [[Reaching 62 F]] (band, bass + piano),
+[[Fabiola]] (wife), [[Sam]] (dog). `index.md` updated.
+
+This also resolved several previously opaque calendar entries: 'Fabi' is almost certainly
+Fabiola, the 'Sam -> ...' entries and 'Tierarzt' concern the dog, and 'Training' is plausibly
+gym. Recorded as probable, not fact. Sven appears in both '3D Druck Session' and 'Prototypen
+Uebergabe' entries, so he may be a 3D-printing collaborator or client - flagged as an open
+question on [[3D printing]] rather than asserted.
+
