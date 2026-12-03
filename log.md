@@ -31,3 +31,16 @@ Keven's call: when a source arrives, discuss takeaways with him BEFORE mass-edit
 Batch-ingest only on explicit instruction. Written into `AGENTS.md` step 2 of Ingest. This
 resolves the open question flagged in the 2026-12-03 morning brief.
 
+## [2026-12-03] decision | Privacy boundary: ask before writing sensitive content
+Keven's call: the vault syncs to GitHub, so ask case-by-case before writing health, relationship/
+therapy, financial, or third-party personal detail into it. Calendar is read-only input, never
+transcribed into committed pages. Written into `AGENTS.md` ('Sensitive content - ask first') and
+into the `second-brain` skill; the morning-brief and evening-journal cron prompts were rewritten
+so autonomous runs omit rather than guess. No `private/` folder created yet - only on request.
+
+## [2026-12-03] schema | Calendar + remote wired
+Proton Calendar published .ics feed verified (20 events parsed, Europe/Berlin); agenda reader at
+/workspace/tools/agenda.py. Timezone set to Europe/Berlin. Vault remote: private GitHub repo,
+branch main, pushed via a dedicated deploy key. Gateway idle-exit disabled so cron fires on time
+on the always-on home-lab host.
+

@@ -129,6 +129,28 @@ long-range dependencies — flagged on [[Transformer]].
 
 Types: `ingest`, `query`, `lint`, `journal`, `decision`, `schema`.
 
+## Sensitive content — ask first
+
+The vault is a git repo that **pushes to GitHub**. Keven's standing rule (decided 2026-12-03):
+
+**Ask before writing anything sensitive into the vault.** Sensitive means health and medical,
+relationships and therapy, finances, and identifiable details about named people other than
+Keven (family, friends, colleagues — their appointments, conditions, conflicts, opinions).
+
+How to handle it:
+- Surface it in conversation instead, and ask whether he wants it written down, and where.
+- When he says yes, ask whether it belongs in the synced vault or somewhere unpushed. A
+  gitignored `private/` folder is available on request — it does not exist yet, create it only
+  when he asks.
+- Calendar data counts. The agenda feed contains medical appointments, therapy and named people:
+  **read it to answer questions, do not transcribe it into vault pages.** A brief may reference
+  "an appointment at 14:00" generally, but never copy the full calendar into a committed file.
+- Never put the calendar URL, tokens or any credential in the vault.
+
+This rule binds scheduled jobs too (morning brief, evening journal, weekly review): a cron run
+cannot ask a question, so when in doubt it must **omit** the sensitive detail rather than write
+it and apologise later.
+
 ## Hard rules
 
 - Never edit or delete anything in `raw/`.
