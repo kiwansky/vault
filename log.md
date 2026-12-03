@@ -25,3 +25,9 @@ First run of the scheduled morning-brief job, triggered manually at 23:09 UTC du
 Created `journal/2026-12-03.md` with a `## Morning brief` section. Nothing to report beyond
 the three open threads above: no calendar configured, no tasks, inbox empty. Mechanics verified
 end to end (read schema + index, write journal, commit).
+
+## [2026-12-03] decision | Ingest mode: discuss-first
+Keven's call: when a source arrives, discuss takeaways with him BEFORE mass-editing the vault.
+Batch-ingest only on explicit instruction. Written into `AGENTS.md` step 2 of Ingest. This
+resolves the open question flagged in the 2026-12-03 morning brief.
+

@@ -70,7 +70,10 @@ Rules:
 When a new source arrives (file in `raw/`, a URL, a pasted document):
 1. Read it fully. Save a markdown copy under `raw/clippings/` if it isn't already there
    (fetched sources: keep the original URL and retrieval date at the top).
-2. Discuss the key takeaways with the human before mass-editing — unless told to batch.
+2. **Discuss the takeaways with Keven before mass-editing. This is the default — decided
+   2026-12-03.** Report what the source says, what's new relative to the vault, anything that
+   contradicts what's already here, and which pages you propose to touch. Wait for his steer on
+   emphasis, then write. Batch-ingest without discussion only when he explicitly says to.
 3. Write/update `wiki/sources/<title>.md`: what it is, who made it, when, its core claims,
    what's new relative to what the vault already knows, and your assessment of reliability.
 4. Propagate: update every entity, org, concept and project page the source touches.
