@@ -11,3 +11,11 @@ Initialized the second brain at `/workspace/brain` following the LLM Wiki patter
 (Karpathy, Apr 2026) plus a personal-assistant layer (`inbox.md`, `journal/`, `areas/`).
 Schema written to `AGENTS.md`. Structure: immutable `raw/`, agent-owned `wiki/`,
 navigation via `index.md` + this log. Nothing ingested yet.
+
+## [2026-12-03] ingest | LLM Wiki (Karpathy gist)
+First source. Raw: `raw/clippings/2026-04-04-karpathy-llm-wiki.md` (gist, 2026-04-04).
+Pages created: [[LLM Wiki (Karpathy gist)]] (summary), [[LLM Wiki]] (concept),
+[[Andrej Karpathy]] (person), [[Memex]] (concept, `confidence: low` — secondhand only).
+`index.md` updated. Fittingly, the vault's first source is the pattern the vault implements.
+Open threads recorded: index-navigation scaling limit, supervised vs batch ingest, and
+ingesting Bush's "As We May Think" to verify the Memex framing is read faithfully.
