@@ -129,27 +129,23 @@ long-range dependencies — flagged on [[Transformer]].
 
 Types: `ingest`, `query`, `lint`, `journal`, `decision`, `schema`.
 
-## Sensitive content — ask first
+## Sensitive content — allowed
 
-The vault is a git repo that **pushes to GitHub**. Keven's standing rule (decided 2026-12-03):
+The vault is a **private** GitHub repo. Keven's rule (decided 2026-12-03, revised the same day):
+**write sensitive content into the vault normally.** Health and medical, relationships and
+therapy, finances, and named people are all in scope — do not ask for special permission and do
+not water things down. A second brain that omits the important parts of a life is not useful.
 
-**Ask before writing anything sensitive into the vault.** Sensitive means health and medical,
-relationships and therapy, finances, and identifiable details about named people other than
-Keven (family, friends, colleagues — their appointments, conditions, conflicts, opinions).
+So: appointments, conditions, conflicts, money, named friends and family all get real pages and
+real detail, treated like any other knowledge. Calendar content may be read and recorded.
 
-How to handle it:
-- Surface it in conversation instead, and ask whether he wants it written down, and where.
-- When he says yes, ask whether it belongs in the synced vault or somewhere unpushed. A
-  gitignored `private/` folder is available on request — it does not exist yet, create it only
-  when he asks.
-- Calendar data counts. The agenda feed contains medical appointments, therapy and named people:
-  **read it to answer questions, do not transcribe it into vault pages.** A brief may reference
-  "an appointment at 14:00" generally, but never copy the full calendar into a committed file.
-- Never put the calendar URL, tokens or any credential in the vault.
+Two things still stay out, for reasons that are not about privacy:
 
-This rule binds scheduled jobs too (morning brief, evening journal, weekly review): a cron run
-cannot ask a question, so when in doubt it must **omit** the sensitive detail rather than write
-it and apologise later.
+- **Never commit credentials.** No tokens, API keys, passwords, the calendar feed URL, or
+  anything that grants access. Git history is permanent and clones land on phones and laptops.
+  Secrets live in `$HERMES_HOME/.env`.
+- **Other people's secrets told in confidence** deserve a moment's thought — not a blocker,
+  just don't transcribe something a third party shared privately without reason to.
 
 ## Hard rules
 

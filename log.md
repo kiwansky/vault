@@ -44,3 +44,11 @@ Proton Calendar published .ics feed verified (20 events parsed, Europe/Berlin); 
 branch main, pushed via a dedicated deploy key. Gateway idle-exit disabled so cron fires on time
 on the always-on home-lab host.
 
+## [2026-12-03] decision | Privacy boundary revised: sensitive content allowed
+Keven reversed the earlier same-day decision: the repo is private, so health, relationship,
+financial and third-party personal detail may be written into the vault normally, without asking
+and without softening. Calendar content may be recorded. `AGENTS.md` section rewritten
+('Sensitive content - allowed'), `second-brain` skill updated, and the morning-brief and
+evening-journal cron prompts restored to report full detail. Credentials remain excluded from
+git for secrets-hygiene reasons, not privacy ones.
+
