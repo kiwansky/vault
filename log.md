@@ -19,3 +19,9 @@ Pages created: [[LLM Wiki (Karpathy gist)]] (summary), [[LLM Wiki]] (concept),
 `index.md` updated. Fittingly, the vault's first source is the pattern the vault implements.
 Open threads recorded: index-navigation scaling limit, supervised vs batch ingest, and
 ingesting Bush's "As We May Think" to verify the Memex framing is read faithfully.
+
+## [2026-12-03] journal | Morning brief (smoke test)
+First run of the scheduled morning-brief job, triggered manually at 23:09 UTC during setup.
+Created `journal/2026-12-03.md` with a `## Morning brief` section. Nothing to report beyond
+the three open threads above: no calendar configured, no tasks, inbox empty. Mechanics verified
+end to end (read schema + index, write journal, commit).
