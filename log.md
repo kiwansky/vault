@@ -52,3 +52,9 @@ and without softening. Calendar content may be recorded. `AGENTS.md` section rew
 evening-journal cron prompts restored to report full detail. Credentials remain excluded from
 git for secrets-hygiene reasons, not privacy ones.
 
+## [2026-12-03] schema | Profile scaffold created
+Created [[About Keven]] holding what's known (role, timezone, working preferences) plus the five
+profile questions that went unanswered when the form timed out. Deliberately no guessed content:
+calendar first names were NOT turned into people pages, since relationships there are unknown.
+The weekly review will keep surfacing these as open questions.
+

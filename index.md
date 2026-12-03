@@ -36,7 +36,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Areas
 
-*(none yet)*
+- [[About Keven]] — who Keven is and how he wants this system to work. `confidence: low`,
+  mostly open questions awaiting his answers.
 
 ## Sources
 
