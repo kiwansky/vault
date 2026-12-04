@@ -173,3 +173,19 @@ OrcaSlicer on its own merits. Recorded on [[3D printing]], with the knock-on not
 next to the other NVIDIA quirk on that machine. Dropped the "does the H2C work fully over
 OrcaSlicer" question - he has been using it for weeks, so it is answered in practice.
 
+## [2026-12-04] decision | Vault layout: flat for now, nesting noted for later
+Keven asked whether `wiki/projects/` should get a subdirectory per project. Tested it on a
+throwaway copy first: nesting the six home-lab pages under `wiki/projects/Home lab/` left links
+and `vault_lint.py` completely unaffected - both Obsidian and the linter resolve `[[Page Title]]`
+by title, not path, so a move never breaks a link. The real vault was not touched.
+
+Recommended staying flat: 8 pages is not a navigation problem, the grouping already exists via
+`index.md`, the `[[Home lab]]` hub and the titles themselves, and folders would force an
+arbitrary single home on cross-cutting pages ([[Hermes VM]], [[Deck Lotus]], [[decman]],
+[[3D printing]]).
+
+His call: fine for now, note the possibility for later. Recorded in `AGENTS.md` under
+"Flat by default; nesting is available", including the two triggers that should prompt a revisit
+(projects/ past ~20 pages or one cluster past ~10-12; or him starting to navigate by file tree)
+and the fact that nesting needs no link edits.
+

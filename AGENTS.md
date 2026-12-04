@@ -34,6 +34,30 @@ index.md      catalog of every page: link + one-line summary, by category
 log.md        append-only chronological record of ingests, queries, lints
 ```
 
+### Flat by default; nesting is available
+
+The directories above are **single-layer on purpose**, per the LLM Wiki pattern: structure comes
+from wikilinks and hub pages, not from the file tree. A page can then belong to several parents at
+once — `[[Hermes VM]]` is part of the home lab *and* of this assistant's own story; `[[decman]]`
+is a concept *and* inseparable from `[[Dotfiles]]`. Folders would force an arbitrary single home
+on each of those.
+
+Subdirectories per project are nevertheless **safe and reversible**, and were tested
+2026-12-04 on a throwaway copy: nesting the six home-lab pages under
+`wiki/projects/Home lab/` left links and `vault_lint.py` entirely unaffected, because both
+Obsidian and the linter resolve `[[Page Title]]` by **title, not path**. Moving a page never
+breaks a link.
+
+Keven's decision (2026-12-04): **stay flat for now, revisit later.** Nest when either trigger
+fires:
+
+- `wiki/projects/` passes ~20 pages, or one cluster alone passes ~10–12 — then nest *that*
+  cluster only and leave the rest flat.
+- He starts navigating the vault through a file tree rather than the graph and search.
+
+When nesting: move the files, update this directory map, and change no links. Keep one page per
+cluster as the hub (`[[Home lab]]`-style) regardless of layout.
+
 ## Page conventions
 
 Every page in `wiki/`, `areas/`, `queries/` starts with YAML frontmatter:
