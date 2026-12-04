@@ -27,6 +27,9 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Concepts
 
+- [[Home lab decisions]] — why the lab is built as it is, from 73 commits of git history;
+  includes the NFS→SMB war story.
+- [[Home lab open questions]] — risk register and backlog for the home lab, ranked.
 - [[LLM Wiki]] — pattern where an LLM maintains a persistent wiki between you and raw sources,
   instead of query-time RAG. The design of this vault.
 - [[Memex]] — Vannevar Bush's 1945 associative personal knowledge store; ancestor of the above.
@@ -34,6 +37,12 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Projects
 
+- [[Home lab]] — **start here for the lab.** Proxmox + 5 Debian VMs, built from Ansible.
+- [[Hermes VM]] — the VM this assistant runs on; the lab's only pet.
+- [[Media VM]] — Jellyfin/*arr/Immich stack, SMB storage, gluetun VPN.
+- [[Deck Lotus]] — the household card collection on the orga VM.
+- [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
+- [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band; he plays bass (also piano).
 
 ## Areas
@@ -45,6 +54,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Sources
 
+- [[Home lab repository]] — `kiwansky/home-lab`, the Ansible source of truth, read at `9557d89`.
+  Raw: `raw/clippings/2026-12-04-home-lab-repo.md`
 - [[LLM Wiki (Karpathy gist)]] — 2026-04-04 idea file defining the LLM Wiki pattern.
   Raw: `raw/clippings/2026-04-04-karpathy-llm-wiki.md`
 

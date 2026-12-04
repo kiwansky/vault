@@ -1,0 +1,143 @@
+---
+title: Home lab
+type: project
+created: 2026-12-04
+updated: 2026-12-04
+tags: [home-lab, proxmox, ansible, debian, infrastructure, self-hosting]
+sources: [raw/clippings/2026-12-04-home-lab-repo.md]
+confidence: high
+---
+
+Keven's self-hosted infrastructure: a Proxmox host running five Debian 13 VMs on his home
+network, built and maintained entirely from one Ansible repository. Documented from the repo
+itself ([[Home lab repository]]), cloned read-only at `/workspace/homelab`.
+
+The governing idea: **the repository is the source of truth, and one command rebuilds the lab.**
+
+```sh
+ansible-playbook homelab.yml
+```
+
+Machines keep no git checkout and no deploy key. Ansible pushes files to each node; nodes hold
+only their own application data and secrets.
+
+## Topology
+
+```
+internet ──▶ FRITZ!Box 6690 (192.168.10.1, gateway + DHCP for household devices)
+                  │
+                  ├── pve  .10   Proxmox host ─── VMs below
+                  │      ├── dns     .15  VM 110  unbound, serves *.iwansky.dev
+                  │      ├── media   .11  VM 100  Jellyfin/*arr/Immich stack
+                  │      ├── orga    .17  VM 130  [[Deck Lotus]] card collection
+                  │      ├── hermes  .16  VM 120  this agent
+                  │      └── netbird .18  VM 140  remote-access routing peer
+                  ├── nas  .12   UGREEN DXP4800 (SMB: media + backup shares)
+                  ├── Bambu Lab H2C .13   ([[3D printing]])
+                  └── Home Assistant .14
+```
+
+Network `192.168.10.0/24`. IPv6 uses the FRITZ!Box **ULA** prefix `fd9c:bcf1:429a::/64`, never
+the provider's global `2a02:…` prefix — the ISP rotates that, ULAs are stable. Each lab machine's
+IPv6 interface id mirrors its IPv4 last octet (`.16` → `::16`), which is a small, very readable
+convention.
+
+| Machine | ID | Cores | RAM | Disk | Boot order | Role |
+|---|---|---|---|---|---|---|
+| dns | 110 | 2 | 2 GiB | 16 GiB | 1 | resolver — boots first, others depend on it |
+| media | 100 | 4 | 16 GiB | 64 GiB | 2 | media stack |
+| orga | 130 | 2 | 4 GiB | 32 GiB | 2 | household organisation services |
+| netbird | 140 | 1 | 1 GiB | 8 GiB | 2 | remote access |
+| hermes | 120 | 4 | 8 GiB | 32 GiB | 3 | [[Hermes VM]] — this agent |
+
+## The registry: one home for every name and address
+
+`group_vars/all.yml` holds `lab_hosts`, `lab_hosts6` and `lab_services`. Everything else derives
+from it: each machine's `vars.yml` pulls its own `node_ip` from it, the dns VM renders its zone
+from it, and every node pins infrastructure names in `/etc/hosts` from it. `inventory.yml` and
+the README tables mirror it for readability only.
+
+The consequence worth appreciating: **DNS records and reality cannot drift**, because they are
+generated from the same data that builds the machines.
+
+`lab_services` maps a service name to the machine serving it (`jellyfin: media`,
+`decklotus: orga`), rendered as A records to that machine; Traefik on the node then routes by
+Host header. So adding a service is one registry line plus a dns deploy.
+
+## Repository structure
+
+```
+homelab.yml          # the whole lab, machines in dependency order
+preflight.yml        # deploy guard: checkout must equal origin/main
+inventory.yml        # the addresses Ansible connects to
+group_vars/all.yml   # the registry + LAN/NAS/Proxmox facts
+proxmox/setup.yml    # hypervisor: API token, template, backup storage, alerts
+<machine>/
+  provision.yml      # step 1: the VM exists on Proxmox
+  configure.yml      # step 2: the VM is a working node
+  deploy.yml         # step 3: the node runs the release on origin/main
+  vars.yml           # all data for this machine
+  tasks/, stack/     # task files; files pushed to the node
+tests/               # scenario scripts — they touch no lab machine
+```
+
+Three steps per machine, each independently runnable and safe to repeat. Run order in
+`homelab.yml` is **proxmox → dns → netbird → media → orga → hermes**, and the order matters:
+dns must serve before the machines that resolve through it.
+
+## Pets and cattle
+
+A deliberate and clearly-drawn distinction:
+
+- **Cattle** — `dns`, `media`, `orga`, `netbird`. Rebuildable from the repo. `media` and `orga`
+  restore their application data from NAS backups; `dns` needs no backup at all (the whole
+  service is one rendered config file, so "disaster recovery *is* re-provisioning"); `netbird`
+  just re-enrols with a new setup key.
+- **Pet** — `hermes` (see [[Hermes VM]]). Ansible owns only the VM and its nightly image. What
+  runs inside is set up by hand once and lives in the Proxmox backup. **Never rebuilt to
+  repair** — a rebuild yields an empty agent with no memory.
+
+## Deploying a change
+
+Git flow: features → `develop` → release PR into `main`, tagged `vX.Y.Z`. The machines run the
+release on `main`.
+
+Every `<machine>/deploy.yml` imports `preflight.yml` first, which fetches `origin/main` and
+refuses to deploy unless the checkout is clean and `HEAD` is *exactly* that commit. It checks the
+commit, not the branch name, and names the fix for each refusal (dirty, ahead, behind, diverged,
+fetch failed). `-e force=true` skips the whole guard.
+
+This is the strongest single idea in the lab: it makes "what is deployed" answerable by a commit
+hash rather than by trust.
+
+## Secrets
+
+**The repository contains no secrets** — verified on clone: `proxmox-token.yml` absent,
+`.gitignore` globs `.env*` deliberately (editors leave `.env.save`/`.env.bak` holding the same
+values), and a credential scan of the clone found nothing.
+
+Secrets live on the machines that need them: `/etc/cifs-nas.cred` (NAS password, root 0600),
+`/srv/media-stack/.env`, `/srv/orga-stack/.env`, `/etc/media-backup.env`,
+`/var/lib/netbird/`, and for this VM `~/.hermes/.env` + `auth.json` inside the image. No Ansible
+Vault; secrets are prompted interactively or restored from backup.
+
+## Backups, and where the risk sits
+
+| What | Where | Schedule | Retention |
+|---|---|---|---|
+| media app data | NAS `backup/` | 03:30 UTC + ≤20 min jitter | per-service |
+| orga / Deck Lotus | NAS `backup/orga` | 04:30 UTC + ≤20 min jitter | 14 days, min 2 |
+| hermes whole VM | NAS via Proxmox `vzdump` | 03:30 pve time | `keep-daily=3` |
+| dns, netbird | *nothing* — by design | — | — |
+
+Failures alert to an **ntfy** topic. `keep-daily` counts backup *days*, not calendar days, so
+three failed nights still leave three good images — a thoughtful detail.
+
+**Everything lands on the one NAS.** Reviewed with Keven 2026-12-04: he is aware, and an offsite
+copy is future work. Worth revisiting, because a single NAS failure removes every restore path at
+once ([[Home lab open questions]]).
+
+## See also
+
+[[Hermes VM]] · [[Media VM]] · [[Deck Lotus]] (orga VM) · [[DNS VM]] · [[NetBird VM]] ·
+[[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]] · [[About Keven]]

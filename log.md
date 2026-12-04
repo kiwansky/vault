@@ -109,3 +109,30 @@ Correction: the 'Horrofilm Abend' (2026-12-07) entry recorded on 2026-12-03 is *
 feed** — today's fresh fetch has no December events at all. Flagged as superseded on
 [[Marco Karpowitsch]] rather than deleted, per the contradiction rule; cause (cancelled, moved,
 or an original misread) unresolved and needs Keven.
+
+## [2026-12-04] ingest | Home lab repository (kiwansky/home-lab @ 9557d89)
+Full read of the Ansible source of truth: 47 files, 7,717 lines, 73 commits. Three subagents read
+the stacks and scripts in parallel; findings synthesised here. Raw provenance record (file
+inventory + full commit history) at `raw/clippings/2026-12-04-home-lab-repo.md`.
+
+Pages created: [[Home lab]] (hub: topology, registry, pets-vs-cattle, deploy flow),
+[[Home lab decisions]] (why it is built this way, from git history), [[Home lab open questions]]
+(ranked risk register), [[Media VM]], [[Deck Lotus]] (orga VM), [[DNS VM]], [[NetBird VM]],
+[[Hermes VM]], [[Home lab repository]] (source assessment). `index.md` updated.
+
+Corrections to earlier claims in this vault:
+- The `immich: m` truncation I reported on 2026-12-03 was NOT a bug. The line reads
+  `immich: media`; my own output window had truncated it mid-line. Immich resolves correctly.
+
+Verified findings worth acting on:
+- `media/README.md` (772 lines of wire-level NFS->SMB diagnosis) was deleted in commit `fb3c46f`
+  while a dozen code comments still point readers at it. Recoverable with
+  `git show fb3c46f^:media/README.md` - confirmed. Recommended for mirroring into the vault.
+- Both backup timers use a bare `OnCalendar`, which systemd reads in LOCAL time, while the README
+  says "03:30 UTC". Confirmed by reading the timer units.
+- [[Deck Lotus]]: absence of `app-settings.json` means public registration is OPEN, and the lab
+  definition never writes that file - a partial restore could silently reopen sign-up.
+
+Discussed and accepted by Keven before this pass: `keep-daily=3` retention on the hermes image,
+and the NAS as single backup target (offsite is future work). Both recorded rather than re-raised.
+
