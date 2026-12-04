@@ -97,3 +97,15 @@ Created [[2026-12-04]]. Calendar clear through 06 Dec; next event Paartherapie 1
 (feed parse verified against a known future event). Inbox empty. Carried forward: [[Memex]]
 primary-source ingest and the [[LLM Wiki]] index-scaling question. Date taken from
 Europe/Berlin, not the container's UTC clock.
+
+## [2026-12-04] journal | Morning brief (scheduled 07:00)
+Rewrote the Morning brief section of [[2026-12-04]] from the scheduled run, superseding the
+00:58 verification run. Calendar still empty through 17 Dec; parser cross-checked against the
+raw feed (19 VEVENTs, all resolved, dates Nov 02 → Nov 29 2026 plus Paartherapie 11 Jan and
+02 Mar 2027), so the emptiness is real. No kanban or task file exists in the vault. Inbox empty.
+Nothing from yesterday's open threads was closed.
+
+Correction: the 'Horrofilm Abend' (2026-12-07) entry recorded on 2026-12-03 is **gone from the
+feed** — today's fresh fetch has no December events at all. Flagged as superseded on
+[[Marco Karpowitsch]] rather than deleted, per the contradiction rule; cause (cancelled, moved,
+or an original misread) unresolved and needs Keven.
