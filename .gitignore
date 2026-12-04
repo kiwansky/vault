@@ -13,3 +13,5 @@ Thumbs.db
 *.key
 *.pem
 secrets.*
+# generated dashboard - rebuild with: python3 -I /workspace/tools/dashboard.py html
+data/training/dashboard.html

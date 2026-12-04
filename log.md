@@ -291,3 +291,31 @@ and the open questions worth a minute (empty December calendar, the vanished 07 
 *Horrofilm Abend*, [[Reaching 62 F]] basics). Inbox empty, no calendar events today. Nothing
 invented; the reflection section left blank for him.
 
+## [2026-12-04] build | Training dashboard
+Keven asked for a dashboard: current plan, exercises, weights, metrics, progression, and what is
+planned for the next session.
+
+The blocker was that the plan existed only as prose, so nothing could compute from it. Added
+`data/training/plan.json` as the machine-readable mirror of [[Training plan]] - patterns, rep
+ranges, per-exercise load increments, equipment registry, rotation. The markdown stays the
+narrative; the JSON is what the tools read. They must be kept in sync.
+
+Also added a `workout` column to sessions.csv (A/B) so the rotation is recorded rather than
+guessed. Free to do now because the file was still empty - asserted that before rewriting the
+header rather than assuming it.
+
+Built `/workspace/tools/dashboard.py` (stdlib only): `next`, `overview`, `html`. The useful part
+is `next`, which applies double progression per exercise and explains its reasoning - add load /
+hold on high RPE / add a rep / ramp from scratch. It never invents a starting number.
+
+Bug found by testing rather than by reading: `Chest Press (Technogym)` in plan.json did not match
+the logged `Chest Press (technogym)`, because training.py canonicalises names and the dashboard
+compared raw strings - so a logged lift silently appeared never-logged, which would have produced
+a wrong prescription. Fixed by importing training.py's canon() and matching through it; the
+reason is recorded in a docstring so it is not reintroduced.
+
+Verified all three progression branches on synthetic data (add-load at RPE 7, hold at RPE 9,
+add-reps mid-range) plus rotation alternation, then deleted the synthetic data and confirmed the
+real CSVs still contain only headers. Rendered the HTML in a real browser and inspected it rather
+than trusting that it was well-formed.
+

@@ -229,6 +229,31 @@ Relevant: **cardiovascular capacity improves sharply in the first months after q
 so early conditioning gains will look dramatic. That is partly training and partly the lungs
 recovering — worth knowing so the data is read correctly, not a reason to discount it.
 
+## Dashboard
+
+```
+python3 -I /workspace/tools/dashboard.py next       # what to do in the next session
+python3 -I /workspace/tools/dashboard.py overview   # plan + progress in the terminal
+python3 -I /workspace/tools/dashboard.py html       # -> data/training/dashboard.html
+```
+
+The template above is mirrored in **`data/training/plan.json`**, which is what the tooling
+computes from. **Keep the two in sync** — this page is the narrative and the reasoning, the JSON
+is the machine-readable version.
+
+`next` applies the double-progression rule per exercise and says *why*:
+
+- all sets at the top of the range at ≤2 RIR → **add load**, drop back to the bottom
+- at the top of the range but RPE ≥9 → **hold and consolidate**
+- otherwise → **same load, add a rep**
+- never logged → **ramp to a working load** (no invented starting number)
+
+Rotation comes from the `workout` column in `sessions.csv`, so log with `--workout A` or
+`--workout B`. Next session is simply the other letter.
+
+The HTML page is self-contained (no network, no JS) and safe to open from the filesystem or
+serve. It renders only logged data and states plainly when the baseline is missing.
+
 ## Tracking
 
 Logged through `python3 -I /workspace/tools/training.py` — Keven messages his sets from the gym and
