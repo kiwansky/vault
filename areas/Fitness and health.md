@@ -16,11 +16,43 @@ about: 1 month (2026-12-14), 3 months (2027-02-14), 6 months (2027-05-14), 1 yea
 
 ## Gym
 
-Started going to the gym around the same time as quitting. Target: **3 sessions per week**.
-Goals: build muscle and general fitness.
+Started going to the gym around the same time as quitting. Target: **3 sessions per week**,
+on **Monday / Wednesday / Friday** (confirmed 2026-12-04). Goals: build muscle and general
+fitness.
 
-No training programme, split, or current numbers recorded yet — worth capturing if he wants
-progress tracked over time.
+### Tracking (set up 2026-12-04)
+
+Decided approach: structured data in CSV, narrative in the wiki.
+
+- **Capture:** Keven messages his sets from the gym; the assistant appends them with
+  `python3 -I /workspace/tools/training.py log …`. Only the server writes the files, so a
+  phone-side clone can never cause a git conflict. His idea, and a better one than logging into
+  markdown by hand.
+- **Data:** `data/training/sessions.csv` (one row per set) and
+  `data/training/bodyweight.csv`. Core metrics only, by his choice: weight × reps × RPE per set,
+  plus bodyweight. No sleep/soreness/photo tracking — deliberately excluded to keep the habit
+  cheap.
+- **Analysis:** `training.py report` gives estimated 1RM per lift over time, adherence against
+  the 3×/week target, and flags lifts that have stalled.
+- **Reading bodyweight:** always via the weekly average. Single weigh-ins swing 1–2 kg on water
+  and food.
+
+### Baseline — NOT YET CAPTURED
+
+He did not have the numbers to hand on 2026-12-04 and asked to supply them later. **Ask for these
+when he next trains or weighs in** (and do not estimate any of them):
+
+- current bodyweight
+- the exercises he is currently doing, with working weight × reps
+- session length, and whether he follows any plan at the moment
+- any injuries, pain or limitations that should constrain exercise selection
+
+Until this exists there is no baseline, so early progress claims cannot be made.
+
+### Programme
+
+No programme chosen yet. Research commissioned 2026-12-04 (evidence-based options for a
+3×/week hypertrophy-focused beginner); to be filed as a cited source page, then chosen together.
 
 ## Diet
 

@@ -189,3 +189,35 @@ His call: fine for now, note the possibility for later. Recorded in `AGENTS.md` 
 (projects/ past ~20 pages or one cluster past ~10-12; or him starting to navigate by file tree)
 and the fact that nesting needs no link edits.
 
+## [2026-12-04] decision | Training tracking: CSV data layer + server-side capture
+Keven wants a training plan and progress tracking. Design discussion first, per the schema.
+
+Named the two constraints that decide the design: capture friction is what kills training logs
+(logging must take seconds at the gym), and markdown is the wrong container for numeric series -
+the LLM Wiki pattern itself says tabular data belongs in a database. So: three layers, with the
+programme and reasoning as wiki prose, measurements as CSV, and a review job turning one into the
+other.
+
+His choice, and better than what I proposed: **he messages his sets from the gym and the server
+appends them.** I had suggested a phone app with periodic export; routing capture through chat
+means only the server ever writes the CSV, so git conflicts with a phone-side clone are
+structurally impossible rather than merely unlikely. No third-party app, no export step.
+
+Decisions: core metrics only (weight x reps x RPE per set, plus bodyweight) - he explicitly
+declined sleep/soreness/photos, which is the right call for habit survival. Mon/Wed/Fri.
+Programme to be researched with citations first, then chosen together.
+
+Built `/workspace/tools/training.py` (stdlib only, ~14 KB): `log`, `weight`, `report`, `show`.
+Canonicalises exercise aliases so "bench"/"Bench Press"/"bp" stay one lift, refuses duplicate
+entries, validates ranges, computes Epley e1RM with an explicit unreliability note above ~12 reps,
+reports adherence vs the 3x/week target, and flags stalled lifts. Verified on synthetic data in a
+temp dir - stall detection and alias folding both confirmed working - then the synthetic data was
+deleted. The real CSVs exist with headers and ZERO rows.
+
+Schema change: new `data/` layer documented in `AGENTS.md`, including the rule that only the agent
+writes it, only via the tool, and never invents a row.
+
+PENDING: he had no numbers to hand and asked to be chased later. `areas/Fitness and health.md`
+now carries a "Baseline - NOT YET CAPTURED" block listing exactly what to ask for (bodyweight,
+current lifts and working weights, session length, injuries/limitations). Nothing estimated.
+

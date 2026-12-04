@@ -29,10 +29,34 @@ wiki/         LLM-owned pages
 journal/      daily notes, YYYY-MM-DD.md — what happened, decisions, feelings, raw capture
 areas/        ongoing life/work areas (health, finances, career, home…) — slow-changing
 queries/      filed answers to questions worth keeping (see Query below)
+data/         structured machine-readable data (CSV) — NOT prose, see below
 inbox.md      quick unprocessed capture; triaged into the vault, then the line is removed
 index.md      catalog of every page: link + one-line summary, by category
 log.md        append-only chronological record of ingests, queries, lints
 ```
+
+### `data/` — structured data, deliberately not prose
+
+Markdown is the wrong container for numeric time series; the LLM Wiki pattern says as much
+(tabular data belongs in a database, not wiki pages). So measurements live in CSV under `data/`,
+while the wiki holds the narrative, the reasoning and the decisions that the data informs.
+
+```
+data/training/sessions.csv     one row per SET: date,exercise,set,weight_kg,reps,rpe,note
+data/training/bodyweight.csv   one row per weigh-in: date,weight_kg,note
+```
+
+Rules for `data/`:
+
+- **Only this agent writes these files**, always through
+  `python3 -I /workspace/tools/training.py` — never by hand-editing CSV, and never from a
+  phone-side clone. That is what keeps the files conflict-free (Keven's design, 2026-12-04:
+  he messages his sets from the gym and the server appends them).
+- **Never invent a row.** If a number is unknown, it stays unrecorded. Fabricating a weigh-in or
+  a set would poison every trend computed from it.
+- The tool refuses duplicates by default, validates ranges, and reports e1RM, adherence and
+  stalls — see `training.py --help`.
+- `vault_lint.py` ignores `data/` (it only inspects `*.md`), so CSVs need no frontmatter.
 
 ### Flat by default; nesting is available
 

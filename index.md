@@ -52,7 +52,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 - [[About Keven]] — who Keven is and how he wants this system to work. Start here.
 - [[Work]] — software engineer at a European cloud provider; AI inference platform, Kubernetes + Go.
-- [[Fitness and health]] — quit smoking 2026-11-14, gym 3x/week, vegetarian.
+- [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
 
 ## Sources
