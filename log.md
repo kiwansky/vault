@@ -282,3 +282,12 @@ closely resembles an existing one, so a typo cannot silently fork a lift's histo
 temp data: the warning fires on 'chest press technogym' vs 'Chest Press (Technogym)' and stays
 quiet for a genuinely different machine. Temp data deleted; real CSVs still empty.
 
+## [2026-12-04] journal | Evening scaffold (scheduled 21:00)
+Appended an `## Evening` section to `journal/2026-12-04.md`: the day as the vault recorded it
+(home lab + dotfiles ingests, OrcaSlicer answer, flat-layout decision, training tracking design
+and baseline protocol, native systemd migration), plus the two things the vault does *not* record
+— whether he trained today (`sessions.csv` still has zero rows) and three weeks off cigarettes —
+and the open questions worth a minute (empty December calendar, the vanished 07 Dec
+*Horrofilm Abend*, [[Reaching 62 F]] basics). Inbox empty, no calendar events today. Nothing
+invented; the reflection section left blank for him.
+
