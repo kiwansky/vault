@@ -52,11 +52,16 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 - [[About Keven]] — who Keven is and how he wants this system to work. Start here.
 - [[Work]] — software engineer at a European cloud provider; AI inference platform, Kubernetes + Go.
+- [[Training plan]] — full-body A/B template, 3x/week; progression and tracking rules
 - [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
 
 ## Sources
 
+- [[Resistance training evidence for beginners]] — cited research, 2026-12-04; what the
+  volume/frequency/failure literature actually supports for a novice.
+- [[Vegetarian nutrition for muscle gain]] — cited research, 2026-12-04; protein targets,
+  creatine, German-market sources. Not dietary advice.
 - [[Dotfiles repository]] — `kiwansky/dotfiles`, declarative Arch config, read at `80f1b93`.
   Secret scan clean. Raw: `raw/clippings/2026-12-04-dotfiles-repo.md`
 - [[Home lab repository]] — `kiwansky/home-lab`, the Ansible source of truth, read at `9557d89`.

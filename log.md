@@ -221,3 +221,35 @@ PENDING: he had no numbers to hand and asked to be chased later. `areas/Fitness 
 now carries a "Baseline - NOT YET CAPTURED" block listing exactly what to ask for (bodyweight,
 current lifts and working weights, session length, injuries/limitations). Nothing estimated.
 
+## [2026-12-04] ingest | Commissioned research: resistance training + vegetarian nutrition
+Two parallel research tasks, filed as cited source pages after discussing takeaways with Keven.
+
+The honest headline, reported to him rather than buried: **programme selection is a second-order
+variable for a novice.** The volume/frequency/load literatures describe small-to-moderate
+differences between reasonable options and large differences between training consistently near
+failure with progressive overload and not. His real rate-limiters are technique on loaded
+compounds, adherence (alongside smoking cessation), and protein intake.
+
+Also reported honestly: the frequency literature has flipped direction twice (Schoenfeld 2016 ->
+Grgic 2018 -> Pelland 2025, whose hypertrophy credible interval includes zero), the famous
+"10+ sets/week" result only trended at p=0.074, and the one randomised deload trial
+(Coleman 2024) found scheduled deloads produced WORSE strength outcomes. Did not present any of
+these as settled when they are not.
+
+Pages: [[Resistance training evidence for beginners]] (confidence high),
+[[Vegetarian nutrition for muscle gain]] (confidence medium - micronutrient section is inferred
+from vegan cohorts, lacto-ovo data are sparser), and [[Training plan]] (confidence medium - sound
+but unstarted and without baseline loads).
+
+His decisions: generic full-body A/B template rather than a named routine, so it can be matched to
+his gym's equipment; file both source pages; and YES on pursuing in-person form coaching.
+
+Two things deliberately NOT done: no starting loads prescribed (no baseline data - he has none to
+hand and asked to be chased), and no gym/trainer search started, because his city is not recorded
+anywhere in the vault. Did not infer it from calendar entries - the stadtmobil bookings would
+narrow it down, but the schema forbids inferring personal facts from the calendar, and asking is
+cheap.
+
+Nutrition page carries an explicit standing caveat: he never asked for nutrition coaching, it was
+researched because protein is one of the few genuine levers, and it is not dietary advice.
+

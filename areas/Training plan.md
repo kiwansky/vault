@@ -1,0 +1,184 @@
+---
+title: Training plan
+type: area
+created: 2026-12-04
+updated: 2026-12-04
+tags: [fitness, strength-training, hypertrophy, training-plan]
+sources: [raw/clippings/2026-12-04-research-resistance-training.json]
+confidence: medium
+---
+
+Keven's training programme: a **generic full-body A/B template**, 3×/week. Chosen 2026-12-04 over
+a named routine so it can be adapted to the equipment he actually has and the lifts he can
+actually perform, rather than inherited wholesale.
+
+Evidence base and the reasoning behind every choice here:
+[[Resistance training evidence for beginners]]. Nutrition:
+[[Vegetarian nutrition for muscle gain]]. Context: [[Fitness and health]].
+
+`confidence: medium` — the template is sound and grounded, but **no starting loads are set and no
+baseline exists yet** (see below). It has not yet been run.
+
+## Status: NOT YET STARTED — baseline missing
+
+**Starting loads cannot be prescribed without data he has not supplied.** Still needed:
+
+- current bodyweight
+- the exercises he is doing now, with working weight × reps
+- session length, and whether any plan is currently being followed
+- any injuries, pain or limitations
+
+**Do not estimate these.** Until they exist there is no baseline and no progress claim is possible.
+
+## Shape: full-body, 3×/week, two rotations
+
+**Week 1:** A – B – A  **Week 2:** B – A – B  (Mon / Wed / Fri)
+
+Every muscle group gets trained **2–3× per week** automatically. Why this shape, in priority order:
+
+1. **Maximum technical exposure** to the loaded compounds — the genuine rate-limiter at this stage.
+   More practice reps on a squat pattern is worth more right now than an optimal set distribution.
+2. **Moderate per-session volume**, which protects set quality and keeps sessions 60–70 minutes.
+3. **Robust to a missed session** — skip Wednesday and everything was still trained twice that
+   week. Adherence is the dominant variable, more so alongside smoking cessation.
+4. Sits comfortably inside what the frequency literature supports, without depending on the
+   contested claim that higher frequency is better.
+
+Rejected: **push/pull/legs**, which at 3 sessions/week trains each muscle only once, concentrates
+fatigue, minimises skill practice, and means a missed leg day leaves legs untrained for a
+fortnight. It is a good structure at 5–6 sessions/week — the wrong tool at three.
+**Upper/lower alternating** is a reasonable second choice and likely becomes the better option
+around months 6–12, when per-muscle volume needs to exceed what full-body sessions hold
+comfortably.
+
+## The template
+
+Organised by **movement pattern**, not by exercise name — so a machine, barbell or dumbbell
+variant all count, whichever is available and performable with good form. Machines are a
+legitimate choice, not a compromise.
+
+### Workout A
+
+| # | Pattern | Example | Sets × reps |
+|---|---|---|---|
+| 1 | **Squat** | back squat, goblet squat, leg press, hack squat | 3 × 5–8 |
+| 2 | **Horizontal push** | bench press, dumbbell bench, chest press machine | 3 × 5–8 |
+| 3 | **Horizontal pull** | barbell row, seated cable row, chest-supported row | 3 × 6–10 |
+| 4 | Lateral delt | lateral raise (cable or dumbbell) | 2 × 12–15 |
+| 5 | Triceps | cable pushdown, overhead extension | 2 × 10–15 |
+| 6 | Calves | calf raise | 2 × 10–15 |
+
+### Workout B
+
+| # | Pattern | Example | Sets × reps |
+|---|---|---|---|
+| 1 | **Hinge** | Romanian deadlift, conventional deadlift, hip thrust | 3 × 5–8 |
+| 2 | **Vertical push** | overhead press, dumbbell shoulder press, machine press | 3 × 5–8 |
+| 3 | **Vertical pull** | lat pulldown, assisted or weighted chin-up | 3 × 6–10 |
+| 4 | Hamstrings | leg curl | 3 × 10–15 |
+| 5 | Biceps | curl (any variant) | 2 × 10–15 |
+| 6 | Rear delt / upper back | face pull, reverse fly | 2 × 12–15 |
+
+**Discipline point:** six exercises, not nine. The failure mode of full-body programming is a
+110-minute session that eventually gets skipped.
+
+### Why the accessories are not optional
+
+Compounds systematically under-serve **lateral delts, hamstrings, calves** and to a degree
+**biceps**. Squats barely train hamstrings. Since the goal is how he looks, "compounds are enough"
+leaves visible gaps — this is exactly where Starting Strength and StrongLifts 5×5 fall short for a
+hypertrophy goal.
+
+## Volume check
+
+Counting **fractionally** (1 set for the prime mover, 0.5 for meaningfully-worked synergists, per
+Pelland et al. 2025), this template delivers roughly **10–16 hard fractional sets per major muscle
+per week** — the intended starting band. Arms land around 6–12 including indirect work from presses
+and rows.
+
+Warm-up sets do not count. Sets taken more than ~4 reps from failure do not count.
+
+## Progression: double progression
+
+**On every exercise:**
+
+1. Work within the prescribed rep range at **1–3 RIR**.
+2. When **all sets** reach the **top** of the range at ≤2 RIR → add load next session.
+3. Drop back to the **bottom** of the range at the new load. Climb again.
+
+Increments: **+2.5 kg** upper body, **+5 kg** lower body (or the smallest available plate jump).
+
+Why not linear progression: a fixed per-session increment against a decaying adaptation rate
+**must** fail, and it teaches that progress means "the bar moved today" — false, and a leading
+cause of beginners abandoning programmes. Double progression still shows progress on weeks when
+load cannot move.
+
+**Reassess the whole template at 8–12 weeks.** If progress has stalled and recovery is fine, add
+**2–4 sets per muscle per week** — not ten. Volume is the most useful knob available later; spend
+it slowly.
+
+## Effort calibration — the known beginner trap
+
+Novices are measurably **bad at judging reps-in-reserve**, and the typical error is
+**underestimating effort**: stopping well short while believing the set was close to failure. So:
+
+- Take the **last set** of each main compound as an **AMRAP** — go until form degrades or bar speed
+  visibly drops. This teaches what "near failure" actually feels like.
+- Taking **machine or isolation** sets to genuine failure is safe and instructive.
+- **Do not** take a barbell squat or bench to failure alone in a commercial gym.
+- Expect RIR estimates to be wrong for the first few months. That is normal and improves with
+  exposure.
+
+## Deloads: reactive, not scheduled
+
+**No calendar deloads.** The one randomised test (Coleman et al. 2024) found a scheduled deload
+gave no hypertrophy benefit and *worse* strength outcomes than training straight through, and
+concluded programmes up to 9 weeks don't require them in young trainees.
+
+Deload when there is a **reason**: several lifts stalling together, persistent joint complaints, or
+clearly degraded sleep and recovery. Then take one week at ~60% of normal load or volume.
+
+## Cardio
+
+Two easy sessions per week for the general-fitness goal and cardiovascular health — one 15–30 min
+low-intensity, one 10–15 min harder. Keep it away from leg-session days where practical.
+
+Relevant: **cardiovascular capacity improves sharply in the first months after quitting smoking**,
+so early conditioning gains will look dramatic. That is partly training and partly the lungs
+recovering — worth knowing so the data is read correctly, not a reason to discount it.
+
+## Tracking
+
+Logged through `python3 -I /workspace/tools/training.py` — Keven messages his sets from the gym and
+the assistant appends them. See [[Fitness and health]] for the full capture design.
+
+What to watch, in order of usefulness:
+
+1. **Load × reps per exercise over time** — the actual progress signal.
+2. **Adherence** against 3×/week. `training.py report` charts it.
+3. **Bodyweight as a weekly average.** Never react to a single weigh-in: daily swings of 1–2 kg are
+   water and food. Expect extra noise for a few months (post-cessation change, and creatine water
+   retention if started).
+4. **Estimated 1RM trend** per lift — computed automatically, but treat as indicative above ~12 reps.
+
+**Not progress signals:** soreness (DOMS does not track muscle damage, and hypertrophy occurs
+without it), and how heavy a session *felt*.
+
+Realistic expectation: **~0.5–1 kg of muscle per month, decaying**, and at 38 plan for the lower
+half of published novice ranges.
+
+## Open items
+
+- **Baseline data** — blocking. See Status above.
+- **In-person form coaching** on squat, hinge and press. Keven agreed 2026-12-04 that this is a
+  real gap and asked for help finding someone. **His city is not recorded in the vault** — needed
+  before searching. Directly supervised training produced faster progression and greater strength
+  gains than identical unsupervised training (Mazzetti et al. 2000), and form on loaded compounds
+  is where the injury risk actually sits.
+- **Exercise selection** must be matched to his gym's equipment — unknown.
+- Revisit the upper/lower option around months 6–12.
+
+## See also
+
+[[Fitness and health]] · [[Resistance training evidence for beginners]] ·
+[[Vegetarian nutrition for muscle gain]] · [[About Keven]]

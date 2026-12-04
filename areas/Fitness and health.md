@@ -51,8 +51,18 @@ Until this exists there is no baseline, so early progress claims cannot be made.
 
 ### Programme
 
-No programme chosen yet. Research commissioned 2026-12-04 (evidence-based options for a
-3×/week hypertrophy-focused beginner); to be filed as a cited source page, then chosen together.
+**[[Training plan]]** — a generic full-body A/B template, 3×/week (Mon/Wed/Fri), chosen
+2026-12-04 over a named routine so it can be matched to his gym's equipment. Double progression,
+1–3 RIR, reactive deloads only. Not yet started: starting loads need the baseline above.
+
+Evidence behind it: [[Resistance training evidence for beginners]] and
+[[Vegetarian nutrition for muscle gain]]. The headline from that research is worth repeating:
+programme choice is a *second-order* variable for a novice — adherence, progressive overload and
+protein intake dominate.
+
+**Form coaching is an open item.** He agreed 2026-12-04 that a few sessions with a trainer on
+squat/hinge/press is a real gap and asked for help finding someone; his city is not recorded in
+the vault, so that is the blocker.
 
 ## Diet
 
