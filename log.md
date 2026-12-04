@@ -176,7 +176,7 @@ OrcaSlicer" question - he has been using it for weeks, so it is answered in prac
 ## [2026-12-04] decision | Vault layout: flat for now, nesting noted for later
 Keven asked whether `wiki/projects/` should get a subdirectory per project. Tested it on a
 throwaway copy first: nesting the six home-lab pages under `wiki/projects/Home lab/` left links
-and `vault_lint.py` completely unaffected - both Obsidian and the linter resolve `[[Page Title]]`
+and `vault_lint.py` completely unaffected - both Obsidian and the linter resolve wikilinks
 by title, not path, so a move never breaks a link. The real vault was not touched.
 
 Recommended staying flat: 8 pages is not a navigation problem, the grouping already exists via
