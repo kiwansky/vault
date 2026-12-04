@@ -64,6 +64,16 @@ generated from the same data that builds the machines.
 `decklotus: orga`), rendered as A records to that machine; Traefik on the node then routes by
 Host header. So adding a service is one registry line plus a dns deploy.
 
+## The control machine
+
+Ansible runs from Keven's own workstations, not from inside the lab: `kyi-ws` or `kyi-nb`, whose
+[[Dotfiles]] declare `ansible` and `python-proxmoxer` for exactly this purpose. The single manual
+prerequisite for the whole lab is `ssh-copy-id root@pve.fritz.box` from one of them, and their
+SSH public keys are the ones cloud-init injects into every VM.
+
+Those machines sit on `192.168.10.30` (kyi-ws, static) — deliberately outside the `lab_hosts`
+range, consistent with the FRITZ!Box DHCP rule.
+
 ## Repository structure
 
 ```
@@ -140,4 +150,5 @@ once ([[Home lab open questions]]).
 ## See also
 
 [[Hermes VM]] · [[Media VM]] · [[Deck Lotus]] (orga VM) · [[DNS VM]] · [[NetBird VM]] ·
-[[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]] · [[About Keven]]
+[[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]] ·
+[[Dotfiles]] (the control machines) · [[About Keven]]

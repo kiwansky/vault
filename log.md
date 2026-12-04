@@ -136,3 +136,31 @@ Verified findings worth acting on:
 Discussed and accepted by Keven before this pass: `keep-daily=3` retention on the hermes image,
 and the NAS as single backup target (offsite is future work). Both recorded rather than re-raised.
 
+## [2026-12-04] ingest | Dotfiles repository (kiwansky/dotfiles @ 80f1b93)
+Full read of Keven's declarative Arch config: 44 files, 1,921 lines, 29 commits. Discussed
+takeaways with him before writing, per the schema default; he agreed to the proposed page set
+including folding the two machines into the hub rather than giving them separate pages.
+
+Secret scan run BEFORE reading for content (dotfiles are a classic credential-leak location):
+clean in the working tree and across all history; authorized_keys holds public keys only. Nothing
+withheld.
+
+Pages created: [[Dotfiles]] (hub, both machines as sections), [[decman]] (the tool,
+`confidence: medium` - observed from this config only, upstream docs not ingested),
+[[NixOS to Arch migration]], [[Dotfiles repository]] (source + scan result).
+Raw provenance: `raw/clippings/2026-12-04-dotfiles-repo.md`.
+
+Propagated: [[Home lab]] gained a "control machine" section - `kyi-ws`/`kyi-nb` install ansible +
+python-proxmoxer, so they are what deploys the lab, closing a gap the lab pass left open.
+[[3D printing]] gained a slicer section: he switched Bambu Studio -> OrcaSlicer (2026-11-08).
+[[About Keven]] now names his two machines. `index.md` updated.
+
+Findings worth acting on:
+- Documentation drift: the dotfiles README module table says `apps` installs `bambu-studio`, the
+  code installs `orca-slicer`. Code is authoritative; the table misleads.
+- decman's two mechanisms for systemd user units are not interchangeable - seven commits on
+  2026-11-07 (incl. a revert and re-apply) establish that. Recorded on [[decman]] so it is not
+  re-fought.
+- Atomic rollback was lost in the NixOS move and nothing replaces it; recorded honestly on
+  [[NixOS to Arch migration]] rather than glossed.
+

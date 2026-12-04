@@ -27,6 +27,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Concepts
 
+- [[decman]] — declarative Arch configuration manager; the tool behind [[Dotfiles]].
+- [[NixOS to Arch migration]] — why Keven left NixOS, what carried over, what was lost.
 - [[Home lab decisions]] — why the lab is built as it is, from 73 commits of git history;
   includes the NFS→SMB war story.
 - [[Home lab open questions]] — risk register and backlog for the home lab, ranked.
@@ -37,6 +39,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Projects
 
+- [[Dotfiles]] — declarative Arch config for `kyi-ws` + `kyi-nb`; the lab's control machines.
 - [[Home lab]] — **start here for the lab.** Proxmox + 5 Debian VMs, built from Ansible.
 - [[Hermes VM]] — the VM this assistant runs on; the lab's only pet.
 - [[Media VM]] — Jellyfin/*arr/Immich stack, SMB storage, gluetun VPN.
@@ -54,6 +57,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Sources
 
+- [[Dotfiles repository]] — `kiwansky/dotfiles`, declarative Arch config, read at `80f1b93`.
+  Secret scan clean. Raw: `raw/clippings/2026-12-04-dotfiles-repo.md`
 - [[Home lab repository]] — `kiwansky/home-lab`, the Ansible source of truth, read at `9557d89`.
   Raw: `raw/clippings/2026-12-04-home-lab-repo.md`
 - [[LLM Wiki (Karpathy gist)]] — 2026-04-04 idea file defining the LLM Wiki pattern.

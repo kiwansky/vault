@@ -33,6 +33,8 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 
 - **Purpose:** knowledge work (ingest → wiki → query), life admin (calendar, deadlines,
   appointments), and coding/technical projects including the home lab.
+- **His machines:** `kyi-ws` (desktop, Intel+NVIDIA) and `kyi-nb` (laptop, AMD) — declaratively
+  configured Arch Linux, see [[Dotfiles]]. Also the control machines for [[Home lab]].
 - **Autonomy:** act on clear tasks; check in on anything ambiguous or irreversible.
 - **Ingest style:** discuss takeaways before mass-editing the vault.
 - **Journaling:** a wanted use — help actively, write in his voice.
@@ -52,4 +54,5 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 
 ## See also
 
-[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Fabiola Papke]] · [[Sam]]
+[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Dotfiles]] ·
+[[Home lab]] · [[Fabiola Papke]] · [[Sam]]

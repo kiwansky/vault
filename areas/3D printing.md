@@ -15,6 +15,24 @@ Bambu Lab H2C — recorded as stated by Keven. No specifications, slicer setting
 inventory captured yet, and none should be asserted from memory; confirm or look up before
 giving model-specific advice.
 
+## Slicer
+
+**He switched from Bambu Studio to OrcaSlicer**, visible in the [[Dotfiles repository]] history
+(2026-11-08: `Remove Bambu Studio from AUR packages` → `add orca-slicer-unstable-bin` →
+2026-11-24: `build orca-slicer from source`). `modules/apps.py` installs `orca-slicer` from the
+AUR on both machines.
+
+Worth knowing: that package pulls all its dependencies at build time, and it is the reason the
+decman AUR build directory had to be moved off tmpfs — the build tree filled RAM until the kernel
+killed the compiler ([[decman]]).
+
+Note the [[Dotfiles]] README's module table still lists `bambu-studio`; the code is authoritative.
+
+## Open questions (slicer)
+
+- Why the switch — a feature OrcaSlicer has, or an issue with Bambu Studio?
+- Does the H2C work fully over OrcaSlicer, or is Bambu Studio still needed for some operations?
+
 ## Possible collaboration
 
 Calendar entries suggest this is partly social and partly commissioned work:
