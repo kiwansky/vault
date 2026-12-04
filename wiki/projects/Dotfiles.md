@@ -127,6 +127,11 @@ DRM device must already exist. Without it, **niri bound to the firmware framebuf
 which `nvidia-drm` removed about two seconds later — leaving the screen frozen on the boot
 messages.** Precisely the sort of diagnosis that is painful to rediscover.
 
+That NVIDIA GPU has a second consequence outside this repo: Bambu Studio won't run on `kyi-ws`
+without manual fixes, and the AUR fork carrying a community NVIDIA fix was removed — which is
+what moved Keven to OrcaSlicer ([[3D printing]]). Under [[decman]] an un-packageable workaround
+is especially costly, since software has to be declarable rather than hand-patched.
+
 Also here: the Realtek RTL8761BU Bluetooth dongle (`0bda:8771`) hangs after USB autosuspend and
 gets reset by the kernel, killing scans — so autosuspend is disabled via `modprobe.d`.
 

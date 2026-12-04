@@ -2,8 +2,8 @@
 title: 3D printing
 type: area
 created: 2026-12-03
-updated: 2026-12-03
-tags: [3d-printing, making, hobby, bambu-lab]
+updated: 2026-12-04
+tags: [3d-printing, making, hobby, bambu-lab, orcaslicer]
 confidence: medium
 ---
 
@@ -28,10 +28,21 @@ killed the compiler ([[decman]]).
 
 Note the [[Dotfiles]] README's module table still lists `bambu-studio`; the code is authoritative.
 
-## Open questions (slicer)
+### Why he switched (his account, 2026-12-04)
 
-- Why the switch — a feature OrcaSlicer has, or an issue with Bambu Studio?
-- Does the H2C work fully over OrcaSlicer, or is Bambu Studio still needed for some operations?
+Pushed, not pulled — it started as a hardware problem and became a preference:
+
+1. **Bambu Studio does not run on his NVIDIA machine without manual fixes.** That is `kyi-ws`
+   (Intel + NVIDIA), the desktop in [[Dotfiles]]. The same GPU that needed the
+   `modules-load.d` fix for niri.
+2. A **community fork carrying the NVIDIA fix existed on the AUR, and was removed** — so the
+   workaround stopped being installable, which matters doubly under [[decman]], where software
+   has to be declarable rather than hand-patched.
+3. **In the meantime he came to prefer OrcaSlicer anyway.** So the switch is now settled on its
+   own merits, not just as a workaround.
+
+Worth noting the asymmetry: `kyi-nb` is AMD, so the original fault was desktop-only — but both
+machines run `orca-slicer` from the shared `apps` module, which keeps them consistent.
 
 ## Possible collaboration
 

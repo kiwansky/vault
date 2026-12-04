@@ -164,3 +164,12 @@ Findings worth acting on:
 - Atomic rollback was lost in the NixOS move and nothing replaces it; recorded honestly on
   [[NixOS to Arch migration]] rather than glossed.
 
+## [2026-12-04] query | Why Keven switched from Bambu Studio to OrcaSlicer
+Answered from his own account, resolving an open question raised during the dotfiles ingest.
+Cause chain: Bambu Studio needs manual fixes to run on his NVIDIA desktop (`kyi-ws`); the AUR
+fork carrying a community NVIDIA fix was removed, so the workaround became un-installable (and
+under [[decman]] software must be declarable, not hand-patched); he has since come to prefer
+OrcaSlicer on its own merits. Recorded on [[3D printing]], with the knock-on noted on [[Dotfiles]]
+next to the other NVIDIA quirk on that machine. Dropped the "does the H2C work fully over
+OrcaSlicer" question - he has been using it for weeks, so it is answered in practice.
+
