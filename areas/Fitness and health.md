@@ -46,6 +46,11 @@ when he next trains or weighs in** (and do not estimate any of them):
 - the exercises he is currently doing, with working weight × reps
 - session length, and whether he follows any plan at the moment
 - any injuries, pain or limitations that should constrain exercise selection
+- which gym in Karlsruhe, and the machines available (see the equipment registry in
+  [[Training plan]])
+
+The protocol for capturing all of this is written up under "Capturing the baseline" in
+[[Training plan]] — it takes one full A/B rotation, i.e. the first two sessions.
 
 Until this exists there is no baseline, so early progress claims cannot be made.
 
@@ -60,9 +65,9 @@ Evidence behind it: [[Resistance training evidence for beginners]] and
 programme choice is a *second-order* variable for a novice — adherence, progressive overload and
 protein intake dominate.
 
-**Form coaching is an open item.** He agreed 2026-12-04 that a few sessions with a trainer on
-squat/hinge/press is a real gap and asked for help finding someone; his city is not recorded in
-the vault, so that is the blocker.
+**Form coaching: declined.** He initially agreed it was a gap, then decided against it
+(2026-12-04) — no trainer search wanted. The evidence case is recorded in [[Training plan]];
+raise it again only if the log shows technique trouble or pain.
 
 ## Diet
 

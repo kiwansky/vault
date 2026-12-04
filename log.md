@@ -253,3 +253,32 @@ cheap.
 Nutrition page carries an explicit standing caveat: he never asked for nutrition coaching, it was
 researched because protein is one of the few genuine levers, and it is not dietary advice.
 
+## [2026-12-04] decision | Baseline protocol + equipment registry; trainer declined
+Keven lives in **Karlsruhe** (recorded in user memory). He declined the trainer search - the
+evidence case for supervised coaching stays on record in [[Training plan]] but must not be
+re-proposed unprompted; revisit only if the log shows technique trouble or pain.
+
+He asked two good questions: how to capture a baseline in the first session, and whether to pin
+down specific machines for comparability.
+
+Baseline: written up in [[Training plan]] as "Capturing the baseline". Key points - no 1RM
+testing (a novice has neither the technique nor the RIR accuracy, and it is the highest-risk
+thing in the plan); ramp in 5-rep steps and stop at form breakdown or ~RPE 8; **it takes two
+sessions, not one**, because A and B cover three compounds each. Explicitly licensed
+underestimating: too light costs a fortnight, too heavy costs technique or an injury. Also
+recorded that no progress claims are valid for 3-4 weeks, because early gains and improving
+effort calibration are indistinguishable in the data.
+
+Machines: yes, and it matters more than he implied. Cross-machine loads are not comparable
+(leverage, cable ratio, starting resistance) and seat/pin settings change the moment arm on the
+same machine - so changing either silently invalidates e1RM, stall detection and PR calls, which
+are all computed from the trend. Added an equipment registry table to [[Training plan]] (empty -
+to fill at the first session) plus the rule to name the machine in the log, and to flag
+substitutions when a machine is occupied.
+
+Tooling hardened accordingly: `training.py` now warns via difflib when a new exercise name
+closely resembles an existing one, so a typo cannot silently fork a lift's history, and a new
+`exercises` subcommand lists the names in use with set counts and date ranges. Verified on
+temp data: the warning fires on 'chest press technogym' vs 'Chest Press (Technogym)' and stays
+quiet for a genuinely different machine. Temp data deleted; real CSVs still empty.
+

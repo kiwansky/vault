@@ -30,6 +30,88 @@ baseline exists yet** (see below). It has not yet been run.
 
 **Do not estimate these.** Until they exist there is no baseline and no progress claim is possible.
 
+## Capturing the baseline — the first full rotation
+
+**Do not test 1RMs.** A novice has neither the technique nor the RIR accuracy for a true max, and
+it carries the highest injury risk of anything in this plan. The baseline is instead the
+**working load** for each movement pattern.
+
+**It takes two sessions, not one** — workout A covers three compounds, workout B the other three.
+One full rotation, so the baseline is complete after the first week.
+
+### Before the first session
+
+- **Weigh in at home**, morning, after the toilet, before eating or drinking. Record it.
+  This is a single point, not a trend: expect the next weeks to make it look noisy.
+- Note any pain, stiffness or old injuries. These constrain exercise selection and must be
+  recorded rather than trained through.
+
+### For each main compound, ramp to a working weight
+
+1. Start obviously light — empty bar, or the lightest plate on the machine. 8–10 reps.
+2. Add load in moderate jumps, **5 reps per step**, resting 1–2 minutes.
+3. Stop climbing as soon as **either** happens: form starts to degrade, **or** the set feels like
+   roughly **RPE 8** (about 2 reps left in the tank).
+4. **That load is the baseline.** Log it with the reps achieved.
+
+Then do the remaining prescribed sets at that load. The ramp itself is the session.
+
+### For the accessories
+
+Don't ramp. Pick something you can do ~12 reps with comfortably, log it, and move on. These
+self-calibrate within two or three sessions, so precision now is wasted effort.
+
+### Expect to underestimate, and let it happen
+
+The first baseline will almost certainly be **lighter than what you could actually lift** — the
+research is explicit that novices systematically stop short while believing they were close to
+failure. That is fine, and arguably correct: the first weeks exist to learn the movements, and
+double progression will catch up within two or three sessions. **A baseline that is too light
+costs a fortnight; one that is too heavy costs technique and possibly an injury.**
+
+Deliberate consequence: **no progress claims for the first 3–4 weeks.** Early numbers rise partly
+because of genuine adaptation and partly because effort calibration is improving. Both look
+identical in the data.
+
+## Equipment registry — fix the machines, or the numbers mean nothing
+
+**This is load-bearing, not bookkeeping.** Machine-to-machine load is not comparable: two
+manufacturers' chest presses differ in leverage, cable ratio and starting resistance, so "50 kg"
+on one is not 50 kg on another. Seat height and pin position change the effective moment arm on
+the *same* machine. Changing either silently invalidates the trend — and estimated 1RM, stall
+detection and PR calls are all computed from that trend.
+
+Rules:
+
+1. **Pick one machine per movement pattern and keep using it.** Prefer whichever allows good
+   form; machines are a legitimate choice, not a compromise.
+2. **Name it in the log, including the machine**, e.g. `Chest Press (Technogym)` — distinct from
+   `Bench Press`. `training.py` warns when a new name closely resembles an existing one, so a
+   typo cannot silently fork a lift's history. `training.py exercises` lists the names in use.
+3. **Record the settings here**, because they are constant per exercise and belong in one place
+   rather than repeated on every row.
+4. **If a machine is occupied or you switch gyms, note it** — the substituted load is not
+   comparable and the trend should be read with that break in mind.
+
+Fill in at the first session (nothing is known yet — do not guess these):
+
+| Pattern | Machine / implement | Seat | Pin / other settings |
+|---|---|---|---|
+| Squat | | | |
+| Horizontal push | | | |
+| Horizontal pull | | | |
+| Hinge | | | |
+| Vertical push | | | |
+| Vertical pull | | | |
+| Hamstrings | | | |
+| Lateral delt | | | |
+| Triceps | | | |
+| Biceps | | | |
+| Calves | | | |
+
+Also worth recording once: the gym itself, and whether the plate increments are 1.25 kg or 2.5 kg,
+since that sets the smallest possible progression step.
+
 ## Shape: full-body, 3×/week, two rotations
 
 **Week 1:** A – B – A  **Week 2:** B – A – B  (Mon / Wed / Fri)
@@ -170,12 +252,13 @@ half of published novice ranges.
 ## Open items
 
 - **Baseline data** — blocking. See Status above.
-- **In-person form coaching** on squat, hinge and press. Keven agreed 2026-12-04 that this is a
-  real gap and asked for help finding someone. **His city is not recorded in the vault** — needed
-  before searching. Directly supervised training produced faster progression and greater strength
-  gains than identical unsupervised training (Mazzetti et al. 2000), and form on loaded compounds
-  is where the injury risk actually sits.
-- **Exercise selection** must be matched to his gym's equipment — unknown.
+- **Equipment registry** — blocking comparability. Fill the table above at the first session.
+- **In-person form coaching** — CLOSED 2026-12-04: he does not want a trainer searched for. The
+  evidence case remains on record (supervised training beat identical unsupervised training,
+  Mazzetti et al. 2000), so it is worth raising again only if technique problems or pain show up
+  in the log. Do not re-propose it unprompted.
+- **Exercise selection** must be matched to his gym's equipment — unknown. He trains in
+  **Karlsruhe**; the specific gym is not recorded.
 - Revisit the upper/lower option around months 6–12.
 
 ## See also
