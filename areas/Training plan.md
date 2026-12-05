@@ -97,7 +97,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 
 | Pattern | Machine / implement | Seat | Pin / other settings |
 |---|---|---|---|
-| Squat | | | |
+| Squat | Seated Leg Press (Hammer Strength) — plate-loaded | 6 | plate weight only; sled + leverage unknown |
 | Horizontal push | | | |
 | Horizontal pull | | | |
 | Hinge | | | |

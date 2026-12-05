@@ -24,7 +24,7 @@
   },
   "workouts": {
     "A": [
-      {"slot": 1, "pattern": "Squat",           "role": "compound",  "exercise": null, "examples": ["back squat", "goblet squat", "leg press", "hack squat"],        "sets": 3, "reps": [5, 8],   "increment_kg": 5.0},
+      {"slot": 1, "pattern": "Squat",           "role": "compound",  "exercise": "Leg Press (Hammer Strength)", "examples": ["back squat", "goblet squat", "leg press", "hack squat"],        "sets": 3, "reps": [5, 8],   "increment_kg": 5.0},
       {"slot": 2, "pattern": "Horizontal push", "role": "compound",  "exercise": null, "examples": ["bench press", "dumbbell bench", "chest press machine"],          "sets": 3, "reps": [5, 8],   "increment_kg": 2.5},
       {"slot": 3, "pattern": "Horizontal pull", "role": "compound",  "exercise": null, "examples": ["barbell row", "seated cable row", "chest-supported row"],        "sets": 3, "reps": [6, 10],  "increment_kg": 2.5},
       {"slot": 4, "pattern": "Lateral delt",    "role": "accessory", "exercise": null, "examples": ["cable lateral raise", "dumbbell lateral raise"],                 "sets": 2, "reps": [12, 15], "increment_kg": 1.25},
