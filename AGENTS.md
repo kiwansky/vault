@@ -92,6 +92,25 @@ fires:
 When nesting: move the files, update this directory map, and change no links. Keep one page per
 cluster as the hub (`[[Home lab]]`-style) regardless of layout.
 
+## Language
+
+**Everything stored is written in English.** Keven's rule (decided 2026-12-05): every page in
+this vault — `wiki/`, `areas/`, `queries/`, `journal/`, `inbox.md`, `index.md`, `log.md` — plus
+commit messages, page titles and tags, are English, regardless of the language the conversation
+happened in. The same holds outside the vault for anything persisted: skills, cron prompts, code
+and comments.
+
+- **Conversation mirrors him; storage does not.** He writes German, the reply is German; the note
+  that comes out of it is still English. Translate at the point of writing.
+- **Journal entries stay in his voice but in English** — transcribe and translate, don't
+  paraphrase him into an agent's register.
+- **Quotes are the exception.** A verbatim German quotation (his own words when the wording
+  matters, or a quote from a German-language source) is kept in German and marked as a quote;
+  add an English gloss where it carries a claim the page relies on. Never silently translate a
+  passage presented as a quotation.
+- German proper nouns, place names and institution names keep their German form — page titles are
+  canonical names, not translations.
+
 ## Page conventions
 
 Every page in `wiki/`, `areas/`, `queries/` starts with YAML frontmatter:

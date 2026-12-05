@@ -414,3 +414,21 @@ Both commands were exercised against a temp directory and it was deleted; two bu
 and fixed before any real data was written - pace formatting produced "11:60/km" (seconds rounded
 without carry) and stored distance was too coarse to round-trip a 12:00/km walk. The live store
 was written only after that.
+
+## [2026-12-05] schema | Language policy: reply in his language, store in English
+
+Keven first asked for English-only conversation, then refined it the same day: **answer in the
+language he wrote in, but write everything persisted in English.** The second form is what stands.
+
+Reasoning: he is a German speaker in Karlsruhe who prefers English for technical work, but the
+deciding factor is the store, not the chat. A vault that mixes German and English pages
+fragments search and wikilink titles, and his tooling, code and the wider literature he ingests
+are English anyway. Chat language is ephemeral and costs nothing to mirror; page language is
+permanent, so it gets normalised.
+
+Enforced in: `AGENTS.md` (new `## Language` section, ahead of Page conventions), the
+`second-brain` skill (new Language section), and the user-profile memory entry. The three cron
+prompts (morning brief, evening journal, weekly review) all read `AGENTS.md` first and so inherit
+the rule without edits. Carve-outs: verbatim German quotes stay German, marked as quotes, with an
+English gloss where a page leans on the claim; German proper nouns, place names and institutions
+keep their canonical German form.
