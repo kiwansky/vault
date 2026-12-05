@@ -285,20 +285,51 @@ recovering — worth knowing so the data is read correctly, not a reason to disc
 ### Prescribe cardio by heart rate, not by feel — 2026-12-05
 
 First cardio session: 30 min treadmill, 5 min walk at 12:00/km, **20 min run at 7:30/km (8 km/h)
-at HR ~165**, 5 min walk down to 135. Intended as the *easy* session; it was not one. Against a
-crude age estimate of HRmax ≈ 182 (220 − 38), 165 bpm is **~90 %** — the top zone, held for
-20 minutes, on the same day as his first leg session.
+at HR ~165**, 5 min walk down to 135. Intended as the *easy* session; it was not one.
+
+**Confirmed by measurement the same evening** ([[Leistungsdiagnostik KIT IfSS 2025]]): 8.0 km/h is
+**exactly his individual anaerobic threshold pace**, and HR 165 sits ten beats above his measured
+IAS heart rate of 155, inside the lab's ETL band. So the session was a threshold run, not an easy
+run — and the error was larger than first estimated.
 
 The mechanism is the one already noted above: post-cessation recovery means a pace that *feels*
 easy is not aerobically easy, so **"keep it conversational" is not a usable instruction for him
-right now.** Use numbers instead:
+right now.** Use the lab's numbers instead:
 
-- **Low-intensity session: stay under ~145 bpm** (below ~80 % of estimated max), even if that
-  means walking fast rather than running.
-- **Harder session: 165+ is the right ballpark**, but that is the 10–15 min one, and it belongs on
-  a day without a leg session.
-- Estimated HRmax from age carries roughly ±10–12 bpm of error. If cardio becomes a real focus,
-  the honest fix is an observed max from a hard effort, not a better formula.
+- **Low-intensity session: stay under 129 bpm** (the lab's LDL/RL band, i.e. slower than
+  6.3 km/h). This is much lower than the 145 bpm first guessed from an age formula — in practice
+  it means brisk walking or a very slow jog, and it will feel almost too easy. That is correct.
+- **Harder session: 155–168 bpm** (ETL, 8.0–9.4 km/h), the 10–15 min one, on a day without a leg
+  session.
+- Between them sit MDL (130–141) and TDL (142–154), available when the plan grows a third
+  cardio session.
+
+### Measured thresholds — 2025-09-09, and what they do and don't say
+
+Full detail, step table and caveats: **[[Leistungsdiagnostik KIT IfSS 2025]]**.
+
+| | |
+|---|---|
+| LT1 (aerobic) | **6.3 km/h, HR 130**, 2.16 mmol/l |
+| LT2 / IAS (anaerobic) | **8.0 km/h, HR 155**, 3.66 mmol/l |
+| V̇O₂max (calculated) | 41.1 ml/min/kg |
+| Peak HR observed | 190 bpm — **not a true max** |
+| Resting HR | 78 bpm |
+
+All of this lives in `plan.json` under `cardio.hr` and `cardio.lab_zones`, in one place. The
+dashboard now classifies time-in-zone using the **lab's bpm bands** rather than percentages of a
+maximum, because the report gives no true maximum: 190 is only the peak on the last completed
+step, so percent-of-max figures read slightly high while the threshold bands stay valid.
+
+**The test predates his cessation (2026-11-14) by 14 months.** HRmax barely moves with smoking
+status; lactate thresholds do. Read these as a **floor**, not as today's physiology — his actual
+easy pace is probably already faster than 6.3 km/h. Retesting after six to twelve smoke-free
+months is the honest way to find out, and would also replace the "not a true max" caveat.
+
+Context worth stating plainly, since the goal is partly general fitness: his IAS sits at the
+**13.7th percentile** for his age group, and V̇O₂max at 41.1 ml/min/kg is modest. That is the
+starting point the plan is working from, and it is the kind of number that moves most in the
+first year of consistent training.
 
 **Cardio has no capture layer yet.** `training.py` logs resistance sets and bodyweight only, so
 this session exists in `journal/2026-12-05.md` and here, not in `data/`. If cardio is to be
@@ -310,21 +341,11 @@ into `sessions.csv`, whose schema is per-set resistance work.
 
 ### A measured HRmax and lactate test exist — 2026-12-05
 
-Keven had a **professional HRmax test with lactate measurement** done some time ago, **while he
-was still a smoker**, and will supply the figures. They supersede the age estimate above.
-
-Until then `plan.json` holds `cardio.hr` with `max_bpm: 182`, `measured: false` and
-`source: "age estimate (220 - 38)"`, and every tool that prints a zone or a percentage labels it
-as an estimate. **When the real numbers arrive**: set `measured: true`, fill `max_bpm`,
-`lt1_bpm` and `lt2_bpm`, and revise `easy_ceiling_bpm` / `hard_floor_bpm` from the thresholds
-rather than from percentages of max. One edit in one place — nothing else reads a hardcoded
-heart rate.
-
-Caveat worth keeping: the test predates 2026-11-14, so it describes a smoker's physiology.
-**HRmax itself is largely unaffected by cessation**, but the **lactate thresholds are not** — his
-aerobic capacity has been changing since he quit, so LT1/LT2 should be read as a floor and a
-starting point, not as current values. Worth repeating the test after six to twelve smoke-free
-months if cardio becomes a real focus.
+**SUPPLIED the same day.** Keven sent the report; it is filed as
+[[Leistungsdiagnostik KIT IfSS 2025]] with the raw PDF in `raw/assets/`, and its values are in
+`plan.json` under `cardio.hr` and `cardio.lab_zones`. The age estimate (220 − 38 = 182) is gone
+from the tooling. See *Measured thresholds* above for what the numbers are and what they do not
+say.
 
 ## Dashboard
 
@@ -418,9 +439,9 @@ half of published novice ranges.
 
 - **Workout B baseline** — blocking. Six patterns still have no machine and no load; the next
   session captures them. See Status above.
-- **Measured HRmax and lactate thresholds** — Keven has them from a professional test and will
-  supply them. Until then every heart-rate figure in the tooling is an age estimate, labelled as
-  such. See the cardio section for exactly what to change when they arrive.
+- **Measured thresholds are on file** ([[Leistungsdiagnostik KIT IfSS 2025]]) but **predate his
+  cessation by 14 months** and give no true HRmax. Retest after six to twelve smoke-free months
+  if cardio becomes a focus; until then the thresholds are a floor, not current values.
 - **Equipment registry** — Workout A is complete; the B half is empty. Record the load increment
   per machine as each is adopted, since it is not a gym-wide property.
 - **Gym not recorded** — he trains in Karlsruhe on Hammer Strength, Gym 80 and cable equipment,

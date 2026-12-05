@@ -450,3 +450,31 @@ touching dashboard.py logged 'renderer reloaded' with no restart.
 Lesson recorded on [[Training plan]]: a long-running renderer process is a second deployment
 surface. "Renders fresh on every request" was true of the data and false of the code, and the
 page and the CLI disagreeing is the symptom to watch for.
+
+## [2026-12-05] ingest | Leistungsdiagnostik KIT IfSS 2025 (treadmill lactate test)
+Keven supplied the PDF of a treadmill step test with lactate measurement, KIT/IfSS Karlsruhe,
+2025-09-09. Filed raw at `raw/assets/2025-09-09-leistungsdiagnostik-kit-ifss.pdf`, summarised as
+[[Leistungsdiagnostik KIT IfSS 2025]]. Pages touched: [[Training plan]] (cardio section rewritten,
+open items), [[Fitness and health]] (baseline now half-captured, cardio series), `index.md`,
+`plan.json`.
+
+Measured: LT1 6.3 km/h at HR 130 (2.16 mmol/l), LT2/IAS 8.0 km/h at HR 155 (3.66 mmol/l),
+VO2max 41.1 ml/min/kg calculated, VLaMax 0.37, resting HR 78, IAS at the 13.7th percentile for his
+age group. Lab's own HR bands: LDL/RL <129, MDL 130-141, TDL 142-154, ETL 155-168.
+
+This settles the day's open question and corrects my own figure in the restrictive direction: the
+easy-session ceiling moves from a guessed 145 bpm (age formula) to the lab's 129. It also explains
+this morning's session exactly - 8.0 km/h IS his IAS pace, so what he logged as easy was a
+threshold run, and HR 165 sits inside ETL rather than merely "high".
+
+Three caveats recorded rather than smoothed over. The report states no true HRmax (190 is just the
+peak on the last completed step, so percent-of-max maths reads high - the tooling now prefers the
+lab's bpm bands and does not depend on a max). The lab corrected its own recommendations because
+the lactate curve was atypically shaped. And the test predates his 2026-11-14 cessation by 14
+months, so the thresholds are a floor, not current physiology; a retest after 6-12 smoke-free
+months would be the honest update.
+
+Tooling: dashboard.py gained a zone model that uses measured lab bands when present and falls back
+to percent-of-max otherwise, plus a caveat line that distinguishes "estimated", "measured but not
+a true max" and "measured but pre-cessation" instead of a single boolean. Verified in all three
+views and through Traefik.

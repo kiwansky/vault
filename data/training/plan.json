@@ -44,22 +44,44 @@
     "sessions_per_week": 2,
     "sessions": [
       {"name": "easy", "duration_min": [15, 30], "intensity": "low",
-       "hr_ceiling_bpm": 145,
-       "why": "Keven's perceived effort runs far below his actual HR, so this session is bounded by a number, not by feel."},
+       "hr_ceiling_bpm": 129,
+       "why": "The lab's own LDL/RL band: below 129 bpm, i.e. slower than 6.3 km/h. Far lower than feel suggests - at 8 km/h he is already at his anaerobic threshold pace."},
       {"name": "hard", "duration_min": [10, 15], "intensity": "higher",
-       "hr_floor_bpm": 160,
-       "why": "Belongs on a day without a leg session."}
+       "hr_floor_bpm": 155,
+       "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session."}
     ],
     "hr": {
-      "max_bpm": 182,
-      "source": "age estimate (220 - 38)",
-      "measured": false,
-      "uncertainty_bpm": 12,
-      "easy_ceiling_bpm": 145,
-      "hard_floor_bpm": 160,
-      "lt1_bpm": null,
-      "lt2_bpm": null,
-      "note": "PLACEHOLDER. Keven had a professional HRmax + lactate test done while still a smoker; those figures supersede this estimate once supplied. Set measured=true and fill lt1_bpm/lt2_bpm then - every zone and every percentage in the tooling reads from here."
+      "max_bpm": 190,
+      "source": "highest HR observed at the final step (13 km/h) of the KIT/IfSS treadmill test, 2025-09-09",
+      "measured": true,
+      "is_true_max": false,
+      "uncertainty_bpm": 5,
+      "resting_bpm": 78,
+      "easy_ceiling_bpm": 129,
+      "hard_floor_bpm": 155,
+      "lt1_bpm": 130,
+      "lt2_bpm": 155,
+      "lt1_kmh": 6.3,
+      "lt2_kmh": 8.0,
+      "lt1_mmol": 2.16,
+      "lt2_mmol": 3.66,
+      "test_date": "2025-09-09",
+      "modality": "treadmill, 1.0% incline, 2 min steps",
+      "note": "Measured, but PRE-CESSATION (he quit 2026-11-14) and 15 months old, so the thresholds are a floor rather than current values. The report states no true HRmax: 190 is the peak observed on the last completed step, so real max is >=190 and zone maths done as a percentage of it will run slightly hot. Prefer the threshold anchors (lt1/lt2) over percentages. Source: raw/assets/2025-09-09-leistungsdiagnostik-kit-ifss.pdf"
+    },
+    "lab_zones": [
+      {"name": "LDL/RL", "label": "recovery and long easy runs", "kmh": [null, 6.3], "hr": [null, 129]},
+      {"name": "MDL", "label": "medium continuous run", "kmh": [6.3, 7.1], "hr": [130, 141]},
+      {"name": "TDL", "label": "tempo continuous run", "kmh": [7.1, 8.0], "hr": [142, 154]},
+      {"name": "ETL", "label": "extensive tempo runs", "kmh": [8.0, 9.4], "hr": [155, 168]}
+    ],
+    "fitness": {
+      "vo2max_l_min": 3.24,
+      "vo2max_ml_kg_min": 41.1,
+      "vlamax_mmol_l_s": 0.37,
+      "ias_percentile_male_age_group": 13.7,
+      "calculated": true,
+      "note": "VO2max is calculated from the lactate curve, not measured by gas exchange. The lab corrected its own load recommendations because the lactate curve was atypically shaped - worth remembering before treating any single number as precise."
     },
     "note": "Keep off leg-session days where practical."
   },

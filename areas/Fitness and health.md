@@ -28,26 +28,34 @@ Decided approach: structured data in CSV, narrative in the wiki.
   `python3 -I /workspace/tools/training.py log …`. Only the server writes the files, so a
   phone-side clone can never cause a git conflict. His idea, and a better one than logging into
   markdown by hand.
-- **Data:** `data/training/sessions.csv` (one row per set) and
-  `data/training/bodyweight.csv`. Core metrics only, by his choice: weight × reps × RPE per set,
-  plus bodyweight. No sleep/soreness/photo tracking — deliberately excluded to keep the habit
-  cheap.
+- **Data:** `data/training/sessions.csv` (one row per set), `data/training/bodyweight.csv`, and
+  `data/training/cardio.csv` (one row per cardio segment, added 2026-12-05). Core metrics only, by
+  his choice: weight × reps × RPE per set, plus bodyweight. No sleep/soreness/photo tracking —
+  deliberately excluded to keep the habit cheap.
 - **Analysis:** `training.py report` gives estimated 1RM per lift over time, adherence against
   the 3×/week target, and flags lifts that have stalled.
+- **Corrections:** `training.py amend` fixes rows already written, with the same validation as
+  writing them. Numbers arrive late; hand-editing the CSV is not the way.
 - **Reading bodyweight:** always via the weekly average. Single weigh-ins swing 1–2 kg on water
   and food.
 
-### Baseline — NOT YET CAPTURED
+### Baseline — half captured (2026-12-05)
 
-He did not have the numbers to hand on 2026-12-04 and asked to supply them later. **Ask for these
-when he next trains or weighs in** (and do not estimate any of them):
+**First session done 2026-12-05**, a Saturday rather than the planned Monday. Workout A's six
+slots all have a machine, a setting and a working load; bodyweight recorded at **80.7 kg**.
+Workout B has never been run, so six movement patterns are still unmeasured — that is the rest of
+the baseline.
 
-- current bodyweight
-- the exercises he is currently doing, with working weight × reps
-- session length, and whether he follows any plan at the moment
+Also now known, from [[Leistungsdiagnostik KIT IfSS 2025]]: a treadmill lactate test from
+2025-09-09 gives his **aerobic threshold at HR 130 and anaerobic threshold at HR 155**, which is
+what the cardio prescription is built on. It predates the cessation, so read it as a floor.
+
+Still outstanding, and still not to be estimated:
+
+- session length
 - any injuries, pain or limitations that should constrain exercise selection
-- which gym in Karlsruhe, and the machines available (see the equipment registry in
-  [[Training plan]])
+- which gym in Karlsruhe (machines are Hammer Strength, Gym 80 and cables; see the equipment
+  registry in [[Training plan]])
 
 The protocol for capturing all of this is written up under "Capturing the baseline" in
 [[Training plan]] — it takes one full A/B rotation, i.e. the first two sessions.

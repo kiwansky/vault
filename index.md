@@ -62,6 +62,9 @@ every ingest. Read this first when answering a question, then drill into the pag
   volume/frequency/failure literature actually supports for a novice.
 - [[Vegetarian nutrition for muscle gain]] — cited research, 2026-12-04; protein targets,
   creatine, German-market sources. Not dietary advice.
+- [[Leistungsdiagnostik KIT IfSS 2025]] — treadmill lactate test, KIT/IfSS, 2025-09-09; measured
+  LT1/LT2 and the heart-rate zones the cardio prescription now uses.
+  Raw: `raw/assets/2025-09-09-leistungsdiagnostik-kit-ifss.pdf`
 - [[Dotfiles repository]] — `kiwansky/dotfiles`, declarative Arch config, read at `80f1b93`.
   Secret scan clean. Raw: `raw/clippings/2026-12-04-dotfiles-repo.md`
 - [[Home lab repository]] — `kiwansky/home-lab`, the Ansible source of truth, read at `9557d89`.
