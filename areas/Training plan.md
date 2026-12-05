@@ -19,16 +19,37 @@ Evidence base and the reasoning behind every choice here:
 `confidence: medium` — the template is sound and grounded, but **no starting loads are set and no
 baseline exists yet** (see below). It has not yet been run.
 
-## Status: NOT YET STARTED — baseline missing
+## Status: baseline half-captured — Workout A done 2026-12-05
 
-**Starting loads cannot be prescribed without data he has not supplied.** Still needed:
+**Workout A ran on 2026-12-05** (a Saturday, so the Mon/Wed/Fri rotation shifts from here). All
+six A slots now have a machine, a setting and a logged working load — see the registry below and
+`data/training/sessions.csv`. Bodyweight recorded: 80.7 kg.
 
-- current bodyweight
-- the exercises he is doing now, with working weight × reps
-- session length, and whether any plan is currently being followed
+**The baseline is still incomplete**: Workout B — hinge, vertical push, vertical pull, hamstrings,
+biceps, rear delt — has never been run, so six patterns have no machine and no load. The dashboard
+correctly reports `Baseline captured: NO` until that session happens.
+
+Still not supplied, and not to be estimated:
+
+- the gym's name (he trains in Karlsruhe; machines are Hammer Strength, Gym 80 and cables)
+- session length
 - any injuries, pain or limitations
 
-**Do not estimate these.** Until they exist there is no baseline and no progress claim is possible.
+### Effort calibration, measured 2026-12-05
+
+The first session gave real data on the known beginner trap, and it is worse than a single bias:
+his RPE calls were wrong in **both directions**, by several reps, depending on the exercise.
+
+| Lift | Ramp stop | What the working sets did |
+|---|---|---|
+| Leg Press | 75 kg, RPE ~7–8 | 2 × 8 — on target |
+| Chest Press | 47 kg, RPE ~8–9 | 8 then 9 reps at RPE ~9–10 — **overshot**, effectively to failure |
+| Seated Row | 33 kg, RPE ~8 | 12 then 14 reps — **undershot**, well above the 6–10 window |
+
+So "RPE 8" meant ~2 RIR on one machine and ~6 RIR on another in the same hour. Consequence: for
+the first weeks, trust the **rep count against the prescribed range** over his RPE figure when
+deciding whether to add load. The range is observed, the RPE is a guess that is currently
+unreliable.
 
 ## Capturing the baseline — the first full rotation
 
@@ -107,7 +128,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 | Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
 | Triceps | Cable Pushdown — tower not identified | — | V-bar; cable set just above forehead height; 1.25 kg stack steps |
 | Biceps | | | |
-| Calves | | | |
+| Calves | Calf Raise (Leg Press, Hammer Strength) | 14 | balls of feet on plate; same machine as Squat but **seat 14, not 6** |
 
 Also worth recording once: the gym itself, and whether the plate increments are 1.25 kg or 2.5 kg,
 since that sets the smallest possible progression step.
