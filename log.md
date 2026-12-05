@@ -554,3 +554,14 @@ Also fixed an inconsistency the tabs made visible: the weekly protein average of
 floor of 129.12 rendered as "under" in the dashboard while nutrition.py's day view said "in
 target". Same half-gram tolerance now applied in both, because the two disagreeing is worse than
 either answer alone.
+
+## [2026-12-05] fix | Protein headline card was ambiguous, not wrong
+Keven asked whether the card labelled "Protein 2026-W49" was really a weekly figure or just
+today's total. It was the weekly average - and he was right to doubt it, because with one logged
+day the weekly average EQUALS that day's total, so the two were numerically indistinguishable and
+the label alone could not settle it.
+
+Split into two cards: "Protein today" (running total, with meal count and "day may not be over")
+and "Protein <week> avg", which says "only 1 day logged - not an average yet" below two days and
+otherwise gives g/kg, the day count and the target band. A correct number the reader cannot
+identify is a reporting bug, even when the arithmetic is right.
