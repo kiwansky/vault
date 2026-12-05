@@ -10,11 +10,15 @@
     "increment_kg: the load step for double progression. Smallest available plate wins -",
     "check whether his gym has 1.25 kg plates.",
     "",
-    "2026-12-05: Keven bemerkte, dass Bauch fehlte - zu Recht. Je ein Core-Slot pro Einheit",
     "ergaenzt (A: Anti-Extension, B: Anti-Rotation). 'muscles' pro Slot ergaenzt, weil die",
-    "Bewegungsmuster-Benennung nicht erkennen liess, dass Ruecken bereits abgedeckt ist.",
-    "2026-12-05: Workout-A-Geraete aus der Baseline-Session eingetragen; increment_kg",
-    "auf die ECHTEN Pin-Schritte korrigiert (7/10 kg), nominale 2.5 kg gibt es hier nicht."
+    "",
+    "2026-12-05: Keven spotted that abs were missing - correctly. Added one core slot per session",
+    "(A: anti-extension, B: anti-rotation). Added 'muscles' per slot, because naming slots after",
+    "movement patterns hid the fact that back work was already covered.",
+    "2026-12-05: Workout A machines filled in from the baseline session; increment_kg corrected to",
+    "the REAL pin steps at this gym (7/10 kg) - the nominal 2.5 kg does not exist on these machines.",
+    "All human-readable strings in this file are English on purpose: the dashboard renders them",
+    "verbatim, so German values would reintroduce a mixed-language page."
   ],
   "schedule": {
     "sessions_per_week": 3,
@@ -57,7 +61,7 @@
           8
         ],
         "increment_kg": 10.0,
-        "muscles": "Quadrizeps, Gluteus, Rumpf (isometrisch)"
+        "muscles": "quads, glutes, core (isometric)"
       },
       {
         "slot": 2,
@@ -75,7 +79,7 @@
           8
         ],
         "increment_kg": 7.0,
-        "muscles": "Brust, vordere Schulter, Trizeps"
+        "muscles": "chest, front delts, triceps"
       },
       {
         "slot": 3,
@@ -93,7 +97,7 @@
           10
         ],
         "increment_kg": 7.0,
-        "muscles": "Latissimus, mittlerer Rücken, Rhomboiden, Bizeps"
+        "muscles": "lats, mid back, rhomboids, biceps"
       },
       {
         "slot": 4,
@@ -110,7 +114,7 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "seitliche Schulter"
+        "muscles": "side delts"
       },
       {
         "slot": 5,
@@ -127,7 +131,7 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "Trizeps"
+        "muscles": "triceps"
       },
       {
         "slot": 6,
@@ -144,7 +148,7 @@
           15
         ],
         "increment_kg": 10.0,
-        "muscles": "Waden"
+        "muscles": "calves"
       },
       {
         "slot": 7,
@@ -156,14 +160,14 @@
           "plank",
           "dead bug"
         ],
-        "muscles": "Rectus abdominis, tiefe Rumpfmuskulatur",
+        "muscles": "rectus abdominis, deep core",
         "sets": 3,
         "reps": [
           10,
           15
         ],
         "increment_kg": 2.5,
-        "note": "Cable crunch bevorzugt: laesst sich mit Gewicht steigern. Plank stattdessen in Sekunden halten."
+        "note": "Prefer the cable crunch: it can be progressed with load. If a plank is used instead, record seconds rather than reps."
       }
     ],
     "B": [
@@ -183,7 +187,7 @@
           8
         ],
         "increment_kg": 5.0,
-        "muscles": "Gluteus, Hamstrings, Rückenstrecker"
+        "muscles": "glutes, hamstrings, spinal erectors"
       },
       {
         "slot": 2,
@@ -201,7 +205,7 @@
           8
         ],
         "increment_kg": 2.5,
-        "muscles": "Schulter, Trizeps, oberer Rumpf"
+        "muscles": "shoulders, triceps, upper core"
       },
       {
         "slot": 3,
@@ -219,7 +223,7 @@
           10
         ],
         "increment_kg": 2.5,
-        "muscles": "Latissimus, oberer Rücken, Bizeps"
+        "muscles": "lats, upper back, biceps"
       },
       {
         "slot": 4,
@@ -236,7 +240,7 @@
           15
         ],
         "increment_kg": 2.5,
-        "muscles": "Hamstrings"
+        "muscles": "hamstrings"
       },
       {
         "slot": 5,
@@ -254,7 +258,7 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "Bizeps"
+        "muscles": "biceps"
       },
       {
         "slot": 6,
@@ -271,7 +275,7 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "hintere Schulter, oberer Rücken"
+        "muscles": "rear delts, upper back"
       },
       {
         "slot": 7,
@@ -283,14 +287,14 @@
           "side plank",
           "suitcase carry"
         ],
-        "muscles": "Obliquus, tiefe Rumpfmuskulatur",
+        "muscles": "obliques, deep core",
         "sets": 3,
         "reps": [
           10,
           15
         ],
         "increment_kg": 2.5,
-        "note": "Anti-Rotation wird von Kniebeuge und Kreuzheben NICHT abgedeckt - deshalb eigener Slot."
+        "note": "Anti-rotation is NOT covered by squats or deadlifts - hence its own slot."
       }
     ]
   },

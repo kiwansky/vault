@@ -194,67 +194,66 @@ legitimate choice, not a compromise.
 
 ### Workout A
 
-| # | Pattern | Trainiert | Example | Sets × reps |
+| # | Pattern | Trains | Example | Sets × reps |
 |---|---|---|---|---|
-| 1 | **Squat** | Quadrizeps, Gluteus, Rumpf (isometrisch) | back squat, goblet squat, leg press, hack squat | 3 × 5–8 |
-| 2 | **Horizontal push** | Brust, vordere Schulter, Trizeps | bench press, dumbbell bench, chest press machine | 3 × 5–8 |
-| 3 | **Horizontal pull** | **Latissimus, mittlerer Rücken**, Rhomboiden, Bizeps | barbell row, seated cable row, chest-supported row | 3 × 6–10 |
-| 4 | Lateral delt | seitliche Schulter | lateral raise (cable or dumbbell) | 2 × 12–15 |
-| 5 | Triceps | Trizeps | cable pushdown, overhead extension | 2 × 10–15 |
-| 6 | Calves | Waden | calf raise | 2 × 10–15 |
-| 7 | **Core (anti-extension)** | Rectus abdominis, tiefe Rumpfmuskulatur | cable crunch, plank, dead bug | 3 × 10–15 |
+| 1 | **Squat** | quads, glutes, core (isometric) | back squat, goblet squat, leg press, hack squat | 3 × 5–8 |
+| 2 | **Horizontal push** | chest, front delts, triceps | bench press, dumbbell bench, chest press machine | 3 × 5–8 |
+| 3 | **Horizontal pull** | **lats, mid back**, rhomboids, biceps | barbell row, seated cable row, chest-supported row | 3 × 6–10 |
+| 4 | Lateral delt | side delts | lateral raise (cable or dumbbell) | 2 × 12–15 |
+| 5 | Triceps | triceps | cable pushdown, overhead extension | 2 × 10–15 |
+| 6 | Calves | calves | calf raise | 2 × 10–15 |
+| 7 | **Core (anti-extension)** | rectus abdominis, deep core | cable crunch, plank, dead bug | 3 × 10–15 |
 
 ### Workout B
 
-| # | Pattern | Trainiert | Example | Sets × reps |
+| # | Pattern | Trains | Example | Sets × reps |
 |---|---|---|---|---|
-| 1 | **Hinge** | Gluteus, Hamstrings, **Rückenstrecker** | Romanian deadlift, conventional deadlift, hip thrust | 3 × 5–8 |
-| 2 | **Vertical push** | Schulter, Trizeps, oberer Rumpf | overhead press, dumbbell shoulder press, machine press | 3 × 5–8 |
-| 3 | **Vertical pull** | **Latissimus, oberer Rücken**, Bizeps | lat pulldown, assisted or weighted chin-up | 3 × 6–10 |
-| 4 | Hamstrings | Hamstrings | leg curl | 3 × 10–15 |
-| 5 | Biceps | Bizeps | curl (any variant) | 2 × 10–15 |
-| 6 | Rear delt / upper back | hintere Schulter, **oberer Rücken** | face pull, reverse fly | 2 × 12–15 |
-| 7 | **Core (anti-rotation)** | Obliquus, tiefe Rumpfmuskulatur | Pallof press, side plank, suitcase carry | 3 × 10–15 |
+| 1 | **Hinge** | glutes, hamstrings, **spinal erectors** | Romanian deadlift, conventional deadlift, hip thrust | 3 × 5–8 |
+| 2 | **Vertical push** | shoulders, triceps, upper core | overhead press, dumbbell shoulder press, machine press | 3 × 5–8 |
+| 3 | **Vertical pull** | **lats, upper back**, biceps | lat pulldown, assisted or weighted chin-up | 3 × 6–10 |
+| 4 | Hamstrings | hamstrings | leg curl | 3 × 10–15 |
+| 5 | Biceps | biceps | curl (any variant) | 2 × 10–15 |
+| 6 | Rear delt / upper back | rear delts, **upper back** | face pull, reverse fly | 2 × 12–15 |
+| 7 | **Core (anti-rotation)** | obliques, deep core | Pallof press, side plank, suitcase carry | 3 × 10–15 |
 
-**Discipline point:** sieben Übungen, nicht neun — die Rumpfarbeit am Ende kostet 5–6 Minuten, der
-Rest bleibt wie geplant. Das Scheitern von Ganzkörperplänen ist die 110-Minuten-Einheit, die
-irgendwann ausgelassen wird.
+**Discipline point:** seven exercises, not nine — the core work at the end costs 5–6 minutes and
+the rest stays as planned. The failure mode of full-body programming is a 110-minute session that
+eventually gets skipped.
 
-### Warum die Tabelle nach Mustern benannt ist — und was das verdeckt
+### Why the table is named after patterns — and what that hid
 
-Die Spalte **Pattern** benennt Bewegungen, nicht Muskeln, damit Maschine, Langhantel und Kurzhantel
-gleichwertig eingesetzt werden können. Nachteil, den Keven 2026-12-05 zu Recht bemerkt hat: man
-sieht nicht auf den ersten Blick, dass **Rücken bereits gut abgedeckt ist** — „horizontal pull"
-und „vertical pull" sind Rudern und Latzug, zusammen 6–8 harte Sätze pro Woche, plus die
-Erektoren aus dem Hinge. Deshalb jetzt die Spalte *Trainiert*.
+The **Pattern** column names movements, not muscles, so a machine, barbell or dumbbell variant can
+be used interchangeably. The cost, which Keven rightly spotted on 2026-12-05: it is not obvious at
+a glance that **back work is already well covered** — "horizontal pull" and "vertical pull" are
+rows and pulldowns, together 6–8 hard sets per week, plus the erectors from the hinge. Hence the
+*Trains* column.
 
-### Rumpf (ergänzt 2026-12-05)
+### Core work (added 2026-12-05)
 
-**Das war eine echte Lücke, keine Absicht.** Die Begründung für die Zubehörübungen — Verbundübungen
-vernachlässigen systematisch kleine Muskeln — gilt für den Bauch genauso wie für Waden und seitliche
-Schulter. Verbundübungen belasten den Rumpf isometrisch stark, aber „nicht untrainiert" ist nicht
-dasselbe wie „trainiert".
+**This was a genuine gap, not a deliberate omission.** The rationale for the accessories —
+compounds systematically under-serve small muscles — applies to the core exactly as it does to
+calves and side delts. Compounds load the core hard isometrically, but "not untrained" is not the
+same as "trained".
 
-Zwei Muster statt einer Übung, weil sie Unterschiedliches leisten:
+Two patterns rather than one exercise, because they do different jobs:
 
-- **Anti-Extension** (A) — dem Hohlkreuz widerstehen. **Cable crunch bevorzugt**, weil er sich mit
-  Gewicht progressiv steigern lässt; Plank nur, wenn keine Maschine frei ist (dann in Sekunden
-  statt Wiederholungen notieren).
-- **Anti-Rotation** (B) — der Verdrehung widerstehen. **Pallof press.** Dieses Muster wird von
-  Kniebeuge und Kreuzheben *gar nicht* abgedeckt, anders als Anti-Extension.
+- **Anti-extension** (A) — resisting lumbar extension. **Prefer the cable crunch**, because it can
+  be progressed with load; use a plank only if no machine is free (then record seconds, not reps).
+- **Anti-rotation** (B) — resisting rotation. **Pallof press.** This pattern is *not* covered by
+  squats or deadlifts, unlike anti-extension.
 
-Klassische Crunches sind nicht falsch, aber schlechter steigerbar — ab einem Punkt kann man nur
-noch Wiederholungen addieren, was als Progression schnell endet.
+Conventional crunches are not wrong, just harder to progress — past a point the only lever left is
+adding reps, which runs out quickly.
 
 ### Why the accessories are not optional
 
-Compounds systematically under-serve **lateral delts, hamstrings, calves, den Rumpf** and to a
+Compounds systematically under-serve **lateral delts, hamstrings, calves, the core** and to a
 degree **biceps**. Squats barely train hamstrings. Since the goal is how he looks, "compounds are
 enough" leaves visible gaps — this is exactly where Starting Strength and StrongLifts 5×5 fall
 short for a hypertrophy goal.
 
-**Rücken ist hier ausdrücklich keine Lücke:** er kommt über die Verbundübungen (Rudern, Latzug)
-und braucht kein Zubehör. Der Bauch brauchte es doch — siehe oben.
+**Back is explicitly not a gap here:** it is covered by the compounds (rows, pulldowns) and needs
+no accessory. The core did need one — see above.
 
 ## Volume check
 
@@ -263,10 +262,9 @@ Pelland et al. 2025), this template delivers roughly **10–16 hard fractional s
 per week** — the intended starting band. Arms land around 6–12 including indirect work from presses
 and rows.
 
-**Rücken:** 6–8 direkte Sätze pro Woche aus horizontal + vertical pull, plus Erektoren isometrisch
-aus dem Hinge und 0,5 je Zugsatz für den Bizeps. **Rumpf:** 3 direkte Sätze pro Einheit, also
-~9 pro Woche, plus die isometrische Belastung aus Kniebeuge, Kreuzheben und Überkopfdrücken —
-mehr als genug für den Anfang.
+**Back:** 6–8 direct sets per week from horizontal + vertical pull, plus erectors isometrically
+from the hinge and 0.5 per pulling set for biceps. **Core:** 3 direct sets per session, so ~9 per
+week, plus the isometric load from squats, deadlifts and overhead pressing — ample for a beginner.
 
 Warm-up sets do not count. Sets taken more than ~4 reps from failure do not count.
 

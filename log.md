@@ -593,3 +593,22 @@ wird Gewicht aufgeschlagen. Ergebnis jetzt 40 kg, was exakt der Notiz in der Log
 increment_kg in plan.json auf die ECHTEN Pin-Schritte des Studios korrigiert (7 kg Chest Press
 und Seated Row, 10 kg Leg Press) - die nominellen 2,5 kg gibt es an diesen Maschinen nicht.
 
+## [2026-12-05] fix | Dashboard language: English throughout
+Keven pointed out the dashboard had become a German/English mix. My fault: I answered his German
+question in German and then wrote German muscle names into plan.json, which the dashboard renders
+verbatim - so a chat-language choice leaked into a build artefact.
+
+Translated: all `muscles` values and slot notes in plan.json, the "Trainiert"/"trainiert" labels
+in dashboard.py (now "Trains"/"trains"), and the German sections I had added to
+[[Training plan]] (the pattern-naming explanation, the core-work rationale, the volume-check
+additions). Verified by scanning the rendered page for umlauts and the two labels - zero hits -
+and by viewing it in a browser.
+
+Also carried the fix into `areas/Training plan.md`, which was otherwise English; leaving it mixed
+would have been the same error one layer down.
+
+Rule recorded in plan.json's own comment block: human-readable strings in that file stay English,
+because the dashboard renders them verbatim and German values reintroduce a mixed-language page.
+Conversation language and artefact language are separate decisions - vault and tooling are
+English, chat follows Keven.
+
