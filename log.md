@@ -629,3 +629,9 @@ guessing from the text dump. Also worth recording: this browser harness would no
 (scrollY stayed 0, getBoundingClientRect returned 0 for a late element), so visual checks of lower
 sections had to go through CDP captures or source inspection instead.
 
+
+## [2026-12-05] journal | Evening scaffold
+Appended `## Evening` to `journal/2026-12-05.md`: carried over today's recorded facts (Workout A
+baseline, the treadmill threshold run, sauna, bodyweight 80.7 kg, the KIT lactate ingest, four
+estimated meals totalling 147 g), four open prompts, and the items still unsettled from the
+morning brief. Inbox empty, so no triage list. Nothing invented.
