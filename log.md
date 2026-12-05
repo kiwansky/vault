@@ -503,3 +503,30 @@ after which a long series of guessed numbers mostly measures his estimating erro
 Exercised against a temp directory, then deleted it; the live store is headers-only with zero
 rows, and the dashboard omits the Protein section entirely until something is logged - verified in
 all three views.
+
+## [2026-12-05] build | Protein capture moved from per-day to per-meal
+Keven asked for the log to save at each report rather than once a day, which is the right shape:
+he reports meals as he eats them, so a day total can only be written when the day is over - either
+wait until bedtime or file a number the next meal makes wrong. I had hit exactly that an hour
+earlier, holding his breakfast and lunch unlogged because dinner was unknown.
+
+`protein.csv` is now **one row per MEAL** (date,meal,slot,grams,confidence,items,note) and the day
+total is summed on read, the same way training.py stores sets rather than session totals. The live
+store had zero rows, so the schema changed outright with no migration. German meal labels
+(morgens/mittags/abends/...) canonicalise to English on write, like every other stored value.
+
+Two details worth keeping. A day is reported at its **weakest** meal's confidence, never its best -
+a day containing one guessed meal is a guessed day. And `items` stores the food description the
+estimate came from, so a figure can be re-derived when a product's real numbers turn up; an
+estimate without its basis can only be replaced, not corrected.
+
+Validation: per-meal cap 300 g, per-day cap 500 g re-checked on amend against the derived total,
+duplicate meal labels refused with a pointer to amend/--force, and multi-row --grams refused
+outright. Found and fixed a cosmetic bug where a day landing exactly on the target floor printed
+"0 g short of the band" instead of "in target".
+
+Dashboard groups meals into days, shows the breakdown per day plus the most recent day meal by
+meal, and keeps the weekly average as the headline. Exercised against a temp directory which was
+then deleted; his real 2026-12-05 meals were logged afterwards: breakfast 33 g, lunch 64 g,
+shake 32 g = 129 g so far, exactly at the bottom of the 129-161 g band. Verified live through
+Traefik at /gym.

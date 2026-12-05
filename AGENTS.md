@@ -46,8 +46,8 @@ data/training/sessions.csv     one row per SET: date,exercise,set,weight_kg,reps
 data/training/bodyweight.csv   one row per weigh-in: date,weight_kg,note
 data/training/cardio.csv       one row per cardio SEGMENT:
                                date,modality,segment,duration_min,distance_km,avg_hr,note
-data/nutrition/protein.csv     one row per DAY:
-                               date,grams,confidence,distribution,sources,note
+data/nutrition/protein.csv     one row per MEAL:
+                               date,meal,slot,grams,confidence,items,note
 ```
 
 Rules for `data/`:
@@ -73,6 +73,12 @@ Rules for `data/`:
   segment, not per session, because a mean heart rate over 30 minutes cannot distinguish an easy
   run from 20 minutes near max with a walk either side. Derived values (distance from duration
   and pace) are computed, never typed in.
+- **Capture at the grain the user reports at, and derive the rest.** Protein is one row per meal,
+  not per day, because he reports meals as he eats them: a day total can only be written once the
+  day is over, which forces either waiting until bedtime or writing a figure a later meal makes
+  wrong. The day total is summed on read. Same principle as sets rather than session totals.
+  When a derived figure needs a confidence, take the **weakest** component, never the best — a
+  day containing one guessed meal is a guessed day.
 - **Never invent a row.** If a number is unknown, it stays unrecorded. Fabricating a weigh-in or
   a set would poison every trend computed from it.
 - The tool refuses duplicates by default, validates ranges, and reports e1RM, adherence and

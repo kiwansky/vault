@@ -1,1 +1,4 @@
-date,grams,confidence,distribution,sources,note
+date,meal,slot,grams,confidence,items,note
+2026-12-05,breakfast,1,33,estimated,"2 Broetchen mit je 3 Scheiben Ruegenwalder veganer Salami und 1 Scheibe Maasdamer, 2 Kaffee mit vly Barista",
+2026-12-05,lunch,2,64,estimated,"2 Portionen vegane Spaghetti Bolognese (Ruegenwalder veganes Muehlen Hack, ~180 g) mit etwas Parmesan",
+2026-12-05,shake,3,32,estimated,1.5 Messloeffel (~45 g) More Nutrition Protein + 500 ml vly Barista,
