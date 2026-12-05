@@ -119,18 +119,23 @@ seated row (5 · 12 · 19 · 26 · 33 · 40 · 47 kg), 10 kg on the leg press. A
 plan's nominal **+2.5 kg** upper-body increment unavailable, and a single pin step a ~15 % jump —
 far too large for a 5–8 rep compound.
 
-**Each machine carries two 2.5 kg add-on weights**, which resolves it. Combining them with the pin
-gives intermediate steps of **+2.5 kg and +5 kg**, so the smallest usable increment is **2.5 kg on
-every machine checked so far** and the plan's increments are achievable as written: +2.5 kg upper
-body, +5 kg lower body.
+**Each of the three machines recorded so far carries two 2.5 kg add-on weights**, which resolves it
+*for those machines*. Combining them with the pin gives intermediate steps of **+2.5 kg and
++5 kg**, so on the leg press, chest press and seated row the smallest usable increment is
+**2.5 kg** and the plan's increments are achievable as written: +2.5 kg upper body, +5 kg lower
+body.
+
+**This is not known to be true of the gym generally** (Keven, 2026-12-05) — only of the three
+machines above. Treat the increment as a **per-machine property to be checked when each new
+machine is adopted**, and record it in the registry row rather than assuming it. A machine with no
+add-ons would force progression through reps alone, which changes how its rows should be read.
 
 Practical consequence: **use the add-ons rather than jumping a pin step.** A pin step is two or
 three progressions' worth of load at once, and taking it in one go is what makes a 5–8 rep set
 collapse to 3. The add-ons are the difference between double progression working as designed and
 lurching between loads that are too easy and too hard.
 
-Still unknown: whether the add-ons are 2 × 2.5 kg on *every* machine or only these three, and
-whether anything finer than 2.5 kg exists. Check as each new machine is adopted.
+Also still unknown: whether anything finer than 2.5 kg exists anywhere in the gym.
 
 ## Shape: full-body, 3×/week, two rotations
 
