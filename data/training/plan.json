@@ -8,47 +8,315 @@
     "is session order: compounds first, accessories after.",
     "",
     "increment_kg: the load step for double progression. Smallest available plate wins -",
-    "check whether his gym has 1.25 kg plates."
+    "check whether his gym has 1.25 kg plates.",
+    "",
+    "2026-12-05: Keven bemerkte, dass Bauch fehlte - zu Recht. Je ein Core-Slot pro Einheit",
+    "ergaenzt (A: Anti-Extension, B: Anti-Rotation). 'muscles' pro Slot ergaenzt, weil die",
+    "Bewegungsmuster-Benennung nicht erkennen liess, dass Ruecken bereits abgedeckt ist.",
+    "2026-12-05: Workout-A-Geraete aus der Baseline-Session eingetragen; increment_kg",
+    "auf die ECHTEN Pin-Schritte korrigiert (7/10 kg), nominale 2.5 kg gibt es hier nicht."
   ],
   "schedule": {
     "sessions_per_week": 3,
-    "days": ["Monday", "Wednesday", "Friday"],
-    "rotation": ["A", "B"],
+    "days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "rotation": [
+      "A",
+      "B"
+    ],
     "note": "Strict alternation: A-B-A then B-A-B. Next session is always the other letter."
   },
   "progression": {
     "scheme": "double",
-    "target_rir": [1, 3],
+    "target_rir": [
+      1,
+      3
+    ],
     "rule": "When every set reaches the top of the rep range at <=2 RIR, add load and drop back to the bottom of the range.",
     "reassess_after_weeks": 10
   },
   "workouts": {
     "A": [
-      {"slot": 1, "pattern": "Squat",           "role": "compound",  "exercise": "Leg Press (Hammer Strength)", "examples": ["back squat", "goblet squat", "leg press", "hack squat"],        "sets": 3, "reps": [5, 8],   "increment_kg": 5.0},
-      {"slot": 2, "pattern": "Horizontal push", "role": "compound",  "exercise": "Chest Press (Hammer Strength)", "examples": ["bench press", "dumbbell bench", "chest press machine"],          "sets": 3, "reps": [5, 8],   "increment_kg": 2.5},
-      {"slot": 3, "pattern": "Horizontal pull", "role": "compound",  "exercise": "Seated Row (Hammer Strength)", "examples": ["barbell row", "seated cable row", "chest-supported row"],        "sets": 3, "reps": [6, 10],  "increment_kg": 2.5},
-      {"slot": 4, "pattern": "Lateral delt",    "role": "accessory", "exercise": "Lateral Raise (Gym 80)", "examples": ["cable lateral raise", "dumbbell lateral raise"],                 "sets": 2, "reps": [12, 15], "increment_kg": 1.25},
-      {"slot": 5, "pattern": "Triceps",         "role": "accessory", "exercise": "Cable Pushdown", "examples": ["cable pushdown", "overhead extension"],                          "sets": 2, "reps": [10, 15], "increment_kg": 1.25},
-      {"slot": 6, "pattern": "Calves",          "role": "accessory", "exercise": "Calf Raise (Leg Press, Hammer Strength)", "examples": ["standing calf raise", "seated calf raise"],                      "sets": 2, "reps": [10, 15], "increment_kg": 2.5}
+      {
+        "slot": 1,
+        "pattern": "Squat",
+        "role": "compound",
+        "exercise": "Leg Press (Hammer Strength)",
+        "examples": [
+          "back squat",
+          "goblet squat",
+          "leg press",
+          "hack squat"
+        ],
+        "sets": 3,
+        "reps": [
+          5,
+          8
+        ],
+        "increment_kg": 10.0,
+        "muscles": "Quadrizeps, Gluteus, Rumpf (isometrisch)"
+      },
+      {
+        "slot": 2,
+        "pattern": "Horizontal push",
+        "role": "compound",
+        "exercise": "Chest Press (Hammer Strength)",
+        "examples": [
+          "bench press",
+          "dumbbell bench",
+          "chest press machine"
+        ],
+        "sets": 3,
+        "reps": [
+          5,
+          8
+        ],
+        "increment_kg": 7.0,
+        "muscles": "Brust, vordere Schulter, Trizeps"
+      },
+      {
+        "slot": 3,
+        "pattern": "Horizontal pull",
+        "role": "compound",
+        "exercise": "Seated Row (Hammer Strength)",
+        "examples": [
+          "barbell row",
+          "seated cable row",
+          "chest-supported row"
+        ],
+        "sets": 3,
+        "reps": [
+          6,
+          10
+        ],
+        "increment_kg": 7.0,
+        "muscles": "Latissimus, mittlerer Rücken, Rhomboiden, Bizeps"
+      },
+      {
+        "slot": 4,
+        "pattern": "Lateral delt",
+        "role": "accessory",
+        "exercise": "Lateral Raise (Gym 80)",
+        "examples": [
+          "cable lateral raise",
+          "dumbbell lateral raise"
+        ],
+        "sets": 2,
+        "reps": [
+          12,
+          15
+        ],
+        "increment_kg": 1.25,
+        "muscles": "seitliche Schulter"
+      },
+      {
+        "slot": 5,
+        "pattern": "Triceps",
+        "role": "accessory",
+        "exercise": "Cable Pushdown",
+        "examples": [
+          "cable pushdown",
+          "overhead extension"
+        ],
+        "sets": 2,
+        "reps": [
+          10,
+          15
+        ],
+        "increment_kg": 1.25,
+        "muscles": "Trizeps"
+      },
+      {
+        "slot": 6,
+        "pattern": "Calves",
+        "role": "accessory",
+        "exercise": "Calf Raise (Leg Press, Hammer Strength)",
+        "examples": [
+          "standing calf raise",
+          "seated calf raise"
+        ],
+        "sets": 2,
+        "reps": [
+          10,
+          15
+        ],
+        "increment_kg": 10.0,
+        "muscles": "Waden"
+      },
+      {
+        "slot": 7,
+        "pattern": "Core (anti-extension)",
+        "role": "accessory",
+        "exercise": null,
+        "examples": [
+          "cable crunch",
+          "plank",
+          "dead bug"
+        ],
+        "muscles": "Rectus abdominis, tiefe Rumpfmuskulatur",
+        "sets": 3,
+        "reps": [
+          10,
+          15
+        ],
+        "increment_kg": 2.5,
+        "note": "Cable crunch bevorzugt: laesst sich mit Gewicht steigern. Plank stattdessen in Sekunden halten."
+      }
     ],
     "B": [
-      {"slot": 1, "pattern": "Hinge",           "role": "compound",  "exercise": null, "examples": ["Romanian deadlift", "conventional deadlift", "hip thrust"],      "sets": 3, "reps": [5, 8],   "increment_kg": 5.0},
-      {"slot": 2, "pattern": "Vertical push",   "role": "compound",  "exercise": null, "examples": ["overhead press", "dumbbell shoulder press", "machine press"],    "sets": 3, "reps": [5, 8],   "increment_kg": 2.5},
-      {"slot": 3, "pattern": "Vertical pull",   "role": "compound",  "exercise": null, "examples": ["lat pulldown", "assisted chin-up", "weighted chin-up"],          "sets": 3, "reps": [6, 10],  "increment_kg": 2.5},
-      {"slot": 4, "pattern": "Hamstrings",      "role": "accessory", "exercise": null, "examples": ["lying leg curl", "seated leg curl"],                             "sets": 3, "reps": [10, 15], "increment_kg": 2.5},
-      {"slot": 5, "pattern": "Biceps",          "role": "accessory", "exercise": null, "examples": ["dumbbell curl", "cable curl", "EZ-bar curl"],                    "sets": 2, "reps": [10, 15], "increment_kg": 1.25},
-      {"slot": 6, "pattern": "Rear delt",       "role": "accessory", "exercise": null, "examples": ["face pull", "reverse fly"],                                      "sets": 2, "reps": [12, 15], "increment_kg": 1.25}
+      {
+        "slot": 1,
+        "pattern": "Hinge",
+        "role": "compound",
+        "exercise": null,
+        "examples": [
+          "Romanian deadlift",
+          "conventional deadlift",
+          "hip thrust"
+        ],
+        "sets": 3,
+        "reps": [
+          5,
+          8
+        ],
+        "increment_kg": 5.0,
+        "muscles": "Gluteus, Hamstrings, Rückenstrecker"
+      },
+      {
+        "slot": 2,
+        "pattern": "Vertical push",
+        "role": "compound",
+        "exercise": null,
+        "examples": [
+          "overhead press",
+          "dumbbell shoulder press",
+          "machine press"
+        ],
+        "sets": 3,
+        "reps": [
+          5,
+          8
+        ],
+        "increment_kg": 2.5,
+        "muscles": "Schulter, Trizeps, oberer Rumpf"
+      },
+      {
+        "slot": 3,
+        "pattern": "Vertical pull",
+        "role": "compound",
+        "exercise": null,
+        "examples": [
+          "lat pulldown",
+          "assisted chin-up",
+          "weighted chin-up"
+        ],
+        "sets": 3,
+        "reps": [
+          6,
+          10
+        ],
+        "increment_kg": 2.5,
+        "muscles": "Latissimus, oberer Rücken, Bizeps"
+      },
+      {
+        "slot": 4,
+        "pattern": "Hamstrings",
+        "role": "accessory",
+        "exercise": null,
+        "examples": [
+          "lying leg curl",
+          "seated leg curl"
+        ],
+        "sets": 3,
+        "reps": [
+          10,
+          15
+        ],
+        "increment_kg": 2.5,
+        "muscles": "Hamstrings"
+      },
+      {
+        "slot": 5,
+        "pattern": "Biceps",
+        "role": "accessory",
+        "exercise": null,
+        "examples": [
+          "dumbbell curl",
+          "cable curl",
+          "EZ-bar curl"
+        ],
+        "sets": 2,
+        "reps": [
+          10,
+          15
+        ],
+        "increment_kg": 1.25,
+        "muscles": "Bizeps"
+      },
+      {
+        "slot": 6,
+        "pattern": "Rear delt",
+        "role": "accessory",
+        "exercise": null,
+        "examples": [
+          "face pull",
+          "reverse fly"
+        ],
+        "sets": 2,
+        "reps": [
+          12,
+          15
+        ],
+        "increment_kg": 1.25,
+        "muscles": "hintere Schulter, oberer Rücken"
+      },
+      {
+        "slot": 7,
+        "pattern": "Core (anti-rotation)",
+        "role": "accessory",
+        "exercise": null,
+        "examples": [
+          "Pallof press",
+          "side plank",
+          "suitcase carry"
+        ],
+        "muscles": "Obliquus, tiefe Rumpfmuskulatur",
+        "sets": 3,
+        "reps": [
+          10,
+          15
+        ],
+        "increment_kg": 2.5,
+        "note": "Anti-Rotation wird von Kniebeuge und Kreuzheben NICHT abgedeckt - deshalb eigener Slot."
+      }
     ]
   },
   "cardio": {
     "sessions_per_week": 2,
     "sessions": [
-      {"name": "easy", "duration_min": [15, 30], "intensity": "low",
-       "hr_ceiling_bpm": 129,
-       "why": "The lab's own LDL/RL band: below 129 bpm, i.e. slower than 6.3 km/h. Far lower than feel suggests - at 8 km/h he is already at his anaerobic threshold pace."},
-      {"name": "hard", "duration_min": [10, 15], "intensity": "higher",
-       "hr_floor_bpm": 155,
-       "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session."}
+      {
+        "name": "easy",
+        "duration_min": [
+          15,
+          30
+        ],
+        "intensity": "low",
+        "hr_ceiling_bpm": 129,
+        "why": "The lab's own LDL/RL band: below 129 bpm, i.e. slower than 6.3 km/h. Far lower than feel suggests - at 8 km/h he is already at his anaerobic threshold pace."
+      },
+      {
+        "name": "hard",
+        "duration_min": [
+          10,
+          15
+        ],
+        "intensity": "higher",
+        "hr_floor_bpm": 155,
+        "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session."
+      }
     ],
     "hr": {
       "max_bpm": 190,
@@ -70,10 +338,54 @@
       "note": "Measured, but PRE-CESSATION (he quit 2026-11-14) and 15 months old, so the thresholds are a floor rather than current values. The report states no true HRmax: 190 is the peak observed on the last completed step, so real max is >=190 and zone maths done as a percentage of it will run slightly hot. Prefer the threshold anchors (lt1/lt2) over percentages. Source: raw/assets/2025-09-09-leistungsdiagnostik-kit-ifss.pdf"
     },
     "lab_zones": [
-      {"name": "LDL/RL", "label": "recovery and long easy runs", "kmh": [null, 6.3], "hr": [null, 129]},
-      {"name": "MDL", "label": "medium continuous run", "kmh": [6.3, 7.1], "hr": [130, 141]},
-      {"name": "TDL", "label": "tempo continuous run", "kmh": [7.1, 8.0], "hr": [142, 154]},
-      {"name": "ETL", "label": "extensive tempo runs", "kmh": [8.0, 9.4], "hr": [155, 168]}
+      {
+        "name": "LDL/RL",
+        "label": "recovery and long easy runs",
+        "kmh": [
+          null,
+          6.3
+        ],
+        "hr": [
+          null,
+          129
+        ]
+      },
+      {
+        "name": "MDL",
+        "label": "medium continuous run",
+        "kmh": [
+          6.3,
+          7.1
+        ],
+        "hr": [
+          130,
+          141
+        ]
+      },
+      {
+        "name": "TDL",
+        "label": "tempo continuous run",
+        "kmh": [
+          7.1,
+          8.0
+        ],
+        "hr": [
+          142,
+          154
+        ]
+      },
+      {
+        "name": "ETL",
+        "label": "extensive tempo runs",
+        "kmh": [
+          8.0,
+          9.4
+        ],
+        "hr": [
+          155,
+          168
+        ]
+      }
     ],
     "fitness": {
       "vo2max_l_min": 3.24,
@@ -86,10 +398,17 @@
     "note": "Keep off leg-session days where practical."
   },
   "equipment": {
-    "gym": null,
+    "gym": "Karlsruhe (Hammer Strength / Gym 80 selectorised)",
     "city": "Karlsruhe",
     "smallest_plate_kg": null,
-    "settings": {}
+    "settings": {
+      "Leg Press (Hammer Strength)": "seat 6; 10 kg pin steps + 2x2.5 kg add-ons",
+      "Chest Press (Hammer Strength)": "seat 10, handles C; 7 kg pin steps + 2x2.5 kg add-ons",
+      "Seated Row (Hammer Strength)": "seat 5, chest pad 7, neutral grip; 7 kg pin steps + 2x2.5 kg add-ons",
+      "Lateral Raise (Gym 80)": "grip position 2; increment not yet checked",
+      "Cable Pushdown": "V-bar; cable just above forehead height; 1.25 kg stack steps",
+      "Calf Raise (Leg Press, Hammer Strength)": "seat 14 (NOT the squat setting of 6); balls of feet on plate"
+    }
   },
   "baseline_captured": false
 }

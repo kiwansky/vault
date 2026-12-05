@@ -565,3 +565,31 @@ Split into two cards: "Protein today" (running total, with meal count and "day m
 and "Protein <week> avg", which says "only 1 day logged - not an average yet" below two days and
 otherwise gives g/kg, the day count and the target band. A correct number the reader cannot
 identify is a reporting bug, even when the arithmetic is right.
+
+## [2026-12-05] decision | Rumpf ergänzt, Muskel-Spalte, Progressions-Bug gefunden
+Keven fragte, ob Rücken und Bauch absichtlich fehlen. Antwort: Rücken war bereits abgedeckt
+(horizontal + vertical pull = Rudern und Latzug, 6-8 harte Sätze/Woche, plus Erektoren aus dem
+Hinge) - aber meine Tabelle benannte nur Bewegungsmuster, sodass das nicht erkennbar war. Das war
+ein Darstellungsfehler von mir, kein Planungsfehler.
+
+**Bauch fehlte wirklich.** Echte Lücke, keine Absicht - meine eigene Begründung für Zubehör
+(Verbundübungen vernachlässigen kleine Muskeln) gilt für den Rumpf genauso. Ergänzt: je ein
+Slot pro Einheit, A = Anti-Extension (Cable Crunch bevorzugt, weil mit Gewicht steigerbar),
+B = Anti-Rotation (Pallof Press). Anti-Rotation deshalb separat, weil Kniebeuge und Kreuzheben
+dieses Muster GAR NICHT abdecken.
+
+Ergänzt: Spalte 'Trainiert' in beiden Tabellen und im Dashboard (CLI + HTML), damit die
+Muster-Benennung nicht länger verdeckt, was tatsächlich trainiert wird.
+
+Beim Verdrahten der Workout-A-Geräte in plan.json (aus der heutigen Baseline-Session, Namen
+verbatim aus dem Log) hat die echte Datenlage einen **Logikfehler in prescribe() aufgedeckt**:
+beim Seated Row stand 8/12/14 Wiederholungen bei 33 kg im Bereich 6-10 - also klar zu leicht -
+und das Tool schlug trotzdem 'mehr Wiederholungen' vor, weil es ALLE Sätze >= hi verlangte und
+Satz 1 mit 8 durchfiel. Eine Ramp-Session erzeugt genau dieses Muster. Regel ergänzt: liegt der
+MITTELWERT der Wiederholungen am oberen Bereichsende oder darüber, ist die Last zu leicht und es
+wird Gewicht aufgeschlagen. Ergebnis jetzt 40 kg, was exakt der Notiz in der Log-Zeile entspricht
+('load too light, add a step next session'). Der Fehler wäre ohne echte Daten nicht aufgefallen.
+
+increment_kg in plan.json auf die ECHTEN Pin-Schritte des Studios korrigiert (7 kg Chest Press
+und Seated Row, 10 kg Leg Press) - die nominellen 2,5 kg gibt es an diesen Maschinen nicht.
+
