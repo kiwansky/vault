@@ -105,7 +105,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 | Vertical pull | | | |
 | Hamstrings | | | |
 | Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
-| Triceps | | | |
+| Triceps | Cable Pushdown — tower not identified | — | 1.25 kg stack steps; handle + cable height NOT yet recorded |
 | Biceps | | | |
 | Calves | | | |
 
@@ -136,6 +136,13 @@ collapse to 3. The add-ons are the difference between double progression working
 lurching between loads that are too easy and too hard.
 
 Also still unknown: whether anything finer than 2.5 kg exists anywhere in the gym.
+
+**Finer steps do exist — 2026-12-05.** The cable tower used for triceps pushdowns moves in
+**1.25 kg** steps (logged loads 16.25 and 18.75 kg). So increment granularity varies by equipment
+type as well as by machine: the selectorised Hammer Strength plate stacks are coarse, the cable
+stack is fine. Nothing to change in the plan — 1.25 kg is below every prescribed increment — but it
+means cables are the right place for small, frequent progressions, and an accessory on a cable can
+be progressed far more smoothly than one on a plate-loaded machine.
 
 ## Shape: full-body, 3×/week, two rotations
 

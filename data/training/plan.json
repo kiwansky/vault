@@ -28,7 +28,7 @@
       {"slot": 2, "pattern": "Horizontal push", "role": "compound",  "exercise": "Chest Press (Hammer Strength)", "examples": ["bench press", "dumbbell bench", "chest press machine"],          "sets": 3, "reps": [5, 8],   "increment_kg": 2.5},
       {"slot": 3, "pattern": "Horizontal pull", "role": "compound",  "exercise": "Seated Row (Hammer Strength)", "examples": ["barbell row", "seated cable row", "chest-supported row"],        "sets": 3, "reps": [6, 10],  "increment_kg": 2.5},
       {"slot": 4, "pattern": "Lateral delt",    "role": "accessory", "exercise": "Lateral Raise (Gym 80)", "examples": ["cable lateral raise", "dumbbell lateral raise"],                 "sets": 2, "reps": [12, 15], "increment_kg": 1.25},
-      {"slot": 5, "pattern": "Triceps",         "role": "accessory", "exercise": null, "examples": ["cable pushdown", "overhead extension"],                          "sets": 2, "reps": [10, 15], "increment_kg": 1.25},
+      {"slot": 5, "pattern": "Triceps",         "role": "accessory", "exercise": "Cable Pushdown", "examples": ["cable pushdown", "overhead extension"],                          "sets": 2, "reps": [10, 15], "increment_kg": 1.25},
       {"slot": 6, "pattern": "Calves",          "role": "accessory", "exercise": null, "examples": ["standing calf raise", "seated calf raise"],                      "sets": 2, "reps": [10, 15], "increment_kg": 2.5}
     ],
     "B": [
