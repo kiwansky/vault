@@ -282,6 +282,29 @@ Relevant: **cardiovascular capacity improves sharply in the first months after q
 so early conditioning gains will look dramatic. That is partly training and partly the lungs
 recovering — worth knowing so the data is read correctly, not a reason to discount it.
 
+### Prescribe cardio by heart rate, not by feel — 2026-12-05
+
+First cardio session: 30 min treadmill, 5 min walk at 12:00/km, **20 min run at 7:30/km (8 km/h)
+at HR ~165**, 5 min walk down to 135. Intended as the *easy* session; it was not one. Against a
+crude age estimate of HRmax ≈ 182 (220 − 38), 165 bpm is **~90 %** — the top zone, held for
+20 minutes, on the same day as his first leg session.
+
+The mechanism is the one already noted above: post-cessation recovery means a pace that *feels*
+easy is not aerobically easy, so **"keep it conversational" is not a usable instruction for him
+right now.** Use numbers instead:
+
+- **Low-intensity session: stay under ~145 bpm** (below ~80 % of estimated max), even if that
+  means walking fast rather than running.
+- **Harder session: 165+ is the right ballpark**, but that is the 10–15 min one, and it belongs on
+  a day without a leg session.
+- Estimated HRmax from age carries roughly ±10–12 bpm of error. If cardio becomes a real focus,
+  the honest fix is an observed max from a hard effort, not a better formula.
+
+**Cardio has no capture layer yet.** `training.py` logs resistance sets and bodyweight only, so
+this session exists in `journal/2026-12-05.md` and here, not in `data/`. If cardio is to be
+tracked as a series (duration, pace, mean HR), that is a tooling change — don't improvise rows
+into `sessions.csv`, whose schema is per-set resistance work.
+
 ## Dashboard
 
 ```
