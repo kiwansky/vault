@@ -378,6 +378,16 @@ Rotation comes from the `workout` column in `sessions.csv`, so log with `--worko
 The HTML page is self-contained (no network, no JS) and safe to open from the filesystem or
 serve. It renders only logged data and states plainly when the baseline is missing.
 
+**Organised into tabs** (2026-12-05, at his request — the page had grown to seven sections):
+*Next session · Strength · Cardio · Nutrition · Body · Plan*, with the headline cards and the
+baseline warning pinned above the bar so they are visible from every tab. The counter on each tab
+shows how much is behind it, and a tab with nothing in it is omitted rather than shown empty.
+
+The tabs are **pure CSS** — hidden radio inputs plus sibling selectors — which keeps the page's
+no-JavaScript property intact and leaves it keyboard-operable. A `@media print` rule expands every
+panel again, so printing or saving to PDF never silently drops the hidden tabs. Caveat worth
+knowing: the browser's in-page search only finds text in the *open* tab.
+
 ### Live at https://hermes.iwansky.dev/gym
 
 Served by `gym-dashboard.service` (a systemd user unit running `/workspace/tools/gym_server.py`

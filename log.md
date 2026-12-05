@@ -530,3 +530,27 @@ meal, and keeps the weekly average as the headline. Exercised against a temp dir
 then deleted; his real 2026-12-05 meals were logged afterwards: breakfast 33 g, lunch 64 g,
 shake 32 g = 129 g so far, exactly at the bottom of the 129-161 g band. Verified live through
 Traefik at /gym.
+
+## [2026-12-05] build | Dashboard split into CSS-only tabs
+The page had grown to seven stacked sections (next session, adherence, progress, bodyweight,
+cardio, protein, plan) and Keven asked for structure. Split into six tabs - Next session,
+Strength, Cardio, Nutrition, Body, Plan - with the headline stat cards and the baseline warning
+kept above the bar, so the two things that should never be a click away never are.
+
+Built with **hidden radio inputs and sibling selectors, no JavaScript**, preserving a property the
+page was explicitly designed around ("self-contained, no network, no JS"). Reaching for a script
+tag would have been the easy answer and would have quietly broken that. Two consequences handled:
+a `@media print` rule re-expands every panel so printing or PDF export cannot drop hidden tabs,
+and the inputs stay focusable so the bar works from the keyboard. The remaining trade-off is
+real and recorded on [[Training plan]]: browser in-page search only sees the open tab.
+
+Section HTML was not rewritten - `render_html` now appends into per-tab buckets and rebinds its
+append function between sections, so the diff is structural rather than a re-layout. Tabs with no
+content are omitted instead of rendering empty, verified against a store holding only a plan
+(session/cardio/plan survive, the rest vanish). Each tab label carries a count of what is behind
+it.
+
+Also fixed an inconsistency the tabs made visible: the weekly protein average of 129 g against a
+floor of 129.12 rendered as "under" in the dashboard while nutrition.py's day view said "in
+target". Same half-gram tolerance now applied in both, because the two disagreeing is worse than
+either answer alone.
