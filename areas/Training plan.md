@@ -305,6 +305,27 @@ this session exists in `journal/2026-12-05.md` and here, not in `data/`. If card
 tracked as a series (duration, pace, mean HR), that is a tooling change — don't improvise rows
 into `sessions.csv`, whose schema is per-set resistance work.
 
+**Resolved the same day:** cardio now has its own series, `data/training/cardio.csv`, written by
+`training.py cardio`. See Dashboard below.
+
+### A measured HRmax and lactate test exist — 2026-12-05
+
+Keven had a **professional HRmax test with lactate measurement** done some time ago, **while he
+was still a smoker**, and will supply the figures. They supersede the age estimate above.
+
+Until then `plan.json` holds `cardio.hr` with `max_bpm: 182`, `measured: false` and
+`source: "age estimate (220 - 38)"`, and every tool that prints a zone or a percentage labels it
+as an estimate. **When the real numbers arrive**: set `measured: true`, fill `max_bpm`,
+`lt1_bpm` and `lt2_bpm`, and revise `easy_ceiling_bpm` / `hard_floor_bpm` from the thresholds
+rather than from percentages of max. One edit in one place — nothing else reads a hardcoded
+heart rate.
+
+Caveat worth keeping: the test predates 2026-11-14, so it describes a smoker's physiology.
+**HRmax itself is largely unaffected by cessation**, but the **lactate thresholds are not** — his
+aerobic capacity has been changing since he quit, so LT1/LT2 should be read as a floor and a
+starting point, not as current values. Worth repeating the test after six to twelve smoke-free
+months if cardio becomes a real focus.
+
 ## Dashboard
 
 ```
@@ -315,7 +336,8 @@ python3 -I /workspace/tools/dashboard.py html       # -> data/training/dashboard
 
 The template above is mirrored in **`data/training/plan.json`**, which is what the tooling
 computes from. **Keep the two in sync** — this page is the narrative and the reasoning, the JSON
-is the machine-readable version.
+is the machine-readable version. `plan.json` also holds `cardio.hr`, the single place any heart
+rate anchor is defined.
 
 `next` applies the double-progression rule per exercise and says *why*:
 
@@ -323,6 +345,11 @@ is the machine-readable version.
 - at the top of the range but RPE ≥9 → **hold and consolidate**
 - otherwise → **same load, add a rep**
 - never logged → **ramp to a working load** (no invented starting number)
+
+It also reports **which cardio session type is still owed this week**, bounded by heart rate
+rather than by feel: a logged session counts as *hard* if its duration-weighted mean HR exceeds
+`easy_ceiling_bpm`, otherwise as *easy*. A session with no HR recorded counts as easy — never as
+the hard one, so the dashboard cannot quietly mark the harder session done on missing data.
 
 Rotation comes from the `workout` column in `sessions.csv`, so log with `--workout A` or
 `--workout B`. Next session is simply the other letter.
@@ -346,6 +373,24 @@ WebUI on the same host. Adding basic auth is a few lines in
 Logged through `python3 -I /workspace/tools/training.py` — Keven messages his sets from the gym and
 the assistant appends them. See [[Fitness and health]] for the full capture design.
 
+```
+training.py log --workout A --exercise "Chest Press (Hammer Strength)" --sets "47x8,47x8@8"
+training.py cardio --modality Treadmill --segments "5@12:00,20@7:30/165,5@12:00/135"
+training.py weight 80.7
+training.py amend --exercise "Lateral Raise (Gym 80)" --rpe 8        # late-arriving numbers
+training.py amend --series cardio --modality Treadmill --index 2 --avg-hr 167
+```
+
+**Cardio is one row per segment, not per session** (`data/training/cardio.csv`). A single mean
+heart rate over 30 minutes hides whether it was a steady easy run or 20 minutes in Z5 with a
+walk either side — which was exactly the question on 2026-12-05. Distance is derived from
+duration and pace, never entered by hand.
+
+**`amend` exists because numbers arrive late** — an RPE recalled after the set was logged, a heart
+rate read off the watch afterwards. It applies the same validation as writing a row, shows a
+before/after diff, supports `--dry-run`, and rewrites the file atomically. **Use it instead of
+editing a CSV by hand**, which bypasses every range and duplicate check.
+
 What to watch, in order of usefulness:
 
 1. **Load × reps per exercise over time** — the actual progress signal.
@@ -363,14 +408,20 @@ half of published novice ranges.
 
 ## Open items
 
-- **Baseline data** — blocking. See Status above.
-- **Equipment registry** — blocking comparability. Fill the table above at the first session.
+- **Workout B baseline** — blocking. Six patterns still have no machine and no load; the next
+  session captures them. See Status above.
+- **Measured HRmax and lactate thresholds** — Keven has them from a professional test and will
+  supply them. Until then every heart-rate figure in the tooling is an age estimate, labelled as
+  such. See the cardio section for exactly what to change when they arrive.
+- **Equipment registry** — Workout A is complete; the B half is empty. Record the load increment
+  per machine as each is adopted, since it is not a gym-wide property.
+- **Gym not recorded** — he trains in Karlsruhe on Hammer Strength, Gym 80 and cable equipment,
+  but the gym itself is unnamed in the vault.
+- **Session length and any injuries or limitations** — still unsupplied, still not to be estimated.
 - **In-person form coaching** — CLOSED 2026-12-04: he does not want a trainer searched for. The
   evidence case remains on record (supervised training beat identical unsupervised training,
   Mazzetti et al. 2000), so it is worth raising again only if technique problems or pain show up
   in the log. Do not re-propose it unprompted.
-- **Exercise selection** must be matched to his gym's equipment — unknown. He trains in
-  **Karlsruhe**; the specific gym is not recorded.
 - Revisit the upper/lower option around months 6–12.
 
 ## See also

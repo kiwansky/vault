@@ -1,0 +1,4 @@
+date,modality,segment,duration_min,distance_km,avg_hr,note
+2026-12-05,Treadmill,1,5,0.4167,,"after Workout A; intended as the easy session, ran at Z5 for 20 min"
+2026-12-05,Treadmill,2,20,2.6667,165,"after Workout A; intended as the easy session, ran at Z5 for 20 min"
+2026-12-05,Treadmill,3,5,0.4167,135,"after Workout A; intended as the easy session, ran at Z5 for 20 min"

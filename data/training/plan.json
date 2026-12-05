@@ -42,7 +42,25 @@
   },
   "cardio": {
     "sessions_per_week": 2,
-    "prescription": ["15-30 min low intensity", "10-15 min higher intensity"],
+    "sessions": [
+      {"name": "easy", "duration_min": [15, 30], "intensity": "low",
+       "hr_ceiling_bpm": 145,
+       "why": "Keven's perceived effort runs far below his actual HR, so this session is bounded by a number, not by feel."},
+      {"name": "hard", "duration_min": [10, 15], "intensity": "higher",
+       "hr_floor_bpm": 160,
+       "why": "Belongs on a day without a leg session."}
+    ],
+    "hr": {
+      "max_bpm": 182,
+      "source": "age estimate (220 - 38)",
+      "measured": false,
+      "uncertainty_bpm": 12,
+      "easy_ceiling_bpm": 145,
+      "hard_floor_bpm": 160,
+      "lt1_bpm": null,
+      "lt2_bpm": null,
+      "note": "PLACEHOLDER. Keven had a professional HRmax + lactate test done while still a smoker; those figures supersede this estimate once supplied. Set measured=true and fill lt1_bpm/lt2_bpm then - every zone and every percentage in the tooling reads from here."
+    },
     "note": "Keep off leg-session days where practical."
   },
   "equipment": {

@@ -44,6 +44,8 @@ while the wiki holds the narrative, the reasoning and the decisions that the dat
 ```
 data/training/sessions.csv     one row per SET: date,exercise,set,weight_kg,reps,rpe,note
 data/training/bodyweight.csv   one row per weigh-in: date,weight_kg,note
+data/training/cardio.csv       one row per cardio SEGMENT:
+                               date,modality,segment,duration_min,distance_km,avg_hr,note
 ```
 
 Rules for `data/`:
@@ -52,6 +54,14 @@ Rules for `data/`:
   `python3 -I /workspace/tools/training.py` — never by hand-editing CSV, and never from a
   phone-side clone. That is what keeps the files conflict-free (Keven's design, 2026-12-04:
   he messages his sets from the gym and the server appends them).
+- **Corrections go through `training.py amend`**, not through an editor. Numbers arrive late — an
+  RPE recalled after the fact, a heart rate read off the watch — and amend re-applies the same
+  validation, prints a before/after diff, and rewrites the file atomically. Hand-editing a row to
+  "just add the RPE" bypasses every check the writer exists to enforce.
+- **Segment the series when a single average would hide the answer.** Cardio is one row per
+  segment, not per session, because a mean heart rate over 30 minutes cannot distinguish an easy
+  run from 20 minutes near max with a walk either side. Derived values (distance from duration
+  and pace) are computed, never typed in.
 - **Never invent a row.** If a number is unknown, it stays unrecorded. Fabricating a weigh-in or
   a set would poison every trend computed from it.
 - The tool refuses duplicates by default, validates ranges, and reports e1RM, adherence and

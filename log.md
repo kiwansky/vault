@@ -356,3 +356,61 @@ now two days out and still absent from the feed - escalated on the brief, flag s
 Training CSVs still header-only; baseline still NOT YET CAPTURED, so Mon 08 Dec is the first
 baseline session. Inbox empty.
 
+## [2026-12-05] journal | First training session - Workout A, machine by machine
+Keven trained for the first time, a day earlier than the planned Monday start, so Workout A fell
+on a Saturday and the A/B rotation simply shifts. Logged live over the course of the session as he
+reported each machine: 15 working sets across all six A slots, plus 30 min treadmill afterwards.
+
+Equipment registry on [[Training plan]] is now complete for Workout A - Leg Press, Chest Press and
+Seated Row (all Hammer Strength), Lateral Raise (Gym 80), Cable Pushdown, and Calf Raise on the
+leg press at a different seat setting, logged as its own lift so the two histories cannot merge.
+`plan.json` slots A1-A6 assigned. Workout B's six patterns remain empty: the baseline is half
+captured, not captured.
+
+Two findings worth more than the numbers. First, **his RPE calls were wrong in both directions in
+the same hour** - "RPE 8" meant ~2 RIR on the chest press (which ran to effective failure) and
+~6 RIR on the row (12 and 14 reps against a 6-10 window). Recorded as a table on the page, with
+the consequence that rep count against the prescribed range is the trustworthy signal for now,
+not his effort rating. Second, the machines' coarse pin steps (7 kg upper, 10 kg leg press) looked
+like they made the plan's +2.5 kg increment impossible - until he found two 2.5 kg add-on weights
+per machine, which restores it. I had written the wrong conclusion first and rewrote the section
+rather than appending a correction; he then narrowed it further, since the add-ons are only
+confirmed on those three machines. The cable tower turns out to step in 1.25 kg.
+
+Cardio: intended as the easy session, it ran 20 min at HR ~165 - about 90% of an age-estimated
+max, on the same day as his first leg session. "Keep it conversational" is not a usable
+instruction for him while post-cessation lung recovery is flattering his perceived effort, so the
+cardio prescription on the page is now bounded by heart rate: under ~145 easy, 160+ for the hard
+session, and that one off leg days. 10 min sauna afterwards.
+
+## [2026-12-05] build | Cardio series and amend command
+Two tooling gaps surfaced during the session and he asked for both, so `training.py` gained:
+
+`cardio` - a third series, `data/training/cardio.csv`, **one row per segment** rather than per
+session. A single mean HR over 30 min cannot distinguish a steady easy run from 20 min near max
+with a walk either side, which was the exact question his first session raised. Segment syntax is
+`DURATION[@PACE][/HR]`; distance is derived from duration and pace, never entered.
+
+`amend` - corrects rows that already exist, across all three series, with the same validation as
+writing them, a before/after diff, `--dry-run`, and an atomic rewrite. It exists because numbers
+arrive late: earlier the same day I had to hand-patch the CSV to add an RPE he reported after the
+set was logged, which is exactly what the schema forbids. `AGENTS.md` now names amend as the
+sanctioned path and hand-editing as the thing it replaces.
+
+`dashboard.py` renders cardio everywhere: a headline card for the week, which session type is
+still owed (classified by heart rate, and an HR-less session counts as the easy one so the harder
+one can never be marked done on missing data), a session table with pace and percent-of-max, a
+per-segment breakdown, and a duration-weighted time-in-zone bar computed only over segments that
+actually carry an HR.
+
+Heart-rate anchors live in `plan.json` under `cardio.hr`, in one place, currently `max_bpm: 182`
+with `measured: false` and the source named as an age estimate - every tool that prints a zone
+labels it as such. Keven has a **professional HRmax test with lactate measurement** from his
+smoking years and will supply the figures; the page documents exactly which fields to change, and
+notes that HRmax survives cessation but the lactate thresholds do not, so LT1/LT2 will be a
+starting point rather than current values.
+
+Both commands were exercised against a temp directory and it was deleted; two bugs found that way
+and fixed before any real data was written - pace formatting produced "11:60/km" (seconds rounded
+without carry) and stored distance was too coarse to round-trip a 12:00/km walk. The live store
+was written only after that.
