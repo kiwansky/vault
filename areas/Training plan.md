@@ -99,7 +99,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 |---|---|---|---|
 | Squat | Seated Leg Press (Hammer Strength) — plate-loaded | 6 | plate weight only; sled + leverage unknown |
 | Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; load steps 7 kg apart — see note below |
-| Horizontal pull | | | |
+| Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg load steps |
 | Hinge | | | |
 | Vertical push | | | |
 | Vertical pull | | | |
@@ -119,6 +119,11 @@ large for a 5–8 rep compound. Consequence: progression on this lift runs mostl
 and a load increase will usually cost several reps rather than one or two. Open question: whether
 this is a fixed stack or whether add-on plates (1.25 / 2.5 kg) exist to split the step — check at
 the next session.
+
+The **seated row shows the identical 7 kg ladder**, so this is a property of the gym's Hammer
+Strength selectorised machines generally, not of one machine. Treat +2.5 kg upper body as
+unavailable until add-on plates are confirmed, and expect the double-progression rep window to do
+almost all the work between load changes.
 
 ## Shape: full-body, 3×/week, two rotations
 
