@@ -97,9 +97,9 @@ Fill in at the first session (nothing is known yet — do not guess these):
 
 | Pattern | Machine / implement | Seat | Pin / other settings |
 |---|---|---|---|
-| Squat | Seated Leg Press (Hammer Strength) — plate-loaded | 6 | plate weight only; sled + leverage unknown |
-| Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; load steps 7 kg apart — see note below |
-| Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg load steps |
+| Squat | Seated Leg Press (Hammer Strength) | 6 | 10 kg pin steps + 2 × 2.5 kg add-ons |
+| Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; 7 kg pin steps + 2 × 2.5 kg add-ons |
+| Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Hinge | | | |
 | Vertical push | | | |
 | Vertical pull | | | |
@@ -112,18 +112,25 @@ Fill in at the first session (nothing is known yet — do not guess these):
 Also worth recording once: the gym itself, and whether the plate increments are 1.25 kg or 2.5 kg,
 since that sets the smallest possible progression step.
 
-**Observed 2026-12-05 — the chest press does not have fine increments.** Its load steps run
-5 · 12 · 19 · 26 · 33 · 40 · 47 kg, i.e. **7 kg apart**, so the plan's nominal +2.5 kg upper-body
-increment is not available on this machine. At 47 kg a single step is a **~15 % jump**, which is
-large for a 5–8 rep compound. Consequence: progression on this lift runs mostly through *reps*,
-and a load increase will usually cost several reps rather than one or two. Open question: whether
-this is a fixed stack or whether add-on plates (1.25 / 2.5 kg) exist to split the step — check at
-the next session.
+### Load increments at this gym — resolved 2026-12-05
 
-The **seated row shows the identical 7 kg ladder**, so this is a property of the gym's Hammer
-Strength selectorised machines generally, not of one machine. Treat +2.5 kg upper body as
-unavailable until add-on plates are confirmed, and expect the double-progression rep window to do
-almost all the work between load changes.
+The selectorised Hammer Strength machines have **coarse pin steps**: 7 kg on the chest press and
+seated row (5 · 12 · 19 · 26 · 33 · 40 · 47 kg), 10 kg on the leg press. Alone that would make the
+plan's nominal **+2.5 kg** upper-body increment unavailable, and a single pin step a ~15 % jump —
+far too large for a 5–8 rep compound.
+
+**Each machine carries two 2.5 kg add-on weights**, which resolves it. Combining them with the pin
+gives intermediate steps of **+2.5 kg and +5 kg**, so the smallest usable increment is **2.5 kg on
+every machine checked so far** and the plan's increments are achievable as written: +2.5 kg upper
+body, +5 kg lower body.
+
+Practical consequence: **use the add-ons rather than jumping a pin step.** A pin step is two or
+three progressions' worth of load at once, and taking it in one go is what makes a 5–8 rep set
+collapse to 3. The add-ons are the difference between double progression working as designed and
+lurching between loads that are too easy and too hard.
+
+Still unknown: whether the add-ons are 2 × 2.5 kg on *every* machine or only these three, and
+whether anything finer than 2.5 kg exists. Check as each new machine is adopted.
 
 ## Shape: full-body, 3×/week, two rotations
 
