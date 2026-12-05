@@ -612,3 +612,20 @@ because the dashboard renders them verbatim and German values reintroduce a mixe
 Conversation language and artefact language are separate decisions - vault and tooling are
 English, chat follows Keven.
 
+## [2026-12-05] fix | Dashboard showed the increment but not the current load
+Keven: in the plan table he could see the progression step for Workout A but not what he is
+actually lifting. Correct - the table had Sets x reps and Step, and the working load only appeared
+on the cards for the NEXT session. So the workout that is not next had no visible weights at all,
+which is exactly the question a plan view should answer.
+
+Added Current (last logged load x reps, with the date) and Next (the prescription, colour-coded by
+action) to the plan tables for BOTH workouts, and a `CURRENT WORKING LOADS` block to the CLI
+overview covering both.
+
+Verification note: reading the rendered table back as text showed "5/8/82026-12-05", which looked
+like a layout bug. It was not - the date sits in a block-level div and renders on its own line;
+innerText extraction had concatenated them. Checked the HTML source and the CSS rather than
+guessing from the text dump. Also worth recording: this browser harness would not scroll the page
+(scrollY stayed 0, getBoundingClientRect returned 0 for a late element), so visual checks of lower
+sections had to go through CDP captures or source inspection instead.
+

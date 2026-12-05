@@ -395,6 +395,11 @@ computes from. **Keep the two in sync** — this page is the narrative and the r
 is the machine-readable version. `plan.json` also holds `cardio.hr`, the single place any heart
 rate anchor is defined.
 
+The HTML page's **The plan** section carries a **Current** and a **Next** column for *both*
+workouts, so the working loads of the session that is *not* next are still visible. `overview`
+prints the same thing as `CURRENT WORKING LOADS`. Added 2026-12-05 after the dashboard showed only
+the increment step, which did not answer "what am I lifting right now?".
+
 `next` applies the double-progression rule per exercise and says *why*:
 
 - all sets at the top of the range at ≤2 RIR → **add load**, drop back to the bottom
