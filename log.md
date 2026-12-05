@@ -432,3 +432,21 @@ prompts (morning brief, evening journal, weekly review) all read `AGENTS.md` fir
 the rule without edits. Carve-outs: verbatim German quotes stay German, marked as quotes, with an
 English gloss where a page leans on the claim; German proper nouns, place names and institutions
 keep their canonical German form.
+
+## [2026-12-05] fix | /gym served a stale renderer - cardio section was missing
+Keven reported the cardio section absent from https://hermes.iwansky.dev/gym while
+`dashboard.py overview` showed it correctly. Cause: `gym_server.py` imported dashboard.py once at
+module load, so the process started 2026-12-04 22:23 was still executing yesterday's renderer.
+The *data* was always read per request - which is why the page looked current and was not.
+Confirmed before touching anything: the served HTML contained zero occurrences of 'Cardio'.
+
+Fixed at the root rather than by restarting: the server now stats dashboard.py on each request
+and re-imports it when the mtime changes, keeping the previous renderer if a broken edit fails to
+import so a bad save cannot take the page down. Restarted the unit once to pick up the fix, then
+verified end to end - /healthz 200, loopback page carries the cardio markers (Z5 20m, Owed: easy,
+3.50 km, 8:34/km), https://hermes.iwansky.dev/gym 200 with the same content through Traefik, and
+touching dashboard.py logged 'renderer reloaded' with no restart.
+
+Lesson recorded on [[Training plan]]: a long-running renderer process is a second deployment
+surface. "Renders fresh on every request" was true of the data and false of the code, and the
+page and the CLI disagreeing is the symptom to watch for.

@@ -363,6 +363,14 @@ Served by `gym-dashboard.service` (a systemd user unit running `/workspace/tools
 on `127.0.0.1:8788`), proxied by Traefik. The page is **rendered fresh on every request**, so a
 set logged from the gym shows up on the next page load with nothing to regenerate.
 
+**The data is read per request; the renderer used to be imported only at startup.** On
+2026-12-05 the new cardio section was therefore missing from `/gym` for hours while the terminal
+commands showed it correctly — the long-running process was still executing yesterday's
+`dashboard.py`. `gym_server.py` now checks the renderer's mtime on each request and re-imports it
+when the file changes, keeping the previous renderer if a broken edit fails to import. So a
+**code** change to the dashboard no longer needs a service restart, and "the tool shows it but
+the page doesn't" cannot recur silently.
+
 Reachable from the home LAN and VPN only — the hostname resolves to `192.168.10.16` and a ULA
 IPv6 address, neither routable from the internet. **It has no password**, unlike the Hermes
 WebUI on the same host. Adding basic auth is a few lines in
