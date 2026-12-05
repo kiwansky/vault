@@ -105,7 +105,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 | Vertical pull | | | |
 | Hamstrings | | | |
 | Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
-| Triceps | Cable Pushdown — tower not identified | — | 1.25 kg stack steps; handle + cable height NOT yet recorded |
+| Triceps | Cable Pushdown — tower not identified | — | V-bar; cable set just above forehead height; 1.25 kg stack steps |
 | Biceps | | | |
 | Calves | | | |
 
