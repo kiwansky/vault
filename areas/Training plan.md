@@ -254,6 +254,17 @@ Rotation comes from the `workout` column in `sessions.csv`, so log with `--worko
 The HTML page is self-contained (no network, no JS) and safe to open from the filesystem or
 serve. It renders only logged data and states plainly when the baseline is missing.
 
+### Live at https://hermes.iwansky.dev/gym
+
+Served by `gym-dashboard.service` (a systemd user unit running `/workspace/tools/gym_server.py`
+on `127.0.0.1:8788`), proxied by Traefik. The page is **rendered fresh on every request**, so a
+set logged from the gym shows up on the next page load with nothing to regenerate.
+
+Reachable from the home LAN and VPN only — the hostname resolves to `192.168.10.16` and a ULA
+IPv6 address, neither routable from the internet. **It has no password**, unlike the Hermes
+WebUI on the same host. Adding basic auth is a few lines in
+`/etc/traefik/dynamic/gym-dashboard.yml`; the procedure is in `native-deployment.md`.
+
 ## Tracking
 
 Logged through `python3 -I /workspace/tools/training.py` — Keven messages his sets from the gym and

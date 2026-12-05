@@ -319,3 +319,40 @@ add-reps mid-range) plus rotation alternation, then deleted the synthetic data a
 real CSVs still contain only headers. Rendered the HTML in a real browser and inspected it rather
 than trusting that it was well-formed.
 
+## [2026-12-04] build | Training dashboard exposed at hermes.iwansky.dev/gym
+Keven asked to expose the dashboard via Traefik. Investigated before touching anything, which
+changed the design twice.
+
+Finding 1: `traefik.service` runs with `ProtectHome=true` and has no static file server, so it
+physically cannot read /home/hermes - serving the generated HTML file directly was impossible,
+not merely inadvisable. Built `/workspace/tools/gym_server.py` instead: a loopback HTTP service
+that renders the page in memory per request. Better anyway - never stale, and because it serves
+NO files there is no path-traversal surface, whereas a file server aimed at the vault would have
+been one bug away from exposing the whole repo.
+
+Finding 2: the `hermes/` role in the home-lab repo has no Traefik references, so this host's
+Traefik was configured by hand during the native migration. Hand edits under
+/etc/traefik/dynamic/ will NOT be clobbered by an Ansible redeploy. Verified rather than assumed,
+because the opposite would have made this the wrong place to put the config.
+
+Finding 3 (reported to him as a decision, not silently accepted): the WebUI at `/` requires a
+login, `/gym` does not. The hostname resolves only to 192.168.10.16 and a ULA v6 address, so it
+is LAN/VPN-only and not internet-reachable - but anyone on the home LAN can read his bodyweight
+and lift numbers. Left open deliberately rather than inventing a password, with the basic-auth
+procedure documented so he types it into a shell, never into chat.
+
+Hardened the unit (loopback bind verified unreachable from the LAN address, NoNewPrivileges,
+MemoryDenyWriteExecute, SystemCallFilter, 405 on any write method). Tested end-to-end over real
+TLS: /gym and /gym/ both 200, cert verified, http->https redirect intact, and the WebUI route
+still 302s to /login - i.e. the new router did not shadow it.
+
+## [2026-12-05] journal | Morning brief (scheduled 07:00)
+Wrote `journal/2026-12-05.md`. Calendar empty for Sat 05 - Mon 07 Dec; feed verified again
+(19 VEVENTs, all resolved, dates 02-29 Nov 2026 plus Paartherapie 11 Jan / 02 Mar 2027), so the
+empty December is real and not a parse failure. The *Horrofilm Abend* recorded for 2026-12-07 is
+now two days out and still absent from the feed - escalated on the brief, flag stands on
+[[Marco Karpowitsch]]. Also found yesterday's dashboard changes (the `/gym` section on
+[[Training plan]] plus its log entry) uncommitted in the working tree and committed them.
+Training CSVs still header-only; baseline still NOT YET CAPTURED, so Mon 08 Dec is the first
+baseline session. Inbox empty.
+
