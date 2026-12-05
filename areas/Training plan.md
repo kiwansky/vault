@@ -98,7 +98,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 | Pattern | Machine / implement | Seat | Pin / other settings |
 |---|---|---|---|
 | Squat | Seated Leg Press (Hammer Strength) — plate-loaded | 6 | plate weight only; sled + leverage unknown |
-| Horizontal push | | | |
+| Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; load steps 7 kg apart — see note below |
 | Horizontal pull | | | |
 | Hinge | | | |
 | Vertical push | | | |
@@ -111,6 +111,14 @@ Fill in at the first session (nothing is known yet — do not guess these):
 
 Also worth recording once: the gym itself, and whether the plate increments are 1.25 kg or 2.5 kg,
 since that sets the smallest possible progression step.
+
+**Observed 2026-12-05 — the chest press does not have fine increments.** Its load steps run
+5 · 12 · 19 · 26 · 33 · 40 · 47 kg, i.e. **7 kg apart**, so the plan's nominal +2.5 kg upper-body
+increment is not available on this machine. At 47 kg a single step is a **~15 % jump**, which is
+large for a 5–8 rep compound. Consequence: progression on this lift runs mostly through *reps*,
+and a load increase will usually cost several reps rather than one or two. Open question: whether
+this is a fixed stack or whether add-on plates (1.25 / 2.5 kg) exist to split the step — check at
+the next session.
 
 ## Shape: full-body, 3×/week, two rotations
 
