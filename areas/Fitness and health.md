@@ -86,6 +86,35 @@ nutrition coaching.
 
 Any recipe or meal suggestions must be vegetarian.
 
+### Protein tracking — started 2026-12-05
+
+He asked to report a rough daily protein total so it could be recorded, and decided to try it
+properly rather than casually. Logged with
+`python3 -I /workspace/tools/nutrition.py protein <grams> [--confidence …]` into
+`data/nutrition/protein.csv`, one row per day. Shown on the dashboard alongside training.
+
+**Target: 1.6–2.0 g/kg/day**, upper half preferred because much of his intake comes from legumes
+and grains rather than dairy and eggs ([[Vegetarian nutrition for muscle gain]]). At 80.7 kg that
+is **129–161 g/day**. The target is **recomputed weekly from his bodyweight average** rather than
+stored, since the bodyweight is moving.
+
+Three things that shape how this is read:
+
+- **The question is binary, not precise.** What matters is whether he lands near 130 g or near
+  80 g — the difference between training working and training being wasted. Whether a day was
+  142 g or 155 g changes nothing, which is why estimates are acceptable and a kitchen scale is
+  not required.
+- **Every row carries a `confidence` field** (guessed / estimated / tracked / weighed), because
+  self-reported intake is systematically wrong and usually low. Without it the series would look
+  more precise than it is.
+- **Time-boxed by intent.** Two to three weeks should answer the question; after that he will
+  know his typical days well enough to steer without logging. Revisit rather than letting it run
+  indefinitely — a long series of guessed numbers mostly measures his estimating error.
+
+Distribution matters too: ~30–40 g per eating occasion across 3–4 occasions beats the same total
+concentrated at dinner, and a thin breakfast is the common vegetarian pattern. The tool flags
+occasions under 20 g when he reports the breakdown.
+
 ## Open questions
 
 - Does he want gym sessions and progress tracked in the vault, or is that handled elsewhere?

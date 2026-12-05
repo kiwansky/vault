@@ -478,3 +478,28 @@ Tooling: dashboard.py gained a zone model that uses measured lab bands when pres
 to percent-of-max otherwise, plus a caveat line that distinguishes "estimated", "measured but not
 a true max" and "measured but pre-cessation" instead of a single boolean. Verified in all three
 views and through Traefik.
+
+## [2026-12-05] build | Protein tracking: nutrition.py and a dashboard section
+Keven asked whether reporting a rough daily protein figure was worth it, then asked for the
+tooling straight away rather than a trial run in chat. Built `/workspace/tools/nutrition.py`
+writing `data/nutrition/protein.csv`, one row per day, plus a Protein section on the dashboard.
+
+Two design decisions that carry the honesty of the series. First, `confidence` is a **mandatory
+column** (guessed / estimated / tracked / weighed): self-reported intake is systematically wrong
+and usually low, and without the field nothing downstream can tell which rows carry weight. The
+report prints the mix and says so plainly when most days are soft. Second, the **target is never
+stored** - it is recomputed per week as 1.6-2.0 g/kg against that week's bodyweight average from
+`bodyweight.csv`, because his bodyweight is moving and a frozen goal would quietly go stale. A
+week with no bodyweight gets no target rather than a guessed one.
+
+Validation refuses implausible totals, duplicate days, and a per-meal breakdown that contradicts
+the day total - including on `amend`, which re-checks the pair so changing only the total cannot
+leave a stale distribution behind. Found that gap by testing amend after the first version.
+
+Framing recorded on [[Fitness and health]]: the question is binary (near 130 g or near 80 g), so
+estimates suffice and a scale is not needed; and the exercise is time-boxed to two or three weeks,
+after which a long series of guessed numbers mostly measures his estimating error.
+
+Exercised against a temp directory, then deleted it; the live store is headers-only with zero
+rows, and the dashboard omits the Protein section entirely until something is logged - verified in
+all three views.

@@ -46,14 +46,25 @@ data/training/sessions.csv     one row per SET: date,exercise,set,weight_kg,reps
 data/training/bodyweight.csv   one row per weigh-in: date,weight_kg,note
 data/training/cardio.csv       one row per cardio SEGMENT:
                                date,modality,segment,duration_min,distance_km,avg_hr,note
+data/nutrition/protein.csv     one row per DAY:
+                               date,grams,confidence,distribution,sources,note
 ```
 
 Rules for `data/`:
 
 - **Only this agent writes these files**, always through
-  `python3 -I /workspace/tools/training.py` — never by hand-editing CSV, and never from a
-  phone-side clone. That is what keeps the files conflict-free (Keven's design, 2026-12-04:
-  he messages his sets from the gym and the server appends them).
+  `python3 -I /workspace/tools/training.py` (training, bodyweight, cardio) or
+  `python3 -I /workspace/tools/nutrition.py` (protein) — never by hand-editing CSV, and never
+  from a phone-side clone. That is what keeps the files conflict-free (Keven's design,
+  2026-12-04: he messages his sets from the gym and the server appends them).
+- **Record how a number was obtained when self-report is the source.** `protein.csv` has a
+  mandatory `confidence` column (guessed / estimated / tracked / weighed) because a guessed
+  150 g and a weighed 150 g are not the same measurement, and without the field nothing
+  downstream can tell which rows carry weight. A series of soft numbers that looks precise is
+  worse than one that admits its error.
+- **Derive a target, never store it.** Protein targets are computed per week from g/kg against
+  that week's bodyweight average, so a moving bodyweight cannot leave a stale goal behind. No
+  bodyweight for a week means no target shown — not a guessed one.
 - **Corrections go through `training.py amend`**, not through an editor. Numbers arrive late — an
   RPE recalled after the fact, a heart rate read off the watch — and amend re-applies the same
   validation, prints a before/after diff, and rewrites the file atomically. Hand-editing a row to
