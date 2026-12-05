@@ -104,7 +104,7 @@ Fill in at the first session (nothing is known yet — do not guess these):
 | Vertical push | | | |
 | Vertical pull | | | |
 | Hamstrings | | | |
-| Lateral delt | | | |
+| Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
 | Triceps | | | |
 | Biceps | | | |
 | Calves | | | |
