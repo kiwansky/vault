@@ -13,10 +13,11 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 
 - Keven Iwansky; goes by Keven.
 - German speaker, `Europe/Berlin`. English is fine for technical work.
-- Married to [[Fabiola Papke]]. Dog: [[Sam]] (Golden Retriever).
-- In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents).
+- Married to [[Fabiola Papke]] (physiotherapist). Dog: [[Sam]] (Golden Retriever, born
+  2019-12-06).
+- In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents), in Altwap.
 - Mother: [[Daniela Hophan]]. Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple),
-  [[Marco Karpowitsch]], [[Max Gunzinam]].
+  [[Marco Karpowitsch]], [[Max Gunzinam]], [[Milena Zbornik]].
 
 ## Work
 
@@ -54,7 +55,6 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
   that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.
-- "Milena" appears in the calendar alongside Fabi (2026-11-07) — unidentified.
 
 ## See also
 

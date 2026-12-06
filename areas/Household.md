@@ -21,8 +21,9 @@ vehicles, and the recurring chores that go with them.
 
 ## Devices
 
-- **Rocky** — their **robot vacuum and mop**, named. Runs through the flat on demand; as of
-  2026-12-06 Keven sends it round for vacuuming (Keven, 2026-12-06).
+- **Rocky** — their **robot vacuum and mop**, named. A **Roborock S8 Max V Ultra** (Keven,
+  2026-12-06). It vacuums and mops, either separately or both at once; as of 2026-12-06 Keven
+  sends it round for vacuuming.
 - Bambu Lab **H2C** 3D printer — see [[3D printing]].
 - A washing machine (laundry is run at home).
 
@@ -34,10 +35,9 @@ bed-making, and dog walks for [[Sam]] (several a day).
 
 ## Open questions
 
-- Rocky's make and model — useful for consumables, spare parts and firmware.
-- Does Rocky mop as well as vacuum in normal use, or is mopping run separately?
 - Who does what: is there a split of chores between Keven and Fabiola worth recording?
 - Any home-maintenance or appliance dates worth tracking (filter changes, service, warranties)?
+  Rocky's dock consumables (dust bag, mop pads, filters) are the obvious recurring one.
 
 ## See also
 

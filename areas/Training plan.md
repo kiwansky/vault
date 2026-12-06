@@ -28,13 +28,20 @@ six A slots now have a machine, a setting and a logged working load — see the 
 
 **The baseline is still incomplete**: Workout B — hinge, vertical push, vertical pull, hamstrings,
 biceps, rear delt — has never been run, so six patterns have no machine and no load. The dashboard
-correctly reports `Baseline captured: NO` until that session happens.
+correctly reports `Baseline captured: NO` until that session happens. **How it gets filled is now
+settled: machines and loads for B are chosen live, in the gym, during the session** (Keven,
+2026-12-06) — the same way A was. So nothing is pending from him beforehand; the gap closes by
+training B and reporting each machine as he goes.
+
+Supplied 2026-12-06:
+
+- **Gym: "Fit In"** (Karlsruhe). Machines seen so far are Hammer Strength, Gym 80 and cables.
+- **No injuries, pain or limitations** at present — so exercise selection is unconstrained.
 
 Still not supplied, and not to be estimated:
 
-- the gym's name (he trains in Karlsruhe; machines are Hammer Strength, Gym 80 and cables)
-- session length
-- any injuries, pain or limitations
+- **session length** — he cannot estimate it yet, having no routine to judge by. It will become
+  observable from the logged sessions rather than being asked for again.
 
 ### Effort calibration, measured 2026-12-05
 
@@ -511,10 +518,11 @@ half of published novice ranges.
   cessation by 14 months** and give no true HRmax. Retest after six to twelve smoke-free months
   if cardio becomes a focus; until then the thresholds are a floor, not current values.
 - **Equipment registry** — Workout A is complete; the B half is empty. Record the load increment
-  per machine as each is adopted, since it is not a gym-wide property.
-- **Gym not recorded** — he trains in Karlsruhe on Hammer Strength, Gym 80 and cable equipment,
-  but the gym itself is unnamed in the vault.
-- **Session length and any injuries or limitations** — still unsupplied, still not to be estimated.
+  per machine as each is adopted, since it is not a gym-wide property. **Filled live during the
+  session**, by his decision (2026-12-06), so no advance input is needed.
+- **Session length** — still unsupplied, still not to be estimated; he has no routine yet to judge
+  it by, so derive it from logged sessions instead of asking. **Gym and injuries are answered**
+  (Fit In; none) — see Status.
 - **In-person form coaching** — CLOSED 2026-12-04: he does not want a trainer searched for. The
   evidence case remains on record (supervised training beat identical unsupervised training,
   Mazzetti et al. 2000), so it is worth raising again only if technique problems or pain show up

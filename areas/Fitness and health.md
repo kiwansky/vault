@@ -49,8 +49,8 @@ Decided approach: structured data in CSV, narrative in the wiki.
 - **Reading bodyweight:** always via the weekly average. Single weigh-ins swing 1–2 kg on water
   and food.
 
-**Membership signed 2026-12-05**, on site at the gym on the day of the first session. Which gym
-it is is still unrecorded (see below).
+**Membership signed 2026-12-05**, on site at the gym on the day of the first session. The gym is
+**"Fit In"** in Karlsruhe (Keven, 2026-12-06).
 
 ### Baseline — half captured (2026-12-05)
 
@@ -58,18 +58,20 @@ it is is still unrecorded (see below).
 wanted to start (see the flexible-days decision above). Workout A's six
 slots all have a machine, a setting and a working load; bodyweight recorded at **80.7 kg**.
 Workout B has never been run, so six movement patterns are still unmeasured — that is the rest of
-the baseline.
+the baseline. **Machines and loads for B get picked in the gym during the session** (his decision,
+2026-12-06), as Workout A's were, so the gap closes by training rather than by planning.
+
+Answered 2026-12-06: **no injuries, pain or limitations** (exercise selection is unconstrained),
+and the gym is **Fit In**.
+
+Still outstanding, and still not to be estimated:
+
+- **session length** — he cannot judge it yet, having no routine. It becomes observable from the
+  logged sessions, so it is derived rather than asked for again.
 
 Also now known, from [[Leistungsdiagnostik KIT IfSS 2025]]: a treadmill lactate test from
 2025-09-09 gives his **aerobic threshold at HR 130 and anaerobic threshold at HR 155**, which is
 what the cardio prescription is built on. It predates the cessation, so read it as a floor.
-
-Still outstanding, and still not to be estimated:
-
-- session length
-- any injuries, pain or limitations that should constrain exercise selection
-- which gym in Karlsruhe (machines are Hammer Strength, Gym 80 and cables; see the equipment
-  registry in [[Training plan]])
 
 The protocol for capturing all of this is written up under "Capturing the baseline" in
 [[Training plan]] — it takes one full A/B rotation, i.e. the first two sessions.

@@ -17,10 +17,10 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## People
 
-- [[Fabiola Papke]] — Keven's wife.
+- [[Fabiola Papke]] — Keven's wife; physiotherapist, in a phased return to work.
 - [[Sam]] — Keven and Fabiola's dog; Golden Retriever, born 2019-12-06.
-- [[Heike Pradth]] — Fabiola's mother.
-- [[Hartmuth Pradth]] — Fabiola's father.
+- [[Heike Pradth]] — Fabiola's mother; lives in Altwap.
+- [[Hartmuth Pradth]] — Fabiola's father; lives in Altwap.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations
@@ -61,7 +61,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Training plan]] — full-body A/B template, 3x/week; progression, tracking, dashboard
 - [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
-- [[Household]] — the flat, Tiefgarage space, appliances (robot vacuum *Rocky*), recurring chores.
+- [[Household]] — the flat, Tiefgarage space, appliances (Roborock S8 Max V Ultra "Rocky"),
+  recurring chores.
 
 ## Sources
 

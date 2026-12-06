@@ -11,6 +11,8 @@ confidence: high
 
 ## Notes
 
+- Lives in **Altwap** with [[Hartmuth Pradth]] (Keven, 2026-12-06; spelling unverified — see open
+  questions).
 - 2026-12-05: both parents were over for the day. Breakfast with both, lunch with her and Fabi,
   met the two of them at Thalia on Kaiserstrasse in Karlsruhe, Weihnachtsmarkt together, and
   "Wetten, dass..?" in the evening. She was along for more of the day than Hartmuth was.
@@ -19,7 +21,10 @@ confidence: high
 
 ## Open questions
 
-- Where do they live, and how often are they around?
+- Place name: given as **"Altwap"**. No German municipality of that spelling could be found;
+  **Altwarp** (Vorpommern, on the Oder lagoon) exists and is the likely intended name. Unconfirmed
+  — the page keeps his spelling until he says which it is. Distance from Karlsruhe, and so how
+  often they can realistically be around, depends on the answer.
 - Birthday, work, anything worth remembering?
 
 ## See also

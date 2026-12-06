@@ -888,3 +888,34 @@ W49 average) - in target at 1.64 g/kg, softest meal estimated.
 Not logged: no cardio row for the walk. He reported it as a dog walk, not a session, and there is
 no duration or heart rate - the week's owed easy session stays owed rather than being credited to
 an unmeasured walk.
+
+## [2026-12-06] query | Open-questions sweep, and nine of them answered
+Collected every `## Open questions` block in the vault (25 items on 19 pages) and sorted them by
+cost-to-answer against value, rather than reporting them as one undifferentiated list. He then
+answered the cheap high-value cluster in one go. Pages touched:
+
+- [[Heike Pradth]], [[Hartmuth Pradth]] — both live in **Altwap**; the where-do-they-live question
+  closed on both pages. Hartmuth's spelling **confirmed** ("Harthmuth" was the typo), so that
+  question is deleted rather than left standing.
+- [[Fabiola Papke]] — gained a `## Work` section: **physiotherapist**, currently in a
+  **Wiedereingliederungsverfahren** (German phased return to work after a long illness, so reduced
+  hours ramping up). The illness itself is deliberately **not** recorded - he did not name it.
+  New question: whether the procedure has dates worth having in the calendar.
+- [[Milena Zbornik]] — identity confirmed; the stale "Milena unidentified" question on
+  [[About Keven]] is deleted. The page had existed since 2026-12-03 while the question kept
+  standing - a contradiction the sweep found rather than the linter, which only checks mechanics.
+- [[Training plan]], [[Fitness and health]] — gym is **Fit In** (Karlsruhe); **no injuries or
+  limitations**; **Workout B's machines and loads get chosen live in the gym**, so the B baseline
+  needs nothing from him in advance and closes by training. Session length stays unsupplied and
+  will be **derived from logged sessions** instead of asked for again, since he has no routine yet
+  to estimate from.
+- [[Household]] — Rocky is a **Roborock S8 Max V Ultra**; vacuums and mops, separately or at once.
+- [[About Keven]], `index.md` — one-liners updated to match.
+
+Open spelling question kept on [[Heike Pradth]]: **"Altwap"** matches no German municipality;
+**Altwarp** (Vorpommern) is the likely intended name. His spelling stands on the page until he
+confirms, per never-silently-correct. Distance from Karlsruhe - and so how often they can be
+around - hangs on the answer.
+
+Left deliberately unasked: the five `areas/Work.md` questions, one of which is whether work
+knowledge belongs in this vault at all.

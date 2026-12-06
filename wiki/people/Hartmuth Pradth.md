@@ -11,6 +11,10 @@ confidence: high
 
 ## Notes
 
+- Lives in **Altwap** with [[Heike Pradth]] (Keven, 2026-12-06; spelling unverified — the
+  question is tracked on her page).
+- **First name confirmed as "Hartmuth"** by Keven on 2026-12-06; the earlier "Harthmuth" was a
+  typo.
 - 2026-12-06: breakfast together again with Keven, Fabiola and Heike — the visit spanned at least
   both days of the weekend.
 - 2026-12-05: over for the day with Heike; breakfast with both of them, and television in the
@@ -18,10 +22,7 @@ confidence: high
 
 ## Open questions
 
-- Where do they live, and how often are they around?
 - Birthday, work, anything worth remembering?
-- First-name spelling: given as "Harthmuth" first and "Hartmuth" second; this page uses the
-  second. Worth confirming once.
 
 ## See also
 

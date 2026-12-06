@@ -7,19 +7,32 @@ tags: [family, people]
 confidence: high
 ---
 
-Keven's **wife**. Appears in the calendar as "Fabi".
+Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapist**.
+
+## Work
+
+- **Physiotherapist** (Physiotherapeutin).
+- As of 2026-12: in a **Wiedereingliederungsverfahren** — the German phased return-to-work
+  procedure after a long illness, where hours are increased stepwise while the employee is still
+  formally signed off sick (commonly the *Hamburger Modell*). So her working hours are currently
+  reduced and ramping up, not at her normal load (Keven, 2026-12-06).
+- The underlying illness is not recorded: he said "längere Krankheit" without naming it, and
+  nothing is being inferred.
 
 ## Notes
 
 - Shares Keven's taste for horror films, along with [[Marco Karpowitsch]].
-- Her parents are [[Heike Pradth]] and [[Hartmuth Pradth]] (both over for the day on 2026-12-05).
+- Her parents are [[Heike Pradth]] and [[Hartmuth Pradth]], who live in Altwap (both over for the
+  day on 2026-12-05 and again for breakfast on 2026-12-06).
 - She and Keven own an **e-cargo bike**, parked in their building's Tiefgarage — see
   [[Cargo bike wall anchor]].
+- [[Milena Zbornik]] is a friend of hers whom she also sees independently of Keven.
 
 ## Open questions
 
-- Birthday, work, anything she'd want remembered?
-- Where do her parents live, and how often are they around?
+- Birthday, and anything she'd want remembered?
+- How far along is the Wiedereingliederung — are there dates or review appointments worth having
+  in the calendar?
 
 ## See also
 
