@@ -14,13 +14,22 @@ every ingest. Read this first when answering a question, then drill into the pag
 - Start here (`index.md`) for *what exists*; `log.md` for *what happened when*.
 - `AGENTS.md` is the schema — the conventions the agent follows.
 - `inbox.md` is untriaged capture. `journal/` is daily notes. `raw/` is immutable sources.
+- `data/` holds the numeric series (training, bodyweight, cardio, protein) as CSV, written only
+  through the tools in `/workspace/tools/`. The pages below hold the narrative; the CSVs hold the
+  numbers.
 
 ## People
 
 - [[Fabiola Papke]] — Keven's wife; physiotherapist, in a phased return to work.
 - [[Sam]] — Keven and Fabiola's dog; Golden Retriever, born 2019-12-06.
+- [[Daniela Hophan]] — Keven's mother.
 - [[Heike Pradth]] — Fabiola's mother; lives in Altwarp, Vorpommern.
 - [[Hartmuth Pradth]] — Fabiola's father; lives in Altwarp, Vorpommern.
+- [[Sven Klein]] — friend; the [[3D printing]] contact, and the prototype handover.
+- [[Jana Putrenkow]] — friend; Sven's partner. They look after [[Sam]] on occasion.
+- [[Marco Karpowitsch]] — friend; musician, shares the horror-film taste.
+- [[Milena Zbornik]] — friend of Keven and Fabiola's.
+- [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations

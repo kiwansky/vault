@@ -119,9 +119,11 @@ number the next meal made wrong. Every report is now saved the moment it arrives
 total against target comes back after each one. Shown on the dashboard alongside training.
 
 **Target: 1.6–2.0 g/kg/day**, upper half preferred because much of his intake comes from legumes
-and grains rather than dairy and eggs ([[Vegetarian nutrition for muscle gain]]). At 80.7 kg that
-is **129–161 g/day**. The target is **recomputed weekly from his bodyweight average** rather than
-stored, since the bodyweight is moving.
+and grains rather than dairy and eggs ([[Vegetarian nutrition for muscle gain]]). The target is
+**recomputed weekly from his bodyweight average** rather than stored, since the bodyweight is
+moving: as an illustration only, 80.7 kg (his first weigh-in, 2026-12-05) gives 129–161 g/day,
+while the 2026-W49 average of 80.9 kg gives 129–162 g/day. Ask the tool for the live band rather
+than reading a figure off this page.
 
 Three things that shape how this is read:
 

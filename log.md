@@ -938,3 +938,45 @@ New open question in its place: how often they come down, and whether Christmas 
 Note for later: the maps skill's SKILL.md gives the script path as
 `~/.hermes/skills/maps/scripts/maps_client.py`, but it actually lives under
 `~/.hermes/skills/productivity/maps/scripts/`. Worth fixing in the skill.
+
+## [2026-12-06] lint | Weekly review
+First weekly review; the vault is four days old, so the window is its whole existence
+(2026-12-03 → 2026-12-06). Linter: 43 pages, 6 raw sources, **1 finding** — [[Memex]] is still the
+only `confidence: low` page, as it has been in every morning brief since the vault was created.
+`inbox.md` empty, zero untriaged lines; the one line that existed this week (the Bauhaus callback)
+was promoted to [[Cargo bike wall anchor]] and deleted the same day, which is the intended path.
+
+Mechanical fixes applied:
+
+- **`index.md` was missing six of the eleven people pages** — [[Daniela Hophan]], [[Sven Klein]],
+  [[Jana Putrenkow]], [[Marco Karpowitsch]], [[Milena Zbornik]], [[Max Gunzinam]]. All six were
+  created at vault creation on 2026-12-03 and never catalogued, so a reader starting from the
+  index could not find Keven's mother. The linter does not check index coverage (it checks
+  inbound links, and these had them), so this had been invisible for four days.
+- Added a line to `index.md`'s *How to read this vault* pointing at `data/`. The CSV layer was
+  undiscoverable from the index.
+- [[Fitness and health]] stated the protein band as "At 80.7 kg that is **129–161 g/day**"
+  immediately above the rule that the target is never stored. Already drifted — the W49 average of
+  80.9 kg gives 129–162. Rewritten as a dated illustration of both figures, with the instruction
+  to ask the tool for the live band.
+- [[Cargo bike wall anchor]]: Bob's surname added as an explicit open question. It was recorded as
+  "surname unknown" in a `## People` note, which is where the fact belongs but not a surface any
+  sweep reads.
+
+Surfaced, not touched: the four *Questions for Keven* on [[Home lab open questions]], untouched
+since 2026-12-04 and never carried by a brief — including mirroring the deleted `media/README.md`
+NFS→SMB diagnosis, which currently exists only in git history. The stale
+`data/training/dashboard.html` artefact (deletion is his call). The five [[Work]] questions,
+one of which is whether work knowledge belongs in this vault at all and blocks the other four.
+Whether the gym "Fit In" deserves the vault's first org page. Whether the 2026-12-06 open-questions
+sweep should be filed under `queries/`, which is still empty while `log.md` carries a `query`
+entry.
+
+Training, for the record rather than as a judgement: **2026-W49 closed at 1 of 3 sessions** (the
+plan was written 2026-12-04 and the first session was 2026-12-05, so the week was always short),
+Workout B's baseline is still uncaptured and closes by training rather than by information, and
+the easy cardio session owed under 129 bpm rolls into W50 uncredited — no walk was logged as
+cardio. Protein tracking is time-boxed to 2–3 weeks from 2026-12-05, so a review falls due
+around 2026-12-19.
+
+No contradictions found between pages. Nothing was resolved or deleted on judgement.

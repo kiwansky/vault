@@ -38,6 +38,7 @@ What is left is essentially procurement: get the anchor, then arrange a time wit
   fixed anchor point?
 - Worth asking the neighbours which anchor they bought, given it is already mounted in the same
   wall.
+- Bob's surname, so the caretaker can get a page of his own instead of a note on two pages.
 
 ## People
 
