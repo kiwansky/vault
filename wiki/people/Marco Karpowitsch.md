@@ -2,7 +2,7 @@
 title: Marco Karpowitsch
 type: person
 created: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [friends, people, music, film]
 confidence: high
 ---
@@ -15,12 +15,12 @@ A friend of Keven's. Also a **musician**, and shares Keven and [[Fabiola Papke]]
 - Calendar: "Geburtstagsfeier: Marco Karpowitsch" (2026-11-29) — his birthday party, so his
   birthday is on or near 29 November.
 - A "Horrofilm Abend" entry for 2026-12-07 was read off the calendar on 2026-12-03 and seemed
-  plausibly with him, given the shared interest — never confirmed.
+  plausibly with him, given the shared interest.
 
-  > **Superseded (2026-12-04):** that event is no longer in the published calendar feed. A fresh
-  > fetch this morning returns no December 2026 entries at all. Either it was cancelled or moved
-  > after 2026-12-03, or the original read was mistaken. Unresolved — don't treat the 07 Dec
-  > evening as booked.
+  > **Resolved (2026-12-06):** Keven confirmed the evening is **cancelled** and the event no
+  > longer exists — which also explains why it disappeared from the published feed after
+  > 2026-12-03. Whether it was ever with Marco was never confirmed and is now moot; nothing
+  > about his involvement should be read into it.
 - Being a musician, he's a natural point of contact for [[Reaching 62 F]], though no
   involvement with the band is recorded.
 

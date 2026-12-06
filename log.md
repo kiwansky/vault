@@ -803,3 +803,13 @@ Ticks were decided after the fact, so the evidence is recorded here:
 
 The dashboard now shows "1 of 2 prompts open" for 2026-12-04 and "3 of 4 prompts open" for
 2026-12-05. The longer recounted note on 2026-12-05 was not part of the request and is unchanged.
+
+## [2026-12-06] decision | Horrofilm Abend (07 Dec) is cancelled — three-day discrepancy closed
+Keven confirmed in conversation that tomorrow's horror-film evening is off and the event no longer
+exists. This resolves the calendar discrepancy carried by the morning brief on 2026-12-04, -05 and
+-06: the "Horrofilm Abend" read off the feed on 2026-12-03 for Mon 07 Dec disappeared from every
+later fetch because it was called off, not because of a parse failure or a misread. Pages touched:
+[[Marco Karpowitsch]] (the *Superseded* block replaced with a *Resolved* one; his involvement was
+never confirmed and is now moot), `journal/2026-12-06.md` (`## Assistant notes`). Mon 07 Dec is
+genuinely free. Job-written sections of 2026-12-04/-05 that list the item under *Still open* were
+left untouched per the day-file contract.
