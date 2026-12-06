@@ -15,7 +15,15 @@ page: the current role is ending, the new one has not started.
 - **Senior Professional Software Engineer**, in the **Data / AI Platform** area of
   [[Schwarz Digits]] (Keven, 2026-12-06).
 - **Engineering Manager: [[Michael Wolber]].**
+- **Employed at the Bad Friedrichshall site, but working fully remote — five days a week from
+  home** (Keven, 2026-12-06). It is 93 km / ~1 h from Karlsruhe, so this is a remote job with a
+  nominal office rather than a commute.
 - Starts **January 2027**; the exact date is not recorded.
+
+Two practical consequences of full remote worth remembering: his working day happens in the same
+flat the [[Household]] page describes and on the same LAN as the [[Home lab]], and scheduling is
+not constrained by travel — so calendar entries during work hours are at home unless they say
+otherwise.
 
 ## Current role, deliberately not documented
 

@@ -27,7 +27,8 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 
 Software engineer. **Changing employer in January 2027**: joining [[Schwarz Digits]] as
 **Senior Professional Software Engineer, Data / AI Platform**, under
-[[Michael Wolber]]. Until then at a European cloud provider on an **AI inference platform**.
+[[Michael Wolber]] — employed at Bad Friedrichshall but **fully remote, five days a week from
+home**. Until then at a European cloud provider on an **AI inference platform**.
 Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See [[Work]].
 
 ## Life

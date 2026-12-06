@@ -44,7 +44,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 ## Organizations
 
 - [[Schwarz Digits]] — IT/digital division of the Schwarz Gruppe (Lidl, Kaufland); Keven's
-  employer from January 2027. STACKIT is its sovereign-cloud arm.
+  employer from January 2027, Bad Friedrichshall site, fully remote. STACKIT is its
+  sovereign-cloud arm.
 
 ## Concepts
 

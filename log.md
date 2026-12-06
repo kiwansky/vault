@@ -1298,3 +1298,23 @@ question), and **[[Walther Hophan]]** is Daniela's **new partner, explicitly not
 so "Hophan" is her married name and the descent question on both pages is settled.
 
 Vault at 53 pages; lint unchanged at its single Memex finding.
+
+## [2026-12-06] decision | Schwarz Digits: Bad Friedrichshall on paper, fully remote in practice
+Closes the entity/site question raised on [[Schwarz Digits]] an hour earlier: he is employed at the
+**Bad Friedrichshall** headquarters and works **fully remote, five days a week from home**.
+
+Measured rather than asserted: **93 km / ~1 h by car** from Karlsruhe (OSRM via the maps skill,
+2026-12-06; straight line 64 km). That is the number that makes the arrangement legible - a daily
+commute would be two hours of driving, so remote is what makes the job possible without moving,
+and an on-site day is a deliberate trip rather than a variation of the normal week.
+
+Recorded on [[Work]] with two consequences that will matter for ordinary scheduling questions: his
+working day happens in the flat [[Household]] describes and on the same LAN as the [[Home lab]],
+and calendar entries during work hours are at home unless they say otherwise. Replaced the closed
+question with the one it raises - how much on-site presence is expected anyway (onboarding, team
+events, planning).
+
+Memory updated on this turn's first attempt after yesterday's budget failures: the user profile now
+carries the new employer, the remote arrangement and the manager, and four neighbouring entries
+were shortened to make room. Worth noting as a recurring cost - the profile is at 99% of its
+budget, so every future fact there displaces an existing one.

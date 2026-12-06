@@ -27,14 +27,19 @@ externally sold products in cloud, information security, AI and digital workplac
 
 ## Keven's role
 
-See [[Work]] for the position, the team and the start date.
+**Employed by Schwarz Digits in Bad Friedrichshall** — the headquarters — but **working fully
+remote, five days a week from home** in Karlsruhe (Keven, 2026-12-06). The site is **93 km /
+~1 h by car** from Karlsruhe (OSRM, checked 2026-12-06), so remote is the arrangement that makes
+the job viable without moving; an on-site day is a deliberate two-hour round trip, not a routine.
+
+See [[Work]] for the position, the manager and the start date.
 
 ## Open questions
 
-- Which entity he is actually employed by (Schwarz Digits itself, the Cloud KG, or another group
-  company), and which site he works from — Neckarsulm, Bad Friedrichshall, elsewhere, or remote.
 - Whether the Data / AI Platform he joins is internal-facing, part of the STACKIT product, or
   both.
+- How often on-site presence is actually expected despite the remote arrangement (onboarding week,
+  team events, quarterly planning).
 
 ## See also
 
