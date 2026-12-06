@@ -635,3 +635,11 @@ Appended `## Evening` to `journal/2026-12-05.md`: carried over today's recorded 
 baseline, the treadmill threshold run, sauna, bodyweight 80.7 kg, the KIT lactate ingest, four
 estimated meals totalling 147 g), four open prompts, and the items still unsettled from the
 morning brief. Inbox empty, so no triage list. Nothing invented.
+
+## [2026-12-06] journal | Morning brief
+Schedule: Nikolaus Feier bei Jule, 18:00. Feed grew 19 -> 20 VEVENTs overnight, which answers the
+December-empty question by evidence: the calendar is maintained, December is simply thin. New
+unknown person "Jule" — no page, no inference drawn. Horrofilm Abend (Mon 07 Dec, plausibly
+[[Marco Karpowitsch]]) still absent from every fetch since 2026-12-04 and now one day out.
+Open: Workout B baseline (all seven slots unassigned), easy cardio session owed this week
+(<129 bpm), /gym has no password, [[Memex]] still the only confidence:low page.
