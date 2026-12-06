@@ -1065,3 +1065,21 @@ cardio). Four prompts, all tied to what is actually missing: the Nikolaus Feier 
 Jule is, tonight's unlogged food, whether the owed easy cardio session can count a Sunday of dog
 walks, and the still-unassigned Workout B slots. Verified while writing that `/vault` now
 redirects to a login page, so the morning brief's unprotected-dashboard item is closed.
+
+## [2026-12-06] journal | Nikolaus Feier at Jule's
+Appended inside `## The day` (not as a new heading, and not into the 21:00 scaffold's sections):
+at Jule's Nikolaus Feier in the evening until just before 22:00, a few nachos with hummus there.
+That answers two of the scaffold's four prompts - what he ate tonight, and that the party happened
+- and leaves the "who is Jule" half of the first one open, which is his to answer or not.
+
+`protein.csv`: snack **9 g, confidence `guessed`** - the first `guessed` row in the series. He gave
+no quantity, so the number is a stand-in (~40 g tortilla chips + ~80 g hummus) and the note says
+so, with an amend invited. The day now reads **142 g across 4 meals**, in target at 1.76 g/kg, but
+its provenance is `guessed` rather than `estimated`, because an aggregate inherits its weakest row.
+Worth remembering when the week is averaged: the figure looks better than its evidence.
+
+[[About Keven]] gained an open question for **"Jule"**: she hosted the party and is the only
+December entry in the calendar, but no surname was given, so no page was created - a half-named
+page would have to be retired and relinked later, while an open question costs one answer. The
+morning brief has flagged her twice now; recording it on the hub page means it survives, which
+journal prose does not.

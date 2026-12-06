@@ -56,6 +56,9 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
   that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.
+- **"Jule"** — hosted a Nikolaus Feier he went to on 2026-12-06 (and the only December entry in
+  the calendar). How he knows her is unrecorded, and no surname was given, so there is no page:
+  per the full-canonical-name rule a half-named page costs a retirement-and-relink later.
 
 ## See also
 
