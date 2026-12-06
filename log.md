@@ -1056,3 +1056,12 @@ Memory updated too, on a second attempt: the Proton entry now records Contacts a
 and unreadable by design. The first attempt failed on the char budget and on a stale `old_text` -
 another session had edited the entries in between, which is the standing reason to re-read before
 patching shared state rather than trusting remembered wording.
+
+## [2026-12-06] journal | Evening scaffold for 2026-12-06
+Carried over what the vault already holds about the day (two Sam walks, breakfast with the
+Pradths, Sam's 7th birthday, 1 kg of hummus, housework, lunch, the conversation with Fabi about
+her family; 81.1 kg; three estimated meals totalling 133 g with no dinner logged; no training or
+cardio). Four prompts, all tied to what is actually missing: the Nikolaus Feier at Jule's and who
+Jule is, tonight's unlogged food, whether the owed easy cardio session can count a Sunday of dog
+walks, and the still-unassigned Workout B slots. Verified while writing that `/vault` now
+redirects to a login page, so the morning brief's unprotected-dashboard item is closed.
