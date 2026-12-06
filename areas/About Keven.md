@@ -2,7 +2,7 @@
 title: About Keven
 type: area
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-06
 tags: [profile, meta]
 confidence: high
 ---
@@ -14,6 +14,7 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 - Keven Iwansky; goes by Keven.
 - German speaker, `Europe/Berlin`. English is fine for technical work.
 - Married to [[Fabiola Papke]]. Dog: [[Sam]] (Golden Retriever).
+- In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents).
 - Mother: [[Daniela Hophan]]. Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple),
   [[Marco Karpowitsch]], [[Max Gunzinam]].
 
@@ -28,6 +29,8 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - [[Reaching 62 F]] — his band; he plays bass, and also piano.
 - [[3D printing]] — owns a Bambu Lab H2C.
 - Gaming.
+- Owns an **e-cargo bike**, kept in the building's Tiefgarage — see
+  [[Cargo bike wall anchor]].
 
 ## How he wants the assistant to work
 
@@ -55,4 +58,4 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 ## See also
 
 [[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Dotfiles]] ·
-[[Home lab]] · [[Fabiola Papke]] · [[Sam]]
+[[Home lab]] · [[Fabiola Papke]] · [[Sam]] · [[Heike Pradth]] · [[Hartmuth Pradth]]

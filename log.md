@@ -657,3 +657,16 @@ the surnames are unconfirmed. [[Fitness and health]] records that the gym member
 site on 2026-12-05, same day as the first session; which gym it is remains unrecorded.
 
 Open item captured to `inbox.md`: Bauhaus callback about Wandanker expected Monday 07 Dec morning.
+
+## [2026-12-06] journal | Heike and Hartmuth Pradth, and the Wandanker
+Follow-up to this morning's backfill. Surnames supplied, so [[Heike Pradth]] and
+[[Hartmuth Pradth]] now have pages (full canonical names on first write) and are linked from
+[[Fabiola Papke]], [[About Keven]] and index.md. Spelling noted as an open question on Hartmuth's
+page: given as "Harthmuth" then "Hartmuth", page uses the latter.
+
+The Wandanker turns out to be a real project, not a passing errand: anchoring their e-cargo bike
+on their own space in the building's Tiefgarage against theft. Filed as
+[[Cargo bike wall anchor]] with the Bauhaus callback (Mon 2026-12-07 morning) as its state, and
+the inbox line removed in favour of the page. Open questions on it include the one most likely to
+block: whether drilling in a shared garage needs landlord/WEG approval. Also recorded that the
+household owns an e-cargo bike, which the vault did not know.

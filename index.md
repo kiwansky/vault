@@ -1,7 +1,7 @@
 ---
 title: Index
 type: index
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # Index
@@ -19,6 +19,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 - [[Fabiola Papke]] — Keven's wife.
 - [[Sam]] — Keven and Fabiola's dog.
+- [[Heike Pradth]] — Fabiola's mother.
+- [[Hartmuth Pradth]] — Fabiola's father.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations
@@ -47,6 +49,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band; he plays bass (also piano).
+- [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; Bauhaus callback due.
 
 ## Areas
 

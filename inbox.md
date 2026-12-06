@@ -11,5 +11,3 @@ journal entry, a wiki edit, a task, or deletion — then the line is removed fro
 
 ---
 
-
-- [2026-12-06 12:00] Pending: Bauhaus callback about Wandanker (wall anchors) expected Monday 07 Dec, morning. Phoned them 2026-12-05.
