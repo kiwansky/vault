@@ -4,3 +4,4 @@ date,meal,slot,grams,confidence,items,note
 2026-12-05,shake,3,32,estimated,1.5 Messloeffel (~45 g) More Nutrition Protein + 500 ml vly Barista,
 2026-12-05,dinner,4,18,estimated,"vegane Bratwurst im Broetchen mit Senf, alkoholfreier Gluehwein (Weihnachtsmarkt)",
 2026-12-06,breakfast,1,37,estimated,"3 large bread slices with margarine, each topped with 3 slices Ruegenwalder vegan salami and 1 slice Maasdamer cheese; 2 coffees with a little vly Barista","estimate: bread 3x~3.8 g, salami 9x~1.0 g, Maasdamer 3x~5.4 g, vly ~1.3 g"
+2026-12-06,shake,2,32,estimated,1.5 servings (~45 g) More Nutrition protein powder in 500 ml vly Barista,same shake as 2026-12-05; serving assumed = 1 scoop (~30 g)
