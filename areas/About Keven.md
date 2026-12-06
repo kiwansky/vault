@@ -15,7 +15,8 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 - German speaker, `Europe/Berlin`. English is fine for technical work.
 - Married to [[Fabiola Papke]] (physiotherapist). Dog: [[Sam]] (Golden Retriever, born
   2019-12-06).
-- In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents), in Altwap.
+- In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents), in Altwarp (Vorpommern,
+  868 km away).
 - Mother: [[Daniela Hophan]]. Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple),
   [[Marco Karpowitsch]], [[Max Gunzinam]], [[Milena Zbornik]].
 

@@ -19,8 +19,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 - [[Fabiola Papke]] — Keven's wife; physiotherapist, in a phased return to work.
 - [[Sam]] — Keven and Fabiola's dog; Golden Retriever, born 2019-12-06.
-- [[Heike Pradth]] — Fabiola's mother; lives in Altwap.
-- [[Hartmuth Pradth]] — Fabiola's father; lives in Altwap.
+- [[Heike Pradth]] — Fabiola's mother; lives in Altwarp, Vorpommern.
+- [[Hartmuth Pradth]] — Fabiola's father; lives in Altwarp, Vorpommern.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations

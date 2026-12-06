@@ -11,8 +11,8 @@ confidence: high
 
 ## Notes
 
-- Lives in **Altwap** with [[Heike Pradth]] (Keven, 2026-12-06; spelling unverified — the
-  question is tracked on her page).
+- Lives in **Altwarp** with [[Heike Pradth]] — Vorpommern, on the Stettiner Haff at the Polish
+  border; 868 km from Karlsruhe (detail on her page).
 - **First name confirmed as "Hartmuth"** by Keven on 2026-12-06; the earlier "Harthmuth" was a
   typo.
 - 2026-12-06: breakfast together again with Keven, Fabiola and Heike — the visit spanned at least

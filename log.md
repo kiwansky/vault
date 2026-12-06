@@ -919,3 +919,22 @@ around - hangs on the answer.
 
 Left deliberately unasked: the five `areas/Work.md` questions, one of which is whether work
 knowledge belongs in this vault at all.
+
+## [2026-12-06] decision | Altwarp confirmed; the Pradths live 868 km away
+Keven confirmed the spelling: the in-laws' home is **Altwarp**, not "Altwap" - Vorpommern-
+Greifswald, Mecklenburg-Vorpommern, on the Stettiner Haff at the Polish border. The open question
+raised on [[Heike Pradth]] an hour earlier is therefore closed and deleted, not left standing with
+an answer beneath it. (The entry above keeps the earlier spelling because log.md is append-only;
+the pages carry the corrected one.)
+
+Checked rather than asserted: **868 km, ~8.5 h driving** from Karlsruhe (OSRM via the maps skill,
+2026-12-06; straight line 665 km). Recorded on [[Heike Pradth]] with the method and date, and
+referenced from [[Hartmuth Pradth]], [[Fabiola Papke]], [[About Keven]] and index.md.
+
+Why it is worth a number: it reframes the visit. A weekend stay by in-laws who live 868 km away is
+a planned trip, not a drop-in, which is the reading the 2026-12-05/06 journal entries now carry.
+New open question in its place: how often they come down, and whether Christmas is a fixed visit.
+
+Note for later: the maps skill's SKILL.md gives the script path as
+`~/.hermes/skills/maps/scripts/maps_client.py`, but it actually lives under
+`~/.hermes/skills/productivity/maps/scripts/`. Worth fixing in the skill.

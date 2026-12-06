@@ -22,8 +22,9 @@ Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapis
 ## Notes
 
 - Shares Keven's taste for horror films, along with [[Marco Karpowitsch]].
-- Her parents are [[Heike Pradth]] and [[Hartmuth Pradth]], who live in Altwap (both over for the
-  day on 2026-12-05 and again for breakfast on 2026-12-06).
+- Her parents are [[Heike Pradth]] and [[Hartmuth Pradth]], who live in Altwarp in Vorpommern,
+  868 km from Karlsruhe (both over for the day on 2026-12-05 and again for breakfast on
+  2026-12-06).
 - She and Keven own an **e-cargo bike**, parked in their building's Tiefgarage — see
   [[Cargo bike wall anchor]].
 - [[Milena Zbornik]] is a friend of hers whom she also sees independently of Keven.

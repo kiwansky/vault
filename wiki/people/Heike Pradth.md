@@ -11,8 +11,10 @@ confidence: high
 
 ## Notes
 
-- Lives in **Altwap** with [[Hartmuth Pradth]] (Keven, 2026-12-06; spelling unverified — see open
-  questions).
+- Lives in **Altwarp** with [[Hartmuth Pradth]] — Vorpommern-Greifswald, Mecklenburg-Vorpommern,
+  on the Stettiner Haff right at the Polish border (Keven, 2026-12-06, spelling confirmed).
+  **868 km / ~8.5 h by road from Karlsruhe** (OSRM, checked 2026-12-06), so a visit is a trip of
+  several days rather than a drop-in — which fits the 2026-12-05/06 stay spanning the weekend.
 - 2026-12-05: both parents were over for the day. Breakfast with both, lunch with her and Fabi,
   met the two of them at Thalia on Kaiserstrasse in Karlsruhe, Weihnachtsmarkt together, and
   "Wetten, dass..?" in the evening. She was along for more of the day than Hartmuth was.
@@ -21,11 +23,8 @@ confidence: high
 
 ## Open questions
 
-- Place name: given as **"Altwap"**. No German municipality of that spelling could be found;
-  **Altwarp** (Vorpommern, on the Oder lagoon) exists and is the likely intended name. Unconfirmed
-  — the page keeps his spelling until he says which it is. Distance from Karlsruhe, and so how
-  often they can realistically be around, depends on the answer.
 - Birthday, work, anything worth remembering?
+- How often do they come down, given the distance — is the Christmas period a regular visit?
 
 ## See also
 
