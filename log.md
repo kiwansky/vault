@@ -746,3 +746,27 @@ No vault format was changed. The journal view reads the day files as they are an
 section authorship from heading names; three format questions that would firm this up are parked
 under *Open questions* on [[Vault dashboard]] for discussion, per his instruction to talk formats
 through before touching them.
+
+## [2026-12-06] schema | Day file format for the journal
+Keven agreed to all three format proposals raised by the [[Vault dashboard]] work. Recorded in
+`AGENTS.md` as a new *Day file format* subsection under Journaling:
+
+1. **Reserved headings.** `Morning brief`, `Evening` and `Assistant notes` belong to the
+   assistant; every other level-2 section is his entry; nothing sits above the first heading.
+2. **Fixed evening scaffold.** Sub-headings `On record`, `Prompts`, `Still open`; prompts are
+   task-list checkboxes, ticked by the session that writes the entry answering them. Ticking is
+   the only edit allowed in a job-written section.
+3. **One wording for late write-ups.** First line under the heading: "Recounted on" plus the date.
+
+Why: the dashboard was inferring authorship, prompts and late write-ups from habit, and had
+already miscounted one day. Before this, the rule was only "cron sections keep their own shape".
+
+Applied: the assistant's opening line in `journal/2026-12-03.md` moved under `Assistant notes`
+(the one file change he approved), so that day no longer counts as an entry. The 21:00 job's
+prompt now spells out the scaffold shape; the 07:00 and weekly prompts were re-read and needed no
+change. The second-brain skill and the dashboard's journal reader follow the same contract.
+
+Not done: the evening scaffolds of 2026-12-04 and 2026-12-05 and the longer recounted note on
+2026-12-05 were left as written; converting them is an open question on [[Vault dashboard]].
+Not yet verified: no scaffold has been written by the job in the new shape; the first is due
+tonight.

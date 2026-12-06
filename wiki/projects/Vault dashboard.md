@@ -50,34 +50,44 @@ else, including the folding and the calendar links, works without it.
 - **Vault formats are not changed for the dashboard without discussing it first.** Where the
   dashboard would benefit from a firmer format, that is raised with Keven; formats stay
   human-readable.
+- **The journal day file got a fixed format**, the first change made under that rule. Keven
+  agreed to all three parts the same day; see the next section.
 
 Operational detail (unit, port, Traefik route, setting the password, reload behaviour) is in
 `/workspace/native-deployment.md`. Code: `/workspace/tools/vault_server.py` and
 `/workspace/tools/vaultdash/`.
 
-## What the journal view has to guess
+## What the journal view relies on
 
-The journal format was never designed to be parsed, so three things rest on convention rather
-than on anything stored in the files. They work on the files as they stand on 2026-12-06.
+The journal format was never designed to be parsed, and the first version of the journal view
+had to infer three things from habit. On 2026-12-06 Keven agreed to make all three explicit. The
+rules are written down in `AGENTS.md` under *Day file format*; the files stay plain Markdown.
 
-- **Who wrote a section.** A section headed `Morning brief` or `Evening` counts as the
-  assistant's; every other section, and any text above the first heading, counts as Keven's
-  entry. The opening line of `journal/2026-12-03.md` was written by the assistant and sits above
-  the first heading, so that day is counted as having an entry when it arguably has none.
-- **What the evening scaffold contains.** Its inner structure differs between runs (sub-headings
-  on 2026-12-04, bold lead-ins on 2026-12-05), so the dashboard shows it as one folded block and
-  does not try to extract the prompts or count open ones.
-- **Whether an entry was written up later.** Recognised from an italic note under the heading
-  containing "Recounted … on" followed by a date.
+- **Who wrote a section.** Three level-2 headings are reserved for the assistant — `Morning
+  brief`, `Evening` and `Assistant notes` — and every other section is Keven's entry. Nothing
+  sits above the first heading. The one existing violation was fixed: the opening line of
+  `journal/2026-12-03.md`, written by the assistant, moved under `Assistant notes`, so that day
+  is no longer counted as having an entry.
+- **What the evening scaffold contains.** It has the fixed sub-headings `On record`, `Prompts`
+  and `Still open`, and each prompt is a task-list checkbox that is ticked when a later entry
+  answers it. The dashboard shows "2 of 3 prompts open" on the folded scaffold. The 21:00 job's
+  prompt was changed to write this shape.
+- **Whether an entry was written up later.** Marked by a first line reading "Recounted on" and
+  the date it was written, in italics and parentheses.
+
+Days written before the agreement were left as they are. The evening scaffolds of 2026-12-04 and
+2026-12-05 have no checkbox prompts, so the dashboard shows no prompt count for them rather than
+a guessed one, and the recounted note on 2026-12-05 uses a longer wording that is still
+recognised.
+
+As of 2026-12-06 the new scaffold shape has been checked against a synthetic day only. The first
+scaffold written by the job itself is the one from the evening of 2026-12-06.
 
 ## Open questions
 
-- Should section authorship be made explicit — for example by reserving a fixed set of heading
-  names for the assistant in the schema, and moving the 2026-12-03 opening line under one?
-- Should the evening scaffold get fixed sub-headings, with its prompts written as task-list
-  checkboxes that are ticked when a later entry answers them? That would let the dashboard show
-  open prompts, and would store which prompts a recounting closed.
-- Should the "recounted" note get one canonical wording?
+- Should the two older evening scaffolds (2026-12-04, 2026-12-05) be converted to the new shape?
+  It would mean deciding after the fact which of their lines were prompts and which were
+  answered.
 - Which section comes next?
 
 ## See also

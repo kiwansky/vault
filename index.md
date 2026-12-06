@@ -52,7 +52,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
   awaiting the part.
 - [[Vault dashboard]] — read-only web view of this vault at `/vault`: overview, health, journal;
-  password-protected. Three journal-format questions open.
+  password-protected. Relies on the day-file format in `AGENTS.md`.
 
 ## Areas
 

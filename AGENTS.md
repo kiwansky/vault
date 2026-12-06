@@ -229,7 +229,7 @@ Keven wants active help journaling (confirmed 2026-12-03) — this is a first-cl
 side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
 
 - The evening cron job builds a scaffold and offers prompts tailored to what the vault records
-  about that day. It never invents events or feelings.
+  about that day. It never invents events or feelings. Its shape is fixed; see *Day file format*.
 - When he journals in conversation, write it into the day's file in **his** voice, not yours —
   you are transcribing and lightly organising, not narrating his life back at him.
 - **Entries are bullet lists, not prose** (Keven's preference, decided 2026-12-06). This holds
@@ -240,6 +240,54 @@ side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
 - Pull durable material out of journal entries into the wiki (a decision, a person, a project
   update) and link it. The journal is the capture surface; the wiki is where it compounds.
 - Don't moralise, don't cheerlead, and don't push him to journal on a day he doesn't want to.
+
+### Day file format
+
+A day file is shared: the scheduled jobs and the assistant write into it, and so does Keven,
+through conversation. The dashboard at `/vault/journal` and any later reader tell the two apart
+by heading alone, so the headings are a contract (agreed with Keven 2026-12-06). The file stays
+plain Markdown that reads normally in Obsidian.
+
+- **All content sits under a level-2 heading.** Nothing goes between the `# YYYY-MM-DD` title
+  and the first `##`.
+- **Three level-2 headings are reserved for the assistant**, spelled exactly:
+
+  | Heading | Written by | Holds |
+  |---|---|---|
+  | `## Morning brief` | the 07:00 job | schedule, open items, inbox |
+  | `## Evening` | the 21:00 job | the scaffold, in the fixed shape below |
+  | `## Assistant notes` | the assistant, any time | anything else said on its own account |
+
+- **Every other level-2 section is Keven's entry.** Never put his words under a reserved
+  heading, and never give one of his sections a reserved name.
+- **`## Evening` has a fixed shape**: an optional one-line italic run note, then these
+  sub-headings in this order, each left out when it has nothing under it, and no others:
+
+  ```markdown
+  ## Evening
+
+  *(21:00 CET scaffold.)*
+
+  ### On record
+  What the vault already holds about the day, carried over.
+
+  ### Prompts
+  - [ ] One reflection prompt per task-list item.
+
+  ### Still open
+  - Untriaged inbox lines and open items carried over, as plain bullets.
+  ```
+
+- **A prompt is ticked (`- [x]`) when a later entry of his answers it**, by the session that
+  writes that entry and in the same commit. Ticking is the only change ever made to a
+  job-written section: the prompt's wording is not edited and the item is not removed. A prompt
+  he never answers simply stays unticked; nobody chases it.
+- **An entry written up after the day it describes** carries, as the first line under its
+  heading, exactly `*(Recounted on YYYY-MM-DD.)*`, with the date it was written.
+
+Day files from before 2026-12-06 keep the shape they were written in: the evening scaffolds of
+2026-12-04 and 2026-12-05 have no task-list prompts, and one recounted note uses a longer
+wording. Readers must tolerate both; new writing follows the contract.
 
 ## Coding, projects, and work — boundaries
 
