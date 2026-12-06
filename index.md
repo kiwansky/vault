@@ -21,7 +21,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 ## People
 
 - [[Fabiola Papke]] — Keven's wife; physiotherapist, in a phased return to work.
-- [[Sam]] — Keven and Fabiola's dog; Golden Retriever, 7 as of December 2026.
+- [[Sam]] — Keven and Fabiola's dog; Golden Retriever, born 2019-12-06.
 - [[Daniela Hophan]] — Keven's mother.
 - [[Heike Pradth]] — Fabiola's mother; lives in Altwarp, Vorpommern.
 - [[Hartmuth Pradth]] — Fabiola's father; lives in Altwarp, Vorpommern.

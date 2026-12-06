@@ -109,47 +109,45 @@ fires:
 When nesting: move the files, update this directory map, and change no links. Keep one page per
 cluster as the hub (`[[Home lab]]`-style) regardless of layout.
 
-## Contact data: Proton Contacts is the source of truth
+## Contact data: recorded in the vault, mastered in Proton Contacts
 
-Keven maintains his contacts in **Proton Contacts**, and that is where structured contact fields
-live. The vault holds the *person*, not the *record*. (His decision, 2026-12-06.)
+Keven maintains his contacts in **Proton Contacts** — that is where he edits them, and it stays
+the authoritative copy. But the vault **records these fields too**, because an authoritative copy
+the agent cannot read is useless at the moment a question is asked. (His decision, 2026-12-06,
+reversing a rule set earlier the same day; see `log.md` for both.)
 
-| Belongs in Proton Contacts | Belongs in the vault |
-|---|---|
-| birthday, postal address, phone, email, organisation field | relationship, role in his life, shared history |
-| the canonical spelling of a name and its fields | context, interpretation, what a fact *means* |
-| anything that is a form field | open questions, contested claims, narrative |
+So: **record birthday, address, phone, email and similar fields when he volunteers them, and ask
+for them when they matter.** A person page may hold them like any other fact, with the usual
+`(Keven, YYYY-MM-DD)` attribution so a later reader knows where the value came from and when.
 
-**Do not record these fields, and do not ask for them.** A person page with no birthday on it is
-correct and complete, not a gap — so no `## Open questions` entry may ask for one. That is the
-point of the rule: such questions otherwise get re-raised by every lint pass and weekly review
-forever, for data that is deliberately held elsewhere.
+**Why the first rule failed.** The agent cannot read Proton Contacts, by design: the detail fields
+use **zero-access encryption**, decrypted only in his browser with his password; there is no API
+and no CardDAV, and export is a manual click producing a `.vcf` (verified 2026-12-06 against
+Proton's documentation). Third-party bridges exist and are **not** to be suggested — same ToS
+class as hydroxide. A single-source rule therefore did not centralise the data, it just made it
+unavailable here.
 
-**The agent cannot read Proton Contacts — by design, not by omission.** Verified 2026-12-06
-against Proton's own documentation: the detail fields (phone, address, birthday, notes) use
-**zero-access encryption**, decrypted only in his browser with his password. There is no API and
-no CardDAV; export is a manual click in the web UI producing a `.vcf`. So this rule is a
-*deferral*, not a lookup path: the vault stops holding the data and stops asking, and the agent
-answers "that's in Proton Contacts" rather than guessing. Third-party bridges exist and are not to
-be suggested — same ToS class as hydroxide.
+**The accepted cost is duplication, and with it drift.** Keven's explicit call: duplication is the
+lesser problem, and if the two copies diverge, that gets solved then rather than pre-empted now.
+Two things keep the cost honest in the meantime:
 
-**Reminders come from the calendar, and that path is independent of Contacts.** Proton Contacts
-birthdays do **not** reach the published calendar feed (checked 2026-12-06: the feed's only
-birthday-shaped entry was a manually created party event). Keven's fix is a recurring yearly event
-in Proton Calendar for each birthday he wants surfaced; `agenda.py` resolves `FREQ=YEARLY` all-day
-events correctly (tested 2026-12-06). This works for **any** subject, with or without a contact
-record — so there is no pet exception and no other exception: a date that should produce a reminder
-becomes a calendar event, never a vault page. If a birthday never shows up in the morning brief,
-the missing piece is a calendar entry.
+- **Attribute and date every such field**, so a stale vault value is visibly a value from a given
+  day rather than a timeless truth. A birthday will not drift; an address or phone number will.
+- **Proton Contacts wins any conflict.** If he says a field differs from what a page holds, the
+  page is wrong — update it, don't record both sides as contested. This is the one exception to
+  the never-overwrite-a-contradiction rule, because here one side is known to be authoritative.
 
-**What the vault keeps is the inference, not the field.** Two worked examples, both decided
-2026-12-06:
+**Reminders still come from the calendar, not from a vault page.** Nothing scans person pages for
+upcoming dates, and Proton Contacts birthdays do not reach the published calendar feed either
+(checked 2026-12-06: its only birthday-shaped entry was a manually created party event). A
+birthday that should produce a reminder needs a recurring yearly event in Proton Calendar;
+`agenda.py` resolves `FREQ=YEARLY` all-day events correctly (tested 2026-12-06). A date on a wiki
+page is a *record*, not a reminder — holding one does not mean the morning brief will mention it.
 
-- "Altwarp, 868 km from Karlsruhe, so a visit is a planned trip rather than a drop-in" is
-  knowledge and belongs on the page; the Pradths' street address is a form field and does not.
-  Town-level plus what it implies — not an address block.
-- "[[Sam]] turned 7 in December 2026, so he is entering the senior half of a Golden Retriever's
-  span" is knowledge; his date of birth is a calendar matter.
+**Record the inference as well as the field**, since the inference is what answers questions:
+"Altwarp, 868 km from Karlsruhe, so a visit is a planned trip rather than a drop-in" is worth more
+than the town name alone, and "[[Sam]] turned 7 in December 2026, so he is entering the senior half
+of a Golden Retriever's span" is worth more than a date of birth.
 
 ## Language
 

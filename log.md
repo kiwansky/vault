@@ -1102,3 +1102,39 @@ in time. Raised as an open question on [[About Keven]], with the note that an an
 wants surfaced is a calendar entry, not a vault field, per the contact-data rule set earlier today.
 That is the rule's first real test and it holds: the vault records the relationship, the calendar
 would carry the date.
+
+## [2026-12-06] decision | Reversed: contact fields are recorded in the vault after all
+Keven reversed this morning's single-source rule a few hours after setting it. His reasoning, and
+it is the right one: **Proton Contacts cannot be read by this agent, so making it the only home for
+birthdays and addresses did not centralise that data - it removed it.** Duplication is the lesser
+problem; if the two copies drift, that gets solved when it happens rather than pre-empted now.
+
+New rule: **recorded in the vault, mastered in Proton Contacts.** Record birthday, address, phone,
+email and similar fields when he volunteers them, and ask when they matter. Two guards keep the
+duplication honest:
+
+- **Attribute and date every such field** (`(Keven, YYYY-MM-DD)`), so a stale value is visibly a
+  value from a given day rather than a timeless truth. A birthday will not drift; an address will.
+- **Proton Contacts wins any conflict** - update the page, do not record both sides as contested.
+  That is a deliberate, narrow exception to the never-overwrite-a-contradiction rule, because
+  unlike two sources disagreeing, here one side is known to be authoritative.
+
+What carries over from the superseded rule, because it was never about ownership: **a date on a
+wiki page is a record, not a reminder.** Nothing scans person pages for upcoming dates, and
+Contacts birthdays do not reach the published feed either, so a birthday he wants surfaced still
+needs a recurring yearly Proton Calendar event. Holding the date in the vault does not make the
+morning brief mention it.
+
+Touched, per the standing-decision procedure: `AGENTS.md` (section rewritten in place and
+retitled, with the reversal and its reason stated rather than appended beneath the old rule), the
+`second-brain` skill, memory, and the five person pages that had carried the no-asking pointer -
+[[Heike Pradth]], [[Hartmuth Pradth]], [[Daniela Hophan]], [[Fabiola Papke]], [[Marco Karpowitsch]].
+Birthday questions are back on each, Marco's "on or near 29 November" inference is restored as an
+open question, and [[Sam]]'s date of birth (2019-12-06) is back on his page and in index.md.
+Cron prompts needed no edit: all three read `AGENTS.md` at the start of every run.
+
+**The lesson, which is the part worth keeping:** before accepting an external system as sole source
+of truth for a data class, check whether this agent can actually *read* it. "Authoritative" and
+"reachable by the thing that has to answer the question" are different properties, and conflating
+them cost a full reversal across schema, skill, five pages and memory inside one day. Recorded in
+the skill so the next such proposal gets the check before the rule.

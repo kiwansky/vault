@@ -57,9 +57,9 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
   that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.
-- **The wedding itself is unrecorded.** The vault knows he is married and now knows who stood as
-  one of Fabiola's witnesses, but not when or where it was — a date worth having if anniversaries
-  should ever be surfaced (which, per the contact-data rule, would be a calendar entry).
+- **The wedding date and place are unrecorded.** The vault knows he is married and who stood as
+  one of Fabiola's witnesses, but not when or where — worth having now that dates are recorded
+  here again. An anniversary he wants *reminded* of additionally needs a recurring calendar event.
 
 ## See also
 
