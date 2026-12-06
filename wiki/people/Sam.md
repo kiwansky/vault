@@ -15,10 +15,10 @@ household member; the schema has no `pet` type.)
 - Calendar entries like "Sam → Zuhause" and "Sam → Sven & Jana" look like drop-off/pick-up or
   dog-sitting handovers, sometimes involving [[Sven Klein]] and [[Jana Putrenkow]].
 - `Tierarzt` (vet) appointments are presumably his.
-- **Birthday: 6 December.** He turned **7 on 2026-12-06**, so born **2019-12-06** (Keven,
-  2026-12-06). A 7-year-old Golden Retriever is entering the senior half of the breed's span.
-  This date stays in the vault by explicit exception: contact fields belong in Proton Contacts,
-  but a dog is not a contact (Keven, 2026-12-06).
+- **Turned 7 in December 2026** (Keven, 2026-12-06), so he is entering the senior half of a Golden
+  Retriever's typical span — worth bearing in mind for vet care and activity. The date itself is
+  not held here: birthdays belong in the calendar, which works for a dog as well as a person
+  (Keven, 2026-12-06), so there is no pet exception.
 
 ## Open questions
 

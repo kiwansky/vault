@@ -109,6 +109,48 @@ fires:
 When nesting: move the files, update this directory map, and change no links. Keep one page per
 cluster as the hub (`[[Home lab]]`-style) regardless of layout.
 
+## Contact data: Proton Contacts is the source of truth
+
+Keven maintains his contacts in **Proton Contacts**, and that is where structured contact fields
+live. The vault holds the *person*, not the *record*. (His decision, 2026-12-06.)
+
+| Belongs in Proton Contacts | Belongs in the vault |
+|---|---|
+| birthday, postal address, phone, email, organisation field | relationship, role in his life, shared history |
+| the canonical spelling of a name and its fields | context, interpretation, what a fact *means* |
+| anything that is a form field | open questions, contested claims, narrative |
+
+**Do not record these fields, and do not ask for them.** A person page with no birthday on it is
+correct and complete, not a gap — so no `## Open questions` entry may ask for one. That is the
+point of the rule: such questions otherwise get re-raised by every lint pass and weekly review
+forever, for data that is deliberately held elsewhere.
+
+**The agent cannot read Proton Contacts — by design, not by omission.** Verified 2026-12-06
+against Proton's own documentation: the detail fields (phone, address, birthday, notes) use
+**zero-access encryption**, decrypted only in his browser with his password. There is no API and
+no CardDAV; export is a manual click in the web UI producing a `.vcf`. So this rule is a
+*deferral*, not a lookup path: the vault stops holding the data and stops asking, and the agent
+answers "that's in Proton Contacts" rather than guessing. Third-party bridges exist and are not to
+be suggested — same ToS class as hydroxide.
+
+**Reminders come from the calendar, and that path is independent of Contacts.** Proton Contacts
+birthdays do **not** reach the published calendar feed (checked 2026-12-06: the feed's only
+birthday-shaped entry was a manually created party event). Keven's fix is a recurring yearly event
+in Proton Calendar for each birthday he wants surfaced; `agenda.py` resolves `FREQ=YEARLY` all-day
+events correctly (tested 2026-12-06). This works for **any** subject, with or without a contact
+record — so there is no pet exception and no other exception: a date that should produce a reminder
+becomes a calendar event, never a vault page. If a birthday never shows up in the morning brief,
+the missing piece is a calendar entry.
+
+**What the vault keeps is the inference, not the field.** Two worked examples, both decided
+2026-12-06:
+
+- "Altwarp, 868 km from Karlsruhe, so a visit is a planned trip rather than a drop-in" is
+  knowledge and belongs on the page; the Pradths' street address is a form field and does not.
+  Town-level plus what it implies — not an address block.
+- "[[Sam]] turned 7 in December 2026, so he is entering the senior half of a Golden Retriever's
+  span" is knowledge; his date of birth is a calendar matter.
+
 ## Language
 
 **Everything stored is written in English.** Keven's rule (decided 2026-12-05): every page in

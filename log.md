@@ -1033,3 +1033,26 @@ The generalisable lesson, recorded because the next such split will look identic
 names an external system as source of truth, the vault's real job is to **stop asking** - and that
 refusal must be written into the schema, or the scheduled lint and review passes keep manufacturing
 open questions the user already answered by choosing where the data lives.
+
+## [2026-12-06] schema | Contact-data rule written into AGENTS.md; pet exception withdrawn
+Keven approved the protected-file write that the previous entry recorded as pending, and closed the
+one loose end in the rule at the same time: **the calendar path needs no contact record**, so a
+dog's birthday can be a recurring Proton Calendar event just like a person's. The pet exception
+therefore had no reason to exist and is withdrawn - the rule now has **no exceptions**, which is
+worth more than the one date it was protecting.
+
+`AGENTS.md` gained the governing section (*Contact data: Proton Contacts is the source of truth*),
+placed before *Language* so the storage conventions read together: the field/knowledge split as a
+table, the zero-access-encryption finding with its verification date, the no-asking rule and why
+(scheduled passes re-raise deleted questions otherwise), the calendar-is-the-reminder-path
+consequence, and the two worked examples of keeping the inference rather than the field.
+
+[[Sam]] rewritten accordingly: **"turned 7 in December 2026, entering the senior half of a Golden
+Retriever's span"** - the age and what it implies for vet care stay, the date of birth goes to the
+calendar. index.md matches. The `second-brain` skill lost its pets-are-exempt bullet and gained the
+no-exceptions wording, so interactive and scheduled runs agree with the schema.
+
+Memory updated too, on a second attempt: the Proton entry now records Contacts as source of truth
+and unreadable by design. The first attempt failed on the char budget and on a stale `old_text` -
+another session had edited the entries in between, which is the standing reason to re-read before
+patching shared state rather than trusting remembered wording.
