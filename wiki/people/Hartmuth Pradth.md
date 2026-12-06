@@ -15,6 +15,9 @@ confidence: high
   border; 868 km from Karlsruhe (detail on her page).
 - **First name confirmed as "Hartmuth"** by Keven on 2026-12-06; the earlier "Harthmuth" was a
   typo.
+- **Visits are very rare — with luck once a year** (Keven, 2026-12-06); see [[Heike Pradth]] for
+  the detail, including that Christmas is not a fixed occasion and Fabiola is not travelling up
+  in 2026.
 - 2026-12-06: breakfast together again with Keven, Fabiola and Heike — the visit spanned at least
   both days of the weekend.
 - 2026-12-05: over for the day with Heike; breakfast with both of them, and television in the

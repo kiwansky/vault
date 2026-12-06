@@ -13,13 +13,15 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 
 - Keven Iwansky; goes by Keven.
 - German speaker, `Europe/Berlin`. English is fine for technical work.
-- Married to [[Fabiola Papke]] (physiotherapist). Dog: [[Sam]] (Golden Retriever, born
-  2019-12-06).
+- Married to [[Fabiola Papke]] (physiotherapist, born 1993-06-27). Dog: [[Sam]] (Golden
+  Retriever, born 2019-12-06). See [[Wedding]] — civil ceremony 2022-10-01, celebration
+  2023-09-03.
 - In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents), in Altwarp (Vorpommern,
-  868 km away).
-- Mother: [[Daniela Hophan]]. Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple),
-  [[Marco Karpowitsch]], [[Max Gunzinam]], [[Milena Zbornik]], [[Julia Proest]] ("Jule", one of
-  Fabiola's wedding witnesses).
+  868 km away; they visit roughly once a year).
+- Mother: [[Daniela Hophan]], in Lingenfeld (Pfalz, 38 km) with her husband [[Walther Hophan]].
+- Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple), [[Marco Karpowitsch]],
+  [[Max Gunzinam]], [[Milena Zbornik]], [[Julia Proest]] and [[Myriam Leyser]] (Fabiola's
+  witnesses), [[Johannes Reus]] (Keven's witness).
 
 ## Work
 
@@ -57,11 +59,8 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
   that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.
-- **The wedding date and place are unrecorded.** The vault knows he is married and who stood as
-  one of Fabiola's witnesses, but not when or where — worth having now that dates are recorded
-  here again. An anniversary he wants *reminded* of additionally needs a recurring calendar event.
 
 ## See also
 
 [[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Dotfiles]] ·
-[[Home lab]] · [[Fabiola Papke]] · [[Sam]] · [[Heike Pradth]] · [[Hartmuth Pradth]]
+[[Home lab]] · [[Fabiola Papke]] · [[Sam]] · [[Heike Pradth]] · [[Hartmuth Pradth]] · [[Wedding]]

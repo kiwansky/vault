@@ -20,17 +20,23 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## People
 
-- [[Fabiola Papke]] — Keven's wife; physiotherapist, in a phased return to work.
+- [[Fabiola Papke]] — Keven's wife; physiotherapist, in a phased return to work. Born 1993-06-27.
 - [[Sam]] — Keven and Fabiola's dog; Golden Retriever, born 2019-12-06.
-- [[Daniela Hophan]] — Keven's mother.
+- [[Daniela Hophan]] — Keven's mother; Lingenfeld, Pfalz, with [[Walther Hophan]].
+- [[Walther Hophan]] — Daniela's husband; relation to Keven unconfirmed.
 - [[Heike Pradth]] — Fabiola's mother; lives in Altwarp, Vorpommern.
 - [[Hartmuth Pradth]] — Fabiola's father; lives in Altwarp, Vorpommern.
 - [[Sven Klein]] — friend; the [[3D printing]] contact, and the prototype handover.
 - [[Jana Putrenkow]] — friend; Sven's partner. They look after [[Sam]] on occasion.
-- [[Marco Karpowitsch]] — friend; musician, shares the horror-film taste.
+- [[Marco Karpowitsch]] — friend; musician, shares the horror-film taste. Birthday 29 Nov.
 - [[Milena Zbornik]] — friend of Keven and Fabiola's.
 - [[Julia Proest]] — "Jule"; close friend of both, one of Fabiola's wedding witnesses; lawyer,
   Beamtin for Baden-Württemberg.
+- [[Myriam Leyser]] — Fabiola's second wedding witness.
+- [[Johannes Reus]] — Keven's wedding witness.
+- [[Benjamin Ashbrooks]] — guitar in [[Reaching 62 F]].
+- [[Rupert Benda]] — keys/synth in [[Reaching 62 F]].
+- [[Christian Zander]] — drums in [[Reaching 62 F]].
 - [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
@@ -49,6 +55,8 @@ every ingest. Read this first when answering a question, then drill into the pag
   instead of query-time RAG. The design of this vault.
 - [[Memex]] — Vannevar Bush's 1945 associative personal knowledge store; ancestor of the above.
   `confidence: low`, primary source not yet ingested.
+- [[Wedding]] — Keven and Fabiola's marriage: civil ceremony Rheinsheim 2022-10-01, celebration
+  Hofgut Maisenburg 2023-09-03, and the three witnesses.
 
 ## Projects
 
@@ -59,7 +67,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Deck Lotus]] — the household card collection on the orga VM.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
-- [[Reaching 62 F]] — Keven's band; he plays bass (also piano).
+- [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass
+  synth.
 - [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
   awaiting the part.
 - [[Vault dashboard]] — read-only web view of this vault at `/vault`: overview, health, journal;

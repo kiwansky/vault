@@ -7,7 +7,8 @@ tags: [family, people]
 confidence: high
 ---
 
-Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapist**.
+Keven's **wife**, born **1993-06-27** (Keven, 2026-12-06). Appears in the calendar as "Fabi".
+Works as a **physiotherapist**.
 
 ## Work
 
@@ -29,14 +30,14 @@ Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapis
   [[Cargo bike wall anchor]].
 - [[Milena Zbornik]] is a friend of hers whom she also sees independently of Keven.
 - **[[Julia Proest]] ("Jule") was one of her witnesses (Trauzeugin) at the wedding**, and is a
-  close friend of them both.
+  close friend of them both. Her second witness was **[[Myriam Leyser]]**; Keven's was
+  **[[Johannes Reus]]**. See [[Wedding]] for the two dates.
 
 ## Open questions
 
 - Anything she'd want remembered?
 - How far along is the Wiedereingliederung — are there dates or review appointments worth having
   in the calendar?
-- Birthday.
 
 ## See also
 

@@ -12,9 +12,8 @@ A friend of Keven's. Also a **musician**, and shares Keven and [[Fabiola Papke]]
 
 ## Notes
 
-- Calendar: "Geburtstagsfeier: Marco Karpowitsch" (2026-11-29) — Keven was at his birthday party,
-  so his birthday is on or near 29 November. A party date is not reliably the birthday, so the
-  exact date is an open question rather than a recorded fact.
+- Calendar: "Geburtstagsfeier: Marco Karpowitsch" (2026-11-29) — his birthday party, and the date
+  is confirmed: **his birthday is 29 November** (Keven, 2026-12-06). The year is unknown.
 - A "Horrofilm Abend" entry for 2026-12-07 was read off the calendar on 2026-12-03 and seemed
   plausibly with him, given the shared interest.
 
@@ -27,7 +26,7 @@ A friend of Keven's. Also a **musician**, and shares Keven and [[Fabiola Papke]]
 
 ## Open questions
 
-- Exact birthday — the party was 2026-11-29, but that is not reliably the day itself.
+- Year of birth (the day, 29 Nov, is confirmed).
 - What does he play? Any musical collaboration with Keven?
 
 ## See also

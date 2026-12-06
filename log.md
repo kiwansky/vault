@@ -1220,3 +1220,46 @@ Reported to him as four groups: one-answer-fills-several (birthdays, the Pradths
 Marco's instrument), blocking something concrete (nothing today - Workout B's slots close by
 training tomorrow), waiting on an external event (Bauhaus callback, Memex ingest), and deliberately
 not asked (the five `areas/Work.md` questions plus the work-shaped ones on [[About Keven]]).
+
+## [2026-12-06] query | Gap sweep answered: 7 new pages, 44 -> 51
+He answered most of the cheap-and-high-value cluster in one message. Vault went from 44 to 51
+pages; the lint stays at its single Memex finding.
+
+**Birthdays.** [[Fabiola Papke]] born **1993-06-27**. [[Marco Karpowitsch]]: **29 November
+confirmed**, year unknown - so the inference the morning sweep had deleted comes back as a
+*recorded fact* for the day with the year as the remaining question, which is a different and much
+smaller gap than "exact birthday unknown".
+
+**The Pradths visit roughly once a year**, which the 868 km explains, and **Christmas is not a
+fixed occasion** - Fabiola sometimes goes up instead, not in 2026. That reframes last weekend: the
+journal now describes an unusual event rather than a routine visit, which is the sort of thing a
+later reader would otherwise get wrong.
+
+**[[Daniela Hophan]]** lives in **Lingenfeld** (Pfalz) with her husband, so **[[Walther Hophan]]**
+is a new page. Measured rather than estimated: **37.6 km / ~31 min from Karlsruhe** (OSRM,
+2026-12-06) - and the check corrected my own guess, since Lingenfeld is in the Landkreis
+**Germersheim**, not the Rhein-Pfalz-Kreis. Recorded as the contrast it is: his mother is an
+afternoon's drive away, his in-laws a day's journey.
+
+**New page [[Wedding]]**, because the marriage is two events a year apart and no person page can
+own that: **civil ceremony Rheinsheim 2022-10-01**, **celebration Hofgut Maisenburg 2023-09-03**.
+Filed under `concepts/` as a shared household fact rather than on either partner's page. Three
+witnesses, two of them new pages: [[Myriam Leyser]] (Fabiola's second) and [[Johannes Reus]]
+(Keven's), alongside [[Julia Proest]]. Open question kept: which of the two dates he counts as the
+anniversary - and the reminder for it is still a calendar event, not this page.
+
+**[[Reaching 62 F]] rewritten**: **instrumental post-rock**, four-piece, line-up as a table -
+[[Benjamin Ashbrooks]] guitar, [[Rupert Benda]] keys/synth, [[Christian Zander]] drums, Keven bass
+and bass synth. Three of the page's four questions closed; status and releases remain, plus a new
+one asking whether [[Marco Karpowitsch]], also a musician, connects to the band at all.
+
+**Flagged rather than silently corrected:** he wrote "Benjaming Ashbrooks". *Benjamin* is assumed
+and the page says so in an open question - a first name is exactly the field where a silent fix
+becomes an invented fact, and the full-canonical-name rule makes a renamed person page expensive.
+
+Also not inferred: whether "Hophan" is Daniela's married name, and so whether Walther is Keven's
+stepfather or his father. The surname does not settle it (Keven's is Iwansky), so it is an open
+question on both pages.
+
+Still deliberately unasked: the five `areas/Work.md` questions. He asked what they are, so they
+were reported to him as a list - which is not the same as interrogating him for the answers.
