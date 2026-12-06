@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-06
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -38,6 +38,9 @@ Decided approach: structured data in CSV, narrative in the wiki.
   writing them. Numbers arrive late; hand-editing the CSV is not the way.
 - **Reading bodyweight:** always via the weekly average. Single weigh-ins swing 1–2 kg on water
   and food.
+
+**Membership signed 2026-12-05**, on site at the gym on the day of the first session. Which gym
+it is is still unrecorded (see below).
 
 ### Baseline — half captured (2026-12-05)
 

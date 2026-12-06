@@ -643,3 +643,17 @@ unknown person "Jule" — no page, no inference drawn. Horrofilm Abend (Mon 07 D
 [[Marco Karpowitsch]]) still absent from every fetch since 2026-12-04 and now one day out.
 Open: Workout B baseline (all seven slots unassigned), easy cardio session owed this week
 (<129 bpm), /gym has no password, [[Memex]] still the only confidence:low page.
+
+## [2026-12-06] journal | Backfilled 2026-12-05 from Keven's account
+He recounted yesterday in bullets; written up as `## The rest of the day` in
+`journal/2026-12-05.md`, in his voice, English, nothing added. Fabi's parents Heike and Harthmuth
+were over for the day: breakfast, lunch with Fabi and Heike, Thalia Kaiserstrasse, Weihnachtsmarkt
+(which answers the evening prompt - it was Fabi and Heike), "Wetten, dass..?" in the evening, three
+walks with [[Sam]].
+
+Propagated: [[Fabiola Papke]] gains her parents' first names plus an open question for their
+surnames - no pages created, because the schema requires a full canonical name on first write and
+the surnames are unconfirmed. [[Fitness and health]] records that the gym membership was signed on
+site on 2026-12-05, same day as the first session; which gym it is remains unrecorded.
+
+Open item captured to `inbox.md`: Bauhaus callback about Wandanker expected Monday 07 Dec morning.
