@@ -728,3 +728,21 @@ chore split, appliance service dates.
 
 No protein row for the hummus: he made it, he did not say he ate any, and `data/` takes no invented
 rows.
+
+## [2026-12-06] decision | Vault dashboard replaces the /gym page
+At Keven's request the single training page at `/gym` became a general dashboard at `/vault`:
+an overview, **Health** (`/vault/health`, the training dashboard embedded unchanged) and a new
+**Journal** section (`/vault/journal`). `/gym` redirects. New page [[Vault dashboard]]; the
+"Live at" section of [[Training plan]] now points there; `index.md` updated.
+
+Three decisions of his, recorded on the page: **JavaScript is allowed** from now on (the training
+page had been built no-JS; it stays functional without it), **authentication is HTTP Basic**
+(chosen over passkeys and a login form), and **data is always read from the vault**. The auth
+check sits in the application rather than in Traefik and fails closed, so the dashboard serves
+nothing until he sets a password in a shell on the host. That closes the "`/gym` has no password"
+item the morning briefs had carried since 2026-12-05.
+
+No vault format was changed. The journal view reads the day files as they are and has to infer
+section authorship from heading names; three format questions that would firm this up are parked
+under *Open questions* on [[Vault dashboard]] for discussion, per his instruction to talk formats
+through before touching them.

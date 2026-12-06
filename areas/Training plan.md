@@ -428,24 +428,20 @@ no-JavaScript property intact and leaves it keyboard-operable. A `@media print` 
 panel again, so printing or saving to PDF never silently drops the hidden tabs. Caveat worth
 knowing: the browser's in-page search only finds text in the *open* tab.
 
-### Live at https://hermes.iwansky.dev/gym
+### Live at https://hermes.iwansky.dev/vault/health
 
-Served by `gym-dashboard.service` (a systemd user unit running `/workspace/tools/gym_server.py`
-on `127.0.0.1:8788`), proxied by Traefik. The page is **rendered fresh on every request**, so a
-set logged from the gym shows up on the next page load with nothing to regenerate.
+Since 2026-12-06 this dashboard is the **Health** section of the [[Vault dashboard]]. The old
+address `/gym` redirects there. `dashboard.py` is unchanged as the place the numbers are computed
+and still works as a CLI; the web page embeds its output inside the shared navigation.
 
-**The data is read per request; the renderer used to be imported only at startup.** On
-2026-12-05 the new cardio section was therefore missing from `/gym` for hours while the terminal
-commands showed it correctly — the long-running process was still executing yesterday's
-`dashboard.py`. `gym_server.py` now checks the renderer's mtime on each request and re-imports it
-when the file changes, keeping the previous renderer if a broken edit fails to import. So a
-**code** change to the dashboard no longer needs a service restart, and "the tool shows it but
-the page doesn't" cannot recur silently.
+The page is **rendered fresh on every request**, so a set logged from the gym shows up on the
+next page load with nothing to regenerate. The open tab is now kept in the address
+(`/vault/health#cardio`), so a tab can be bookmarked and survives a reload; the tabs themselves
+are still pure CSS and work without JavaScript.
 
-Reachable from the home LAN and VPN only — the hostname resolves to `192.168.10.16` and a ULA
-IPv6 address, neither routable from the internet. **It has no password**, unlike the Hermes
-WebUI on the same host. Adding basic auth is a few lines in
-`/etc/traefik/dynamic/gym-dashboard.yml`; the procedure is in `native-deployment.md`.
+**It is password-protected** (HTTP Basic) and reachable from the home LAN and VPN only. Serving,
+authentication and the reload behaviour are described on [[Vault dashboard]] and in
+`native-deployment.md`.
 
 ## Tracking
 
