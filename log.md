@@ -770,3 +770,36 @@ Not done: the evening scaffolds of 2026-12-04 and 2026-12-05 and the longer reco
 2026-12-05 were left as written; converting them is an open question on [[Vault dashboard]].
 Not yet verified: no scaffold has been written by the job in the new shape; the first is due
 tonight.
+
+## [2026-12-06] schema | Older evening scaffolds converted to the day-file format
+At Keven's request the `## Evening` sections of `journal/2026-12-04.md` and `journal/2026-12-05.md`
+were rewritten into the fixed shape (`On record`, `Prompts`, `Still open`). This closes the
+conversion question on [[Vault dashboard]] and supersedes the "Not done" note in the entry above.
+
+What changed, and nothing else: section lead-ins became the three sub-headings; each prompt became
+a task-list item with its wording unchanged (on 2026-12-05 the italic-parenthesis wrapper around
+each prompt was dropped); the "inbox is empty" line became a bullet under `Still open`; the empty
+`Reflection` placeholder on 2026-12-04 was removed. Checked with a word-level diff against the
+previous commit. Text outside the Evening sections is untouched apart from `updated:` on
+2026-12-04.
+
+Which lines count as prompts was read from the job's delivered messages of those evenings, not
+guessed: on 2026-12-04 the two lines under "Not recorded, and I'd have to say so myself" had been
+sent as prompts, and the "Open questions worth a minute" as open items. Two further prompts sent
+that evening (which of the day's vault work he had wanted to do; the trainer and sleep-tracking
+calls) were never in the file and were not added.
+
+Ticks were decided after the fact, so the evidence is recorded here:
+
+- **2026-12-04, ticked:** "Did I train, and is the first baseline session on for Monday?" The
+  2026-12-05 entry *First training session* opens "Started training today rather than waiting for
+  Monday".
+- **2026-12-05, ticked:** "Weihnachtsmarkt with — who, and how was it?" The entry recounted on
+  2026-12-06 says it was with Fabi and Heike and states that the question is answered. It says
+  nothing on how it was.
+- **Left open (4):** three weeks without a cigarette; what the chest-press and row misjudgements
+  say about reading effort; what else is judged by feel; why the first session was on a Saturday.
+  No later entry answers them.
+
+The dashboard now shows "1 of 2 prompts open" for 2026-12-04 and "3 of 4 prompts open" for
+2026-12-05. The longer recounted note on 2026-12-05 was not part of the request and is unchanged.

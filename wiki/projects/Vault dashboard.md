@@ -75,19 +75,29 @@ rules are written down in `AGENTS.md` under *Day file format*; the files stay pl
 - **Whether an entry was written up later.** Marked by a first line reading "Recounted on" and
   the date it was written, in italics and parentheses.
 
-Days written before the agreement were left as they are. The evening scaffolds of 2026-12-04 and
-2026-12-05 have no checkbox prompts, so the dashboard shows no prompt count for them rather than
-a guessed one, and the recounted note on 2026-12-05 uses a longer wording that is still
-recognised.
+The two evening scaffolds that predate the agreement, 2026-12-04 and 2026-12-05, were converted
+to the new shape the same day at Keven's request. Lead-ins became the fixed sub-headings, the
+prompts became checkboxes with their wording unchanged, the "inbox is empty" line moved under
+`Still open`, and the empty `Reflection` placeholder on 2026-12-04 was dropped. Which lines were
+prompts was taken from what the job had actually sent as prompts that evening.
 
-As of 2026-12-06 the new scaffold shape has been checked against a synthetic day only. The first
-scaffold written by the job itself is the one from the evening of 2026-12-06.
+Two of the six prompts were ticked, each on the evidence of a later entry:
+
+- 2026-12-04, whether he trained and whether the first baseline session was on for Monday — the
+  2026-12-05 entry says he started training that Saturday rather than waiting for Monday.
+- 2026-12-05, who the Weihnachtsmarkt was with and how it was — the entry recounted on 2026-12-06
+  says it was with [[Fabiola Papke]] and [[Heike Pradth]] and calls the question answered. It
+  does not say how it was.
+
+The other four are open. The 2026-12-04 job also sent two prompts by message that it never wrote
+into the file; those were not added. The recounted note on 2026-12-05 keeps its longer wording,
+which is still recognised.
+
+As of 2026-12-06, 14:30, no scaffold has been written by the job itself in the new shape; the
+first is due that evening.
 
 ## Open questions
 
-- Should the two older evening scaffolds (2026-12-04, 2026-12-05) be converted to the new shape?
-  It would mean deciding after the fact which of their lines were prompts and which were
-  answered.
 - Which section comes next?
 
 ## See also

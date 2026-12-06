@@ -285,9 +285,10 @@ plain Markdown that reads normally in Obsidian.
 - **An entry written up after the day it describes** carries, as the first line under its
   heading, exactly `*(Recounted on YYYY-MM-DD.)*`, with the date it was written.
 
-Day files from before 2026-12-06 keep the shape they were written in: the evening scaffolds of
-2026-12-04 and 2026-12-05 have no task-list prompts, and one recounted note uses a longer
-wording. Readers must tolerate both; new writing follows the contract.
+Day files from before 2026-12-06 predate this contract. Their two evening scaffolds (2026-12-04
+and 2026-12-05) were converted to the fixed shape on 2026-12-06 at Keven's request, wording kept.
+The recounted note on 2026-12-05 still uses a longer wording; readers must tolerate that one, and
+new writing follows the contract.
 
 ## Coding, projects, and work — boundaries
 
