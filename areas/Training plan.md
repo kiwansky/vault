@@ -368,6 +368,22 @@ right now.** Use the lab's numbers instead:
 - Between them sit MDL (130–141) and TDL (142–154), available when the plan grows a third
   cardio session.
 
+### Week 2026-W49 closed 1 of 2 — recorded, not rolled forward
+
+The first training week ended **Sun 2026-12-06 with one cardio session instead of two**: the
+2026-12-05 treadmill run, which turned out to be the hard one. The easy session did not happen.
+
+Keven's call that evening, asked whether a Sunday of two dog walks should count: **no — close the
+week as it actually was and start the new week regularly.** Two things follow, and both are the
+point of recording this:
+
+- **An unmeasured dog walk is not a logged session.** No row went into `cardio.csv` for it, because
+  a walk with no duration and no heart rate cannot be shown to have been under 129 bpm. Writing one
+  to close the gap would have fabricated the evidence that the gap was closed.
+- **A missed target is not re-based.** The shortfall stays attached to W49 rather than becoming
+  "owed" in W50, which would make every later week's adherence figure a fiction. Adherence is only
+  informative if a missed week is allowed to read as missed.
+
 ### Measured thresholds — 2025-09-09, and what they do and don't say
 
 Full detail, step table and caveats: **[[Leistungsdiagnostik KIT IfSS 2025]]**.

@@ -1178,3 +1178,25 @@ walk into `cardio.csv` to close a gap would be fabricating the evidence that the
 Workout B's timing is now a stated intention rather than an open question, so the dashboard's
 `NEXT SESSION: Workout B` has a date behind it. The seven unassigned slots are filled live at
 Fit In tomorrow, per the 2026-12-06 decision - nothing to prepare beforehand.
+
+## [2026-12-06] decision | W49 closed 1 of 2 cardio, not rolled into W50
+Keven's call on the last open evening prompt: **close the week as it actually was.** The easy
+cardio session did not happen, the two dog walks do not substitute for it, and the new training
+week starts regularly tomorrow. All four of today's prompts are now ticked.
+
+Recorded on [[Training plan]] under *Cardio* as its own dated subsection, because the reasoning
+generalises beyond this week:
+
+- **An unmeasured walk is not a logged session.** Nothing went into `cardio.csv` - a walk with no
+  duration and no heart rate cannot be shown to have been under 129 bpm, and a row written to close
+  the gap would fabricate the evidence that the gap was closed.
+- **A missed target is not re-based.** The shortfall stays attached to W49 instead of becoming
+  "owed" in W50. Adherence only carries information if a missed week is allowed to read as missed;
+  silently carrying debt forward makes every later figure a fiction.
+
+His phrasing was the operative part - *"was der Wahrheit entspricht"* - and it is the same standard
+the `data/` rules already enforce for invented rows, applied by him to a week he could have had
+counted differently. Worth noting because it is the user, not the schema, choosing the honest
+record over the flattering one.
+
+W50 starts with Workout B tomorrow at Fit In; seven slots get filled live.
