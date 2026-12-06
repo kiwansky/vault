@@ -17,8 +17,9 @@ in the calendar. One of Fabiola's **witnesses (Trauzeugin) at their wedding**.
 - **Studied law** and works as a **civil servant (Beamtin) for the state of Baden-Württemberg**.
   Which area or authority is not recorded — he could not name it offhand, and it is not being
   guessed at.
-- Hosted a **Nikolaus Feier on 2026-12-06** that Keven went to in the evening; it was the only
-  December entry in the published calendar feed.
+- Hosted a **Nikolaus Feier on 2026-12-06** that Keven and Fabiola both went to, arriving just
+  after 18:00; Fabiola left around 20:30 and Keven around 22:00. He described it as good. It was
+  the only December entry in the published calendar feed.
 - The calendar's "Jule" entries are her. Before 2026-12-06 the vault held the party and nothing
   else, and the morning brief flagged the unknown name twice.
 

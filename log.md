@@ -1157,3 +1157,24 @@ one cardio session, the 2026-12-05 threshold run. So the "1 of 2 done, 0 easy" t
 and evening scaffold have both carried all day is not a task for later this week; there is no later
 this week. It lapses at midnight unless he walks tonight. Reported to him rather than silently
 rolled into next week, because a target that quietly re-bases is a target that never binds.
+
+## [2026-12-06] journal | Party recounted, Workout B planned for Monday
+Four items appended inside `## The day`, and the two half-answered evening prompts are now ticked
+in full: the party was good, they arrived just after 18:00, Fabiola left around 20:30 and he got
+home around 22:00, another dog walk after that, and he expects to go to the studio tomorrow and
+start Workout B. All three evening prompts that had answers are ticked; the easy-cardio one stays
+open because it is a decision, not a question about the past.
+
+[[Julia Proest]] updated with the timings and that Fabiola was there too - the page now records a
+shared evening rather than a party Keven attended alone, which is the detail that makes the
+"close friend of them both" description legible.
+
+**Not logged, deliberately:** no cardio row for the late dog walk. He mentioned it as a walk, not a
+session, and gave no duration or heart rate - and this is exactly the case where a row would be
+tempting, since the week's owed easy session expires at midnight tonight. Writing an unmeasured
+walk into `cardio.csv` to close a gap would be fabricating the evidence that the gap is closed.
+**W49 therefore ends 1 of 2, 0 easy**, and the record says so.
+
+Workout B's timing is now a stated intention rather than an open question, so the dashboard's
+`NEXT SESSION: Workout B` has a date behind it. The seven unassigned slots are filled live at
+Fit In tomorrow, per the 2026-12-06 decision - nothing to prepare beforehand.
