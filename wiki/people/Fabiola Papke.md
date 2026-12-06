@@ -31,9 +31,11 @@ Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapis
 
 ## Open questions
 
-- Birthday, and anything she'd want remembered?
+- Anything she'd want remembered?
 - How far along is the Wiedereingliederung — are there dates or review appointments worth having
   in the calendar?
+
+*(Birthday and address are not asked for here — they live in Proton Contacts; see AGENTS.md.)*
 
 ## See also
 

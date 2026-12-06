@@ -12,8 +12,9 @@ A friend of Keven's. Also a **musician**, and shares Keven and [[Fabiola Papke]]
 
 ## Notes
 
-- Calendar: "Geburtstagsfeier: Marco Karpowitsch" (2026-11-29) — his birthday party, so his
-  birthday is on or near 29 November.
+- Calendar: "Geburtstagsfeier: Marco Karpowitsch" (2026-11-29) — Keven was at his birthday party.
+  The date itself is not recorded here: birthdays live in Proton Contacts (see AGENTS.md), and a
+  party date is not reliably the birthday anyway.
 - A "Horrofilm Abend" entry for 2026-12-07 was read off the calendar on 2026-12-03 and seemed
   plausibly with him, given the shared interest.
 
@@ -26,7 +27,6 @@ A friend of Keven's. Also a **musician**, and shares Keven and [[Fabiola Papke]]
 
 ## Open questions
 
-- Exact birthday (29 Nov, or was the party on a different day)?
 - What does he play? Any musical collaboration with Keven?
 
 ## See also

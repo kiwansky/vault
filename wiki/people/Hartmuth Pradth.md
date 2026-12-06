@@ -22,7 +22,9 @@ confidence: high
 
 ## Open questions
 
-- Birthday, work, anything worth remembering?
+- What he does (or did) for a living, and anything worth remembering about him.
+
+*(Birthday and address are not asked for here — they live in Proton Contacts; see AGENTS.md.)*
 
 ## See also
 

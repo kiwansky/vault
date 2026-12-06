@@ -980,3 +980,56 @@ cardio. Protein tracking is time-boxed to 2–3 weeks from 2026-12-05, so a revi
 around 2026-12-19.
 
 No contradictions found between pages. Nothing was resolved or deleted on judgement.
+
+## [2026-12-06] decision | Proton Contacts is the source of truth for contact fields
+Keven asked whether structured contact data could live in **Proton Contacts** while the vault keeps
+only the personal/narrative layer. Answer: yes as a convention, no as a synchronisation - and the
+distinction matters enough that it is written down here as well as in the schema.
+
+**Verified before agreeing** (Proton's own documentation, 2026-12-06): Proton Contacts detail
+fields - phone, address, birthday, notes - use **zero-access encryption**, decrypted only in his
+browser with his password. There is no API and no CardDAV; export is a manual click producing a
+`.vcf`. Two search hits advertising a "Proton API" were **Proton.ai**, an unrelated B2B company -
+not Proton AG. Third-party CalDAV/CardDAV bridges exist and were not recommended: same ToS class as
+hydroxide.
+
+So the rule is a **deferral, not a lookup path**. The vault stops holding these fields and stops
+asking for them; the agent answers "that is in Proton Contacts" rather than guessing.
+
+The split, as agreed:
+
+| Proton Contacts | The vault |
+|---|---|
+| birthday, postal address, phone, email, organisation field | relationship, role in his life, shared history |
+| anything that is a form field | context, interpretation, what a fact means |
+
+**The functional consequence, measured rather than assumed.** Proton Contacts birthdays do not
+reach the published calendar feed: the feed's 20 events contain exactly one birthday-shaped entry,
+"Geburtstagsfeier: Marco Karpowitsch", which is a manually created party event. So a Contacts-only
+birthday can never surface in the morning brief. **His chosen fix: add recurring yearly events in
+Proton Calendar** for the birthdays he wants surfaced. Tested that this actually works rather than
+assuming it - `agenda.py` expands `FREQ=YEARLY` all-day events correctly over a four-year window.
+Minor defect found while testing and *not* fixed: a 29 February recurrence falls back to 28
+February and then stays on the 28th even in later leap years. Harmless for this use; his call.
+
+Exceptions and judgement calls, decided with him:
+
+- **Pets are exempt.** [[Sam]]'s birthday stays in the vault - a dog is not a contact.
+- **A location may stay when it anchors an insight.** "Altwarp, 868 km away, so a visit is a
+  planned trip" is knowledge and stays; a street address is a form field and does not.
+
+Pages edited: [[Heike Pradth]], [[Hartmuth Pradth]], [[Daniela Hophan]], [[Marco Karpowitsch]],
+[[Fabiola Papke]] - birthday and address questions removed, with a one-line pointer so a future
+reader knows the absence is deliberate. Marco's page previously **inferred** a birthday "on or near
+29 November" from a party event; that inference is now removed rather than kept, since a party date
+is not reliably a birthday and the field is held elsewhere. [[Sam]] gained the exception note.
+
+The `second-brain` skill carries the agent-side rule, which is what the three cron jobs load, so
+the policy reaches scheduled runs. **Still pending: the governing section in `AGENTS.md`** - the
+write needs Keven's approval (protected file) and had not been applied when this entry was written.
+Memory could not be updated this turn either (char budget). Both are follow-ups, not decisions.
+
+The generalisable lesson, recorded because the next such split will look identical: when the user
+names an external system as source of truth, the vault's real job is to **stop asking** - and that
+refusal must be written into the schema, or the scheduled lint and review passes keep manufacturing
+open questions the user already answered by choosing where the data lives.

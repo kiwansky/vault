@@ -23,8 +23,10 @@ confidence: high
 
 ## Open questions
 
-- Birthday, work, anything worth remembering?
+- What she does (or did) for a living, and anything worth remembering about her.
 - How often do they come down, given the distance — is the Christmas period a regular visit?
+
+*(Birthday and address are not asked for here — they live in Proton Contacts; see AGENTS.md.)*
 
 ## See also
 

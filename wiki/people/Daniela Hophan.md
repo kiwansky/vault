@@ -15,7 +15,9 @@ Keven's **mother**.
 
 ## Open questions
 
-- Birthday? Where does she live — is visiting a routine thing?
+- Is seeing her a routine thing, and how near does she live — the relationship, not the address.
+
+*(Birthday and address are not asked for here — they live in Proton Contacts; see AGENTS.md.)*
 
 ## See also
 
