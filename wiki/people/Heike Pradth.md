@@ -14,6 +14,8 @@ confidence: high
 - 2026-12-05: both parents were over for the day. Breakfast with both, lunch with her and Fabi,
   met the two of them at Thalia on Kaiserstrasse in Karlsruhe, Weihnachtsmarkt together, and
   "Wetten, dass..?" in the evening. She was along for more of the day than Hartmuth was.
+- 2026-12-06: breakfast together again with Keven, Fabiola and Hartmuth — so the visit spanned at
+  least both days of the weekend.
 
 ## Open questions
 

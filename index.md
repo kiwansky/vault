@@ -18,7 +18,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 ## People
 
 - [[Fabiola Papke]] — Keven's wife.
-- [[Sam]] — Keven and Fabiola's dog.
+- [[Sam]] — Keven and Fabiola's dog; Golden Retriever, born 2019-12-06.
 - [[Heike Pradth]] — Fabiola's mother.
 - [[Hartmuth Pradth]] — Fabiola's father.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.

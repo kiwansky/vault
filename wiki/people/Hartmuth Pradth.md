@@ -11,6 +11,8 @@ confidence: high
 
 ## Notes
 
+- 2026-12-06: breakfast together again with Keven, Fabiola and Heike — the visit spanned at least
+  both days of the weekend.
 - 2026-12-05: over for the day with Heike; breakfast with both of them, and television in the
   evening.
 

@@ -704,3 +704,12 @@ AGENTS.md. Cron's own morning-brief and evening-scaffold sections keep their exi
 Cron prompts checked per the standing-decision procedure: both the 07:00 and 21:00 jobs already
 instruct themselves to read AGENTS.md (the evening one names the Journaling section), so the rule
 propagates to scheduled runs with no prompt edit.
+
+## [2026-12-06] journal | Sam's 7th birthday
+Three items appended to `journal/2026-12-06.md` as a new `## The day` section, bullets, his voice,
+English: 09:30 walk with [[Sam]], breakfast with Fabi, [[Heike Pradth]] and [[Hartmuth Pradth]],
+and Sam's birthday — he turns 7. Morning-brief and calendar sections left untouched.
+
+Propagated: [[Sam]]'s age open question is **closed** — birthday 6 December, born 2019-12-06,
+recorded with provenance; `index.md` one-liner carries the birth date. Heike's and Hartmuth's pages
+note a second consecutive day of the visit (breakfast again), so the stay spanned the weekend.
