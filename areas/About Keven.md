@@ -18,7 +18,8 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 - In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents), in Altwarp (Vorpommern,
   868 km away).
 - Mother: [[Daniela Hophan]]. Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple),
-  [[Marco Karpowitsch]], [[Max Gunzinam]], [[Milena Zbornik]].
+  [[Marco Karpowitsch]], [[Max Gunzinam]], [[Milena Zbornik]], [[Julia Proest]] ("Jule", one of
+  Fabiola's wedding witnesses).
 
 ## Work
 
@@ -56,9 +57,9 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
   that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.
-- **"Jule"** — hosted a Nikolaus Feier he went to on 2026-12-06 (and the only December entry in
-  the calendar). How he knows her is unrecorded, and no surname was given, so there is no page:
-  per the full-canonical-name rule a half-named page costs a retirement-and-relink later.
+- **The wedding itself is unrecorded.** The vault knows he is married and now knows who stood as
+  one of Fabiola's witnesses, but not when or where it was — a date worth having if anniversaries
+  should ever be surfaced (which, per the contact-data rule, would be a calendar entry).
 
 ## See also
 

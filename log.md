@@ -1083,3 +1083,22 @@ December entry in the calendar, but no surname was given, so no page was created
 page would have to be retired and relinked later, while an open question costs one answer. The
 morning brief has flagged her twice now; recording it on the hub page means it survives, which
 journal prose does not.
+
+## [2026-12-06] journal | Julia Proest ("Jule") gets a page
+Surname supplied, so the name the morning brief had flagged twice becomes a page:
+**[[Julia Proest]]**, full canonical name on first write. Close friend of both Keven and
+[[Fabiola Papke]], one of Fabiola's **witnesses (Trauzeugin) at their wedding**, studied law, works
+as a **Beamtin for the state of Baden-Wuerttemberg**. The policy area is unrecorded - he could not
+name it offhand, so it is an open question rather than a guess.
+
+Linked from [[Fabiola Papke]] (the Trauzeugin relationship, on her page because it is hers),
+[[About Keven]] and index.md. The journal bullet now points at the page. The "who is Jule" open
+question on [[About Keven]] is deleted, not annotated.
+
+**Found while propagating, and the more interesting yield: the wedding itself is unrecorded.** The
+vault has said "married to Fabiola" since 2026-12-03 and now knows who stood witness, but holds no
+date and no place - so it could not answer "when is your anniversary" or place the Trauzeugin fact
+in time. Raised as an open question on [[About Keven]], with the note that an anniversary Keven
+wants surfaced is a calendar entry, not a vault field, per the contact-data rule set earlier today.
+That is the rule's first real test and it holds: the vault records the relationship, the calendar
+would carry the date.

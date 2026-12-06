@@ -28,6 +28,8 @@ Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapis
 - She and Keven own an **e-cargo bike**, parked in their building's Tiefgarage — see
   [[Cargo bike wall anchor]].
 - [[Milena Zbornik]] is a friend of hers whom she also sees independently of Keven.
+- **[[Julia Proest]] ("Jule") was one of her witnesses (Trauzeugin) at the wedding**, and is a
+  close friend of them both.
 
 ## Open questions
 
@@ -40,4 +42,4 @@ Keven's **wife**. Appears in the calendar as "Fabi". Works as a **physiotherapis
 ## See also
 
 [[About Keven]] · [[Sam]] · [[Heike Pradth]] · [[Hartmuth Pradth]] · [[Cargo bike wall anchor]] ·
-[[Marco Karpowitsch]] · [[Milena Zbornik]]
+[[Marco Karpowitsch]] · [[Milena Zbornik]] · [[Julia Proest]]

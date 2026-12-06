@@ -29,6 +29,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Jana Putrenkow]] — friend; Sven's partner. They look after [[Sam]] on occasion.
 - [[Marco Karpowitsch]] — friend; musician, shares the horror-film taste.
 - [[Milena Zbornik]] — friend of Keven and Fabiola's.
+- [[Julia Proest]] — "Jule"; close friend of both, one of Fabiola's wedding witnesses; lawyer,
+  Beamtin for Baden-Württemberg.
 - [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
