@@ -232,6 +232,11 @@ side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
   about that day. It never invents events or feelings.
 - When he journals in conversation, write it into the day's file in **his** voice, not yours —
   you are transcribing and lightly organising, not narrating his life back at him.
+- **Entries are bullet lists, not prose** (Keven's preference, decided 2026-12-06). This holds
+  however he delivers the day: when he narrates in sentences, convert to bullets at the point of
+  writing — the same translation step as German-in/English-stored. One bullet per item, in order,
+  his vocabulary. Compression may drop connective filler but never a fact, name, number or reason.
+  Applies to his entries; the cron sections (morning brief, evening scaffold) keep their own shape.
 - Pull durable material out of journal entries into the wiki (a decision, a person, a project
   update) and link it. The journal is the capture surface; the wiki is where it compounds.
 - Don't moralise, don't cheerlead, and don't push him to journal on a day he doesn't want to.

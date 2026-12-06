@@ -682,3 +682,25 @@ mount it and owns the machines.
 closed were removed rather than left standing, and what remains is procurement plus the lock and
 insurance pairing. Bob recorded under a `## People` note, not as a page: only a first name is
 known and the schema requires a full canonical name on first write.
+
+## [2026-12-06] decision | Journal entries are bullet lists, and no separate journal skill
+Keven asked whether a `/journal` skill would help. Answer recorded here because the reasoning will
+otherwise be re-litigated: no. Slash commands are a fixed registry in the Hermes source
+(`hermes_cli/commands.py`), not user-extensible - the only way to get a custom `/word` is a skill
+bundle, which merely loads skills, and `second-brain` already auto-loads for note work via the
+workspace context. A second skill would duplicate the journaling rules and then drift from them.
+
+What was genuinely missing was intraday convention, so it went into the existing
+`second-brain` skill: `references/journaling.md` gained a `## Format: bullets, always` section
+(the file already covered the rolling-day workflow, so it was extended rather than duplicated),
+and SKILL.md's language section now names the rule.
+
+**Format decision: journal entries are bullet lists, not prose.** Holds however he delivers the
+day - prose narration gets converted to bullets at the point of writing, the same translation step
+as German-in/English-stored. One bullet per item, in order, his vocabulary; compression may drop
+connective filler but never a fact, name, number or reason. Recorded in the Journaling section of
+AGENTS.md. Cron's own morning-brief and evening-scaffold sections keep their existing shape.
+
+Cron prompts checked per the standing-decision procedure: both the 07:00 and 21:00 jobs already
+instruct themselves to read AGENTS.md (the evening one names the Journaling section), so the rule
+propagates to scheduled runs with no prompt edit.
