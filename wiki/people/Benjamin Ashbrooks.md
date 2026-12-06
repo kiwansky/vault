@@ -13,12 +13,11 @@ confidence: medium
 
 - Named when Keven gave the band's line-up; nothing else about him is on record yet, and he has
   not appeared in the calendar under this name.
-- First name recorded as **Benjamin**: Keven wrote "Benjaming", which has no standing as a German
-  or English given name and is almost certainly a typing slip. Worth one confirmation.
+- First name **confirmed as "Benjamin"** by Keven (2026-12-06); the earlier "Benjaming" was a
+  typing slip.
 
 ## Open questions
 
-- Spelling of the first name — Benjamin assumed, see above.
 - How long he and Keven have played together, and whether they know each other outside the band.
 
 ## See also

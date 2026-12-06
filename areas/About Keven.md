@@ -25,8 +25,10 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 
 ## Work
 
-Software engineer at a European cloud provider, currently on an **AI inference platform**.
-Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
+Software engineer. **Changing employer in January 2027**: joining [[Schwarz Digits]] as
+**Senior Professional Software Engineer, Data / AI Platform**, under
+[[Michael Wolber]]. Until then at a European cloud provider on an **AI inference platform**.
+Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See [[Work]].
 
 ## Life
 
@@ -54,8 +56,6 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 
 ## Open questions
 
-- Work: team shape, what he personally owns, and which recurring chores are worth supporting
-  (on-call? code review? RFCs? incident write-ups?).
 - Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
   that wired up is a concrete next step.
 - Goals for the next year, and which topics are worth ingesting deeply.

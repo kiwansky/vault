@@ -38,11 +38,13 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Rupert Benda]] — keys/synth in [[Reaching 62 F]].
 - [[Christian Zander]] — drums in [[Reaching 62 F]].
 - [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
+- [[Michael Wolber]] — Keven's Engineering Manager at [[Schwarz Digits]] from January 2027.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations
 
-*(none yet)*
+- [[Schwarz Digits]] — IT/digital division of the Schwarz Gruppe (Lidl, Kaufland); Keven's
+  employer from January 2027. STACKIT is its sovereign-cloud arm.
 
 ## Concepts
 
@@ -77,7 +79,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 ## Areas
 
 - [[About Keven]] — who Keven is and how he wants this system to work. Start here.
-- [[Work]] — software engineer at a European cloud provider; AI inference platform, Kubernetes + Go.
+- [[Work]] — **changing employer January 2027**: [[Schwarz Digits]], Senior Professional Software
+  Engineer, Data / AI Platform. Current role deliberately not documented.
 - [[Training plan]] — full-body A/B template, 3x/week; progression, tracking, dashboard
 - [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.

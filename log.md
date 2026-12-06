@@ -1263,3 +1263,38 @@ question on both pages.
 
 Still deliberately unasked: the five `areas/Work.md` questions. He asked what they are, so they
 were reported to him as a list - which is not the same as interrogating him for the answers.
+
+## [2026-12-06] decision | New job at Schwarz Digits, and the current role stays undocumented
+The substantial news of the day, and it changes how `areas/Work.md` is maintained rather than just
+what it says. **Keven starts at [[Schwarz Digits]] in January 2027 as Senior Professional Software
+Engineer, Data / AI Platform**, with [[Michael Wolber]] as his Engineering Manager.
+
+**His boundary, stated plainly and worth honouring exactly:** he does not want the vault
+"verunreinigt" with detail about the current role that he will not need in four weeks. So the four
+questions `Work.md` had carried since 2026-12-03 - team shape, which recurring work to support,
+who the platform serves, which inference stack - are **withdrawn, not left open**. Answering them
+would produce precisely the pages he is declining. The page says so in place, so a later reader
+(or a weekly review) sees a decision rather than an oversight. One new question replaces them:
+whether he wants work knowledge recorded **once the new job starts**, since a no about the old job
+does not carry over to the new one.
+
+Two new pages. **[[Schwarz Digits]] is the vault's first `orgs/` page** - the category had been
+empty since the schema was written. Grounded rather than asserted from memory (Wikipedia and
+stackit.com, read 2026-12-06): the IT and digital division of the Schwarz Gruppe (Lidl, Kaufland),
+based in Bad Friedrichshall, with **STACKIT** as its Neckarsulm-based sovereign-cloud arm, built
+from 2018 so the group's own KRITIS-classed infrastructure could run on a European platform and now
+sold externally too.
+
+The analytically useful part, recorded on the page: this is a **lateral move within European
+sovereign cloud**, not a change of domain - he goes from an inference platform at a European cloud
+provider to a data/AI platform at one whose first customer is its own retail parent. So the
+assistant's technical defaults (Go, Kubernetes) carry over unchanged, while the concerns worth
+tracking shift from inference serving to data pipelines, model stores and the training/inference
+split. `Work.md` now says that rather than leaving it to be re-derived.
+
+Two corrections closed in the same pass: **[[Benjamin Ashbrooks]]**' first name confirmed (the
+"Benjaming" was a slip, and the page records the confirmation rather than silently dropping the
+question), and **[[Walther Hophan]]** is Daniela's **new partner, explicitly not Keven's father** -
+so "Hophan" is her married name and the descent question on both pages is settled.
+
+Vault at 53 pages; lint unchanged at its single Memex finding.

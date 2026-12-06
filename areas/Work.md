@@ -2,40 +2,55 @@
 title: Work
 type: area
 created: 2026-12-03
-updated: 2026-12-03
-tags: [work, kubernetes, go, ai-infrastructure]
-confidence: medium
+updated: 2026-12-06
+tags: [work, kubernetes, go, ai-infrastructure, schwarz-digits]
+confidence: high
 ---
 
-Keven's job: software engineer at a European cloud provider, currently working on an **AI
-inference platform**.
+Keven's job. **He changes employer in January 2027**, which is now the governing fact for this
+page: the current role is ending, the new one has not started.
 
-## Stack
+## From January 2027: Schwarz Digits
 
-- **Kubernetes** — the platform runs on it; presumably operators/controllers and workload
-  orchestration, though his exact surface is unconfirmed.
-- **Go** — his primary language day to day.
+- **Senior Professional Software Engineer**, in the **Data / AI Platform** area of
+  [[Schwarz Digits]] (Keven, 2026-12-06).
+- **Engineering Manager: [[Michael Wolber]].**
+- Starts **January 2027**; the exact date is not recorded.
+
+## Current role, deliberately not documented
+
+Until then he is a software engineer at a European cloud provider working on an **AI inference
+platform**, with **Kubernetes** and **Go** day to day.
+
+**No further detail about this role is being recorded, by his explicit decision (2026-12-06):**
+he does not want the vault filled with information he will not need in four weeks. The four
+questions this page used to carry — team shape, which recurring work to support, who the platform
+serves, which inference stack — are therefore **withdrawn rather than left open**, because
+answering them would produce exactly the pages he does not want. If something from the current job
+turns out to matter later (a reference, a handover, a lesson worth keeping), he will say so.
 
 ## Why this matters for the assistant
 
-Technical help should default to Go and Kubernetes idioms. Inference-platform concerns worth
-tracking as they come up: GPU scheduling and node pools, autoscaling (including scale-to-zero),
-batching and throughput vs. latency, model loading and cold starts, multi-tenancy and isolation,
-observability of inference workloads, and cost per token/request.
+Technical help should default to **Go and Kubernetes** idioms — that carries across the move, and
+his [[Home lab]] and personal projects use the same stack.
 
-European cloud provider also implies that data residency, GDPR and digital-sovereignty
-requirements may shape design decisions — relevant context when reviewing architecture.
+**Data / AI platform** concerns are the relevant ones to track from January: data pipelines and
+storage formats, feature and model stores, the training/inference split, GPU scheduling and node
+pools, multi-tenancy and isolation, and cost attribution. [[Schwarz Digits]] is a sovereign-cloud
+organisation whose first customer is its own parent group, so data residency, GDPR and KRITIS-grade
+requirements shape design decisions there even more than at a general public cloud.
+
+The inference-platform experience from the current role is not wasted — it is the adjacent half of
+the same problem, and worth drawing on when discussing the new one.
 
 ## Open questions
 
-- Team shape, and what Keven personally owns vs. contributes to.
-- Which recurring work is worth supporting: on-call, code review, RFCs, incident write-ups,
-  documentation?
-- Is the platform serving third-party customers, internal teams, or both?
-- Which inference stack (vLLM, TGI, Triton, something in-house)?
-- Does he want work knowledge in this vault at all, given it's a personal repo — any employer
-  confidentiality limits to respect?
+- Start date in January, and whether anything before then needs tracking (notice period, handover,
+  leave).
+- Whether he wants work knowledge recorded here **once the new job starts**. The answer for the
+  old job was no, and that does not automatically carry over — worth asking again in January
+  rather than assuming either way.
 
 ## See also
 
-[[About Keven]]
+[[Schwarz Digits]] · [[Michael Wolber]] · [[About Keven]] · [[Home lab]]
