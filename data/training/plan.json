@@ -18,15 +18,18 @@
     "2026-12-05: Workout A machines filled in from the baseline session; increment_kg corrected to",
     "the REAL pin steps at this gym (7/10 kg) - the nominal 2.5 kg does not exist on these machines.",
     "All human-readable strings in this file are English on purpose: the dashboard renders them",
-    "verbatim, so German values would reintroduce a mixed-language page."
+    "verbatim, so German values would reintroduce a mixed-language page.",
+    "2026-12-06: Keven retired the fixed Mon/Wed/Fri schedule. 'days' is now null and",
+    "'day_policy' carries the rule instead: three sessions a week, at least one rest day between",
+    "them, weekdays chosen as life allows. Regularity and recovery gaps are the constraint, not",
+    "the calendar. Adherence was always computed from sessions_per_week, so nothing downstream",
+    "changes; dashboard.py renders day_policy via schedule_label()."
   ],
   "schedule": {
     "sessions_per_week": 3,
-    "days": [
-      "Monday",
-      "Wednesday",
-      "Friday"
-    ],
+    "days": null,
+    "day_policy": "flexible days, min. 1 rest day between sessions",
+    "min_rest_days_between": 1,
     "rotation": [
       "A",
       "B"

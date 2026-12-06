@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-06
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: medium
@@ -21,7 +21,8 @@ baseline exists yet** (see below). It has not yet been run.
 
 ## Status: baseline half-captured — Workout A done 2026-12-05
 
-**Workout A ran on 2026-12-05** (a Saturday, so the Mon/Wed/Fri rotation shifts from here). All
+**Workout A ran on 2026-12-05** (a Saturday — and as of 2026-12-06 the schedule has no fixed
+weekdays at all, so there is no rotation to shift; see *Shape* below). All
 six A slots now have a machine, a setting and a logged working load — see the registry below and
 `data/training/sessions.csv`. Bodyweight recorded: 80.7 kg.
 
@@ -50,6 +51,18 @@ So "RPE 8" meant ~2 RIR on one machine and ~6 RIR on another in the same hour. C
 the first weeks, trust the **rep count against the prescribed range** over his RPE figure when
 deciding whether to add load. The range is observed, the RPE is a guess that is currently
 unreliable.
+
+**His own read, 2026-12-06:** he has to get better at judging effort and expects that to come with
+time — and, asked what else he is judging by feel, he named **muscular load in training**,
+reasoning that it is the same problem as the cardio pacing. That is the right inference and it
+matches the table above, which is the measurement of exactly that. Two things follow:
+
+- The fix is not "estimate harder". While the estimate is unreliable, the **numbers decide**: reps
+  against the prescribed range for load progression, heart rate for cardio intensity (see *Cardio*
+  below). RPE stays logged because its drift over weeks is how the calibration gets measured.
+- Improvement with exposure is the expected course, not optimism — but it is a claim the log can
+  check. Re-read the ramp-stop-vs-working-set gap after a few more sessions rather than assuming
+  it closed.
 
 ## Capturing the baseline — the first full rotation
 
@@ -167,15 +180,23 @@ be progressed far more smoothly than one on a plate-loaded machine.
 
 ## Shape: full-body, 3×/week, two rotations
 
-**Week 1:** A – B – A  **Week 2:** B – A – B  (Mon / Wed / Fri)
+**Week 1:** A – B – A  **Week 2:** B – A – B
+
+**Days are flexible** (Keven's decision, 2026-12-06): three sessions a week with at least one rest
+day between them, on whichever weekdays life allows. The Mon/Wed/Fri written here originally was
+an assumption, not a commitment — his constraint is regularity plus sensible recovery gaps, and the
+rotation is an alternation (A then B then A), so it never depended on the calendar. Recorded
+machine-readably as `schedule.day_policy` in `data/training/plan.json`; `schedule.days` is now
+null. Adherence was always counted as sessions per week, so nothing in the tooling changes.
 
 Every muscle group gets trained **2–3× per week** automatically. Why this shape, in priority order:
 
 1. **Maximum technical exposure** to the loaded compounds — the genuine rate-limiter at this stage.
    More practice reps on a squat pattern is worth more right now than an optimal set distribution.
 2. **Moderate per-session volume**, which protects set quality and keeps sessions 60–70 minutes.
-3. **Robust to a missed session** — skip Wednesday and everything was still trained twice that
-   week. Adherence is the dominant variable, more so alongside smoking cessation.
+3. **Robust to a missed session** — drop the middle session of a week and everything was still
+   trained twice. Adherence is the dominant variable, more so alongside smoking cessation. The
+   flexible-days rule leans on this directly: a session moved by a day or two costs nothing.
 4. Sits comfortably inside what the frequency literature supports, without depending on the
    contested claim that higher frequency is better.
 
@@ -297,7 +318,8 @@ Novices are measurably **bad at judging reps-in-reserve**, and the typical error
 - Taking **machine or isolation** sets to genuine failure is safe and instructive.
 - **Do not** take a barbell squat or bench to failure alone in a commercial gym.
 - Expect RIR estimates to be wrong for the first few months. That is normal and improves with
-  exposure.
+  exposure. Keven's own expectation too (2026-12-06) — the measured evidence of how wrong, and
+  what to use instead meanwhile, is under *Effort calibration, measured 2026-12-05* above.
 
 ## Deloads: reactive, not scheduled
 

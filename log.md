@@ -813,3 +813,39 @@ later fetch because it was called off, not because of a parse failure or a misre
 never confirmed and is now moot), `journal/2026-12-06.md` (`## Assistant notes`). Mon 07 Dec is
 genuinely free. Job-written sections of 2026-12-04/-05 that list the item under *Still open* were
 left untouched per the day-file contract.
+
+## [2026-12-06] journal | Four open prompts answered; fixed training days retired
+Keven answered the four prompts left open by the evening scaffolds of 2026-12-04 and 2026-12-05.
+His answers are in `journal/2026-12-06.md` under `## Looking back at the open prompts`, as bullets
+in his voice; the prompts were ticked in their own day files in this commit. All four prompts in
+the 2026-12-05 scaffold are now closed, and the 2026-12-04 scaffold has none left open.
+
+Ticks and their evidence:
+
+- **2026-12-04, cigarettes:** "Bisher nicht geraucht, laeuft gut!" - 22 days since 2026-11-14,
+  first self-report on how the cessation is going. Recorded on [[Fitness and health]].
+- **2026-12-05, chest press vs. row:** he has to judge effort better and expects that to come with
+  time.
+- **2026-12-05, what else is judged by feel:** muscular load in training, same problem as the
+  cardio pacing. Recorded under *Effort calibration* on [[Training plan]] with the consequence
+  spelled out - while the estimate is unreliable, reps against the range decide load and heart
+  rate decides cardio intensity; RPE stays logged because its drift is how calibration gets
+  measured.
+- **2026-12-05, why Saturday:** he had the time and wanted to start.
+
+**Decision with reach: training days are no longer fixed.** The Mon/Wed/Fri schedule recorded
+2026-12-04 was an assumption; his rule is three sessions a week, regularly, with sensible recovery
+gaps, on whichever weekdays work. Propagated everywhere it was encoded: [[Fitness and health]]
+(Gym section, plus the Saturday first session reframed as a choice rather than slippage),
+[[Training plan]] (*Shape* and the status line; the missed-session argument now carries the
+flexible-days rule), and `data/training/plan.json`, where `schedule.days` became null and
+`schedule.day_policy` ("flexible days, min. 1 rest day between sessions") plus
+`min_rest_days_between: 1` carry the rule. `dashboard.py` gained `schedule_label()` and the three
+sites that joined the weekday list now render the policy - verified on `next`, `overview` and the
+served HTML fragment. Adherence was always computed from `sessions_per_week`, so no number moved.
+Cron prompts were re-read: none encoded the weekdays. Note: `data/training/dashboard.html` is a
+stale artefact from 2026-12-05; the served page renders live, so it is unused.
+
+Also closed on [[Fitness and health]]: two `## Open questions` answered long ago (whether gym
+progress should be tracked in the vault; whether a baseline was worth recording) were resolved
+rather than left standing. The quit-smoking anniversary question stays open.

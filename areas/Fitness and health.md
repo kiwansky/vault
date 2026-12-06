@@ -14,11 +14,21 @@ Keven's health and fitness, as of 2026-12.
 Stopped smoking on **14 November 2026**. Milestones worth acknowledging rather than nagging
 about: 1 month (2026-12-14), 3 months (2027-02-14), 6 months (2027-05-14), 1 year (2027-11-14).
 
+**No relapse as of 2026-12-06** — 22 days in, and his own read is that it is going well (his
+words, when asked: *"Bisher nicht geraucht, läuft gut!"*). First self-report on the subject; the
+vault had nothing on how the cessation was going until then.
+
 ## Gym
 
-Started going to the gym around the same time as quitting. Target: **3 sessions per week**,
-on **Monday / Wednesday / Friday** (confirmed 2026-12-04). Goals: build muscle and general
-fitness.
+Started going to the gym around the same time as quitting. Target: **3 sessions per week**.
+Goals: build muscle and general fitness.
+
+**Training days are deliberately not fixed** (his decision, 2026-12-06, superseding the
+Mon/Wed/Fri assumption recorded 2026-12-04). What matters is that he goes **regularly** and that
+there are **sensible recovery gaps** between sessions — not which weekdays they land on. The first
+session falling on a Saturday was him using the time he had rather than waiting for a plan date.
+Consequence for the tooling: `data/training/plan.json` no longer names weekdays, and adherence is
+counted as sessions per week ([[Training plan]]).
 
 ### Tracking (set up 2026-12-04)
 
@@ -44,7 +54,8 @@ it is is still unrecorded (see below).
 
 ### Baseline — half captured (2026-12-05)
 
-**First session done 2026-12-05**, a Saturday rather than the planned Monday. Workout A's six
+**First session done 2026-12-05**, a Saturday — by choice, not by slippage: he had the time and
+wanted to start (see the flexible-days decision above). Workout A's six
 slots all have a machine, a setting and a working load; bodyweight recorded at **80.7 kg**.
 Workout B has never been run, so six movement patterns are still unmeasured — that is the rest of
 the baseline.
@@ -67,7 +78,7 @@ Until this exists there is no baseline, so early progress claims cannot be made.
 
 ### Programme
 
-**[[Training plan]]** — a generic full-body A/B template, 3×/week (Mon/Wed/Fri), chosen
+**[[Training plan]]** — a generic full-body A/B template, 3×/week on flexible days, chosen
 2026-12-04 over a named routine so it can be matched to his gym's equipment. Double progression,
 1–3 RIR, reactive deloads only. Not yet started: starting loads need the baseline above.
 
@@ -134,9 +145,13 @@ occasions under 20 g when he reports the breakdown.
 
 ## Open questions
 
-- Does he want gym sessions and progress tracked in the vault, or is that handled elsewhere?
-- Any current programme or lifts worth recording a baseline for?
-- Is the quit-smoking anniversary something he wants noted, or left alone?
+- Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the
+  2026-12-04 journal prompt about the cessation willingly, so asking is evidently not unwelcome —
+  but whether he wants the dated milestones surfaced is still unconfirmed.)
+
+Answered since, kept here only as a record of what closed: whether gym progress should be tracked
+in the vault at all (yes — tracking built 2026-12-04) and whether a baseline was worth recording
+(yes — protocol in [[Training plan]], half captured 2026-12-05).
 
 ## See also
 
