@@ -96,8 +96,37 @@ which is still recognised.
 As of 2026-12-06, 14:30, no scaffold has been written by the job itself in the new shape; the
 first is due that evening.
 
+## Sharing a hostname with the WebUI
+
+The dashboard lives on the same hostname as the Hermes WebUI, and the WebUI installs a service
+worker that covers the whole hostname. That caused two problems, both found on 2026-12-06 after
+Keven reported that the sign-in dialog did not open on his phone.
+
+- **No sign-in dialog.** The worker loads every page on the hostname itself, and a browser does
+  not show the password dialog for a request made by a service worker; the "sign-in required"
+  page just appeared. The dashboard now asks for the password at one address, `/vault/login`,
+  which the worker leaves alone, and every other page redirects there until the browser is
+  signed in. HTTP Basic, Keven's choice, is unchanged.
+- **A copy of the last page kept on the device.** The worker stored the most recently opened
+  vault page as the WebUI's offline page and would have shown it without any sign-in while the
+  server was unreachable. Pages are now sent in a form the worker cannot store. By the same
+  mechanism this will have applied to the earlier `/gym` page too; that was not checked.
+
+What was checked and what was not: with the WebUI's actual worker in front of a test copy of the
+dashboard, in Chrome, the sign-in address is loaded by the browser itself, pages load through the
+worker once signed in, and the worker no longer keeps a copy. The dialog itself could not be
+observed, because the test browser has no window to show one, and nothing was tested on the
+phone. That the worker is the cause on the phone is an inference from the server log (the
+phone's requests arrived and were answered with the challenge) and from how the worker behaves.
+
+The fix depends on a rule inside the WebUI's worker that could change with an update. Mechanics
+and what to check if the dialog disappears again are in `/workspace/native-deployment.md`.
+
 ## Open questions
 
+- Should the dashboard move to a hostname of its own? A service worker cannot reach across
+  hostnames, so both problems above would be gone for good rather than worked around. It needs a
+  name in the home-lab registry, which Keven deploys, and changes the addresses he asked for.
 - Which section comes next?
 
 ## See also

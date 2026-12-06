@@ -849,3 +849,27 @@ stale artefact from 2026-12-05; the served page renders live, so it is unused.
 Also closed on [[Fitness and health]]: two `## Open questions` answered long ago (whether gym
 progress should be tracked in the vault; whether a baseline was worth recording) were resolved
 rather than left standing. The quit-smoking anniversary question stays open.
+
+## [2026-12-06] decision | Vault dashboard: sign-in moved to one address, pages made unstorable
+Keven reported that the sign-in dialog for the [[Vault dashboard]] did not open on his phone. The
+server log showed the phone's requests arriving and being answered with the password challenge,
+so the browser was receiving it and not prompting.
+
+Cause, inferred and not confirmed on the phone: the Hermes WebUI on the same hostname installs a
+service worker covering the whole hostname. It loads every page itself, `/vault` included, and a
+browser does not show the Basic-auth dialog for a request made by a service worker.
+
+Two changes to `tools/vault_server.py`, both recorded on [[Vault dashboard]] under *Sharing a
+hostname with the WebUI* and in `native-deployment.md`:
+
+- The password is now asked for only at `/vault/login`, an address that worker leaves alone;
+  every other page redirects there until the browser is signed in. Still HTTP Basic.
+- Pages are sent with `Vary: *`. Testing showed the worker had been keeping a copy of the last
+  vault page opened and would serve it without sign-in when the server was unreachable.
+
+Checked with the WebUI's real worker in front of a test copy of the dashboard, in Chrome. Not
+checked: the dialog itself (the test browser cannot display one) and anything on the phone.
+
+New open question on the page: whether the dashboard should get a hostname of its own, which
+would remove both problems instead of working around them. That needs a home-lab registry entry
+and is his decision.
