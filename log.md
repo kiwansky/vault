@@ -873,3 +873,18 @@ checked: the dialog itself (the test browser cannot display one) and anything on
 New open question on the page: whether the dashboard should get a hostname of its own, which
 would remove both problems instead of working around them. That needs a home-lab registry entry
 and is his decision.
+
+## [2026-12-06] journal | Lunch logged, second dog walk
+Two items appended inside `## The day`: 2 portions of spaghetti for lunch ("same as yesterday"),
+and a second walk with [[Sam]].
+
+`data/nutrition/protein.csv` gained the lunch via `nutrition.py meal`: **64 g, estimated** —
+carried over from the 2026-12-05 lunch row he pointed at (2 portions vegan Spaghetti Bolognese,
+Ruegenwalder vegan Muehlen Hack ~180 g, a little Parmesan), with a note saying the grams were
+carried over rather than re-derived, so a later reader cannot mistake it for a fresh estimate.
+Day stands at **133 g across 3 meals** against a derived 129-162 g band (1.6-2.0 g/kg at 80.9 kg,
+W49 average) - in target at 1.64 g/kg, softest meal estimated.
+
+Not logged: no cardio row for the walk. He reported it as a dog walk, not a session, and there is
+no duration or heart rate - the week's owed easy session stays owed rather than being credited to
+an unmeasured walk.
