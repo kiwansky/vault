@@ -31,6 +31,7 @@ Day-to-day stack: **Kubernetes** and **Go**. See [[Work]].
 - Gaming.
 - Owns an **e-cargo bike**, kept in the building's Tiefgarage — see
   [[Cargo bike wall anchor]].
+- [[Household]] — the flat, its appliances (incl. the robot vacuum *Rocky*) and recurring chores.
 
 ## How he wants the assistant to work
 

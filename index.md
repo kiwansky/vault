@@ -59,6 +59,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Training plan]] — full-body A/B template, 3x/week; progression, tracking, dashboard
 - [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
+- [[Household]] — the flat, Tiefgarage space, appliances (robot vacuum *Rocky*), recurring chores.
 
 ## Sources
 

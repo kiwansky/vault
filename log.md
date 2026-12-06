@@ -713,3 +713,18 @@ and Sam's birthday — he turns 7. Morning-brief and calendar sections left unto
 Propagated: [[Sam]]'s age open question is **closed** — birthday 6 December, born 2019-12-06,
 recorded with provenance; `index.md` one-liner carries the birth date. Heike's and Hartmuth's pages
 note a second consecutive day of the visit (breakfast again), so the stay spanned the weekend.
+
+## [2026-12-06] journal | Housework batch, and a new Household area
+Five more items appended inside the same `## The day` section (one section per rolling day, not a
+heading per batch): 1 kg hummus made, 500 g of it a Mitbringsel for tonight's Nikolaus Feier;
+laundry; Rocky sent round to vacuum; bed made; bins out.
+
+Harvested one real fact from the routine: **Rocky**, their named robot vacuum and mop, was unknown
+to the vault. No household page existed to own it, so created `areas/Household.md` — the flat, the
+Tiefgarage parking space and e-cargo bike, Bob the Hausmeister, the H2C, and Rocky — pulling
+together facts that were scattered across [[About Keven]] and [[Cargo bike wall anchor]]. Linked
+from both plus `index.md`. Open questions on it: Rocky's make/model, whether it mops in normal use,
+chore split, appliance service dates.
+
+No protein row for the hummus: he made it, he did not say he ate any, and `data/` takes no invented
+rows.
