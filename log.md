@@ -1138,3 +1138,22 @@ of truth for a data class, check whether this agent can actually *read* it. "Aut
 "reachable by the thing that has to answer the question" are different properties, and conflating
 them cost a full reversal across schema, skill, five pages and memory inside one day. Recorded in
 the skill so the next such proposal gets the check before the rule.
+
+## [2026-12-06] journal | Prompt tick, and the easy cardio session expires tonight
+Ticked the evening prompt his 22:00 message answered (what he ate at the party) - it should have
+been ticked in the commit that wrote the answer, not in a later pass. The tick is where "closed" is
+stored and the dashboard counts the unticked ones, so a late tick means the dashboard reported one
+too many open prompts for half an hour.
+
+Two prompts are left **deliberately unticked because each has a live unanswered half**: "how was
+the party, and who is Jule" (Jule answered in full - [[Julia Proest]] now has a page; how it went
+not reported) and "when do I go, and do I pick the machines beforehand" (the machines question is
+settled - chosen live at Fit In - the timing is not). Ticking a half-answered prompt would record
+his silence as an answer.
+
+**Finding worth more than the tick: the owed easy cardio session expires tonight.** The training
+week is ISO W49, which ends today - it is Sunday - and `training.py report` shows W49 with exactly
+one cardio session, the 2026-12-05 threshold run. So the "1 of 2 done, 0 easy" the morning brief
+and evening scaffold have both carried all day is not a task for later this week; there is no later
+this week. It lapses at midnight unless he walks tonight. Reported to him rather than silently
+rolled into next week, because a target that quietly re-bases is a target that never binds.
