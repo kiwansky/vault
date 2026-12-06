@@ -670,3 +670,15 @@ on their own space in the building's Tiefgarage against theft. Filed as
 the inbox line removed in favour of the page. Open questions on it include the one most likely to
 block: whether drilling in a shared garage needs landlord/WEG approval. Also recorded that the
 household owns an e-cargo bike, which the vault did not know.
+
+## [2026-12-06] decision | Wandanker: permission in writing, wall mount, caretaker helping
+Keven supplied the blockers' answers the same day the page was filed. Landlord approval for
+drilling in the Tiefgarage obtained **in writing by email** - he asked for it deliberately. The
+adjacent neighbours already have an anchor in the same wall, which settles substrate and mount
+type by precedent. Security bolts ship with the anchor, and the caretaker **Bob** offered to help
+mount it and owns the machines.
+
+[[Cargo bike wall anchor]] raised to confidence: high; the three open questions those answers
+closed were removed rather than left standing, and what remains is procurement plus the lock and
+insurance pairing. Bob recorded under a `## People` note, not as a page: only a first name is
+known and the schema requires a full canonical name on first write.

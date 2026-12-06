@@ -49,7 +49,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band; he plays bass (also piano).
-- [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; Bauhaus callback due.
+- [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
+  awaiting the part.
 
 ## Areas
 
