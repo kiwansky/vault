@@ -51,16 +51,16 @@ Calendar entries suggest this is partly social and partly commissioned work:
 - "3D Druck Session: Sven und Jana" (2026-11-11)
 - "Prototypen Übergabe: Sven" (2026-11-13) — *prototype handover*
 
-So **Sven** may be a collaborator or client for prototype work. Unconfirmed — ask rather than
-assume.
+So **[[Sven Klein]]** may be a collaborator or client for prototype work — he has a page since
+2026-12-03 ([[Jana Putrenkow]] is his partner). Whether the prototype work is a favour,
+collaboration or commission is still unconfirmed; the question is tracked on his page.
 
 ## Open questions
 
 - What does he print: functional parts, prototypes for others, models, upgrades?
-- Who is Sven, and is the prototype work a side project or a favour?
 - Filament stock and preferred materials worth tracking?
 - Any CAD toolchain in use?
 
 ## See also
 
-[[About Keven]]
+[[About Keven]] · [[Sven Klein]] · [[Jana Putrenkow]]

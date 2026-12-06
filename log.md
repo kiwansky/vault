@@ -1200,3 +1200,23 @@ counted differently. Worth noting because it is the user, not the schema, choosi
 record over the flattering one.
 
 W50 starts with Workout B tomorrow at Fit In; seven slots get filled live.
+
+## [2026-12-06] query | Gap sweep: 42 open questions on 21 pages, one stale contradiction fixed
+Second sweep of the vault's own `## Open questions` today, run before answering because five pages
+changed since the morning pass. Grouped by cost-to-answer rather than listed flat.
+
+**Fixed in passing, the same class of defect the morning sweep found with Milena:**
+`areas/3D printing.md` asked *"Who is Sven?"* while [[Sven Klein]] has had a `confidence: high`
+page since 2026-12-03 - and the area page did not even wikilink him, so the graph showed no edge
+between Keven's main hobby and the friend who shares it. Question deleted, the mention turned into
+links to [[Sven Klein]] and [[Jana Putrenkow]], `## See also` extended. The duplicate
+prototype-handover question now lives only on Sven's page, which owns it.
+
+That is twice in one day that a question outlived its answer because answers get filed on a
+different page than the question. Worth watching as a pattern: the open-questions list is written
+once and closed by hand, so every new page should prompt a grep for questions it just answered.
+
+Reported to him as four groups: one-answer-fills-several (birthdays, the Pradths' occupations,
+Marco's instrument), blocking something concrete (nothing today - Workout B's slots close by
+training tomorrow), waiting on an external event (Bauhaus callback, Memex ingest), and deliberately
+not asked (the five `areas/Work.md` questions plus the work-shaped ones on [[About Keven]]).
