@@ -194,13 +194,42 @@ Yuvomi does not hold these, so the rule does not touch them:
   decision — the confidence semantics and the `amend` workflow would be lost.
 - Everything in `wiki/`, `areas/` and `queries/` that is reasoning rather than a record.
 
-### Writing to Yuvomi
+### Writing to Yuvomi — allowed on all modules, but only as an action
 
-Reading is the default and the sync direction. **Writing is a separate capability**, limited to
-acting on an explicit request ("add milk to the shopping list", "put that on the task board") —
-never as a background reconciliation, and never to push a vault page's content into Yuvomi. If
-the API token has no write scope, say so plainly instead of recording the item in the vault as a
-substitute: a task written to a wiki page is precisely the duplicate this rule forbids.
+The API token carries **read and write on every module** (Keven's decision, 2026-12-07). That does
+**not** make the sync bidirectional. The rule is about what triggers a write:
+
+- **Write when he asks**, explicitly or by standing instruction — "add milk to the list", "put
+  that on the board", or the task-completion loop below.
+- **Never write as a background reconciliation**, and never push a vault page's content into
+  Yuvomi. No job walks the vault and "fixes" Yuvomi to match. The vault is downstream, always.
+- **Finance and health modules are in scope but are not casual.** Write there only on an
+  unmistakable, specific request — never as a side effect of tidying something else.
+
+### The task-completion loop (Keven's design, 2026-12-07)
+
+This is the one place writing happens routinely, and it runs in both directions **without** making
+the vault a source:
+
+**He tells a session he did something.** Journal it as usual, in his voice. Then **check Yuvomi
+for a matching task and tick it off there** if one exists. Say so briefly; do not ask permission
+for each one. If nothing matches, do nothing in Yuvomi — do not create a completed task to tidy
+the record.
+
+**He completes something in Yuvomi without mentioning it.** It lands in his journal eventually, by
+a scheduled pass. Conventions, because this writes into *his* section of a day file:
+
+- **It goes in his day entry as a bullet, in his voice** — the same treatment as anything he
+  reports himself (see *Journaling*). It does **not** get a reserved heading or a machine-looking
+  block: a completed task is a fact about his day, not an assistant note.
+- **Record only what Yuvomi actually states** — the task and that it was completed. The hour, the
+  circumstances and how it felt are unknown; inventing them would be fabrication under the hard
+  rules, however natural the sentence would read.
+- **Deduplication is state, not inference.** A completion already journalled — whether he
+  mentioned it or the pass imported it — must not be written twice, so the pass keeps a record of
+  which Yuvomi item IDs have reached the journal. That state lives outside the vault; it is
+  bookkeeping, not knowledge.
+- Keep it to the task itself. A day file is not a changelog of the task board.
 
 ### When Yuvomi is unreachable
 
@@ -340,6 +369,9 @@ side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
   Applies to his entries; the cron sections (morning brief, evening scaffold) keep their own shape.
 - Pull durable material out of journal entries into the wiki (a decision, a person, a project
   update) and link it. The journal is the capture surface; the wiki is where it compounds.
+- **Completed [[Yuvomi]] tasks become bullets in his entry too**, in his voice, whether he reported
+  them or a scheduled pass found them — see *The task-completion loop* above for the conventions
+  and the deduplication rule.
 - Don't moralise, don't cheerlead, and don't push him to journal on a day he doesn't want to.
 
 ### Day file format

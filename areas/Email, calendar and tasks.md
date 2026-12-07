@@ -27,27 +27,42 @@ one any session can consult.
 **The decision:** appointments reach this system **only through [[Yuvomi]]** from now on. Keven's
 call, 2026-12-07, alongside making Yuvomi the single source for household records (`AGENTS.md`).
 
-**Not yet built.** As of 2026-12-07 `agenda.py` still reads a **published `.ics` feed** from
-Proton Calendar (Europe/Berlin) — it resolves timed, all-day and recurring events including
-`FREQ=YEARLY`, and falls back to a local cache when the network is down. The feed URL is a
-read-secret held outside the vault and never committed. That is the path being replaced, and
-until the cutover it is still the path in use.
+**Where they originate, decided the same day: Proton stays Keven's front end**, and Yuvomi
+subscribes to its published feed read-only. [[Fabiola Papke]]'s workflow and the phone calendars
+are untouched; the household moves nothing. The chain is therefore
+**Proton → Yuvomi → Hermes**, and the two consequences below are the price of that choice.
 
-**What the cutover needs, and why it is not a one-line change:**
+**Not yet built.** As of 2026-12-07 `agenda.py` still reads the **published `.ics` feed** from
+Proton Calendar (Europe/Berlin) directly — it resolves timed, all-day and recurring events
+including `FREQ=YEARLY`, and falls back to a local cache when the network is down. The feed URL is
+a read-secret held outside the vault and never committed. That is the path being replaced.
 
-- **Where appointments originate is still open** (see Open questions). If Proton stays Keven's
-  front end and Yuvomi subscribes to its ICS feed, the chain becomes Proton → Yuvomi → Hermes:
-  **two hops, and the middle one can go stale silently.** That is the same failure mode the
-  Yuvomi backup age-check exists to prevent — a subscription that stops refreshing yields a
-  plausible, wrong calendar rather than an error. If instead appointments are created *in* Yuvomi,
-  there is one hop and no staleness question at all.
-- **Whether subscribed ICS events are even exposed through the API is unverified.** Yuvomi may
-  treat them as a separate read-only layer rather than returning them from an events query. This
-  is the first thing to test once a token exists, because the whole design depends on it.
-- **A staleness assertion replaces the current cache fallback.** `agenda.py`'s "fall back to the
-  last good copy" is correct against a direct feed and *wrong* against a mirror: it would mask
-  exactly the failure above. Reading Yuvomi needs a freshness check instead, and must say the
-  source is stale rather than answer from it.
+### The gate: does the API expose subscribed events at all?
+
+**Unverified, and the whole plan depends on it.** Yuvomi may treat an ICS subscription as a
+display-only layer rather than returning its events from an events query. If it does, appointments
+*cannot* reach this system through Yuvomi with Proton as the front end, and the decision has to be
+revisited — either Yuvomi owns appointments after all, or the calendar keeps its direct Proton
+path as a documented exception. **Test this first, before any code changes.**
+
+### The staleness window is a real regression, and it is accepted knowingly
+
+Today's path is direct, so the agenda is always current. A mirror refreshes on Yuvomi's own
+schedule, so after the cutover **an appointment added in Proton this morning may not be visible
+to the morning brief** until the subscription next refreshes. For a same-day calendar that matters
+more than it sounds.
+
+Two things follow:
+
+- **`agenda.py`'s cache fallback must go.** "Fall back to the last good copy" is correct against a
+  direct feed and **wrong** against a mirror: it would mask exactly the failure this hop
+  introduces — a subscription that quietly stops refreshing yields a plausible, wrong calendar
+  rather than an error. Same failure class as the Yuvomi backup age-check.
+- **Proposed mitigation, not yet agreed:** take the *data* from Yuvomi, as the rule requires, but
+  keep reading the Proton feed as an **independent freshness check only** — compare the two and
+  warn when the mirror has drifted. That honours "only through Yuvomi" for what reaches the vault,
+  while catching the one failure the extra hop creates. The alternative is to find and record
+  Yuvomi's refresh interval and simply live inside it.
 
 Two consequences that already hold and survive the cutover:
 
@@ -80,16 +95,10 @@ inbox line deleted in the same pass — one owner per pending item, never both.
 
 ## Open questions
 
-- **Where do appointments originate?** Either Proton stays the front end and Yuvomi subscribes to
-  its feed read-only (two hops, staleness risk, Fabiola keeps her current workflow), or they are
-  created in Yuvomi and Proton becomes a mirror or is dropped (one hop, no staleness, but the
-  household has to move). This is the decision the calendar cutover waits on, and it is the only
-  expensive-to-reverse part.
-- **Read-only or read-write?** The sync is unidirectional by decision, but acting on request
-  ("add milk to the list") is a separate capability needing write scopes on specific modules.
-- **Where do auto-imported completed tasks go in a day file?** The three assistant headings are a
-  contract and the rest of the file is Keven's voice; a machine-written task list fits neither
-  without a deliberate choice.
+- **Does Yuvomi's API return events from an ICS subscription?** The gate above. If not, the
+  Proton-as-front-end decision cannot deliver the calendar and has to be reopened.
+- **How is the mirror's staleness handled** — an independent freshness check against the Proton
+  feed, or living inside a measured refresh interval? Proposal above, undecided.
 - What is still left on the Google side, and is there a date by which the migration should be
   finished?
 

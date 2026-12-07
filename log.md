@@ -1837,3 +1837,42 @@ finding is that the cutover is **not** a one-line source swap:
   keep them as a separate read-only layer. First thing to test once a token exists.
 - `agenda.py`'s cache fallback is right against a direct feed and **wrong** against a mirror: it
   would mask exactly that staleness. It needs a freshness assertion instead.
+
+## [2026-12-07] decision | Yuvomi integration: scope, calendar origin and the completion loop
+The three blocking questions answered, so the integration has a design rather than a wish.
+
+**Scope: read and write on every module.** Broader than I would have started with — I suggested
+read-only first, or write limited to tasks and shopping. His call stands and avoids a second setup
+round, so the guardrail moved from *scope* to *trigger*: writes happen as actions on request or
+standing instruction, never as background reconciliation, and nothing ever pushes vault content
+into Yuvomi. Finance and health are in scope but explicitly not casual. `AGENTS.md` gained
+*Writing to Yuvomi — allowed on all modules, but only as an action*.
+
+**Calendar: Proton stays the front end**, Yuvomi subscribes read-only, Hermes reads Yuvomi. He
+chose the option that keeps [[Fabiola Papke]] and the phones untouched, knowing the cost, and that
+is a defensible trade. Recorded honestly on [[Email, calendar and tasks]] rather than softened:
+
+- **A hard gate first.** Whether Yuvomi's API returns events that came from an ICS *subscription*
+  is unverified. If it treats them as display-only, this exact configuration cannot deliver the
+  calendar and the decision reopens. Test before touching code.
+- **A real regression, accepted knowingly.** Today `agenda.py` reads Proton directly and is always
+  current; through a mirror, an appointment added this morning may be invisible to the morning
+  brief until the subscription refreshes.
+- **The cache fallback has to go.** "Last good copy" is correct against a direct feed and actively
+  harmful against a mirror — it masks the one failure the extra hop introduces. Proposed instead:
+  take the data from Yuvomi as the rule requires, but keep reading the Proton feed as an
+  *independent freshness check* and warn on drift. Undecided.
+
+**The completion loop is his design and it is better than what I offered.** I had framed the
+journal question as "which heading does a machine-written task list get" and offered three
+answers. He reframed it: when he tells a session he did something, journal it as usual **and tick
+the matching task off in Yuvomi**; when he completes something there without saying so, it lands
+in his day entry eventually. So nothing machine-shaped is ever appended — the entry is a bullet in
+his voice like any other — and the day-file contract needs no fourth reserved heading. The problem
+dissolved rather than being decided.
+
+Conventions written down because this writes into *his* section: record only what Yuvomi states
+(the task and that it is done — not the hour, not how it felt, which would be fabrication under
+the hard rules however natural it reads), keep it to the task rather than a changelog of the
+board, and deduplicate from a **state file of item IDs outside the vault**, since "unless I
+already told you" is bookkeeping, not inference.

@@ -162,26 +162,25 @@ proves it exists but not its transport; testable in one call once a token exists
 months and roughly 30 releases behind the 2.98.0 running here. Treat it as orientation and the
 instance's own `/openapi.json` as truth.
 
-### Two decisions that have to be made before building, not during
+### The three decisions, settled 2026-12-07
 
-**The journal day-file format is a contract, and auto-import collides with it.** `AGENTS.md`
-reserves exactly three level-2 headings for the assistant — `## Morning brief`, `## Evening`,
-`## Assistant notes` — and states that *every other* level-2 section is Keven's entry, in his
-voice. A job that appends completed Yuvomi tasks therefore cannot invent a heading and must not
-write under his. Either it goes under `## Assistant notes`, or the schema gains a fourth reserved
-heading deliberately. A machine-generated task list is also not his voice, which is the real
-reason this is a schema question rather than an implementation detail.
+**Scope: read and write on every module.** The sync stays unidirectional — Yuvomi → vault, never
+the reverse — but writes are allowed as *actions on request*, not as reconciliation. Finance and
+health are in scope but not casual. Rules in `AGENTS.md`, *Writing to Yuvomi*.
 
-**Birthdays in Yuvomi would be a third copy.** The vault already took a documented loss on
-contact-data duplication: Proton Contacts is authoritative and unreadable by this agent, the
-vault records the fields anyway with attribution, and **Proton wins any conflict** (`AGENTS.md`).
-Moving birthdays into Yuvomi adds a third place that accepts writes for the same field. That may
-well be the right call — Yuvomi is readable by the agent, which Proton is not — but the ownership
-rule has to be rewritten rather than left to drift.
+**Calendar: Proton stays the front end**, Yuvomi subscribes to its feed read-only, Hermes reads
+Yuvomi. Fabiola's workflow is untouched. The cost is a two-hop chain with a staleness window and
+a hard gate — whether the API returns subscribed events at all. See [[Email, calendar and tasks]].
 
-Deduplication also needs state: "integrate it unless I already told you" requires remembering
-which Yuvomi items have already reached the journal, which is a small state file, not something
-inferable from the vault.
+**Task completion is a loop, not an import.** Keven's own design, and better than the heading
+question it replaced: when he tells a session he did something, it is journalled as usual *and*
+the matching Yuvomi task is ticked off there; when he completes something in Yuvomi without
+saying so, a scheduled pass folds it into his day entry as a bullet in his voice. No reserved
+heading, no machine-looking block — a completed task is a fact about his day. Deduplication is a
+state file of item IDs outside the vault; conventions in `AGENTS.md`, *The task-completion loop*.
+
+The journal-heading problem therefore dissolved: nothing machine-shaped is appended, so the
+day-file contract needs no fourth reserved heading.
 
 ## Fragilities
 
