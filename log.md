@@ -1973,3 +1973,88 @@ Deduplication state is at `~/.hermes/state/yuvomi-journalled.json`, outside the 
 is bookkeeping. **Keyed on the completion id, not the task id** — a recurring task completes many
 times and each completion is its own event, so a task-keyed file would silently swallow every
 repeat after the first.
+
+## [2026-12-07] journal | Four prompts answered; the cable finding revised by his own account
+He worked through all four of the evening prompts the same night. Ticked in `## Evening`, answers
+written as bullets in his section of the day file.
+
+**The second answer overturns this page's own hypothesis, and that is the entry's point.** The
+vault had proposed a *perceptual* mechanism for why he underestimates effort on cables: constant
+smooth resistance, no mass to decelerate, no visible plate stack, so the cues that say "heavy" are
+absent. He said instead: *"Ich bin am Kabelzug recht unsicher was die Ausführung angeht."* He stops
+because he does not trust the movement yet, not because he misreads the load.
+
+His explanation is better on two counts. It explains the same seven data points without any claim
+about proprioception, and he has direct access to the experience where the page had only numbers.
+**It also predicts differently, which is what makes it useful:** technique uncertainty fades as
+movements become familiar, so the cable error should *shrink* over the next sessions, while a
+perceptual deficit would persist. The open item now says to read the direction of the error, not
+just its size — the next full rotation settles it without further argument.
+
+The practical consequence changes too. Read as a perception problem, the fix is to load more
+aggressively to compensate; read as unfamiliarity, the load is not what to push and reps at a
+manageable weight are the answer — which is what the plan's rep ranges already prescribe. Noted
+without acting on it: the CLOSED *in-person form coaching* item sets its own trigger as "technique
+problems … show up in the log", and a self-reported execution doubt is a partial match. It stays
+closed per his 2026-12-04 instruction; recorded only so the trigger is traceable.
+
+**The cardio rule was reworded, as this vault predicted it would have to be.** It said "keep it
+away from leg-session days where practical", and on 2026-12-07 the page already noted that if the
+pattern repeated, "the rule needs rewording rather than his schedule needing to bend". It repeated
+the same evening: asked where the owed easy session goes, he answered *"am liebsten nach dem
+nächsten Workout"*. The rule now reads **do not put a hard run *before* leg work; the same day
+after lifting is fine** — which is what the constraint always meant. A rule that makes the normal
+case look like a deviation every week is the wrong rule.
+
+Two answers needed no vault change: he felt good in the evening, workout noticeable but not
+unpleasant; and the collagen in the KoRo bar needs no follow-up sweep of the protein shelf — "jetzt
+weiß ich ja Bescheid". The shelf-check idea is dropped rather than parked.
+
+## [2026-12-07] decision | Bauhaus chase and Bob Bopp become Yuvomi records
+Bauhaus never called back. On his instruction the chase is a **dated task in [[Yuvomi]]** (task 12,
+due 2026-12-08, assigned to him) rather than a line on [[Cargo bike wall anchor]] — correct under
+the new split: a commitment with a date is a record, and the board is what the morning brief reads,
+while a page is not scanned for obligations.
+
+**Bob's surname is Bopp**, remembered 2026-12-07, which closes an open question that had been
+blocking a person page. He is now a Yuvomi contact in the `craftsman` category. Two judgements:
+
+- **The first name stays unwritten.** Keven thinks it may be Oliver and said so with explicit
+  uncertainty, so it is in the contact's notes as unconfirmed and in neither name field. A guessed
+  first name would be indistinguishable from a known one once stored.
+- **Still no vault person page, deliberately.** The naming rule wants the full canonical name on
+  first write, and "Bob Bopp" may yet be "Oliver Bopp"; creating it now risks a
+  retirement-and-relink, while waiting costs one answer. The relationship stays on the project
+  page, which is vault material anyway — Yuvomi holds the record, the vault holds why he matters.
+
+**A Yuvomi write-path bug, found by verifying instead of trusting the response.** `job_title`,
+`nickname` and `last_name` are returned by the contacts API and accepted on write without error,
+but **not persisted** — a `GET` afterwards shows them still `null`. Two related findings: the write
+format is **camelCase** (`jobTitle`, `lastName`), not the snake_case the responses use, and
+`lastName` carries a `dependentRequired` constraint on `firstName`, so the name parts can only be
+set as a pair. The role therefore had to go in the `name` field to be visible at all, which is
+recorded in the contact's notes so a later reader does not "tidy" it back out. General lesson, now
+in the skill: on a write API, read the record back before reporting success.
+
+## [2026-12-07] lint | vault.iwansky.dev is fully gated; the /gym note was stale
+Asked to make sure every page under the new hostname is secured. **It already is, and nothing
+needed changing** — but the claim was tested by unauthenticated request rather than by reading the
+code, because those two can disagree and only one of them is what a stranger meets. Table of
+results on [[Vault dashboard]].
+
+The standing note that `/gym` had no password was **stale**: it was folded into `/health` when the
+training dashboard moved, and the chain now ends at a 401. Following redirects to the end is the
+check that matters; a 308 on its own says nothing about what comes after it. Two details worth
+keeping: an unknown path redirects to sign-in rather than answering 404, so the gate does not leak
+which pages exist; and `/healthz` is the single open endpoint, returning `ok` and nothing from the
+vault.
+
+The reason there was nothing to fix is the earlier design decision, not luck: auth lives **in the
+application** and fails closed, so a missing proxy middleware cannot expose the service. Traefik
+was never what was protecting it.
+
+Also corrected on [[Household]]: it still said Yuvomi was "not in use yet", which the live board
+contradicted — eleven tasks, four completed that day, birthdays and a contact. The genuinely open
+part is narrower and now stated as such: whether [[Fabiola Papke]] uses it. The two laundry tasks
+sitting unassigned where every other task names Keven are the first evidence that the shared half
+is unsettled.

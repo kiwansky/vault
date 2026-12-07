@@ -106,11 +106,39 @@ Read with 2026-12-05 (Chest Press overshot, Seated Row undershot — both select
 that survives is: **he underestimates effort badly on cables and judges plate-loaded and pin
 machines roughly correctly.**
 
-The mechanism is plausible and worth stating, because it predicts rather than just describes. A
-cable gives constant, smooth resistance with no mass to decelerate and no visible plate stack
-moving — the proprioceptive cues that say "this is heavy" are mostly absent. A plate-loaded sled
-delivers inertia, a direct line of force and a visible load. So the cue his judgement leans on is
-present on one and missing on the other.
+### His own explanation supersedes the proposed mechanism — 2026-12-07
+
+**Asked that evening, he answered: "Ich bin am Kabelzug recht unsicher was die Ausführung angeht,
+vielleicht hängt es damit zusammen."** That is a better explanation than the one below, and it was
+available only from him.
+
+The mechanism proposed here was *perceptual*: a cable gives constant, smooth resistance with no
+mass to decelerate and no visible plate stack moving, so the proprioceptive cues that say "this is
+heavy" are mostly absent, while a plate-loaded sled delivers inertia, a direct line of force and a
+visible load. Plausible, and it predicted the split correctly.
+
+But his account points at something simpler: **he stops because he does not yet trust the
+movement, not because the muscle is close to done.** On an unfamiliar cable exercise the limiter is
+confidence in the execution; the plate-loaded press is a short, obvious push he can read. That
+explains the same data with no claim about proprioception at all, and he has direct access to the
+experience where this page only had seven numbers.
+
+**The two explanations make different predictions, which settles it without guessing.** Technique
+uncertainty **fades** as the movements become familiar, so the cable error should shrink over the
+next few sessions. A perceptual deficit in how cables feel would **persist** indefinitely. The
+next full rotation therefore distinguishes them — that is what to watch, rather than re-arguing it.
+
+**What changes in practice:** nothing about the two rules below, but their reason changes, and so
+does the real fix. If the cause is familiarity, the answer is reps at a manageable load to groove
+the pattern — which is exactly what the plan's 3 × 5–8 and 2 × 10–15 ranges already do — and the
+load is not the thing to push hardest right now. Treating it as a perception problem would have
+meant loading more aggressively to compensate, which on a movement he is unsure of is the wrong
+direction.
+
+Noted for the record, not as a proposal: the CLOSED *in-person form coaching* item under
+*Open items* sets its own trigger as "technique problems or pain show up in the log". A
+self-reported uncertainty about execution is a partial match. It stays closed — he asked for it not
+to be re-raised unprompted (2026-12-04) — and this is recorded only so the trigger is traceable.
 
 Two consequences, both already applied above:
 
@@ -460,7 +488,21 @@ clearly degraded sleep and recovery. Then take one week at ~60% of normal load o
 ## Cardio
 
 Two easy sessions per week for the general-fitness goal and cardiovascular health — one 15–30 min
-low-intensity, one 10–15 min harder. Keep it away from leg-session days where practical.
+low-intensity, one 10–15 min harder. **Do not put a hard run *before* leg work; the same day after
+lifting is fine.**
+
+> **Reworded 2026-12-07.** This said "keep it away from leg-session days where practical", and
+> that wording failed twice in two weeks — first on 2026-12-07 when the hard session followed
+> Workout B, then the same evening when Keven chose to put the owed easy session **right after the
+> next workout** ("am liebsten nach dem nächsten Workout"). The constraint exists to protect
+> leg-session quality, which only a hard run *beforehand* threatens; cardio after the lifting
+> leaves nothing to compromise. The old phrasing made his natural schedule look like a deviation
+> every week, which is a sign the rule was wrong rather than the schedule. Flagged as needing this
+> change the same day it was first stretched, so this is the predicted fix, not a concession.
+
+An easy session under 129 bpm after lifting is the mildest form of this and is closer to active
+recovery than to a second training stimulus. Workout A does contain leg press and calf raise, so
+the easy session lands on a leg day — which the reworded rule permits, because it comes after.
 
 Relevant: **cardiovascular capacity improves sharply in the first months after quitting smoking**,
 so early conditioning gains will look dramatic. That is partly training and partly the lungs
@@ -691,9 +733,11 @@ plan for the lower half of published novice ranges.
   Find a reference mark next session, or the seat-12 row is only half a setting.
 - **Leg Curl (Gym 80) add-on weights not checked** — the pin step looks like 5 kg, which is coarse
   for a 10–15 rep accessory. Check for add-ons at the next B session.
-- **Does the effort-calibration split by equipment hold?** Cables underestimated, plate and pin
-  machines accurate (2026-12-07, seven data points). Re-check after the next full rotation before
-  relying on it.
+- **Does the effort-calibration split by equipment hold, and which explanation is right?** Cables
+  underestimated, plate and pin machines accurate (2026-12-07, seven data points). Keven's own
+  account — uncertainty about *execution* on cables, not misread effort — predicts the error
+  **shrinks** as the movements become familiar, while the perceptual explanation predicts it
+  persists. Re-check after the next full rotation and read the direction, not just the size.
 - **Session length** — still not to be estimated, and **2026-12-07 does not answer it**: that
   session's duration was dominated by finding machines and learning the movements (his account),
   which is a one-off orientation cost. The first B session on known machines is the first timeable

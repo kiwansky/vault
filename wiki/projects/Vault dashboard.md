@@ -179,6 +179,41 @@ as predicted. The prompt that produced it was `/workspace/vault-dns-prompt.md`.
 So the full address is live: **`https://vault.iwansky.dev/`**, served at the bare root, with
 `hermes.iwansky.dev/vault/` still working beside it.
 
+### Every path on the new origin is behind the gate — verified 2026-12-07
+
+Keven asked that all pages under `vault.iwansky.dev` be secured. **They already were**, and this
+was established by request rather than by reading the code — the two can disagree, and only one of
+them is what a stranger meets.
+
+| Path | Unauthenticated response |
+|---|---|
+| `/` | 303 → `/login?next=/` |
+| `/health` | 303 → `/login?next=/health` |
+| `/journal` | 303 → `/login?next=/journal` |
+| `/static/app.js` | 303 → `/login?next=/static/app.js` |
+| an unknown path | 303 → `/login?next=…` |
+| `/gym` | 308 → `/health`, which is itself gated |
+| `/vault/` | 308 → `/`, then gated |
+| `/login` | 401 with `WWW-Authenticate: Basic realm="Vault"` |
+| `/healthz` | **200**, body `ok` |
+
+Three things worth keeping from that table:
+
+- **The earlier note that `/gym` was unauthenticated was stale.** It was folded into `/health`
+  when the training dashboard moved, so what used to be a separate unguarded view is now a
+  redirect into the guarded one. Following the chain to its end (`--location`) lands on a 401, and
+  that is the check worth running — a 308 on its own says nothing about what comes after it.
+- **An unknown path redirects to sign-in rather than answering 404.** So the gate does not leak
+  which pages exist, which it would if 404 came before the auth check.
+- **`/healthz` is deliberately open** and is the only thing that is. It returns the four bytes
+  `ok\n` and reads nothing from the vault — a liveness probe, and closing it would mean an uptime
+  check has to hold the password.
+
+No change was needed, which is the useful outcome: the design decision recorded above — auth
+enforced *in the application*, failing closed, rather than as a proxy middleware — is what makes
+this true by construction instead of by vigilance. A missing Traefik middleware cannot expose this
+service, because Traefik was never what was protecting it.
+
 ## Open questions
 
 - Should `hermes.iwansky.dev/vault` be retired now that the DNS name is deployed, or kept as a

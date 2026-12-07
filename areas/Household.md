@@ -33,11 +33,14 @@ Routine housework shows up in the journal rather than here; this page holds what
 *is*. As of 2026-12-06 the recurring items seen so far are laundry, vacuuming via Rocky, bins,
 bed-making, and dog walks for [[Sam]] (several a day).
 
-**A tool for this now exists but is not in use yet.** [[Yuvomi]] was deployed on the orga VM on
+**A tool for this is now in use — by Keven at least.** [[Yuvomi]] was deployed on the orga VM on
 2026-12-07 with exactly these in scope: recurring tasks (anchored to either the due date or the
 completion day, which is what chores actually need), shared and private lists, meal planning,
-shopping lists and a pantry. Whether the household adopts it is open — in particular whether
-[[Fabiola Papke]] wants a household app at all, which was never asked before it was deployed.
+shopping lists and a pantry. By that evening it held eleven real tasks, four of them completed
+that day, plus the household's birthdays and a contact — so it is the live record, not a trial.
+What is still open is **whether [[Fabiola Papke]] uses it**, which was never asked before it was
+deployed; the laundry tasks sitting unassigned where everything else names Keven is the first hint
+that the shared half is not settled.
 
 ## Open questions
 
