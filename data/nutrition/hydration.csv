@@ -1,1 +1,2 @@
 date,time,drink,slot,volume_ml,factor_override,confidence,items,note
+2026-12-07,06:50,coffee,1,250,,guessed,"coffee with a splash of vly Barista, alongside the porridge at breakfast",volume NOT reported: assumed one standard mug ~250 ml (a Tasse would be ~150). Includes the ~40 ml vly splash already counted in the breakfast protein row. Amend once mug size is captured.

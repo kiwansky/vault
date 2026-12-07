@@ -48,13 +48,20 @@ data/training/cardio.csv       one row per cardio SEGMENT:
                                date,modality,segment,duration_min,distance_km,avg_hr,note
 data/nutrition/protein.csv     one row per MEAL:
                                date,meal,slot,grams,confidence,items,note
+data/nutrition/hydration.csv   one row per DRINK:
+                               date,time,drink,slot,volume_ml,factor_override,
+                               confidence,items,note
+data/nutrition/hydration_plan.json
+                               the beverage-hydration-index registry, the target band,
+                               and the source of every factor
 ```
 
 Rules for `data/`:
 
 - **Only this agent writes these files**, always through
   `python3 -I /workspace/tools/training.py` (training, bodyweight, cardio) or
-  `python3 -I /workspace/tools/nutrition.py` (protein) — never by hand-editing CSV, and never
+  `python3 -I /workspace/tools/nutrition.py` (protein, hydration) — never by hand-editing CSV,
+  and never
   from a phone-side clone. That is what keeps the files conflict-free (Keven's design,
   2026-12-04: he messages his sets from the gym and the server appends them).
 - **Record how a number was obtained when self-report is the source.** `protein.csv` has a

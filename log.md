@@ -1547,3 +1547,37 @@ Revisit trigger recorded in the JSON and on the page: after 2-3 weeks, re-read t
 the real rows. A self-reported series answers a binary question, and past that point it mostly
 measures his estimating error. Open question that would most improve the data: his usual mug and
 glass sizes, so volumes stop being guessed.
+
+## [2026-12-07] schema | Hydration files added to the directory map (the pending write, approved)
+Keven approved the `AGENTS.md` write that had timed out earlier the same day, so the schema now
+documents the two files the tooling was already writing. Applied:
+
+- the directory map under `data/` gained `hydration.csv` with its columns and
+  `hydration_plan.json` with its purpose, exactly as the earlier entry recorded it;
+- the writer rule's parenthetical now reads `nutrition.py` **(protein, hydration)** instead of
+  `(protein)` — without it the schema named the file in one section and denied its writer in the
+  next.
+
+No other part of `AGENTS.md` was touched. The governing rules for the new series (read-time
+factors, the flat non-bodyweight-scaled target, food moisture not being a drink) live on
+[[Hydration tracking]] and in `hydration_plan.json`; the schema holds the file shapes, which is
+the division it already uses for the other series.
+
+## [2026-12-07] journal | First fluid row: the breakfast coffee, volume guessed
+Logged the morning coffee retroactively: 250 ml at 06:50, factor 1.0, **confidence `guessed`**.
+The volume was never reported, so the row's note carries the assumption in full — one standard mug
+at ~250 ml, with the observation that a Tasse would be ~150 — and says that the ~40 ml vly splash
+is the same liquid already counted inside the breakfast protein row's arithmetic. A single `amend`
+replaces the figure once the real size is known, instead of the row needing to be re-derived.
+
+Read back through `nutrition.py show --series hydration` as the first write of a new identifier:
+the row parses, `coffee` resolved to the registry entry rather than forking a variant, and
+`drinks` now reports it as `[1 row(s) on file]`.
+
+**Capture convention Keven set in the same message, now recorded on [[Hydration tracking]]:** he
+states volumes directly when he knows them, and he will measure and record his habitual mug and
+glass sizes so the recurring drinks stop being guessed. That turns the standing open question from
+"unknown" into "pending his measurement", which is why it stays open rather than being closed with
+an assumption.
+
+Day stands at 250 ml of 2000-2500 ml. Not a finding - the day is four hours old.

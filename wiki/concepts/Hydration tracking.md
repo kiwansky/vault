@@ -99,6 +99,22 @@ usually the real problem: 2 L drunk between 19:00 and 23:00 is a broken night ra
 hydration. Every row carries a time, and the tool reports the spread, the longest gap, and the
 share taken after 18:00.
 
+## How volumes get reported
+
+Keven's convention (2026-12-07): **he states the volume directly when he knows it; the mug and
+glass sizes he uses habitually will be measured once and recorded here**, so the recurring drinks
+stop being guessed.
+
+Until those are captured, a drink whose volume he did not state is logged as `guessed` with the
+assumed figure spelled out in the row's `note`, so one `amend` fixes it rather than the whole row
+having to be re-derived. The first row of the series is exactly that case: a breakfast coffee
+assumed at one standard mug of 250 ml.
+
+```
+nutrition.py amend --series hydration --date 2026-12-07 --drink coffee --volume-ml <real> \
+  --confidence measured
+```
+
 ## Revisit
 
 **After 2–3 weeks, re-read this against the actual rows** (trigger recorded in the JSON). A
@@ -109,8 +125,10 @@ runs, which is backwards.
 
 ## Open questions
 
-- His usual mug and glass sizes, so volumes stop being guessed. One answer fixes most of the
-  series' softness.
+- **His usual mug and glass sizes.** He said on 2026-12-07 he will measure and record them; until
+  then recurring drinks are logged as `guessed` with the assumption in the row note. This is the
+  one answer that removes most of the series' softness, so it stays open until the figures land
+  here. Other volumes he states directly, so they need no defaults.
 - Does he want a hydration card on the `/vault` dashboard, or is the chat echo after each drink
   enough?
 - Whether a plant-milk BHI ever appears. The `shake` factor is held at 1.0 rather than borrowing
