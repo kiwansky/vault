@@ -1581,3 +1581,56 @@ glass sizes so the recurring drinks stop being guessed. That turns the standing 
 an assumption.
 
 Day stands at 250 ml of 2000-2500 ml. Not a finding - the day is four hours old.
+
+## [2026-12-07] training | Workout B run live, baseline complete, two logging traps caught
+Workout B happened at Fit In (~11:50-13:10) with Keven reporting every set as he went and picking
+each machine on the floor, the way the 2026-12-06 decision set out. All seven B slots now carry a
+machine, a setting and a working load, so `plan.json` has `baseline_captured: true`, the equipment
+registry on [[Training plan]] is complete at fourteen rows, and `dashboard.py next` plans Workout A
+from data instead of reporting a gap.
+
+Baseline as logged: Pull Through (Cable, knee height) 26.25 kg 5/8/12 - Shoulder Press (Hammer
+Strength, seat 3) 20 kg 5/5/4 - MTS Latzug (Hammer Strength, seat 12) 30 kg/side 5/10/10 - Leg
+Curl standing (Gym 80, pad 5) 20 kg/leg 8@25 then 10/12 - Cable Curl (rope) 16.25 kg 10/9 - Face
+Pull (Cable, rope) 11.25 kg 12/12 - Suitcase Carry 20 kg 3x30 m.
+
+**The substantive finding: his effort misjudgement is equipment-specific, not a general bias.**
+The 2026-12-05 session gave errors in both directions and read as noise. Seven more lifts split
+them cleanly - cable pull-through called RPE ~8 at 5 reps then produced 12 on the AMRAP, cable curl
+"nothing left" at 10 then 9 on the following set, while the plate-loaded shoulder press call was
+accurate to one rep. Mechanism worth stating because it predicts: cables supply neither inertia
+nor a visible moving stack, so the heaviness cues are missing. Rule recorded on [[Training plan]]:
+on cables take one more ramp step than feels right and always finish with a true AMRAP; on plate
+and pin machines trust his call. Four points against three - re-check after the next rotation.
+
+**Three measurement conventions now pinned, two of them factor-of-two traps.** The MTS Latzug has
+an independent stack per arm, so load is logged **per side**; the standing leg curl is unilateral
+by construction, so load and reps are **per leg**; the shoulder press is plate-loaded with unknown
+sled tare, so its numbers are internally comparable and comparable to nothing else. The suitcase
+carry's metres live in the reps column, which makes its e1RM meaningless - same convention as
+seconds for a plank.
+
+**A nominal plan increment turned out not to exist.** The shoulder press takes 2.5 kg plates in
+pairs, so 5 kg is its floor and the plan's +2.5 kg upper-body step is unavailable - 25 % on a 20 kg
+working load. That lift progresses by reps first. `increment_kg` is now recorded per slot from
+measurement rather than inherited, and the registry gained a granularity table (cables 1.25, pin
+machines 2.5, this press 5).
+
+**Fixed two `training.py` name bugs that would have forked lift histories silently.** `canon()`
+capitalises word by word, turning "MTS" into "Mts"; and the generic alias table mapped
+`shoulder press` to "Overhead Press", a third name for one station. Added an explicit Fit In
+machine alias block overriding the generic entries, verified 22 spellings and short forms resolve
+onto the 13 canonical names on file, and corrected the three MTS rows already written to
+`sessions.csv`. Keven also corrected the machine's name mid-session: it is the **MTS Latzug**.
+
+**Answered and recorded because it will recur:** the ab machine cannot take the B core slot. It is
+anti-extension, which workout A already covers; substituting it would leave anti-rotation
+untrained, the exact gap the core slots exist to close.
+
+Process note: the session ran long, and the vertical pull alone took eight sets because its ramp
+started far too light and carried two ten-rep warm-ups. Ramp sets are five reps and should reach
+the working load in three or four steps. Self-correcting now that every machine has a baseline.
+
+Left open: the MTS Latzug leg pad is stepless with no scale, so seat 12 is half a setting until a
+reference mark exists; the Gym 80 leg curl's add-ons were not checked; and Workout A's core slot
+is still unassigned, since A ran on the day core work was added to the plan.

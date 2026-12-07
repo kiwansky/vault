@@ -23,7 +23,8 @@
     "'day_policy' carries the rule instead: three sessions a week, at least one rest day between",
     "them, weekdays chosen as life allows. Regularity and recovery gaps are the constraint, not",
     "the calendar. Adherence was always computed from sessions_per_week, so nothing downstream",
-    "changes; dashboard.py renders day_policy via schedule_label()."
+    "changes; dashboard.py renders day_policy via schedule_label().",
+    "2026-12-07: Workout B ran, all seven B slots filled from that session, so baseline_captured is now true. increment_kg per B slot is the MEASURED smallest step on that specific machine, not the plan's nominal figure - the shoulder press is plate-loaded and cannot do 2.5 kg."
   ],
   "schedule": {
     "sessions_per_week": 3,
@@ -178,7 +179,7 @@
         "slot": 1,
         "pattern": "Hinge",
         "role": "compound",
-        "exercise": null,
+        "exercise": "Pull Through (Cable)",
         "examples": [
           "Romanian deadlift",
           "conventional deadlift",
@@ -189,14 +190,15 @@
           5,
           8
         ],
-        "increment_kg": 5.0,
-        "muscles": "glutes, hamstrings, spinal erectors"
+        "increment_kg": 1.25,
+        "muscles": "glutes, hamstrings, spinal erectors",
+        "note": "Chosen 2026-12-07. Cable pull-through: the load ceiling is the cable pulling him forward, not his strength - expect to outgrow it and re-baseline on a hip thrust or RDL."
       },
       {
         "slot": 2,
         "pattern": "Vertical push",
         "role": "compound",
-        "exercise": null,
+        "exercise": "Shoulder Press (Hammer Strength)",
         "examples": [
           "overhead press",
           "dumbbell shoulder press",
@@ -207,14 +209,15 @@
           5,
           8
         ],
-        "increment_kg": 2.5,
-        "muscles": "shoulders, triceps, upper core"
+        "increment_kg": 5.0,
+        "muscles": "shoulders, triceps, upper core",
+        "note": "Chosen 2026-12-07. PLATE-LOADED: smallest increment is 5 kg (plates in pairs of 2.5), so the plan's nominal +2.5 kg upper-body step is NOT available here. Logged load is plate weight only; the empty sled tare is unknown, so these numbers are not comparable to selectorised machines."
       },
       {
         "slot": 3,
         "pattern": "Vertical pull",
         "role": "compound",
-        "exercise": null,
+        "exercise": "MTS Latzug (Hammer Strength)",
         "examples": [
           "lat pulldown",
           "assisted chin-up",
@@ -226,13 +229,14 @@
           10
         ],
         "increment_kg": 2.5,
-        "muscles": "lats, upper back, biceps"
+        "muscles": "lats, upper back, biceps",
+        "note": "Chosen 2026-12-07 over the fixed pulldown, because independent arms expose left/right asymmetry. SEPARATE STACK PER SIDE: logged load is PER SIDE, not total."
       },
       {
         "slot": 4,
         "pattern": "Hamstrings",
         "role": "accessory",
-        "exercise": null,
+        "exercise": "Leg Curl, Standing (Gym 80)",
         "examples": [
           "lying leg curl",
           "seated leg curl"
@@ -242,14 +246,15 @@
           10,
           15
         ],
-        "increment_kg": 2.5,
-        "muscles": "hamstrings"
+        "increment_kg": 5.0,
+        "muscles": "hamstrings",
+        "note": "Chosen 2026-12-07. STANDING machine, so unilateral by design: logged load and reps are PER LEG. Pin step appears to be 5 kg; add-ons not checked."
       },
       {
         "slot": 5,
         "pattern": "Biceps",
         "role": "accessory",
-        "exercise": null,
+        "exercise": "Cable Curl",
         "examples": [
           "dumbbell curl",
           "cable curl",
@@ -261,13 +266,14 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "biceps"
+        "muscles": "biceps",
+        "note": "Chosen 2026-12-07. Rope handle at the low pulley."
       },
       {
         "slot": 6,
         "pattern": "Rear delt",
         "role": "accessory",
-        "exercise": null,
+        "exercise": "Face Pull (Cable)",
         "examples": [
           "face pull",
           "reverse fly"
@@ -278,13 +284,14 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "rear delts, upper back"
+        "muscles": "rear delts, upper back",
+        "note": "Chosen 2026-12-07. Rope handle, pulley at face height. Deliberately light - load beyond what can be controlled turns this into a rhomboid swing."
       },
       {
         "slot": 7,
         "pattern": "Core (anti-rotation)",
         "role": "accessory",
-        "exercise": null,
+        "exercise": "Suitcase Carry",
         "examples": [
           "Pallof press",
           "side plank",
@@ -296,8 +303,8 @@
           10,
           15
         ],
-        "increment_kg": 2.5,
-        "note": "Anti-rotation is NOT covered by squats or deadlifts - hence its own slot."
+        "increment_kg": 2.0,
+        "note": "Suitcase carry logged 2026-12-07 as a substitute. PALLOF PRESS IS THE PREFERRED VARIANT. The ab machine is NOT an acceptable substitute: it is anti-extension, which workout A already covers, and anti-rotation appears nowhere else in the plan. For carries the reps column holds METRES per side, not repetitions."
       }
     ]
   },
@@ -405,17 +412,25 @@
     "note": "Keep off leg-session days where practical."
   },
   "equipment": {
-    "gym": "Karlsruhe (Hammer Strength / Gym 80 selectorised)",
+    "gym": "Fit In, Karlsruhe (Hammer Strength / Gym 80 / cables)",
     "city": "Karlsruhe",
-    "smallest_plate_kg": null,
+    "smallest_plate_kg": 1.25,
     "settings": {
       "Leg Press (Hammer Strength)": "seat 6; 10 kg pin steps + 2x2.5 kg add-ons",
       "Chest Press (Hammer Strength)": "seat 10, handles C; 7 kg pin steps + 2x2.5 kg add-ons",
       "Seated Row (Hammer Strength)": "seat 5, chest pad 7, neutral grip; 7 kg pin steps + 2x2.5 kg add-ons",
       "Lateral Raise (Gym 80)": "grip position 2; increment not yet checked",
       "Cable Pushdown": "V-bar; cable just above forehead height; 1.25 kg stack steps",
-      "Calf Raise (Leg Press, Hammer Strength)": "seat 14 (NOT the squat setting of 6); balls of feet on plate"
-    }
+      "Calf Raise (Leg Press, Hammer Strength)": "seat 14 (NOT the squat setting of 6); balls of feet on plate",
+      "Pull Through (Cable)": "cable at knee height, straight bar, normal grip; 1.25 kg stack steps",
+      "Shoulder Press (Hammer Strength)": "seat 3; PLATE-LOADED (no pin stack), plates 2.5/5/10/15/20 kg -> smallest step 5 kg; logged load is plate weight only, sled tare unknown",
+      "Leg Curl, Standing (Gym 80)": "leg pad 5; standing = unilateral, load and reps logged PER LEG",
+      "Cable Curl": "rope handle, low pulley; 1.25 kg stack steps",
+      "Face Pull (Cable)": "rope handle, pulley at face height; 1.25 kg stack steps",
+      "Suitcase Carry": "single dumbbell, one side at a time; distance logged in the reps column as METRES per side",
+      "MTS Latzug (Hammer Strength)": "seat 12; leg pad stepless (no scale - needs a reference mark); grip not adjustable; separate stack per side, load logged PER SIDE; 5 kg pin steps + 2.5 kg add-ons"
+    },
+    "increment_note": "Finest step anywhere in the gym is 1.25 kg, on the cable towers. It is NOT gym-wide: pin machines with add-ons do 2.5 kg, the Gym 80 leg curl 5 kg, and the plate-loaded shoulder press 5 kg with no finer step possible. Treat the increment as a per-machine property recorded in workouts[].increment_kg, not as a gym constant."
   },
-  "baseline_captured": false
+  "baseline_captured": true
 }

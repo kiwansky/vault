@@ -2,10 +2,10 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
-confidence: medium
+confidence: high
 ---
 
 Keven's training programme: a **generic full-body A/B template**, 3×/week. Chosen 2026-12-04 over
@@ -16,10 +16,37 @@ Evidence base and the reasoning behind every choice here:
 [[Resistance training evidence for beginners]]. Nutrition:
 [[Vegetarian nutrition for muscle gain]]. Context: [[Fitness and health]].
 
-`confidence: medium` — the template is sound and grounded, but **no starting loads are set and no
-baseline exists yet** (see below). It has not yet been run.
+`confidence: high` as of 2026-12-07 — the template is sound and grounded, **and the baseline is
+now complete**: both halves of the rotation have been run and every one of the fourteen slots has
+a named machine, a recorded setting and a logged working load. What remains uncertain is no longer
+the plan but his effort calibration (see below), which only accumulating sessions can fix.
 
-## Status: baseline half-captured — Workout A done 2026-12-05
+## Status: baseline complete — A 2026-12-05, B 2026-12-07
+
+**The baseline is captured.** Workout B ran on Monday 2026-12-07, filling all seven B slots with a
+machine, a setting and a working load; `plan.json` has `baseline_captured: true` and the equipment
+registry below is complete. Both halves of the first rotation are now on file in
+`data/training/sessions.csv`, and from here the plan is executed rather than established.
+
+Workout B's baseline, as logged:
+
+| Pattern | Machine | Baseline | Sets logged | Next session |
+|---|---|---|---|---|
+| Hinge | Pull Through (Cable), knee height | 26.25 kg | 5 / 8 / 12 | **31.25 kg** |
+| Vertical push | Shoulder Press (Hammer Strength), seat 3 | 20 kg *(plate weight)* | 5 / 5 / 4 | hold 20 kg until 3 × 8 |
+| Vertical pull | MTS Latzug (Hammer Strength), seat 12 | 30 kg **per side** | 5 / 10 / 10 | **32.5 kg** per side |
+| Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | **22.5 kg** per leg |
+| Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
+| Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
+| Core (anti-rotation) | Suitcase Carry, 20 kg | 30 m per side | 3 × 30 m | Pallof press preferred |
+
+**The session was too long**, and the cause is identifiable rather than vague: the vertical pull
+took **eight sets** because the ramp began far too light and climbed in 5 kg steps with two
+ten-rep warm-up sets inside it. Ramp sets are five reps, and a ramp should reach the working load
+in three or four steps. Now that every machine has a recorded baseline this problem disappears by
+itself — the next B session starts at a known load and needs one warm-up, not five.
+
+### Original status, 2026-12-05 (kept for the reasoning)
 
 **Workout A ran on 2026-12-05** (a Saturday — and as of 2026-12-06 the schedule has no fixed
 weekdays at all, so there is no rotation to shift; see *Shape* below). All
@@ -58,6 +85,40 @@ So "RPE 8" meant ~2 RIR on one machine and ~6 RIR on another in the same hour. C
 the first weeks, trust the **rep count against the prescribed range** over his RPE figure when
 deciding whether to add load. The range is observed, the RPE is a guess that is currently
 unreliable.
+
+### The error is equipment-specific, not a general bias — measured 2026-12-07
+
+Workout B doubled the sample and overturned the simplest reading of the table above. His RPE calls
+were not uniformly wrong; they split cleanly by **equipment type**:
+
+| Lift | Equipment | Ramp-stop call | AMRAP actually gave | Error |
+|---|---|---|---|---|
+| Pull Through | cable tower | RPE ~8 at 5 reps | **12 reps** | ~7 reps under |
+| Cable Curl | cable tower | "nothing left" at 10 | 9 on the next set | reserve remained |
+| Shoulder Press | plate-loaded | "maybe 1 more" at 5 | 5, then 4 | **accurate** |
+| MTS Latzug | pin + add-ons | stopped by choice at 5 | 10, 10 | under, but untested |
+
+Read with 2026-12-05 (Chest Press overshot, Seated Row undershot — both selectorised), the pattern
+that survives is: **he underestimates effort badly on cables and judges plate-loaded and pin
+machines roughly correctly.**
+
+The mechanism is plausible and worth stating, because it predicts rather than just describes. A
+cable gives constant, smooth resistance with no mass to decelerate and no visible plate stack
+moving — the proprioceptive cues that say "this is heavy" are mostly absent. A plate-loaded sled
+delivers inertia, a direct line of force and a visible load. So the cue his judgement leans on is
+present on one and missing on the other.
+
+Two consequences, both already applied above:
+
+- **On cables, do not stop the ramp on feel — take at least one more step than feels right**, and
+  always take the last set as a true AMRAP. The pull-through's baseline is only correct because the
+  AMRAP caught the error; stopping at his RPE 8 call would have set a load ~7 reps too light.
+- **On plate and pin machines his call can be trusted** for load decisions, which is the first
+  usable thing to come out of this measurement.
+
+This is a hypothesis with four data points on one side and three on the other — re-check it after
+the next A/B rotation rather than treating it as settled. If it holds, it is more useful than
+"improve your RIR estimates", because it says *where* to distrust himself.
 
 **His own read, 2026-12-06:** he has to get better at judging effort and expects that to come with
 time — and, asked what else he is judging by feel, he named **muscular load in training**,
@@ -134,21 +195,63 @@ Rules:
 4. **If a machine is occupied or you switch gyms, note it** — the substituted load is not
    comparable and the trend should be read with that break in mind.
 
-Fill in at the first session (nothing is known yet — do not guess these):
+**Complete as of 2026-12-07** — workout B filled the remaining seven rows.
 
 | Pattern | Machine / implement | Seat | Pin / other settings |
 |---|---|---|---|
 | Squat | Seated Leg Press (Hammer Strength) | 6 | 10 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg pin steps + 2 × 2.5 kg add-ons |
-| Hinge | | | |
-| Vertical push | | | |
-| Vertical pull | | | |
-| Hamstrings | | | |
+| Hinge | Pull Through (Cable) | — | cable at **knee height**; straight bar, normal grip; 1.25 kg stack steps |
+| Vertical push | Shoulder Press (Hammer Strength) | 3 | **plate-loaded, no pin stack** — plates 2.5/5/10/15/20 kg, so smallest step is **5 kg**; logged load is plate weight only |
+| Vertical pull | MTS Latzug (Hammer Strength) | 12 | leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg pin steps + 2.5 kg add-ons |
+| Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg** |
 | Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
 | Triceps | Cable Pushdown — tower not identified | — | V-bar; cable set just above forehead height; 1.25 kg stack steps |
-| Biceps | | | |
+| Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
+| Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; 1.25 kg stack steps |
 | Calves | Calf Raise (Leg Press, Hammer Strength) | 14 | balls of feet on plate; same machine as Squat but **seat 14, not 6** |
+| Core (anti-rotation) | Pallof Press *(preferred)* / Suitcase Carry | — | Pallof: cable at chest height. Carry: single dumbbell, **metres per side**, not reps |
+
+Three measurement conventions in that table are load-bearing, because getting them wrong changes
+the numbers by a factor rather than a rounding:
+
+- **MTS Latzug: load is per side.** The machine has an independent stack per arm, so "30 kg" is
+  30 per side, 60 total. Logging the total next week would look like a doubling.
+- **Leg Curl: load and reps are per leg.** A standing curl is unilateral by construction, which is
+  also why the same absolute load feels far heavier here than on a seated two-leg machine — one
+  hamstring carries all of it. It is not a weak lift; it is a different measurement.
+- **Shoulder Press: plate weight only.** The empty sled's tare is unknown, so this lift's numbers
+  are *internally* comparable and comparable to nothing else. Do not read it against the
+  selectorised presses.
+
+### Not every machine can do the plan's increment — 2026-12-07
+
+The **Shoulder Press is plate-loaded** with 2.5 kg as the smallest plate, loaded in pairs. Its
+smallest possible step is therefore **5 kg**, and the plan's nominal **+2.5 kg** upper-body
+increment **does not exist on this machine**. On a lift whose working load is 20 kg, a forced 5 kg
+jump is +25 % — far too large for a 5–8 rep set.
+
+Consequence, and this is the general rule the earlier Hammer Strength note only half-stated:
+**progress this lift through reps first, load second.** Hold the load until all three sets reach 8
+reps, then take the 5 kg and expect to fall back to 5. That is double progression working as
+designed with a coarse tool, and it is why `increment_kg` in `plan.json` is now recorded
+**per slot from measurement**, not inherited from the plan's nominal figure.
+
+Granularity across the gym, now measured on nine machines:
+
+| Equipment type | Smallest step |
+|---|---|
+| Cable towers (pull-through, pushdown, curl, face pull) | **1.25 kg** |
+| MTS Latzug (pin + add-ons) | 2.5 kg |
+| Chest press, seated row (pin + add-ons) | 2.5 kg |
+| Leg curl (Gym 80, pin) | 5 kg *(add-ons not checked)* |
+| Shoulder press (plate-loaded) | **5 kg — no finer step possible** |
+| Leg press (pin + add-ons) | 2.5 kg |
+
+So **cables are where small, frequent progressions belong**, and the plate-loaded press is where
+rep-progression has to carry the load. Check the increment when adopting any new machine and
+record it in the row — it is a property of the machine, not of the gym.
 
 Also worth recording once: the gym itself, and whether the plate increments are 1.25 kg or 2.5 kg,
 since that sets the smallest possible progression step.
@@ -272,6 +375,19 @@ Two patterns rather than one exercise, because they do different jobs:
 
 Conventional crunches are not wrong, just harder to progress — past a point the only lever left is
 adding reps, which runs out quickly.
+
+**The ab machine is not a substitute for the Pallof press — asked and answered 2026-12-07.** He
+asked mid-session whether the B core slot could be done on the ab crunch machine. It cannot, and
+the reason is structural rather than a preference: the ab machine is **anti-extension**, the same
+pattern as workout A's cable crunch. Swapping it in trains anti-extension three times a week and
+**anti-rotation never** — which is precisely the gap the core slots were added to close, since
+squats, deadlifts and overhead pressing all load the trunk against flexion but none against
+rotation. Expect this question to recur, because the ab machine is the obvious-looking choice.
+
+Acceptable anti-rotation substitutes when the cable tower is busy, in order: **Pallof press**
+(preferred — load is dialable and the position is reproducible), **suitcase carry** (log metres per
+side, not reps), **side plank** (log seconds). The ab machine is a reasonable *addition* if core
+volume ever needs raising, never a replacement for this slot.
 
 ### Why the accessories are not optional
 
@@ -528,14 +644,21 @@ half of published novice ranges.
 
 ## Open items
 
-- **Workout B baseline** — blocking. Six patterns still have no machine and no load; the next
-  session captures them. See Status above.
+- **Workout B baseline** — CLOSED 2026-12-07. All seven slots have a machine, a setting and a
+  logged load; `baseline_captured: true`. See Status above.
+- **Equipment registry** — CLOSED 2026-12-07, all fourteen rows filled with the measured increment
+  per machine. Still open as a habit, not a gap: check and record the increment whenever a *new*
+  machine is adopted, since it is a per-machine property.
 - **Measured thresholds are on file** ([[Leistungsdiagnostik KIT IfSS 2025]]) but **predate his
   cessation by 14 months** and give no true HRmax. Retest after six to twelve smoke-free months
   if cardio becomes a focus; until then the thresholds are a floor, not current values.
-- **Equipment registry** — Workout A is complete; the B half is empty. Record the load increment
-  per machine as each is adopted, since it is not a gym-wide property. **Filled live during the
-  session**, by his decision (2026-12-06), so no advance input is needed.
+- **MTS Latzug leg pad has no scale** — the setting is stepless and currently not reproducible.
+  Find a reference mark next session, or the seat-12 row is only half a setting.
+- **Leg Curl (Gym 80) add-on weights not checked** — the pin step looks like 5 kg, which is coarse
+  for a 10–15 rep accessory. Check for add-ons at the next B session.
+- **Does the effort-calibration split by equipment hold?** Cables underestimated, plate and pin
+  machines accurate (2026-12-07, seven data points). Re-check after the next full rotation before
+  relying on it.
 - **Session length** — still unsupplied, still not to be estimated; he has no routine yet to judge
   it by, so derive it from logged sessions instead of asking. **Gym and injuries are answered**
   (Fit In; none) — see Status.

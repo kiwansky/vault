@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -52,14 +52,29 @@ Decided approach: structured data in CSV, narrative in the wiki.
 **Membership signed 2026-12-05**, on site at the gym on the day of the first session. The gym is
 **"Fit In"** in Karlsruhe (Keven, 2026-12-06).
 
-### Baseline — half captured (2026-12-05)
+### Baseline — complete (A 2026-12-05, B 2026-12-07)
 
 **First session done 2026-12-05**, a Saturday — by choice, not by slippage: he had the time and
 wanted to start (see the flexible-days decision above). Workout A's six
 slots all have a machine, a setting and a working load; bodyweight recorded at **80.7 kg**.
-Workout B has never been run, so six movement patterns are still unmeasured — that is the rest of
-the baseline. **Machines and loads for B get picked in the gym during the session** (his decision,
-2026-12-06), as Workout A's were, so the gap closes by training rather than by planning.
+
+**Workout B ran Monday 2026-12-07 and completed the baseline.** All seven B slots now have a
+machine, a setting and a logged load, machines picked live on the floor as A's were (his decision,
+2026-12-06): cable pull-through for the hinge, Hammer Strength shoulder press, MTS Latzug,
+standing leg curl, cable curl, cable face pull, and a suitcase carry standing in for the Pallof
+press. Details and next-session loads in [[Training plan]]; `baseline_captured` is now true, so
+the dashboard plans from data instead of reporting a gap.
+
+Two findings worth carrying out of that session, both recorded in full on [[Training plan]]:
+
+- **His effort misjudgement is equipment-specific, not general.** He underestimated badly on cable
+  exercises — called RPE 8 at 5 reps on the pull-through, then managed 12 — while his call on the
+  plate-loaded shoulder press was accurate to a single rep. Cables lack the inertia and visible
+  moving stack that his judgement apparently relies on. Practical rule: on cables, take one more
+  ramp step than feels right, and always finish with a true AMRAP.
+- **Not every machine can do the plan's increment.** The shoulder press is plate-loaded with 2.5 kg
+  plates in pairs, so its smallest step is 5 kg and the nominal +2.5 kg upper-body increment does
+  not exist there. That lift progresses through reps first, load second.
 
 Answered 2026-12-06: **no injuries, pain or limitations** (exercise selection is unconstrained),
 and the gym is **Fit In**.
