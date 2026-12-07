@@ -1360,3 +1360,35 @@ as a weekly average only, and [[Vegetarian nutrition for muscle gain]] documents
 especially noisy now (post-cessation change, creatine water retention). Noted in the day file
 under `## Assistant notes` so the number is not quoted back as a measured rate later. No page
 claims a rate of gain, and none was added.
+
+## [2026-12-07] decision | Morning brief narrowed; calendar sparseness explained
+Keven's steer (2026-12-07): the morning brief is too comprehensive. It should stop reporting what
+he ate and his protein intake — both are already in the day file and `data/nutrition/` by the time
+the brief runs — and focus on what is coming up, dates, tasks and to-dos, with a small optional
+suggestion to close a vault gap as a side task.
+
+Rewrote the `Morning brief` cron prompt (`7d1169a7af7a`) accordingly. Sections are now Today,
+Coming up (7 days, widened from 3), Dated or waiting, Worth attention today (capped at five, an
+explicit shortlist rather than the backlog), Inbox (omitted when empty), and an explicitly optional
+"close a vault gap" offer of two or three varied suggestions. Added an explicit do-not-report list:
+nutrition, bodyweight and training numbers and anything derived from them, plus the absence of a
+to-do integration. A *planned* session not yet done may still appear as a one-line to-do without
+numbers, since that is a commitment rather than a measurement.
+
+**Worth recording as a general lesson: the old prompt never mentioned nutrition or bodyweight.**
+It asked for "open/unfinished items"; the `second-brain` skill's awareness of `data/` did the rest,
+and the brief grew into a dashboard dump on its own. A scheduled brief needs its exclusions stated,
+not merely left unrequested.
+
+Also explained, and new to the vault: **the calendar is thin because Keven migrated from Gmail to
+Proton Mail and has not finished moving everything over** (his account, 2026-12-07). Filed as
+[[Email, calendar and tasks]] with the mail, calendar and tasks situation and three open questions.
+That closes a question the briefs of 2026-12-04 through 2026-12-06 carried and re-verified daily:
+the sparse December was treated as possibly a parse failure, then as evidence the calendar was
+unmaintained. It was neither. The prompt now forbids re-raising it, forbids presenting an empty day
+as established free time, and keeps the parse sanity-check while silencing its arithmetic unless
+the counts actually disagree.
+
+Left unchanged: the 21:00 evening scaffold still carries meals and bodyweight under `### On
+record`, which is appropriate there — that section is a journalling aid summarising what the vault
+captured, not a briefing. Flagged to him rather than changed unasked.

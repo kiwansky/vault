@@ -87,6 +87,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
 - [[Household]] — the flat, Tiefgarage space, appliances (Roborock S8 Max V Ultra "Rocky"),
   recurring chores.
+- [[Email, calendar and tasks]] — Proton Mail (migrated from Gmail, unfinished), the read-only
+  calendar feed and why it looks empty, and the still-missing to-do integration.
 
 ## Sources
 
