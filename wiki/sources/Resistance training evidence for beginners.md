@@ -160,9 +160,11 @@ highest-leverage intervention available**, and the one thing an assistant cannot
 ## Expected progress
 
 - **~0.5–1 kg of muscle per month, decaying** — fastest at the start, slowing over the first year.
-- Morton et al. 2018 found **increasing age reduces** supplementation efficacy, so at 38 plan for
-  the **lower half** of published novice ranges. Not a reason to expect little; novice adaptation
-  is the fastest there is.
+- Morton et al. 2018 found **increasing age reduces** supplementation efficacy, so in his
+  **mid-thirties** plan for the **lower half** of published novice ranges. Not a reason to expect
+  little; novice adaptation is the fastest there is. (The briefing this page summarises assumed
+  "~38"; his real age is 36, turning 37 on 2026-12-09 — corrected 2026-12-07. The age effect is a
+  gradient, so nothing in the conclusion moves.)
 - **Soreness is not a progress signal.** Schoenfeld 2012: DOMS "does not necessarily reflect the
   magnitude of muscle damage", and hypertrophy occurs in the relative absence of damage.
 
@@ -184,8 +186,8 @@ highest-leverage intervention available**, and the one thing an assistant cannot
   low enough body fat.
 - **"Static stretching before lifting prevents injury."** Not supported; small acute negative
   effect on force production. Warm up with general movement plus ramped sets of the lift itself.
-- **"At 38 you've missed the window."** Not supported. He is a novice, and novice adaptation is
-  the fastest adaptation available.
+- **"You've missed the window in your late thirties."** Not supported. He is a novice, and novice
+  adaptation is the fastest adaptation available.
 
 ## See also
 

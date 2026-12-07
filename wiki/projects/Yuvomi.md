@@ -131,36 +131,84 @@ On an orga node built *before* the planner, the first rollout is `orga/configure
 stops at `docker compose up` with "set YUVOMI_SESSION_SECRET in .env". The dns machine has to be
 deployed first so the name exists.
 
-## The MCP endpoint — the planned integration
+## The MCP endpoint — verified against the live instance 2026-12-07
 
-Yuvomi ships Bearer API tokens, an OpenAPI 3.1 spec and a **built-in MCP endpoint at `/mcp`**,
-with the per-task `all` / `assignees` / `private` visibility rules enforced on that path like any
-other. Keven asked on 2026-12-07 to make this the next piece of work: tasks, birthdays and the
-embedded calendars would live in Yuvomi, and Hermes would query it as a general household data
-source and fold completed tasks into the journal automatically.
+Yuvomi ships Bearer API tokens, an OpenAPI 3.1 spec and a **built-in MCP endpoint at `/mcp`**.
+Investigated with a real token on 2026-12-07; everything below is measured, not read off a docs
+page.
 
-**Verified on 2026-12-07, so it does not need rediscovering:**
+| | Finding |
+|---|---|
+| Auth | **Both** `Authorization: Bearer <token>` and `X-API-Key: <token>` work. Unauthenticated → 401. |
+| REST surface | **529 paths, 38 tags** — far more than the assessment assumed. Own modules for `Birthdays`, `Contacts`, `Health`, `Budget`, `Inventory`, `Waste`, `Housekeeping`, `Rewards`, `SplitExpenses`, `Documents`, `Reminders`, `Schedule`. |
+| MCP transport | **Streamable HTTP**, protocol `2025-06-18`, `serverInfo: yuvomi 2.98.0`. Exactly what Hermes's native client speaks. `GET /mcp` returns a method hint; requests are `POST`. |
+| MCP tools | **9**, but three are a gateway: `list_api_operations`, `get_api_operation`, `call_api_operation` reach **728 operations**. The other six are conveniences for the common cases (`list_tasks`, `create_task`, `list_shopping_items`, `add_shopping_item`, `list_upcoming_events`, `create_event`). |
 
-- The [[Hermes VM]] reaches it: `https://yuvomi.iwansky.dev/` answers 200 with a valid
-  certificate, and `/mcp` and `/openapi.json` both answer **401** — the endpoints exist and are
-  gated, nothing is exposed unauthenticated.
-- **Tokens carry module-level read *and* write scopes separately**, and a token **acts as a chosen
-  household member**. So a read-only token is possible, and a token acting as Keven cannot see
-  [[Fabiola Papke]]'s `private` items — the server-side rule does that, not a convention.
-- Hermes's native MCP client supports exactly the needed shape: HTTP/StreamableHTTP transport
-  with per-server headers, and `${VAR}` placeholders that resolve from `~/.hermes/.env` when the
-  server connects, so the token never sits in `config.yaml`.
-- **Adding an MCP server needs an agent restart** — there is no hot reload. And a Hermes turn
-  normally runs *inside* the gateway process, so the agent must not restart it blind; that step
-  is Keven's or a reboot's.
+**So MCP is not a reduced subset — it is the whole API plus shortcuts.** That settles the earlier
+open question about whether MCP or REST was the right path: MCP, with `call_api_operation` as the
+escape hatch for anything the six direct tools do not cover.
 
-Still unverified: whether `/mcp` speaks Streamable HTTP specifically rather than SSE. The 401
-proves it exists but not its transport; testable in one call once a token exists.
+**The calendar gate is passed.** `GET /api/v1/calendar/upcoming` returns events that came from the
+Proton ICS subscription, tagged `external_source: "ics"` with a `subscription_id`. The
+Proton-as-front-end decision works as designed.
 
-**Caveat on the documentation:** the guide at `kyrodan.github.io/yuvomi-docs` is explicitly
-*unofficial and community-maintained*, and its API-token page was last updated 2026-09-21 — three
-months and roughly 30 releases behind the 2.98.0 running here. Treat it as orientation and the
-instance's own `/openapi.json` as truth.
+**And the staleness problem has a better answer than the one proposed.**
+`GET /api/v1/calendar/subscriptions` exposes **`last_sync`** per subscription. So freshness is
+checked by asking Yuvomi when it last synced — no second read of the Proton feed, no comparison
+logic, one source. The *independent freshness check* idea on [[Email, calendar and tasks]] is
+superseded; keep that page's warning about `agenda.py`'s cache fallback, which still has to go.
+
+**Birthdays** are already in Yuvomi for Keven (1989-12-09) and Fabiola (1993-06-27). [[Sam]] and
+[[Marco Karpowitsch]] are not, so their dates stay in the vault until they are — removing them
+first would destroy data rather than de-duplicate it.
+
+**Tasks** carry everything the integration needs: `status`, `due_date`, `due_time`, `assigned_to`,
+`visibility`, `points`, `tags`, `category`, `recurrence_rule`, `recurrence_from_completion`,
+`subtask_done`/`subtask_total`. `GET /api/v1/tasks/completions` returns `task_id`, `title`,
+`completed_at` and who did it — which is exactly the shape the completion loop's deduplication
+needs.
+
+### Hermes configuration, as applied
+
+```yaml
+mcp_servers:
+  yuvomi:
+    url: https://yuvomi.iwansky.dev/mcp
+    headers:
+      Authorization: Bearer ${YUVOMI_API_TOKEN}
+    timeout: 120
+    connect_timeout: 30
+    sampling:
+      enabled: false
+```
+
+- Written with `hermes config set`, never by hand-editing `config.yaml`.
+- **The token is a `${...}` placeholder**, resolved from `~/.hermes/.env` at connect time, so it
+  never enters `config.yaml` — which is settings, not secrets.
+- **`sampling: enabled: false`** is deliberate. Sampling lets an MCP server request LLM
+  completions through the agent; Yuvomi has no need for it, and leaving it on would give a
+  household app a channel into the model. Off is the smaller surface.
+- **The `mcp` extra had to be installed first** (`hermes pm install --extra mcp`, giving
+  `mcp==2.3.0`). Without the SDK, Hermes logs "MCP SDK not available" and skips the server
+  silently — the config alone would have looked correct and done nothing.
+- Tools appear as `mcp_yuvomi_*`. **Adding a server needs an agent restart**; there is no hot
+  reload.
+
+### The security consequence of a full-scope token
+
+Keven's decision is **read and write on every module**, with the token acting as himself — "on
+behalf of me" (2026-12-07). The consequence has to be stated rather than discovered:
+`call_api_operation` runs with the token's permissions and reaches all 728 operations, which
+includes `POST /api/v1/auth/2fa/disable`, the `Backup` module and the `System` routes. Nothing
+in the API narrows this; the only limit is the agent's own restraint.
+
+So the guardrail is a rule, and it is weaker than a scope would be — which is accepted knowingly:
+
+- **Auth, System and Backup routes are not to be touched** except on an explicit, unmistakable
+  request naming the operation. They are never part of "tidying up" or a routine pass.
+- Finance (`Budget`, `SplitExpenses`) and `Health` are in scope but not casual — same rule.
+- A scheduled job must use **read** operations only, with the single exception of the
+  task-completion tick-off.
 
 ### The three decisions, settled 2026-12-07
 

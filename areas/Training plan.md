@@ -566,8 +566,9 @@ into `sessions.csv`, whose schema is per-set resistance work.
 **SUPPLIED the same day.** Keven sent the report; it is filed as
 [[Leistungsdiagnostik KIT IfSS 2025]] with the raw PDF in `raw/assets/`, and its values are in
 `plan.json` under `cardio.hr` and `cardio.lab_zones`. The age estimate (220 − 38 = 182) is gone
-from the tooling. See *Measured thresholds* above for what the numbers are and what they do not
-say.
+from the tooling — and that formula had a second error on top of being the wrong method: the 38
+was itself wrong (see the age correction below). Nothing depends on it; HRmax is measured at 190.
+See *Measured thresholds* above for what the numbers are and what they do not say.
 
 ## Dashboard
 
@@ -665,8 +666,16 @@ What to watch, in order of usefulness:
 **Not progress signals:** soreness (DOMS does not track muscle damage, and hypertrophy occurs
 without it), and how heavy a session *felt*.
 
-Realistic expectation: **~0.5–1 kg of muscle per month, decaying**, and at 38 plan for the lower
-half of published novice ranges.
+Realistic expectation: **~0.5–1 kg of muscle per month, decaying**, and in his **mid-thirties**
+plan for the lower half of published novice ranges.
+
+> **Corrected 2026-12-07:** this page previously said "at 38", carried over from the research
+> briefing's unverified "Keven, ~38". [[Yuvomi]] holds his actual birth date: he turns **37 on
+> 2026-12-09**, so he was **36** throughout the first weeks of this plan. The conclusion is
+> unchanged — Morton et al. 2018's age effect is a gradient, not a cliff at a particular year —
+> but the figure was wrong and is not repeated. Ages are written as a decade band here rather
+> than a number, so the page cannot go stale on a birthday; the date itself is Yuvomi's record,
+> not the vault's.
 
 ## Open items
 

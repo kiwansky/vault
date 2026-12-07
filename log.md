@@ -1876,3 +1876,63 @@ Conventions written down because this writes into *his* section: record only wha
 the hard rules however natural it reads), keep it to the task rather than a changelog of the
 board, and deduplicate from a **state file of item IDs outside the vault**, since "unless I
 already told you" is bookkeeping, not inference.
+
+## [2026-12-07] correction | Keven's age was wrong in four places — he is 36, not 38
+The vault had been reasoning with **38** since 2026-12-04. [[Yuvomi]] holds his birth date:
+**1989-12-09**, so he is **36** and turns 37 on 2026-12-09 — two days from the correction.
+
+Where it came from: the research briefing for [[Resistance training evidence for beginners]]
+opened with "Keven, ~38, M, vegetarian". An **assumption in a prompt**, never checked, which then
+propagated into every page that reasoned from it. The raw clipping keeps the wrong figure because
+`raw/` is immutable and records what was actually sent — the error is part of that artefact's
+history, not something to tidy away.
+
+Fixed in four places: two statements in [[Training plan]] (one of which was the superseded
+`220 − 38` HRmax formula — wrong method *and* wrong input, though nothing depended on it since
+HRmax is measured at 190), and two in the evidence source page. Nothing in the conclusions moved:
+Morton et al. 2018's age effect is a gradient, not a cliff at a particular year, so "plan for the
+lower half of novice ranges" survives being two years younger.
+
+**Ages are now written as a decade band, not a number** ("mid-thirties"), so the pages cannot go
+stale on a birthday. The date itself stays Yuvomi's record; [[About Keven]] carries the month only
+because several pages reason about his age and one of them had it wrong.
+
+**And one duplicate could finally be removed:** [[Fabiola Papke]]'s birth date, now confirmed
+present in Yuvomi, is gone from her page and from [[About Keven]]. [[Sam]]'s and
+[[Marco Karpowitsch]]'s are **not** in Yuvomi yet, so they stay — removing them first would
+destroy data rather than de-duplicate it, which was the explicit condition set on 2026-12-07.
+
+**Lesson worth keeping: an unverified figure in a prompt becomes a fact in the vault.** The
+briefing said "~38" with a tilde, and the tilde did not survive the first copy. Anything demographic
+that arrives as an assumption needs either a source or a question before it is written down.
+
+## [2026-12-07] integration | Yuvomi API and MCP investigated; MCP server configured
+Ran against the live instance with Keven's token. Findings and the applied configuration are on
+[[Yuvomi]]; what matters here is what changed in the plan as a result.
+
+**MCP is the whole API, not a subset.** Nine tools, but three of them (`list_api_operations`,
+`get_api_operation`, `call_api_operation`) are a gateway to **728 operations**. That settles the
+MCP-vs-REST question in favour of MCP, with the gateway as the escape hatch.
+
+**The REST surface is far larger than the assessment assumed** — 529 paths across 38 modules,
+including `Birthdays`, `Contacts`, `Health`, `Budget`, `Inventory`, `Housekeeping`, `Documents`,
+`Reminders`. The earlier verdict "strong for tasks and meals, poor for calendar" was written from
+the unofficial docs and understated the system.
+
+**The calendar gate passed**, and the staleness question got a better answer than the one proposed
+the same day: subscriptions expose `last_sync`, so freshness is read from Yuvomi itself rather than
+by comparing against Proton's feed. The proposal to keep reading Proton as an independent check is
+**superseded** — it would have meant two sources to honour a one-source rule. Noted because the
+earlier entry argued for it.
+
+**A trap worth recording:** the `mcp` Python extra was not installed. Without the SDK, Hermes logs
+"MCP SDK not available" and **skips the server silently** — a correct-looking config that does
+nothing. `hermes pm install --extra mcp` first, then configure. Also: `hermes pm install mcp`
+fails with `unknown package: mcp`, because it is a dependency extra and not a pm package.
+
+**The security consequence of the full-scope token is stated plainly on the project page rather
+than left implicit.** `call_api_operation` runs with the token's rights, which reach
+`auth/2fa/disable`, the backup module and the system routes. Keven chose read+write everywhere and
+"act on behalf of me", so the limit is now a rule about which routes are never touched casually —
+and a rule is weaker than a scope. That trade is his to make; it is recorded so nobody later
+mistakes it for an oversight.

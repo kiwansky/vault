@@ -37,32 +37,30 @@ Proton Calendar (Europe/Berlin) directly — it resolves timed, all-day and recu
 including `FREQ=YEARLY`, and falls back to a local cache when the network is down. The feed URL is
 a read-secret held outside the vault and never committed. That is the path being replaced.
 
-### The gate: does the API expose subscribed events at all?
+### The gate: does the API expose subscribed events at all? — **passed 2026-12-07**
 
-**Unverified, and the whole plan depends on it.** Yuvomi may treat an ICS subscription as a
-display-only layer rather than returning its events from an events query. If it does, appointments
-*cannot* reach this system through Yuvomi with Proton as the front end, and the decision has to be
-revisited — either Yuvomi owns appointments after all, or the calendar keeps its direct Proton
-path as a documented exception. **Test this first, before any code changes.**
+**Verified with a live token:** `GET /api/v1/calendar/upcoming` returns the Proton subscription's
+events, each tagged `external_source: "ics"` with the `subscription_id` that produced it. So the
+Proton-as-front-end decision delivers the calendar, and the design can proceed.
 
-### The staleness window is a real regression, and it is accepted knowingly
+### The staleness window, and how it is actually checked
 
 Today's path is direct, so the agenda is always current. A mirror refreshes on Yuvomi's own
 schedule, so after the cutover **an appointment added in Proton this morning may not be visible
-to the morning brief** until the subscription next refreshes. For a same-day calendar that matters
-more than it sounds.
+to the morning brief** until the subscription next refreshes. For a same-day calendar that is a
+real regression, accepted knowingly.
 
-Two things follow:
+**The check is simpler than first proposed.** `GET /api/v1/calendar/subscriptions` reports
+**`last_sync`** per subscription (verified 2026-12-07). Freshness is therefore read from Yuvomi
+itself — no second read of the Proton feed, no comparison logic, one source as the rule requires.
+The earlier idea of keeping the Proton feed as an independent freshness check is **superseded**;
+it would have meant two sources to honour one rule.
 
-- **`agenda.py`'s cache fallback must go.** "Fall back to the last good copy" is correct against a
-  direct feed and **wrong** against a mirror: it would mask exactly the failure this hop
-  introduces — a subscription that quietly stops refreshing yields a plausible, wrong calendar
-  rather than an error. Same failure class as the Yuvomi backup age-check.
-- **Proposed mitigation, not yet agreed:** take the *data* from Yuvomi, as the rule requires, but
-  keep reading the Proton feed as an **independent freshness check only** — compare the two and
-  warn when the mirror has drifted. That honours "only through Yuvomi" for what reaches the vault,
-  while catching the one failure the extra hop creates. The alternative is to find and record
-  Yuvomi's refresh interval and simply live inside it.
+What still has to change in the tooling: **`agenda.py`'s cache fallback must go.** "Fall back to
+the last good copy" is correct against a direct feed and actively harmful against a mirror — it
+would mask exactly the failure this hop introduces. The replacement is an assertion on
+`last_sync`: if the subscription has not refreshed within a sensible window, say so rather than
+answering from stale data. Same failure class, and the same fix, as the Yuvomi backup age-check.
 
 Two consequences that already hold and survive the cutover:
 
@@ -95,10 +93,9 @@ inbox line deleted in the same pass — one owner per pending item, never both.
 
 ## Open questions
 
-- **Does Yuvomi's API return events from an ICS subscription?** The gate above. If not, the
-  Proton-as-front-end decision cannot deliver the calendar and has to be reopened.
-- **How is the mirror's staleness handled** — an independent freshness check against the Proton
-  feed, or living inside a measured refresh interval? Proposal above, undecided.
+- **How wide is the staleness window in practice?** `last_sync` is readable, but Yuvomi's refresh
+  interval has not been measured. Needed to pick the threshold at which the agenda calls itself
+  stale.
 - What is still left on the Google side, and is there a date by which the migration should be
   finished?
 

@@ -7,8 +7,8 @@ tags: [family, people]
 confidence: high
 ---
 
-Keven's **wife**, born **1993-06-27** (Keven, 2026-12-06). Appears in the calendar as "Fabi".
-Works as a **physiotherapist**.
+Keven's **wife** (born June 1993 — the date is a [[Yuvomi]] record, read from there). Appears in
+the calendar as "Fabi". Works as a **physiotherapist**.
 
 ## Work
 
