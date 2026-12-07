@@ -1346,3 +1346,17 @@ it would have created. Cron expression now `0 6 * * *`, Europe/Berlin, next run 
 the job's prompt carried no hardcoded time, so nothing else needed changing. The 21:00 evening
 scaffold and the Sunday 17:00 weekly review are unchanged. Recorded in the day file under
 `## Assistant notes`.
+
+## [2026-12-07] journal | Bodyweight 81.8 kg; W50 protein target now derivable
+Weigh-in logged via `training.py weight`: 81.8 kg on 2026-12-07, third reading on file after
+80.7 (12-05) and 81.1 (12-06). W50 therefore has a protein target again — **131–164 g**
+(1.6–2.0 g/kg at the week's average, currently a single reading). W49's 129–162 g was never
+carried forward; the band is recomputed per week by design.
+
+`training.py report` prints `trend ~+0.90 kg/week` off W49 (n=2) against W50 (n=1). Recorded here
+as **not a usable rate**: one reading is standing in for a week, and three consecutive mornings
+spanning 1.1 kg is ordinary food-and-water variation. [[Training plan]] already reads bodyweight
+as a weekly average only, and [[Vegetarian nutrition for muscle gain]] documents why the signal is
+especially noisy now (post-cessation change, creatine water retention). Noted in the day file
+under `## Assistant notes` so the number is not quoted back as a measured rate later. No page
+claims a rate of gain, and none was added.
