@@ -1695,3 +1695,52 @@ command rather than running it. Runbook `/workspace/native-deployment.md` and
 [[Vault dashboard]] updated; the service-worker section's "would be gone if it got its own
 hostname" is now "decided and half-built", with the note that the `/vault/login` indirection
 stays because it is what keeps the old address working.
+
+## [2026-12-07] tooling | Vault dashboard serves the bare root: two mounts, one process
+Keven asked for the real thing rather than the redirect: `vault.iwansky.dev/` should *be* the
+dashboard, not bounce to `/vault/`. Done in `tools/vault_server.py`.
+
+**The approach, and why the obvious one is wrong.** The tempting fix is to mount the app at the
+root everywhere and let Traefik strip `/vault` for the old address. That breaks it: the app would
+emit root-relative links like `/health`, and on `hermes.iwansky.dev` those resolve to the Hermes
+WebUI, not the dashboard. So the mount is now **per request, chosen from the `Host` header** -
+`--root-host vault.iwansky.dev` serves `/`, `--prefix /vault` serves everything else. One
+process, two correct link spaces. Keying on `Host` is sound here because Traefik routes by Host:
+only a value matching one of its rules reaches the service, and a forged header changes nothing
+but the link prefix on the forger's own page.
+
+The old address is **not** kept out of sentiment: `vault.iwansky.dev` has no lab DNS record yet,
+so `hermes.iwansky.dev/vault/` is the only address a browser can reach until he deploys it.
+Flipping it to a redirect today would have made the dashboard unreachable.
+
+Changed: `normalise_prefix()` (so `/` means the bare root and the old `--prefix must not be
+empty` guard is gone), `normalise_host()` (lower-case, port stripped including the bracketed
+IPv6 form, trailing dot stripped), `Server.prefix_for()`, and `do_GET` now resolves the prefix
+per request. `_guard_cookie` takes the prefix as an argument instead of reading the server's, so
+the cookie's `Path` follows the request (`/` vs `/vault/`). On a root host a stray `/vault/...`
+folds onto the root with a 308 rather than a 404, which covers a bookmark of the old address with
+the hostname swapped.
+
+**Kept deliberately:** the sign-in challenge at `<prefix>/login` and the `Vary: *` header.
+Neither is needed on the new origin - no service worker lives there - but both are what keep the
+old address usable, so removing them would re-break it. Noted in the module docstring so a later
+session does not "simplify" them away.
+
+Traefik simplified in step: `vault-host` is now a bare `Host(vault.iwansky.dev)` rule with no
+path predicate and no redirect middleware, since the app owns that origin and answers at the
+right depth itself.
+
+**Tested on a throwaway instance first** (port 8799, its own generated test credential, both in
+`$TMPDIR` and deleted afterwards) rather than against the live service, because the authenticated
+paths need a credential and his real one is not mine to use. Covered: both hosts unauthenticated
+and authenticated, assets, deep journal paths, 404s, `/healthz`, the login redirect per host, the
+guard cookie's `Path`, and the rendered HTML's links - `href='/health'` on the root host,
+`href='/vault/health'` on the old one, zero `/vault/` leakage into the root-host pages.
+Open-redirect protection on `?next=` re-verified (`https://evil.example/`, `//evil.example/` and
+`/login` all fold to `/`). Then the live unit and Traefik, re-verified end to end with
+`curl --resolve` against the real TLS chain.
+
+What is NOT machine-verified: the authenticated pages on the *live* service, since that needs his
+password. The live per-host mount is proven by its redirect targets
+(`/login?next=/health` versus `/vault/login?next=/health`), and the rendering code path is
+identical to the one tested. A browser load is his to confirm.

@@ -7,7 +7,8 @@ tags: [vault, dashboard, tooling, hermes]
 confidence: high
 ---
 
-A read-only web view of this vault at `https://hermes.iwansky.dev/vault/`, served from the
+A read-only web view of this vault at `https://vault.iwansky.dev/` (and still at
+`https://hermes.iwansky.dev/vault/`), served from the
 [[Hermes VM]]. It began on 2026-12-04 as a single training page at `/gym` and was widened on
 2026-12-06, at Keven's request, into a general dashboard with one section per part of the vault
 worth looking at. More sections are expected.
@@ -130,22 +131,43 @@ below. The reverse-proxy half is **done and verified**; the DNS half is his to d
 **Done on the hermes VM** (`/etc/traefik/dynamic/vault-dashboard.yml`, a file Ansible does not
 manage — that VM has `provision.yml` only and its interior is deliberately manual):
 
-- `vault-host` routes `vault.iwansky.dev` with the dashboard's own paths straight to the service
-  on `127.0.0.1:8789`.
-- `vault-root` catches everything else on that host, the bare root included, and redirects to
-  `/vault/`. This is needed because **the application refuses an empty `--prefix`**
-  (`vault_server.py`, `cmd_serve`) and builds its links from `/vault`, so it cannot serve the
-  true root as it stands.
+- `vault-host` routes the **whole** `vault.iwansky.dev` host to the dashboard, no path
+  predicate: that origin belongs to it.
 - The original `hermes.iwansky.dev/vault` router is kept unchanged, so existing links and
-  bookmarks keep working.
+  bookmarks keep working. This is not sentiment — until the lab DNS name is deployed it is the
+  only address reachable from a browser.
 - Let's Encrypt issued a certificate for `vault.iwansky.dev` within seconds. **The DNS-01
   challenge via IONOS does not need the name to resolve anywhere**, which is why the certificate
   exists before the lab DNS record does — and why the whole chain could be verified ahead of the
   deploy with `curl --resolve vault.iwansky.dev:443:127.0.0.1`.
 
-Verified that way: root → `302 /vault/`, `/vault/` → `303 /vault/login?next=/`, `/gym` →
-`308 /vault/health`, `/vault/login` → `401` with the Basic challenge, certificate `CN=vault.
-iwansky.dev` valid to 2027-03-07, and `hermes.iwansky.dev/vault` unchanged.
+**Served at the bare root, 2026-12-07.** The first version of the route redirected `/` to
+`/vault/`, because the application refused an empty mount prefix. Keven asked for the real thing,
+so the application now takes **two mounts in one process, chosen per request from the `Host`
+header**: `--root-host vault.iwansky.dev` is served at `/`, `--prefix /vault` everywhere else.
+
+The design point worth keeping: *serving the root everywhere and having Traefik strip `/vault`
+does not work.* The app would emit root-relative links like `/health`, and on
+`hermes.iwansky.dev` those resolve to the Hermes WebUI rather than the dashboard. A per-request
+prefix is what lets one process render correct links for both addresses. Keying on `Host` is safe
+because Traefik routes by Host, so only a value matching one of its rules ever reaches the
+service, and a forged header changes nothing but the link prefix on the forger's own page.
+
+Also in the application now: on the root host, a stray `/vault/...` folds onto the root with a
+308 instead of answering 404, so a bookmark of the old address with the hostname swapped still
+works. The sign-in indirection at `<prefix>/login` and the `Vary: *` header **stay** — neither is
+needed on the new origin, since no service worker lives there, but both are what keep the old
+address usable. The guard cookie's `Path` follows the request's prefix, so the two do not
+interfere.
+
+Verified before and after, against the real TLS chain with `--resolve`: on the new host `/`,
+`/health`, `/journal` and `/static/*` all answer at the root, `/vault/health` folds to `/health`,
+`/gym` folds to `/health`, `/login` issues the Basic challenge; on the old host everything still
+answers under `/vault/`, `/gym` still redirects to `/vault/health`, and the WebUI at
+`hermes.iwansky.dev/` is untouched. Authenticated page rendering and link generation were checked
+on a throwaway instance with a test credential — the live service's per-host mount is proven by
+its redirect targets (`/login?next=/health` versus `/vault/login?next=/health`). Open-redirect
+protection on `?next=` re-checked and intact.
 
 **Outstanding, and the only thing left:** the lab DNS name. It is one line in the home-lab
 registry — `vault: hermes` under `lab_services` in `group_vars/all.yml` — released through git
@@ -153,22 +175,11 @@ flow and applied with `ansible-playbook dns/deploy.yml` (README 5.2). Prompt pre
 `/workspace/vault-dns-prompt.md`. Nothing is needed at IONOS (the public zone holds no internal
 records) and nothing in NetBird (the whole zone is already delegated there).
 
-**What this does and does not fix.** On the new origin there is no WebUI service worker, so both
-problems below stop existing rather than being worked around. The `/vault/login` indirection and
-the uncacheable page form **stay in the application** — they are what keeps the old address
-working, and removing them would re-break it.
-
-Still imperfect: the address is `vault.iwansky.dev/vault/`, with a redundant path segment,
-because of the prefix guard above. Serving at the true root is a small, contained change — the
-mount prefix is joined in exactly one place (`vaultdash/web.py`, `Ctx.url`) plus the guard in
-`cmd_serve` — but it is a change to the application, so it is his call rather than something to
-slip in with a proxy edit.
-
 ## Open questions
 
-- Serve at the true root, dropping `/vault/` from the new hostname? Needs the prefix guard in
-  `vault_server.py` lifted — see above for why it was not done unasked.
-- Should `hermes.iwansky.dev/vault` eventually be retired, or kept as a permanent alias?
+- Should `hermes.iwansky.dev/vault` eventually be retired, or kept as a permanent alias? It is
+  load-bearing until the DNS name is deployed; after that it is a choice. Retiring it would also
+  allow the `/login` indirection and `Vary: *` to come out of the application.
 - Which section comes next?
 
 ## See also
