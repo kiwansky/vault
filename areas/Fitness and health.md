@@ -117,6 +117,24 @@ nutrition coaching.
 
 Any recipe or meal suggestions must be vegetarian.
 
+**Protein supplements need their ingredient list read, not just their macro table.** Collagen
+(`Kollagenhydrolysat`, hydrolysed collagen, sometimes "collagen peptides") is an animal
+slaughter by-product from hide and bone, and it appears in protein bars that are otherwise
+dairy-based and carry no meat imagery at all. It is invisible in a nutrition table, which only
+shows a protein figure. Checked and found 2026-12-07 in the **KoRo Crispy Protein Bar Vanilla
+Cookie Dough Style** — KoRo's own product page states "Mit tierischem Kollagenhydrolysat" as a
+selling point. So: check the ingredients of any new bar or powder before it is logged as eaten,
+and do not infer vegetarian status from a brand's vegan range existing alongside it.
+
+Verified vegetarian so far: **Barebells Vanilla Milkshake** (low-fat milk 66 %, milk protein
+concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro**, and the
+**Nissin Soba BIG Cup Chili**, which the manufacturer labels vegan.
+
+Collagen also happens to be poor protein for the hypertrophy goal — no tryptophan and very
+little leucine — so a bar that leans on it is weaker than its protein number suggests. In the
+KoRo bar it is fifth in the list, after glycerin, with soy and milk protein ahead of it, so most
+of the 19.8 g is complete protein. The vegetarian question is the real one, not the amino acids.
+
 ### Protein tracking — started 2026-12-05
 
 He asked to report a rough daily protein total so it could be recorded, and decided to try it
