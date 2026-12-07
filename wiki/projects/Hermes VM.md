@@ -9,7 +9,8 @@ confidence: high
 ---
 
 The machine this assistant runs on: VM 120, `192.168.10.16` / `::16`, 4 cores / 8 GiB / 32 GiB,
-Debian 13, `hermes.iwansky.dev`. Part of the [[Home lab]], and its only **pet**.
+Debian 13, `hermes.iwansky.dev` — and since 2026-12-07 also `vault.iwansky.dev`, the
+[[Vault dashboard]]'s own name. Part of the [[Home lab]], and its only **pet**.
 
 ## Why it is a pet
 
@@ -116,10 +117,21 @@ manage this host. Noted in `/workspace/native-deployment.md`; an open decision
 ## What actually runs inside
 
 Documented separately in `/workspace/native-deployment.md` (the runbook): `traefik.service`
-(system) fronting `hermes-webui.service` and `hermes-gateway.service` (user units, linger
-enabled). The vault itself lives at `/workspace/brain` and pushes to a private GitHub repo, so
-**the vault is the one part of this VM that is not solely dependent on the nightly image**.
+(system) fronting `hermes-webui.service`, `hermes-gateway.service` and
+`vault-dashboard.service` (user units, linger enabled). The vault itself lives at
+`/workspace/brain` and pushes to a private GitHub repo, so **the vault is the one part of this VM
+that is not solely dependent on the nightly image**.
+
+**Two names point here, and the distinction matters.** `hermes.iwansky.dev` is the WebUI, with
+the [[Vault dashboard]] also mounted under `/vault`; `vault.iwansky.dev` is the dashboard on its
+own origin, served at the root. The second name exists because the WebUI's service worker takes
+the whole origin as its scope and prevents the browser's password dialog from ever appearing —
+a separate origin has no such worker. `lab_services` gained `vault: hermes` in home-lab commit
+`0bf34f4`; **the Traefik route and the application's per-host mount are not Ansible-managed**,
+because this VM's interior is manual by design, so they live only in the nightly image and in the
+runbook.
 
 ## See also
 
-[[Home lab]] · [[Home lab decisions]] · [[Home lab open questions]] · [[About Keven]]
+[[Home lab]] · [[Vault dashboard]] · [[Home lab decisions]] · [[Home lab open questions]] ·
+[[About Keven]]

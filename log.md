@@ -1743,4 +1743,44 @@ Open-redirect protection on `?next=` re-verified (`https://evil.example/`, `//ev
 What is NOT machine-verified: the authenticated pages on the *live* service, since that needs his
 password. The live per-host mount is proven by its redirect targets
 (`/login?next=/health` versus `/vault/login?next=/health`), and the rendering code path is
-identical to the one tested. A browser load is his to confirm.
+identical to the one tested. A browser load is his to confirm. — **Confirmed by Keven the same
+afternoon: "Es funktioniert."**
+
+## [2026-12-07] ingest | Repo pull: Yuvomi deployed, vault DNS live
+Pulled all three read-only clones as asked. `dotfiles` unchanged at `80f1b93`; `homelab`
+`9557d89 -> 0bf34f4`, two merged PRs, both substantive. `brain` is this vault and needed no pull.
+
+**`0bf34f4` (#2) — the vault DNS name.** Exactly the one line the prompt specified,
+`vault: hermes` under `lab_services`, plus a README address-table row. `vault.iwansky.dev` now
+resolves to `192.168.10.16` / `::16` and he confirms the dashboard works from a browser. Nothing
+at IONOS, nothing in NetBird — as predicted. This also exercised [[Home lab]]'s registry claim
+end to end for the first time since it was written: one line, one dns deploy, name exists.
+
+**`1faa170` (#1) — [[Yuvomi]] is deployed**, which is the bigger news and was not something I
+was told: the family planner assessed that morning went live the same day at
+`yuvomi.iwansky.dev`, 40 new files. New page [[Yuvomi]] for the running service, keeping
+[[Yuvomi for shared calendar, tasks and meals]] as the assessment that led to the decision.
+
+The satisfying part is that the assessment's central warning survived contact with the
+implementation **and shaped it**: Yuvomi's SQLCipher database cannot be copied by the host's
+`sqlite3`, the way [[Deck Lotus]]'s is, so the app dumps itself at 02:00 and `backup.sh` ships
+the newest dump only when it is younger than 26 hours *and* the app's own `check-backup.js`
+opens it with the instance key. The age check is the non-obvious half — without it a dead app
+scheduler would have left last week's file shipped every night while the job reported success.
+Two further predictions were acted on too: documents stay inside the database so nothing lands
+outside an archive, and the unrecoverable `DB_ENCRYPTION_KEY` lives in the stack `.env` with a
+`configure` guard that refuses to mint a new key while a database exists.
+
+Pages touched: new [[Yuvomi]]; [[Yuvomi for shared calendar, tasks and meals]] (status: deployed,
+predictions confirmed); [[Home lab]] (topology, registry, the node now carrying **two** different
+backup mechanisms); [[Home lab repository]] (re-read at `0bf34f4`, 87 files / 8,216 lines / 75
+commits, with a changes-since table); [[Hermes VM]] (second hostname, and the note that the
+Traefik route and per-host mount are *not* Ansible-managed); [[Deck Lotus]] (no longer alone on
+the node — shares stack, certificate, `.env` and backup script); [[Vault dashboard]] (DNS done);
+[[Email, calendar and tasks]] (the to-do-app question is settled, the integration question is
+not); [[Household]] (a chore tool now exists but is unused); `index.md`.
+
+Recorded as the honest gap rather than smoothed over: **deployment is not adoption.** Nobody has
+confirmed the household uses the planner, the Proton calendars may or may not be subscribed in,
+and whether [[Fabiola Papke]] wants a household app at all was never asked — it is now an open
+question on three pages instead of one.

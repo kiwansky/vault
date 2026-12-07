@@ -2,7 +2,7 @@
 title: Household
 type: area
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [home, household, karlsruhe]
 confidence: high
 ---
@@ -33,12 +33,21 @@ Routine housework shows up in the journal rather than here; this page holds what
 *is*. As of 2026-12-06 the recurring items seen so far are laundry, vacuuming via Rocky, bins,
 bed-making, and dog walks for [[Sam]] (several a day).
 
+**A tool for this now exists but is not in use yet.** [[Yuvomi]] was deployed on the orga VM on
+2026-12-07 with exactly these in scope: recurring tasks (anchored to either the due date or the
+completion day, which is what chores actually need), shared and private lists, meal planning,
+shopping lists and a pantry. Whether the household adopts it is open — in particular whether
+[[Fabiola Papke]] wants a household app at all, which was never asked before it was deployed.
+
 ## Open questions
 
+- Does Fabiola want to use [[Yuvomi]]? It covers the chore split below if she does, and is an
+  onboarding cost rather than a feature if she does not.
 - Who does what: is there a split of chores between Keven and Fabiola worth recording?
 - Any home-maintenance or appliance dates worth tracking (filter changes, service, warranties)?
   Rocky's dock consumables (dust bag, mop pads, filters) are the obvious recurring one.
 
 ## See also
 
-[[About Keven]] · [[Fabiola Papke]] · [[Cargo bike wall anchor]] · [[3D printing]] · [[Sam]]
+[[About Keven]] · [[Fabiola Papke]] · [[Yuvomi]] · [[Cargo bike wall anchor]] · [[3D printing]] ·
+[[Sam]]

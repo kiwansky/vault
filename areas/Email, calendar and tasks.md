@@ -57,10 +57,13 @@ inbox line deleted in the same pass — one owner per pending item, never both.
 
 ## Open questions
 
-- Which to-do app, and should the assistant read it directly or receive items through chat?
-  Assessed 2026-12-07:
-  [[Yuvomi for shared calendar, tasks and meals]] — Yuvomi would cover this
-  and ships an MCP endpoint, so the assistant could read and write tasks directly. Undecided.
+- **The to-do app is settled: [[Yuvomi]], deployed 2026-12-07** at `yuvomi.iwansky.dev`
+  (assessment: [[Yuvomi for shared calendar, tasks and meals]]). What is *not* settled is the
+  integration — it ships an MCP endpoint with per-task `all`/`assignees`/`private` visibility
+  enforced on that path, but no token exists and nothing in Hermes talks to it yet. Until then
+  the morning brief still has no machine-readable task list, and the paragraph above still
+  describes how commitments are tracked.
+- Which modules should the assistant be allowed to *write* to, if it integrates?
 - What is still left on the Google side, and is there a date by which the migration should be
   finished?
 - Should the older Gmail-era calendar entries be imported into Proton Calendar at all, or is the
@@ -68,4 +71,4 @@ inbox line deleted in the same pass — one owner per pending item, never both.
 
 ## See also
 
-[[About Keven]] · [[Vault dashboard]] · [[Hermes VM]]
+[[About Keven]] · [[Yuvomi]] · [[Vault dashboard]] · [[Hermes VM]]

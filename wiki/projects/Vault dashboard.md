@@ -169,17 +169,22 @@ on a throwaway instance with a test credential — the live service's per-host m
 its redirect targets (`/login?next=/health` versus `/vault/login?next=/health`). Open-redirect
 protection on `?next=` re-checked and intact.
 
-**Outstanding, and the only thing left:** the lab DNS name. It is one line in the home-lab
-registry — `vault: hermes` under `lab_services` in `group_vars/all.yml` — released through git
-flow and applied with `ansible-playbook dns/deploy.yml` (README 5.2). Prompt prepared for him at
-`/workspace/vault-dns-prompt.md`. Nothing is needed at IONOS (the public zone holds no internal
-records) and nothing in NetBird (the whole zone is already delegated there).
+**Outstanding, and the only thing left:** the lab DNS name. — **Done the same day.** Keven
+deployed it: home-lab commit `0bf34f4` added `vault: hermes` to `lab_services` in
+`group_vars/all.yml` (plus the README address table), released through git flow as PR #2 and
+applied with `dns/deploy.yml`. `vault.iwansky.dev` now resolves to `192.168.10.16` / `::16`,
+and he confirmed the dashboard works from a browser. Nothing was needed at IONOS or in NetBird,
+as predicted. The prompt that produced it was `/workspace/vault-dns-prompt.md`.
+
+So the full address is live: **`https://vault.iwansky.dev/`**, served at the bare root, with
+`hermes.iwansky.dev/vault/` still working beside it.
 
 ## Open questions
 
-- Should `hermes.iwansky.dev/vault` eventually be retired, or kept as a permanent alias? It is
-  load-bearing until the DNS name is deployed; after that it is a choice. Retiring it would also
-  allow the `/login` indirection and `Vary: *` to come out of the application.
+- Should `hermes.iwansky.dev/vault` be retired now that the DNS name is deployed, or kept as a
+  permanent alias? It is no longer load-bearing. Retiring it would also allow the `/login`
+  indirection and `Vary: *` to come out of the application, since both exist only to survive the
+  WebUI's service worker on that shared origin.
 - Which section comes next?
 
 ## See also

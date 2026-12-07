@@ -2,7 +2,7 @@
 title: Home lab
 type: project
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [home-lab, proxmox, ansible, debian, infrastructure, self-hosting]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -29,7 +29,7 @@ internet ──▶ FRITZ!Box 6690 (192.168.10.1, gateway + DHCP for household de
                   ├── pve  .10   Proxmox host ─── VMs below
                   │      ├── dns     .15  VM 110  unbound, serves *.iwansky.dev
                   │      ├── media   .11  VM 100  Jellyfin/*arr/Immich stack
-                  │      ├── orga    .17  VM 130  [[Deck Lotus]] card collection
+                  │      ├── orga    .17  VM 130  [[Deck Lotus]] cards, [[Yuvomi]] planner
                   │      ├── hermes  .16  VM 120  this agent
                   │      └── netbird .18  VM 140  remote-access routing peer
                   ├── nas  .12   UGREEN DXP4800 (SMB: media + backup shares)
@@ -61,8 +61,15 @@ The consequence worth appreciating: **DNS records and reality cannot drift**, be
 generated from the same data that builds the machines.
 
 `lab_services` maps a service name to the machine serving it (`jellyfin: media`,
-`decklotus: orga`), rendered as A records to that machine; Traefik on the node then routes by
-Host header. So adding a service is one registry line plus a dns deploy.
+`decklotus: orga`), rendered as A records to that machine, plus an AAAA when that machine has a
+static ULA; Traefik on the node then routes by Host header. So adding a service is one registry
+line plus a dns deploy.
+
+Exercised twice on 2026-12-07, which is the clearest demonstration of the claim above:
+`yuvomi: orga` and `vault: hermes` were each a single line, and both names existed after one
+`dns/deploy.yml` — no zone file, no second place to edit. As of 2026-12 the map holds
+`jellyfin`, `prowlarr`, `sonarr`, `radarr`, `bazarr`, `sabnzbd`, `seerr`, `autopulse` and
+`immich` on media, `decklotus` and `yuvomi` on orga, `vault` on hermes, and `home-assistant`.
 
 ## The control machine
 
@@ -136,12 +143,17 @@ Vault; secrets are prompted interactively or restored from backup.
 | What | Where | Schedule | Retention |
 |---|---|---|---|
 | media app data | NAS `backup/` | 03:30 UTC + ≤20 min jitter | per-service |
-| orga / Deck Lotus | NAS `backup/orga` | 04:30 UTC + ≤20 min jitter | 14 days, min 2 |
+| orga / Deck Lotus + Yuvomi | NAS `backup/orga` | 04:30 UTC + ≤20 min jitter | 14 days, min 2 |
 | hermes whole VM | NAS via Proxmox `vzdump` | 03:30 pve time | `keep-daily=3` |
 | dns, netbird | *nothing* — by design | — | — |
 
 Failures alert to an **ntfy** topic. `keep-daily` counts backup *days*, not calendar days, so
 three failed nights still leave three good images — a thoughtful detail.
+
+The orga job now archives two databases with **two different mechanisms**, because they are not
+interchangeable: Deck Lotus is copied by the host with SQLite's online-backup API, while
+[[Yuvomi]]'s SQLCipher database can only be dumped by the app itself and is shipped with a
+freshness check. Worth knowing before assuming one pattern covers a node.
 
 **Everything lands on the one NAS.** Reviewed with Keven 2026-12-04: he is aware, and an offsite
 copy is future work. Worth revisiting, because a single NAS failure removes every restore path at
@@ -149,6 +161,6 @@ once ([[Home lab open questions]]).
 
 ## See also
 
-[[Hermes VM]] · [[Media VM]] · [[Deck Lotus]] (orga VM) · [[DNS VM]] · [[NetBird VM]] ·
-[[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]] ·
-[[Dotfiles]] (the control machines) · [[About Keven]]
+[[Hermes VM]] · [[Media VM]] · [[Deck Lotus]] and [[Yuvomi]] (orga VM) · [[DNS VM]] ·
+[[NetBird VM]] · [[Home lab decisions]] · [[Home lab open questions]] ·
+[[Home lab repository]] · [[Dotfiles]] (the control machines) · [[About Keven]]

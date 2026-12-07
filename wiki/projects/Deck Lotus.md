@@ -2,7 +2,7 @@
 title: Deck Lotus
 type: project
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 tags: [home-lab, orga, decklotus, mtg, card-collection, traefik, sqlite]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -12,6 +12,10 @@ The household's Magic: The Gathering card-collection app, and the first of the "
 services" on the **orga VM** (VM 130, `192.168.10.17` / `::17`, 2 cores / 4 GiB / 32 GiB).
 Reachable at `https://decklotus.iwansky.dev`. Part of the [[Home lab]]; cattle, restored from
 NAS backups on rebuild.
+
+**No longer alone on the node since 2026-12-07:** [[Yuvomi]] joined the same stack, Traefik
+instance and nightly backup job. The two share the `proxy` network, the wildcard certificate,
+`/srv/orga-stack/.env` and `backup.sh` — so a change to any of those now touches both.
 
 ## The stack
 
@@ -114,4 +118,5 @@ Docker, and they need network for `apt-get`, so they fail offline.
 
 ## See also
 
-[[Home lab]] · [[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]]
+[[Home lab]] · [[Yuvomi]] (the other orga service) · [[Home lab decisions]] ·
+[[Home lab open questions]] · [[Home lab repository]]

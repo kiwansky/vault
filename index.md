@@ -71,14 +71,16 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Hermes VM]] — the VM this assistant runs on; the lab's only pet.
 - [[Media VM]] — Jellyfin/*arr/Immich stack, SMB storage, gluetun VPN.
 - [[Deck Lotus]] — the household card collection on the orga VM.
+- [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry.
+  Deployed 2026-12-07; adoption unproven.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass
   synth.
 - [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
   awaiting the part.
-- [[Vault dashboard]] — read-only web view of this vault at `/vault`: overview, health, journal;
-  password-protected. Relies on the day-file format in `AGENTS.md`.
+- [[Vault dashboard]] — read-only web view of this vault at `vault.iwansky.dev`: overview,
+  health, journal; password-protected. Relies on the day-file format in `AGENTS.md`.
 
 ## Areas
 
@@ -113,3 +115,4 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 - [[Yuvomi for shared calendar, tasks and meals]] — 2026-12-07; strong for
   tasks and meal/shopping planning, poor for the calendar because Proton has no CalDAV.
+  **Acted on: deployed the same day**, see [[Yuvomi]].

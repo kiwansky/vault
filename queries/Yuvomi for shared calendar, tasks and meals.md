@@ -13,6 +13,9 @@ shared appointments, to-do lists for the couple and for each of them individuall
 shopping planning. **Verdict: a strong fit for tasks and meal/shopping planning, a poor fit for the
 calendar — and the calendar is the one point where his current setup already works.**
 
+**Acted on the same day: it is deployed.** See [[Yuvomi]] for the running service and *Status*
+below.
+
 ## The answer in one paragraph
 
 Two of the three requirements land squarely in Yuvomi's strengths, and the third collides with
@@ -141,15 +144,29 @@ between modules and one account set for the household instead of three logins fo
 
 ## Status
 
-Keven decided to proceed with the integration on 2026-12-07, before the open questions below were
-answered. The integration brief — orga VM, Docker Compose, backup, `yuvomi.iwansky.dev` — is at
-`/workspace/yuvomi-orga-integration-prompt.md` (outside the vault: it is a working artefact for a
-coding agent, not knowledge). Its most consequential finding is recorded here because it would be
-expensive to rediscover: **the node's existing `sqlite3 ".backup"` pattern cannot back Yuvomi up**,
-because the database is SQLCipher-encrypted and the `sqlite3` CLI cannot open it. The supported
-path is Yuvomi's own scheduled backup writing into a bind mount, which the node's nightly job then
-archives — with a freshness check, since a folder the app fills can go stale while the node's job
-keeps reporting success.
+**Deployed 2026-12-07** — home-lab commit `1faa170` (PR #1) put Yuvomi 2.98.0 into the orga
+stack at `https://yuvomi.iwansky.dev`, and `0bf34f4` added the DNS name. The running system,
+its configuration and its fragilities are on [[Yuvomi]]; this page stays the assessment that
+led to the decision.
+
+Keven decided to proceed on 2026-12-07, **before the open questions below were answered** —
+notably whether Fabiola wants a household app at all. Adoption is therefore still unproven;
+deployment is not use.
+
+The integration brief — orga VM, Docker Compose, backup, `yuvomi.iwansky.dev` — was at
+`/workspace/yuvomi-orga-integration-prompt.md` (outside the vault: a working artefact for a
+coding agent, not knowledge). **Its central finding held up in the implementation**, which is
+why it was recorded here in advance: the node's existing `sqlite3 ".backup"` pattern cannot back
+Yuvomi up, because the database is SQLCipher-encrypted and the `sqlite3` CLI cannot open it. The
+shipped solution is exactly the predicted one — Yuvomi's own scheduled backup writing into a bind
+mount, archived by the node's nightly job, with a freshness check so that a folder the app stops
+filling cannot keep reporting success. Implemented as a 26-hour age limit plus the app's own
+`check-backup.js` validation.
+
+Also as predicted and acted on: documents are kept **in** the database rather than in a local
+folder, so no file lands outside the archives, and the unrecoverable `DB_ENCRYPTION_KEY` is held
+in the stack `.env` with a `configure` guard that refuses to mint a new one while a database
+exists.
 
 ## Open questions
 
