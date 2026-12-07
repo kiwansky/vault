@@ -131,16 +131,57 @@ On an orga node built *before* the planner, the first rollout is `orga/configure
 stops at `docker compose up` with "set YUVOMI_SESSION_SECRET in .env". The dns machine has to be
 deployed first so the name exists.
 
-## The MCP endpoint — the open opportunity
+## The MCP endpoint — the planned integration
 
-Yuvomi ships Bearer API tokens, an OpenAPI 3.1 spec and a **built-in MCP endpoint**, with the
-per-task `all` / `assignees` / `private` visibility rules enforced on the MCP path like any other.
-That would let this assistant read and write the household's tasks and shopping list directly, and
-is the cleanest answer to the to-do integration gap on [[Email, calendar and tasks]] — the morning
-brief could report real tasks instead of recording that no task file exists. Fabiola's `private`
-tasks would stay invisible by the same server-side rule that hides them from Keven.
+Yuvomi ships Bearer API tokens, an OpenAPI 3.1 spec and a **built-in MCP endpoint at `/mcp`**,
+with the per-task `all` / `assignees` / `private` visibility rules enforced on that path like any
+other. Keven asked on 2026-12-07 to make this the next piece of work: tasks, birthdays and the
+embedded calendars would live in Yuvomi, and Hermes would query it as a general household data
+source and fold completed tasks into the journal automatically.
 
-Not set up: no token exists, and nothing in Hermes talks to it yet.
+**Verified on 2026-12-07, so it does not need rediscovering:**
+
+- The [[Hermes VM]] reaches it: `https://yuvomi.iwansky.dev/` answers 200 with a valid
+  certificate, and `/mcp` and `/openapi.json` both answer **401** — the endpoints exist and are
+  gated, nothing is exposed unauthenticated.
+- **Tokens carry module-level read *and* write scopes separately**, and a token **acts as a chosen
+  household member**. So a read-only token is possible, and a token acting as Keven cannot see
+  [[Fabiola Papke]]'s `private` items — the server-side rule does that, not a convention.
+- Hermes's native MCP client supports exactly the needed shape: HTTP/StreamableHTTP transport
+  with per-server headers, and `${VAR}` placeholders that resolve from `~/.hermes/.env` when the
+  server connects, so the token never sits in `config.yaml`.
+- **Adding an MCP server needs an agent restart** — there is no hot reload. And a Hermes turn
+  normally runs *inside* the gateway process, so the agent must not restart it blind; that step
+  is Keven's or a reboot's.
+
+Still unverified: whether `/mcp` speaks Streamable HTTP specifically rather than SSE. The 401
+proves it exists but not its transport; testable in one call once a token exists.
+
+**Caveat on the documentation:** the guide at `kyrodan.github.io/yuvomi-docs` is explicitly
+*unofficial and community-maintained*, and its API-token page was last updated 2026-09-21 — three
+months and roughly 30 releases behind the 2.98.0 running here. Treat it as orientation and the
+instance's own `/openapi.json` as truth.
+
+### Two decisions that have to be made before building, not during
+
+**The journal day-file format is a contract, and auto-import collides with it.** `AGENTS.md`
+reserves exactly three level-2 headings for the assistant — `## Morning brief`, `## Evening`,
+`## Assistant notes` — and states that *every other* level-2 section is Keven's entry, in his
+voice. A job that appends completed Yuvomi tasks therefore cannot invent a heading and must not
+write under his. Either it goes under `## Assistant notes`, or the schema gains a fourth reserved
+heading deliberately. A machine-generated task list is also not his voice, which is the real
+reason this is a schema question rather than an implementation detail.
+
+**Birthdays in Yuvomi would be a third copy.** The vault already took a documented loss on
+contact-data duplication: Proton Contacts is authoritative and unreadable by this agent, the
+vault records the fields anyway with attribution, and **Proton wins any conflict** (`AGENTS.md`).
+Moving birthdays into Yuvomi adds a third place that accepts writes for the same field. That may
+well be the right call — Yuvomi is readable by the agent, which Proton is not — but the ownership
+rule has to be rewritten rather than left to drift.
+
+Deduplication also needs state: "integrate it unless I already told you" requires remembering
+which Yuvomi items have already reached the journal, which is a small state file, not something
+inferable from the vault.
 
 ## Fragilities
 
