@@ -8,8 +8,9 @@ confidence: high
 ---
 
 Mounting a **Wandanker** (wall anchor) on Keven and [[Fabiola Papke]]'s own parking space in the
-building's underground garage, so the **e-cargo bike** can be locked to the structure instead of
-to itself. Theft protection — a cargo bike parked in a shared Tiefgarage is otherwise liftable.
+building's underground garage, so the **e-cargo bike** — [[Gudrun]] — can be locked to the
+structure instead of to itself. Theft protection — a cargo bike parked in a shared Tiefgarage is
+otherwise liftable.
 
 ## State (as of 2026-12-06)
 
@@ -48,4 +49,4 @@ What is left is essentially procurement: get the anchor, then arrange a time wit
 
 ## See also
 
-[[Fabiola Papke]] · [[About Keven]]
+[[Fabiola Papke]] · [[About Keven]] · [[Gudrun]]

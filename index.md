@@ -51,6 +51,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 ## Concepts
 
 - [[decman]] — declarative Arch configuration manager; the tool behind [[Dotfiles]].
+- [[Gudrun]] — the household's e-cargo bike, named; lives in the Tiefgarage. The subject of
+  [[Cargo bike wall anchor]].
 - [[NixOS to Arch migration]] — why Keven left NixOS, what carried over, what was lost.
 - [[Home lab decisions]] — why the lab is built as it is, from 73 commits of git history;
   includes the NFS→SMB war story.

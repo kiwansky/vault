@@ -1943,3 +1943,33 @@ unticked prompts, and the still-open list. `inbox.md` is empty, so nothing to tr
 cover the back-to-back lift/hard-cardio/sauna load, the cable-versus-plate effort finding, where
 the owed easy session goes before the week closes Sunday, and whether the rest of the protein
 shelf gets checked after the collagen in the KoRo bar. No prompt ticked; no other section touched.
+
+## [2026-12-07] journal | Gudrun gets a page; the completion loop runs for real
+Two household tasks came in by conversation and were ticked off in [[Yuvomi]] rather than only
+written down — "Einkaufen" (task 1) and "Gudruns Akkus laden" (task 5). First real use of the
+completion loop in the direction the design calls for: he says it, the journal records it in his
+voice, and the board stops showing it as open. Also folded in the two completions he never
+mentioned at all, the cellar errands at 17:22 and 17:23.
+
+**"Gudrun" is the e-cargo bike**, which closes the gap the morning brief raised as an optional
+side task the same day. New page [[Gudrun]], linked from [[Household]],
+[[Cargo bike wall anchor]] and `index.md`; the question in the day file's `## Assistant notes` is
+struck through with the answer rather than deleted, so the sequence stays legible.
+
+Filed as a concept rather than a project: the bike is a thing the household owns, while the
+*work* on it is [[Cargo bike wall anchor]], which already exists. Kept to what is actually known
+— named, lives in the Tiefgarage, has more than one removable battery, charging is a recurring
+errand that gates any cargo trip. Make, model, insurance and what it is used for day to day are
+open questions, not guesses: a page that invents a model number would be worse than no page.
+
+**A correction worth recording against myself.** I reported the two cellar completions to him as
+16:22 and 16:23 straight from the API. `completed_at` is UTC, so the real times are 17:22 and
+17:23 — the exact trap the morning-brief prompt had just been written to warn about. Fixed in the
+day file, and the rule now sits with the completion-loop conventions in the skill. An hour's
+offset is small enough to read as plausible, which is what makes it dangerous in a record meant
+to be his own account of his day.
+
+Deduplication state is at `~/.hermes/state/yuvomi-journalled.json`, outside the vault because it
+is bookkeeping. **Keyed on the completion id, not the task id** — a recurring task completes many
+times and each completion is its own event, so a task-keyed file would silently swallow every
+repeat after the first.

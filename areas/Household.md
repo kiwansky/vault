@@ -15,7 +15,7 @@ vehicles, and the recurring chores that go with them.
 - Rented; the landlords are reachable and have granted written permission for work in the
   building before (see [[Cargo bike wall anchor]]).
 - The building has an underground garage (**Tiefgarage**) in which they have their **own parking
-  space**. The **e-cargo bike** lives there.
+  space**. The **e-cargo bike**, [[Gudrun]], lives there.
 - **Bob** is the building's caretaker (Hausmeister), owns tools and has offered help with mounting
   jobs — detail on [[Cargo bike wall anchor]].
 
