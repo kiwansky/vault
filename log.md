@@ -1324,3 +1324,25 @@ Empty calendar (verified: 20 VEVENTs, all parsed, feed ends 2026-12-06; next is 
 11 Jan 2027). Carried forward: Bauhaus callback expected this morning ([[Cargo bike wall anchor]]),
 Workout B with seven unassigned slots, W50 cardio reset to 0/2, and no weigh-in yet this week so
 W50 shows no protein target. Also committed the breakfast row logged before the run.
+
+## [2026-12-07] journal | Rolling day 2026-12-07 opened; breakfast logged
+Up at 06:30, breakfast reported live: porridge with ~50 g oats, 125 ml vly Barista, half a handful
+of raisins and half a banana, plus a coffee with vly Barista. One meal row in
+`data/nutrition/protein.csv` — 11 g, estimated. Components: oats 6.3 g (12.5 g/100 g, from
+[[Vegetarian nutrition for muscle gain]]), vly 125 ml 2.5 g, raisins ~0.6 g, banana ~0.6 g, coffee
+splash of vly ~0.8 g. The vly Barista figure (2.0–2.1 g protein/100 ml) was checked against the
+REWE, Coop and fatsecret label listings on 2026-12-07; earlier rows had used ~1.3 g for a coffee
+splash without a stated per-100-ml basis, which is consistent with a smaller pour rather than a
+different product. Oats and the 125 ml were measured; raisins, banana and the coffee pour are
+guessed, and the row's note says which is which.
+
+Nothing else logged: no training, no cardio, no weigh-in — so W50 still has no protein target.
+
+## [2026-12-07] decision | Morning brief moved to 06:00 CET
+Keven's call (2026-12-07): the `Morning brief` cron job runs at 06:00 instead of 07:00. Reason in
+evidence the same morning — he was up at 06:30 and reporting breakfast before the 07:00 run had
+created the day file, which forced this session to wait for the job rather than write into a file
+it would have created. Cron expression now `0 6 * * *`, Europe/Berlin, next run 2026-12-08 06:00;
+the job's prompt carried no hardcoded time, so nothing else needed changing. The 21:00 evening
+scaffold and the Sunday 17:00 weekly review are unchanged. Recorded in the day file under
+`## Assistant notes`.
