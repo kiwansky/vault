@@ -2,8 +2,8 @@
 title: Hermes VM
 type: project
 created: 2026-12-04
-updated: 2026-12-04
-tags: [home-lab, hermes, agent, proxmox-backup, pet]
+updated: 2026-12-07
+tags: [home-lab, hermes, agent, proxmox-backup, pet, capacity]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
 ---
@@ -54,6 +54,49 @@ One review finding: the converge step runs `pvesh set` with the full option bloc
 `--enabled 1` under `changed_when: false`. That is intentional for GUI drift, but it means an
 operator who disables the nightly job for a maintenance window gets it silently re-enabled by any
 converge run, with no output saying so.
+
+## Capacity: measured 2026-12-07, no expansion warranted yet
+
+Keven asked whether RAM and storage should be grown. Measured on the running VM:
+
+| Resource | Allocated | In use | Headroom |
+|---|---|---|---|
+| RAM | 8 GiB | 2.1 GiB (plus 1.8 GiB buff/cache) | 5.7 GiB available |
+| Disk | 32 GiB | 9.9 GiB | 21 GiB free, 33 % used |
+
+Load average was 0.02 after nearly 10 hours of uptime. **Neither resource is a constraint**, so
+growing either would be changing a number without a problem behind it.
+
+The disk's composition matters more than its total, because most of it is fixed cost rather than
+growth: `/usr` 2.2 GiB of OS, Docker 1.6 GiB (the self-hosted Honcho stack's images), `.hermes`
+3.8 GiB —
+of which tools 1.5 GiB, cache 873 MiB, the agent itself 763 MiB. The filesystem was created
+2026-11-03, so 9.9 GiB covers roughly five weeks *including* that one-off base. About 1.9 GiB is
+reclaimable today without touching the VM at all: 766 MiB of Docker build cache, the agent cache,
+and 262 MiB of apt cache.
+
+**The real finding is not size — it is that the VM has no swap at all.** With 8 GiB and a spiky
+workload (a Chromium instance for the browser tool, parallel subagents, Honcho's deriver), a spike
+has nothing to degrade into and the kernel OOM-kills instead. That is a reliability gap a small
+swap file or zram closes for free, and it is worth more than extra RAM at this utilisation.
+
+Two mechanical facts about changing the shape, read off `hermes/provision.yml` on 2026-12-07:
+
+- **`vm_memory_mb` does converge.** The "Apply VM config" task runs with `update: true`
+  unconditionally, so editing `hermes/vars.yml` and re-running `provision.yml` writes the new
+  memory. The VM still needs a stop/start to see it — no memory hotplug or ballooning is
+  configured.
+- **`vm_disk_size` does *not* converge.** The "Grow the system disk" task is gated on
+  `when: vm_clone.changed`, so it only ever runs on the initial clone. Raising that value in
+  `vars.yml` on an existing VM changes nothing, silently — a later disk increase is a manual
+  `qm resize` plus a filesystem grow inside the guest, or a change to that condition. Worth knowing
+  *before* the day the disk is actually full.
+
+Growing the disk also enlarges every nightly `vzdump` image on the NAS, against `keep-daily=3`.
+
+Revisit when available RAM under normal load drops below roughly 1.5 GiB, or the disk passes about
+70 % (~22 GiB used) — whichever comes first. A disk-usage alert would make that trigger fire on its
+own rather than being noticed late.
 
 ## Security posture
 

@@ -139,6 +139,18 @@ If only one requirement mattered, specialised tools would beat it: Mealie or Tan
 (which Yuvomi can mirror), Vikunja for tasks. The case for Yuvomi is specifically the coupling
 between modules and one account set for the household instead of three logins for Fabiola.
 
+## Status
+
+Keven decided to proceed with the integration on 2026-12-07, before the open questions below were
+answered. The integration brief — orga VM, Docker Compose, backup, `yuvomi.iwansky.dev` — is at
+`/workspace/yuvomi-orga-integration-prompt.md` (outside the vault: it is a working artefact for a
+coding agent, not knowledge). Its most consequential finding is recorded here because it would be
+expensive to rediscover: **the node's existing `sqlite3 ".backup"` pattern cannot back Yuvomi up**,
+because the database is SQLCipher-encrypted and the `sqlite3` CLI cannot open it. The supported
+path is Yuvomi's own scheduled backup writing into a bind mount, which the node's nightly job then
+archives — with a freshness check, since a folder the app fills can go stale while the node's job
+keeps reporting success.
+
 ## Open questions
 
 - Does Fabiola want a household app at all, or is a tool she has to be onboarded onto a cost rather

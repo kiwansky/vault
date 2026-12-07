@@ -1426,3 +1426,39 @@ that the SQLCipher `DB_ENCRYPTION_KEY` is unrecoverable and must **not** be stor
 
 No decision taken; three open questions recorded on the query page, the first being whether
 Fabiola wants a household app at all — the vault knows nothing about her preference.
+
+## [2026-12-07] decision | Yuvomi integration brief written; Hermes VM capacity measured
+Keven decided to go ahead with Yuvomi the same day the assessment was filed, without waiting on its
+open questions. Asked for a prompt he can hand to a coding agent: orga VM, into the Docker Compose
+stack, a backup mechanism, served at `yuvomi.iwansky.dev`.
+
+Written to `/workspace/yuvomi-orga-integration-prompt.md` — deliberately outside the vault, since it
+is a working artefact for an agent rather than knowledge. Built by reading the `orga` stack in the
+read-only home-lab clone, so it speaks the repo's own conventions (wildcard cert already on the
+Traefik entrypoint so no per-router `tls.domains`, nothing publishes a port but Traefik, state on
+local disk under `/srv/orga/<service>` never the NAS, `user: "1000:1000"`, exact image pins moving
+forward only, secrets prompted by `configure.yml` into `.env`). Status section added to
+[[Yuvomi for shared calendar, tasks and meals]].
+
+The finding that justified the research time: **the node's `decklotus` backup pattern cannot be
+copied.** It takes a consistent snapshot with `sqlite3 ".backup"`, and Yuvomi's database is
+SQLCipher-encrypted, so the CLI cannot open it — a step modelled on it fails every night, or
+"gets fixed" into a plain copy of a live database that restores corrupt. The supported route is
+Yuvomi's own scheduled backup into a bind mount, archived by the existing nightly job. Second-order
+finding worth as much: that step must check **freshness**, not existence, or the node's backup chain
+reports success while the app's scheduler has been dead for a week. Also flagged: the SQLCipher key
+is unrecoverable and must live in his password manager, never in the repo or this vault; and the
+database backup excludes document binaries stored outside it.
+
+Separately he asked whether the [[Hermes VM]] needs more RAM and storage. Measured rather than
+guessed: 2.1 GiB of 8 GiB in use, 9.9 GiB of 32 GiB disk (33 %), load 0.02. **Neither is a
+constraint, so no expansion recommended** — recorded with the numbers, the composition of the disk
+(mostly fixed base cost, ~1.9 GiB reclaimable today) and revisit triggers on the page. The real
+finding there is different from the question asked: **the VM has no swap at all**, so a memory spike
+OOM-kills instead of degrading — worth more than extra RAM at this utilisation.
+
+Two mechanical facts read off `hermes/provision.yml` and recorded on the page: `vm_memory_mb`
+converges on a re-run (`update: true`, though the VM needs a stop/start to see it), while
+`vm_disk_size` does **not** — its task is gated on `when: vm_clone.changed`, so raising it on an
+existing VM silently does nothing. That is the kind of thing that is cheap to know now and expensive
+to discover on the day the disk fills.
