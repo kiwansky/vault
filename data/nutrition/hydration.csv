@@ -1,2 +1,5 @@
 date,time,drink,slot,volume_ml,factor_override,confidence,items,note
 2026-12-07,06:50,coffee,1,250,,guessed,"coffee with a splash of vly Barista, alongside the porridge at breakfast",volume NOT reported: assumed one standard mug ~250 ml (a Tasse would be ~150). Includes the ~40 ml vly splash already counted in the breakfast protein row. Amend once mug size is captured.
+2026-12-07,15:30,energydrink,2,900,,estimated,Holy Energy powder in water,"spread across the afternoon, not a single serving; volume his own figure (0.9 L)"
+2026-12-07,15:30,water,3,900,,estimated,,spread across the afternoon; volume his own figure (0.9 L)
+2026-12-07,15:33,shake,4,500,,estimated,500 ml vly Barista with 75 g Rocka NoWhey Pro,"the shake drunk on the way home; counted as a beverage (unlike the 125 ml of vly cooked into the porridge, which is food moisture)"

@@ -2,7 +2,7 @@
 title: Vault dashboard
 type: project
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [vault, dashboard, tooling, hermes]
 confidence: high
 ---
@@ -122,11 +122,53 @@ phone's requests arrived and were answered with the challenge) and from how the 
 The fix depends on a rule inside the WebUI's worker that could change with an update. Mechanics
 and what to check if the dialog disappears again are in `/workspace/native-deployment.md`.
 
+## Its own hostname — `vault.iwansky.dev`, 2026-12-07
+
+Keven decided the dashboard should get a hostname of its own, which closes the open question
+below. The reverse-proxy half is **done and verified**; the DNS half is his to deploy.
+
+**Done on the hermes VM** (`/etc/traefik/dynamic/vault-dashboard.yml`, a file Ansible does not
+manage — that VM has `provision.yml` only and its interior is deliberately manual):
+
+- `vault-host` routes `vault.iwansky.dev` with the dashboard's own paths straight to the service
+  on `127.0.0.1:8789`.
+- `vault-root` catches everything else on that host, the bare root included, and redirects to
+  `/vault/`. This is needed because **the application refuses an empty `--prefix`**
+  (`vault_server.py`, `cmd_serve`) and builds its links from `/vault`, so it cannot serve the
+  true root as it stands.
+- The original `hermes.iwansky.dev/vault` router is kept unchanged, so existing links and
+  bookmarks keep working.
+- Let's Encrypt issued a certificate for `vault.iwansky.dev` within seconds. **The DNS-01
+  challenge via IONOS does not need the name to resolve anywhere**, which is why the certificate
+  exists before the lab DNS record does — and why the whole chain could be verified ahead of the
+  deploy with `curl --resolve vault.iwansky.dev:443:127.0.0.1`.
+
+Verified that way: root → `302 /vault/`, `/vault/` → `303 /vault/login?next=/`, `/gym` →
+`308 /vault/health`, `/vault/login` → `401` with the Basic challenge, certificate `CN=vault.
+iwansky.dev` valid to 2027-03-07, and `hermes.iwansky.dev/vault` unchanged.
+
+**Outstanding, and the only thing left:** the lab DNS name. It is one line in the home-lab
+registry — `vault: hermes` under `lab_services` in `group_vars/all.yml` — released through git
+flow and applied with `ansible-playbook dns/deploy.yml` (README 5.2). Prompt prepared for him at
+`/workspace/vault-dns-prompt.md`. Nothing is needed at IONOS (the public zone holds no internal
+records) and nothing in NetBird (the whole zone is already delegated there).
+
+**What this does and does not fix.** On the new origin there is no WebUI service worker, so both
+problems below stop existing rather than being worked around. The `/vault/login` indirection and
+the uncacheable page form **stay in the application** — they are what keeps the old address
+working, and removing them would re-break it.
+
+Still imperfect: the address is `vault.iwansky.dev/vault/`, with a redundant path segment,
+because of the prefix guard above. Serving at the true root is a small, contained change — the
+mount prefix is joined in exactly one place (`vaultdash/web.py`, `Ctx.url`) plus the guard in
+`cmd_serve` — but it is a change to the application, so it is his call rather than something to
+slip in with a proxy edit.
+
 ## Open questions
 
-- Should the dashboard move to a hostname of its own? A service worker cannot reach across
-  hostnames, so both problems above would be gone for good rather than worked around. It needs a
-  name in the home-lab registry, which Keven deploys, and changes the addresses he asked for.
+- Serve at the true root, dropping `/vault/` from the new hostname? Needs the prefix guard in
+  `vault_server.py` lifted — see above for why it was not done unasked.
+- Should `hermes.iwansky.dev/vault` eventually be retired, or kept as a permanent alias?
 - Which section comes next?
 
 ## See also

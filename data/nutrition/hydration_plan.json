@@ -1,156 +1,180 @@
 {
-  "_comment": [
-    "Hydration model for nutrition.py. Mirrors the narrative on the vault page",
-    "'Hydration tracking'; keep the two in sync on every change.",
-    "",
-    "EVERY STRING HERE IS UI TEXT AND IS RENDERED VERBATIM, so it is written in English",
-    "like everything else stored in this vault, regardless of the language of the",
-    "conversation that produced the edit.",
-    "",
-    "WHY THE FACTORS ARE ALMOST ALL 1.0 - read this before 'correcting' them.",
-    "The popular idea that coffee counts for less than water, or not at all, is not",
-    "supported by the measurements. Two primary sources:",
-    "  - Maughan et al. 2016, Am J Clin Nutr 103:717-23, 'A randomized trial to assess",
-    "    the potential of different beverages to affect hydration status: development of",
-    "    a beverage hydration index' (n=72 euhydrated fasted men, 1 L per drink, 4 h urine",
-    "    collection, BHI expressed at 2 h relative to still water). Coffee, hot tea, iced",
-    "    tea, cola, diet cola, lager, orange juice, sparkling water and a sports drink all",
-    "    produced cumulative urine output NOT DIFFERENT from still water. Full-fat milk",
-    "    (BHI 1.50), skimmed milk (1.58) and an oral rehydration solution (1.54) retained",
-    "    significantly MORE fluid than water.",
-    "  - Killer et al. 2014, PLoS ONE 9(1):e84154. 50 habitual male coffee drinkers,",
-    "    4 x 200 ml coffee/day (4 mg/kg caffeine) vs the same volume of water, 3 days,",
-    "    free-living. No difference in body mass, urine volume, urine specific gravity or",
-    "    total body water.",
-    "So a 'water equivalent' conversion is the right structure and the wrong coefficients:",
-    "caffeine is a mild diuretic in acute high doses, and that mechanism does not survive",
-    "into net daily fluid balance for a habitual drinker. Encoding coffee at 0.5 would",
-    "manufacture a deficit that is not there.",
-    "",
-    "THE TARGET IS NOT SCALED BY BODYWEIGHT, deliberately - and this differs from the",
-    "protein target in the same tool. Protein scales with mass because the evidence does.",
-    "EFSA's adequate intake for water is a flat figure for all adult men, so scaling it",
-    "per kg would dress a practitioner heuristic up as the authority's number. The per-kg",
-    "heuristic is kept below as a CROSS-CHECK only, and the report labels it as such.",
-    "",
-    "A DISCREPANCY WORTH KNOWING, so it is not 'fixed' the wrong way: some secondary",
-    "summaries of EFSA 2010 print 2.5 L/day for men under a footnote saying it excludes",
-    "food moisture. The primary source is unambiguous that 2.5 L is TOTAL water INCLUDING",
-    "food moisture, and that beverages are ~80 % of it, i.e. ~2.0 L. The figures below",
-    "follow the primary source."
-  ],
-
-  "beverage_target_ml": {
-    "baseline_lo": 2000,
-    "baseline_hi": 2500,
-    "training_day_add": 500,
-    "measured": false,
-    "source": "EFSA Panel on Dietetic Products, Nutrition and Allergies, 'Scientific Opinion on Dietary Reference Values for water', EFSA Journal 2010;8(3):1459. Adequate intake for adult men: 2.5 L/day TOTAL water including food moisture (95th percentile 4.0 L); food contributes 20-30 %, so beverages are ~2.0 L/day. Applies only at moderate ambient temperature and moderate activity (PAL 1.6).",
-    "uncertainty": "The 2000 floor is an adequate intake for a population, not a requirement for one person on one day. The 2500 ceiling of the band is the same figure read against the per-kg cross-check below. Treat the band as 'roughly enough vs nowhere near', not as a precise goal.",
-    "training_day_add_basis": "EFSA's figure explicitly excludes exercise losses, which it notes can reach several litres under extreme conditions. 500 ml is a rough allowance for one gym session, NOT a measured sweat rate - his has never been measured. Sweat rates in the literature span 0.5-2.0 L/h, so this is the weakest number in this file."
+ "_comment": [
+  "Hydration model for nutrition.py. Mirrors the narrative on the vault page",
+  "'Hydration tracking'; keep the two in sync on every change.",
+  "",
+  "EVERY STRING HERE IS UI TEXT AND IS RENDERED VERBATIM, so it is written in English",
+  "like everything else stored in this vault, regardless of the language of the",
+  "conversation that produced the edit.",
+  "",
+  "WHY THE FACTORS ARE ALMOST ALL 1.0 - read this before 'correcting' them.",
+  "The popular idea that coffee counts for less than water, or not at all, is not",
+  "supported by the measurements. Two primary sources:",
+  "  - Maughan et al. 2016, Am J Clin Nutr 103:717-23, 'A randomized trial to assess",
+  "    the potential of different beverages to affect hydration status: development of",
+  "    a beverage hydration index' (n=72 euhydrated fasted men, 1 L per drink, 4 h urine",
+  "    collection, BHI expressed at 2 h relative to still water). Coffee, hot tea, iced",
+  "    tea, cola, diet cola, lager, orange juice, sparkling water and a sports drink all",
+  "    produced cumulative urine output NOT DIFFERENT from still water. Full-fat milk",
+  "    (BHI 1.50), skimmed milk (1.58) and an oral rehydration solution (1.54) retained",
+  "    significantly MORE fluid than water.",
+  "  - Killer et al. 2014, PLoS ONE 9(1):e84154. 50 habitual male coffee drinkers,",
+  "    4 x 200 ml coffee/day (4 mg/kg caffeine) vs the same volume of water, 3 days,",
+  "    free-living. No difference in body mass, urine volume, urine specific gravity or",
+  "    total body water.",
+  "So a 'water equivalent' conversion is the right structure and the wrong coefficients:",
+  "caffeine is a mild diuretic in acute high doses, and that mechanism does not survive",
+  "into net daily fluid balance for a habitual drinker. Encoding coffee at 0.5 would",
+  "manufacture a deficit that is not there.",
+  "",
+  "THE TARGET IS NOT SCALED BY BODYWEIGHT, deliberately - and this differs from the",
+  "protein target in the same tool. Protein scales with mass because the evidence does.",
+  "EFSA's adequate intake for water is a flat figure for all adult men, so scaling it",
+  "per kg would dress a practitioner heuristic up as the authority's number. The per-kg",
+  "heuristic is kept below as a CROSS-CHECK only, and the report labels it as such.",
+  "",
+  "A DISCREPANCY WORTH KNOWING, so it is not 'fixed' the wrong way: some secondary",
+  "summaries of EFSA 2010 print 2.5 L/day for men under a footnote saying it excludes",
+  "food moisture. The primary source is unambiguous that 2.5 L is TOTAL water INCLUDING",
+  "food moisture, and that beverages are ~80 % of it, i.e. ~2.0 L. The figures below",
+  "follow the primary source."
+ ],
+ "beverage_target_ml": {
+  "baseline_lo": 2000,
+  "baseline_hi": 2500,
+  "training_day_add": 500,
+  "measured": false,
+  "source": "EFSA Panel on Dietetic Products, Nutrition and Allergies, 'Scientific Opinion on Dietary Reference Values for water', EFSA Journal 2010;8(3):1459. Adequate intake for adult men: 2.5 L/day TOTAL water including food moisture (95th percentile 4.0 L); food contributes 20-30 %, so beverages are ~2.0 L/day. Applies only at moderate ambient temperature and moderate activity (PAL 1.6).",
+  "uncertainty": "The 2000 floor is an adequate intake for a population, not a requirement for one person on one day. The 2500 ceiling of the band is the same figure read against the per-kg cross-check below. Treat the band as 'roughly enough vs nowhere near', not as a precise goal.",
+  "training_day_add_basis": "EFSA's figure explicitly excludes exercise losses, which it notes can reach several litres under extreme conditions. 500 ml is a rough allowance for one gym session, NOT a measured sweat rate - his has never been measured. Sweat rates in the literature span 0.5-2.0 L/h, so this is the weakest number in this file."
+ },
+ "per_kg_crosscheck": {
+  "lo_ml_per_kg": 30,
+  "hi_ml_per_kg": 35,
+  "food_share_lo": 0.2,
+  "food_share_hi": 0.3,
+  "measured": false,
+  "source": "Common practitioner heuristic for total water intake, not an EFSA figure. Shown only to check the flat band against his actual bodyweight; at 80-82 kg it yields roughly 1.7-2.3 L from beverages, which brackets the 2.0 L floor."
+ },
+ "caution_ml": {
+  "single_drink_warn": 1000,
+  "day_high_warn": 4000,
+  "day_refuse": 8000,
+  "source": "EFSA 2010: maximum renal excretion is ~0.7-1.0 L/hour, so a single very large drink is excreted rather than retained; the 95th percentile of observed male total intake is 4.0 L/day; losses under extreme heat and exercise can reach ~8 L/day, which is the ceiling above which a figure is far likelier to be a typo than an observation."
+ },
+ "drinks": {
+  "water": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "water (still or sparkling)",
+   "source": "The reference drink of the beverage hydration index. Sparkling water was not different from still water (Maughan 2016)."
   },
-
-  "per_kg_crosscheck": {
-    "lo_ml_per_kg": 30,
-    "hi_ml_per_kg": 35,
-    "food_share_lo": 0.20,
-    "food_share_hi": 0.30,
-    "measured": false,
-    "source": "Common practitioner heuristic for total water intake, not an EFSA figure. Shown only to check the flat band against his actual bodyweight; at 80-82 kg it yields roughly 1.7-2.3 L from beverages, which brackets the 2.0 L floor."
+  "coffee": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "coffee",
+   "source": "Maughan 2016: coffee not different from still water over 4 h. Killer 2014: 4 x 200 ml/day in habitual drinkers showed no dehydration vs water across body mass, urine volume, specific gravity and total body water."
   },
-
-  "caution_ml": {
-    "single_drink_warn": 1000,
-    "day_high_warn": 4000,
-    "day_refuse": 8000,
-    "source": "EFSA 2010: maximum renal excretion is ~0.7-1.0 L/hour, so a single very large drink is excreted rather than retained; the 95th percentile of observed male total intake is 4.0 L/day; losses under extreme heat and exercise can reach ~8 L/day, which is the ceiling above which a figure is far likelier to be a typo than an observation."
+  "tea": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "tea (hot or iced)",
+   "source": "Maughan 2016: both hot and cold black tea not different from still water."
   },
-
-  "drinks": {
-    "water": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "water (still or sparkling)",
-      "source": "The reference drink of the beverage hydration index. Sparkling water was not different from still water (Maughan 2016)."
-    },
-    "coffee": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "coffee",
-      "source": "Maughan 2016: coffee not different from still water over 4 h. Killer 2014: 4 x 200 ml/day in habitual drinkers showed no dehydration vs water across body mass, urine volume, specific gravity and total body water."
-    },
-    "tea": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "tea (hot or iced)",
-      "source": "Maughan 2016: both hot and cold black tea not different from still water."
-    },
-    "milk": {
-      "factor": 1.5,
-      "measured": true,
-      "label": "dairy milk",
-      "source": "Maughan 2016: full-fat milk BHI 1.50, skimmed 1.58, both significantly above water at 2, 3 and 4 h. Attributed to electrolytes plus energy density slowing gastric emptying."
-    },
-    "shake": {
-      "factor": 1.0,
-      "measured": false,
-      "label": "protein shake (plant drink base)",
-      "source": "Deliberately conservative. His shakes are ~500 ml vly Barista, a PEA-PROTEIN drink, plus powder. Dairy milk measured 1.50 and the mechanism (electrolytes, energy density, slower gastric emptying) plausibly carries over, but no plant-milk BHI exists, so 1.0 is used rather than borrowing dairy's figure. This under-counts rather than over-counts, which is the safe direction for a hydration tracker."
-    },
-    "juice": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "fruit juice",
-      "source": "Maughan 2016: orange juice was above water at 2 h (BHI ~1.1) but NOT different at 4 h, and the difference vanished once corrected for the drink's own water content. 1.0 is the figure that survives the correction."
-    },
-    "softdrink": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "soft drink (cola, lemonade)",
-      "source": "Maughan 2016: cola and diet cola not different from still water."
-    },
-    "sportsdrink": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "sports drink",
-      "source": "Maughan 2016: a commercial sports drink was not different from still water in a euhydrated state. Its purpose is carbohydrate and sodium during exertion, not better hydration at rest."
-    },
-    "ors": {
-      "factor": 1.5,
-      "measured": true,
-      "label": "oral rehydration solution",
-      "source": "Maughan 2016: BHI 1.54. For illness or heavy sweat loss, not routine drinking."
-    },
-    "beer": {
-      "factor": 1.0,
-      "measured": true,
-      "label": "beer (lager strength)",
-      "source": "Maughan 2016: 1 L of lager was not different from still water over 4 h - a surprising result that is nonetheless what was measured. Does not extend to stronger drinks; see wine."
-    },
-    "wine": {
-      "factor": 0.9,
-      "measured": false,
-      "label": "wine or other higher-ABV drink",
-      "source": "NOT measured by any BHI study. Mechanism estimate only: ethanol suppresses vasopressin and produces roughly 10 ml of additional urine per gram, which at wine's alcohol density is a modest net loss per serving. Lager at 1 L showed no effect (Maughan 2016), so this is deliberately close to 1.0 rather than the much lower figures sometimes quoted. A heavy drinking evening is outside what this model can represent at all - the tracker will say so rather than pretend."
-    }
+  "milk": {
+   "factor": 1.5,
+   "measured": true,
+   "label": "dairy milk",
+   "source": "Maughan 2016: full-fat milk BHI 1.50, skimmed 1.58, both significantly above water at 2, 3 and 4 h. Attributed to electrolytes plus energy density slowing gastric emptying."
   },
-
-  "aliases": {
-    "wasser": "water", "sprudel": "water", "mineralwasser": "water", "leitungswasser": "water",
-    "kaffee": "coffee", "espresso": "coffee", "cappuccino": "coffee", "latte": "coffee",
-    "tee": "tea", "kraeutertee": "tea", "gruentee": "tea",
-    "milch": "milk",
-    "proteinshake": "shake", "eiweissshake": "shake", "protein shake": "shake",
-    "saft": "juice", "orangensaft": "juice", "apfelsaft": "juice", "schorle": "juice",
-    "limo": "softdrink", "limonade": "softdrink", "cola": "softdrink",
-    "sportgetraenk": "sportsdrink", "iso": "sportsdrink",
-    "elektrolytloesung": "ors",
-    "bier": "beer", "radler": "beer",
-    "wein": "wine", "rotwein": "wine", "weisswein": "wine", "gluehwein": "wine"
+  "shake": {
+   "factor": 1.0,
+   "measured": false,
+   "label": "protein shake (plant drink base)",
+   "source": "Deliberately conservative. His shakes are ~500 ml vly Barista, a PEA-PROTEIN drink, plus powder. Dairy milk measured 1.50 and the mechanism (electrolytes, energy density, slower gastric emptying) plausibly carries over, but no plant-milk BHI exists, so 1.0 is used rather than borrowing dairy's figure. This under-counts rather than over-counts, which is the safe direction for a hydration tracker."
   },
-
-  "revisit": {
-    "trigger": "After 2-3 weeks of logging, re-read this against the actual rows. A self-reported series answers a binary question - roughly enough, or nowhere near - and once he knows his own typical day it mostly measures his estimating error instead of any change. At that point either keep it for the distribution signal alone, or stop.",
-    "written": "2026-12-07"
+  "juice": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "fruit juice",
+   "source": "Maughan 2016: orange juice was above water at 2 h (BHI ~1.1) but NOT different at 4 h, and the difference vanished once corrected for the drink's own water content. 1.0 is the figure that survives the correction."
+  },
+  "softdrink": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "soft drink (cola, lemonade)",
+   "source": "Maughan 2016: cola and diet cola not different from still water."
+  },
+  "sportsdrink": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "sports drink",
+   "source": "Maughan 2016: a commercial sports drink was not different from still water in a euhydrated state. Its purpose is carbohydrate and sodium during exertion, not better hydration at rest."
+  },
+  "ors": {
+   "factor": 1.5,
+   "measured": true,
+   "label": "oral rehydration solution",
+   "source": "Maughan 2016: BHI 1.54. For illness or heavy sweat loss, not routine drinking."
+  },
+  "beer": {
+   "factor": 1.0,
+   "measured": true,
+   "label": "beer (lager strength)",
+   "source": "Maughan 2016: 1 L of lager was not different from still water over 4 h - a surprising result that is nonetheless what was measured. Does not extend to stronger drinks; see wine."
+  },
+  "wine": {
+   "factor": 0.9,
+   "measured": false,
+   "label": "wine or other higher-ABV drink",
+   "source": "NOT measured by any BHI study. Mechanism estimate only: ethanol suppresses vasopressin and produces roughly 10 ml of additional urine per gram, which at wine's alcohol density is a modest net loss per serving. Lager at 1 L showed no effect (Maughan 2016), so this is deliberately close to 1.0 rather than the much lower figures sometimes quoted. A heavy drinking evening is outside what this model can represent at all - the tracker will say so rather than pretend."
+  },
+  "energydrink": {
+   "factor": 1.0,
+   "measured": false,
+   "label": "energy drink powder in water (Holy Energy)",
+   "source": "NOT measured as such. A flavoured caffeinated powder dissolved in water is, by volume, almost entirely water, and every caffeinated or sweetened drink in Maughan 2016 - coffee, cola, diet cola, iced tea, a commercial sports drink - came out NOT different from still water over 4 h. Killer 2014 showed the same for habitual caffeine intake across three days. So 1.0 is the figure the evidence supports; discounting it for caffeine content would manufacture a deficit that is not there. Keven's typical serving is one scoop of Holy Energy in ~900 ml (2026-12-07)."
   }
+ },
+ "aliases": {
+  "wasser": "water",
+  "sprudel": "water",
+  "mineralwasser": "water",
+  "leitungswasser": "water",
+  "kaffee": "coffee",
+  "espresso": "coffee",
+  "cappuccino": "coffee",
+  "latte": "coffee",
+  "tee": "tea",
+  "kraeutertee": "tea",
+  "gruentee": "tea",
+  "milch": "milk",
+  "proteinshake": "shake",
+  "eiweissshake": "shake",
+  "protein shake": "shake",
+  "saft": "juice",
+  "orangensaft": "juice",
+  "apfelsaft": "juice",
+  "schorle": "juice",
+  "limo": "softdrink",
+  "limonade": "softdrink",
+  "cola": "softdrink",
+  "sportgetraenk": "sportsdrink",
+  "iso": "sportsdrink",
+  "elektrolytloesung": "ors",
+  "bier": "beer",
+  "radler": "beer",
+  "wein": "wine",
+  "rotwein": "wine",
+  "weisswein": "wine",
+  "gluehwein": "wine",
+  "holy": "energydrink",
+  "holy energy": "energydrink",
+  "energy": "energydrink",
+  "energydrink": "energydrink"
+ },
+ "revisit": {
+  "trigger": "After 2-3 weeks of logging, re-read this against the actual rows. A self-reported series answers a binary question - roughly enough, or nowhere near - and once he knows his own typical day it mostly measures his estimating error instead of any change. At that point either keep it for the distribution signal alone, or stop.",
+  "written": "2026-12-07"
+ }
 }

@@ -1649,3 +1649,49 @@ owed and does belong on a non-leg day.
 Left open: the MTS Latzug leg pad is stepless with no scale, so seat 12 is half a setting until a
 reference mark exists; the Gym 80 leg curl's add-ons were not checked; and Workout A's core slot
 is still unassigned, since A ran on the day core work was added to the plan.
+
+## [2026-12-07] infra | Vault dashboard gets its own hostname: Traefik done, DNS prompt prepared
+Keven asked for a Claude Code prompt to make `vault.iwansky.dev` work, and for any Traefik
+changes to be made directly. Both delivered; the split follows from who owns what.
+
+**Traefik on this VM, done and verified** (`/etc/traefik/dynamic/vault-dashboard.yml`). Three
+routers now share the one loopback service: `vault-host` serves the app's paths on the new
+hostname, `vault-root` redirects everything else there (including `/`) to `/vault/`, and the
+original `hermes.iwansky.dev/vault` router is untouched so existing links keep working. A
+`.bak` copy was briefly written into `dynamic/` and moved straight out to `/etc/traefik/backups/`
+— the file provider watches that directory and a parsed backup would have meant duplicate router
+names.
+
+**Why the application still answers at `/vault/` on its own hostname:** `cmd_serve` in
+`vault_server.py` explicitly rejects an empty `--prefix`, and every link is built from the
+prefix. So the bare root cannot be served as the code stands, hence the redirect. Lifting the
+guard is a contained change — the prefix is joined in one place, `vaultdash/web.py`'s `Ctx.url`
+— but it is a change to his application rather than to the proxy, so it was left as his call and
+recorded as an open question instead.
+
+**The certificate arrived before the DNS record, and that is the useful general fact.** ACME here
+uses the IONOS DNS-01 challenge, which proves control of the zone and never resolves the name, so
+Let's Encrypt issued `CN=vault.iwansky.dev` seconds after the router appeared, while the name
+still resolved nowhere. That makes a new route fully testable before any DNS work:
+`curl --resolve vault.iwansky.dev:443:127.0.0.1`. Verified that way — root `302 -> /vault/`,
+`/vault/` `303 -> /vault/login?next=/`, `/gym` `308 -> /vault/health`, `/vault/login` `401` with
+the Basic challenge, cert valid to 2027-03-07, old address unchanged.
+
+**The home-lab side is one line**, which is why the prompt is short and mostly constraints:
+`vault: hermes` under `lab_services` in `group_vars/all.yml`, released through git flow, applied
+with `ansible-playbook dns/deploy.yml` (README 5.2). The unbound template renders the A record
+from `lab_services` and adds the AAAA automatically because `hermes` is in `lab_hosts6`.
+
+Reading the repo settled three things that keep the prompt from going wrong, all stated in it as
+prohibitions: **the hermes VM's interior is not Ansible-managed** (it has `provision.yml` only,
+by design), so the Traefik edit is mine and permanent rather than something to model in Ansible;
+**the public IONOS zone holds no internal records** and needs none; and **NetBird needs no
+change** because the whole `iwansky.dev` zone is already delegated in its dashboard. The prompt
+also forbids adding `vault` to `lab_hosts6`, which would be a category error — that map is for
+machines, and a wrong AAAA there breaks the name for phones.
+
+Prompt at `/workspace/vault-dns-prompt.md`; it stops at the release and hands him the deploy
+command rather than running it. Runbook `/workspace/native-deployment.md` and
+[[Vault dashboard]] updated; the service-worker section's "would be gone if it got its own
+hostname" is now "decided and half-built", with the note that the `/vault/login` indirection
+stays because it is what keeps the old address working.
