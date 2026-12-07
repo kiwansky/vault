@@ -14,7 +14,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - Start here (`index.md`) for *what exists*; `log.md` for *what happened when*.
 - `AGENTS.md` is the schema — the conventions the agent follows.
 - `inbox.md` is untriaged capture. `journal/` is daily notes. `raw/` is immutable sources.
-- `data/` holds the numeric series (training, bodyweight, cardio, protein) as CSV, written only
+- `data/` holds the numeric series (training, bodyweight, cardio, protein, hydration) as CSV,
+  written only
   through the tools in `/workspace/tools/`. The pages below hold the narrative; the CSVs hold the
   numbers.
 
@@ -60,6 +61,8 @@ every ingest. Read this first when answering a question, then drill into the pag
   `confidence: low`, primary source not yet ingested.
 - [[Wedding]] — Keven and Fabiola's marriage: civil ceremony Rheinsheim 2022-10-01, celebration
   Hofgut Maisenburg 2023-09-03, and the three witnesses.
+- [[Hydration tracking]] — fluid logging and the water-equivalent model; why coffee and tea
+  count 1:1 and milk counts more.
 
 ## Projects
 

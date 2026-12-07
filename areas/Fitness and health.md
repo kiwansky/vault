@@ -147,6 +147,27 @@ Distribution matters too: ~30–40 g per eating occasion across 3–4 occasions 
 concentrated at dinner, and a thin breakfast is the common vegetarian pattern. The tool flags
 occasions under 20 g when he reports the breakdown.
 
+### Hydration tracking — started 2026-12-07
+
+He asked for fluid intake tracked across the day, coffee and shakes included, converted into a
+water equivalent. Built into the same tool, one row per drink in `data/nutrition/hydration.csv`:
+
+```
+python3 -I /workspace/tools/nutrition.py drink water 500
+python3 -I /workspace/tools/nutrition.py drinks   # the factors and their sources
+python3 -I /workspace/tools/nutrition.py day      # protein and fluid against target
+```
+
+**The correction worth carrying: coffee and tea count 1:1, the same as water.** The popular idea
+that they count for less is not supported by the measurements — full detail, citations and the
+target band in [[Hydration tracking]]. Milk and oral rehydration solution are the drinks that
+genuinely score *above* water. Target band **2000–2500 ml/day from drinks**, +500 ml on a day with
+a logged session, and it is deliberately **not** scaled by bodyweight the way the protein target
+is, because EFSA's water figure is flat across adult men.
+
+Liquid cooked into food (the vly in his porridge) is **not** logged as a drink: the band is a
+beverage target with the food contribution already subtracted.
+
 ## Open questions
 
 - Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the

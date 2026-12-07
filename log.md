@@ -1462,3 +1462,88 @@ converges on a re-run (`update: true`, though the VM needs a stop/start to see i
 `vm_disk_size` does **not** — its task is gated on `when: vm_clone.changed`, so raising it on an
 existing VM silently does nothing. That is the kind of thing that is cheap to know now and expensive
 to discover on the day the disk fills.
+
+## [2026-12-07] journal | First dog walk of the day
+Appended to today's entry. **Not logged as cardio**, deliberately: he reported a dog walk as a dog
+walk, with no duration and no heart rate, so logging it would both invent those measurements and
+mark the week's owed easy session complete on the strength of them. W50 cardio stays at 0/2, and
+the easy session (under 129 bpm, 15-30 min) is still owed.
+
+## [2026-12-07] decision | Hydration tracking built; the coffee factor is 1.0, not 0.5
+Keven asked for fluid intake tracked across the day - coffee and shakes included - converted into
+a water equivalent so he can see whether he drinks enough.
+
+Built into the existing `nutrition.py` rather than a new tool, following the convention
+`training.py` already sets: one writer per data directory, several series inside it. New files:
+`data/nutrition/hydration.csv` (one row per drink) and `data/nutrition/hydration_plan.json` (the
+factor registry, the target band, every source). New narrative page [[Hydration tracking]], linked
+from `index.md` and [[Fitness and health]], which gained a subsection mirroring the commands.
+
+**The finding that changed the feature: the "water equivalent" conversion he imagined is mostly a
+myth.** Coffee and tea count 1:1, the same as water.
+
+- Maughan et al. 2016, Am J Clin Nutr 103:717-23, the study that defined the beverage hydration
+  index: 72 euhydrated fasted men, 1 L per drink, 4 h urine collection. Coffee, hot and iced tea,
+  cola, diet cola, lager, orange juice, sparkling water and a sports drink were all **not
+  different from still water**. Full-fat milk 1.50, skimmed 1.58, oral rehydration solution 1.54 -
+  significantly *better* than water.
+- Killer et al. 2014, PLoS ONE 9(1):e84154: 50 habitual male coffee drinkers, 4 x 200 ml/day vs
+  the same volume of water, three days, free-living. No difference in body mass, urine volume,
+  specific gravity or total body water.
+
+Caffeine is a genuine mild diuretic in an acute high dose, and that mechanism does not survive
+into net daily balance for a habitual drinker - a clean case of a true mechanism implying a false
+outcome. Encoding coffee at 0.5 would have manufactured a deficit and had him chasing it. The
+factor column still earns its place: milk and ORS above 1.0, higher-ABV alcohol plausibly below.
+
+Design decisions worth not re-deriving:
+
+- **Factors are applied at READ time from the registry, never stored per row**, so updating the
+  evidence reclassifies the whole history in one edit. A drink absent from the registry contributes
+  **zero** and is named as such in every view, rather than being silently counted as water.
+- **The target is NOT scaled by bodyweight, unlike the protein target in the same tool.** Protein
+  scales with mass because the evidence does; EFSA's water adequate intake is flat across adult
+  men, so scaling it per kg would dress a practitioner heuristic up as the authority's figure. The
+  30-35 ml/kg heuristic is kept in the JSON as a cross-check only. This deliberate inconsistency is
+  documented in both files so a later session does not "fix" it.
+- **Liquid cooked into food is not a drink.** The 125 ml of vly in his porridge is food moisture,
+  and the band is a beverage target with the food share already subtracted.
+- The `shake` factor is held at **1.0 rather than borrowing dairy milk's 1.5**: his base is a
+  pea-protein drink and no plant-milk BHI exists. Under-counting is the safe direction here.
+- Fluid confidence has **three** levels (guessed/estimated/measured), not protein's four - there is
+  no "weighed" for a drink.
+- Every row carries a **time**, because the structural problem in a hydration day is its shape, not
+  its sum. The tool reports the spread, the longest gap and the share after 18:00.
+
+Target band: **2000-2500 ml/day from drinks**, +500 ml on a day with a logged session or cardio
+segment (read from `data/training/`, never stored). Floor from EFSA Journal 2010;8(3):1459 - 2.5 L
+total water for adult men *including* food moisture, food 20-30 %, so ~2.0 L from beverages.
+Flagged `measured: false` throughout, and the 500 ml training allowance is named in the JSON as the
+weakest number in the file since his sweat rate has never been measured.
+
+Exercised against a throwaway directory: every refusal branch (unknown drink, factor out of range,
+volume out of range, day ceiling, multi-row amend, contradictory flags, wrong confidence
+vocabulary, unregistered relabel, missing plan file), the training-day band, the back-loading and
+large-bolus warnings, and a round-trip of odd values (150 ml x 0.9 = 135, 333 ml, bare-hour times).
+The protein side was re-tested end to end for regressions. Temp data deleted; the live store is
+headers-only and reads cleanly.
+
+**PENDING, and the reason this entry carries the full rule text:** the `AGENTS.md` directory map
+still lists only `protein.csv` under `data/nutrition/`. The write to that protected file was
+offered and its approval prompt **timed out, which is not consent**, so it was not applied and has
+not been retried. Until Keven approves it, the schema document is silent on two files the tooling
+already writes. The pending addition is exactly:
+
+```
+data/nutrition/hydration.csv   one row per DRINK:
+                               date,time,drink,slot,volume_ml,factor_override,
+                               confidence,items,note
+data/nutrition/hydration_plan.json
+                               the beverage-hydration-index registry, the target band,
+                               and the source of every factor
+```
+
+Revisit trigger recorded in the JSON and on the page: after 2-3 weeks, re-read the model against
+the real rows. A self-reported series answers a binary question, and past that point it mostly
+measures his estimating error. Open question that would most improve the data: his usual mug and
+glass sizes, so volumes stop being guessed.
