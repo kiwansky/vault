@@ -20,7 +20,7 @@ live together in **Lingenfeld** in the Pfalz.
 
 ## Open questions
 
-- Birthday, and anything worth remembering about him.
+- Anything worth remembering about him.
 - Since when he and Daniela have been together, and whether Keven sees him on his own account.
 
 ## See also

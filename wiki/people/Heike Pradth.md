@@ -28,7 +28,6 @@ confidence: high
 ## Open questions
 
 - What she does (or did) for a living, and anything worth remembering about her.
-- Birthday.
 
 ## See also
 

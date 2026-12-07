@@ -18,7 +18,6 @@ One of **[[Fabiola Papke]]'s two witnesses (Trauzeuginnen)** at the [[Wedding]],
 ## Open questions
 
 - How Keven and Fabiola know her, and whether she is still in regular contact.
-- Birthday.
 
 ## See also
 

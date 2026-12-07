@@ -1784,3 +1784,56 @@ Recorded as the honest gap rather than smoothed over: **deployment is not adopti
 confirmed the household uses the planner, the Proton calendars may or may not be subscribed in,
 and whether [[Fabiola Papke]] wants a household app at all was never asked — it is now an open
 question on three pages instead of one.
+
+## [2026-12-07] schema | Yuvomi becomes the single source; Proton dropped from scope
+Keven's decision, and it reverses the 2026-12-06 reversal — coherently, because the premise
+changed rather than his taste. Three instructions: ignore Proton for contacts entirely, stop
+duplicating Yuvomi-held data in the vault, keep the sync **unidirectional** (Yuvomi → vault), and
+make Yuvomi the only inbound path for calendar appointments.
+
+**Why this is not a flip-flop.** The 2026-12-06 rule duplicated contact fields on purpose,
+because the authoritative copy was Proton Contacts — zero-access encrypted, no API, unreadable by
+this agent — and "an authoritative copy the agent cannot read is useless at the moment a question
+is asked". [[Yuvomi]] is readable. The reason to duplicate has *disappeared*, so single-sourcing
+now delivers what it is supposed to. `AGENTS.md`'s contact section was replaced wholesale by
+*Single source of truth: Yuvomi owns the records, the vault owns the reasoning*, which states that
+derivation so a later session cannot flip it back by accident.
+
+**The boundary needed drawing precisely, because over-applying the rule would gut the vault.**
+Written down explicitly: the vault must not hold a *copy of a record* (a field you would go to
+Yuvomi to edit — birthday, address, task, status, appointment, shopping item), but it keeps
+everything Yuvomi cannot hold — inference and consequence, relationships, character, history,
+decisions, and **journal entries**. "Went to the vet with Sam" is a day's record, not a duplicate
+of a calendar entry; "Sam is entering the senior half of a Golden Retriever's span" is vault
+material while his date of birth is Yuvomi's. Also recorded: `data/` training, nutrition and
+hydration stay put — Yuvomi's health module is not a substitute, and migrating them would lose the
+`confidence` semantics and the `amend` workflow.
+
+Two consequences stated rather than left to be discovered:
+
+- **Do not ask for what Yuvomi holds.** An unknown birthday is a lookup, not an open question.
+  Six person pages had `- Birthday.` as an open question; removed (Daniela Hophan's whole section
+  went, as that was its only item). Asking him for data the system can read is the friction this
+  change removes.
+- **If Yuvomi is down, the agent knows nothing** about tasks, appointments or birthdays — the old
+  scheme at least had a stale copy. Correct behaviour is to say the source is unavailable, never
+  to answer from memory or re-introduce a copy "just in case".
+
+**Deliberately NOT done: the existing birthday values were left in place.** Fabiola 1993-06-27
+([[Fabiola Papke]], [[About Keven]]), [[Sam]] 2019-12-06, [[Marco Karpowitsch]] 29 November. They
+are not in Yuvomi yet, so deleting them today would destroy the data rather than de-duplicate it.
+They come out **after** a read confirms Yuvomi holds them, which needs the API token — a step in
+the integration, not a cleanup to do blind.
+
+Calendar: [[Email, calendar and tasks]] now records the decision and what the cutover actually
+needs. `agenda.py` still reads the Proton `.ics` feed and that is still the live path. The honest
+finding is that the cutover is **not** a one-line source swap:
+
+- **Where appointments originate is unresolved**, and it decides the design. Proton as front end
+  with Yuvomi subscribing to its feed makes the chain Proton → Yuvomi → Hermes, where the middle
+  hop can go stale silently — the same failure class the Yuvomi backup age-check exists to
+  prevent. Appointments created *in* Yuvomi means one hop and no staleness question.
+- **Whether subscribed ICS events are exposed through the API at all is unverified**; Yuvomi may
+  keep them as a separate read-only layer. First thing to test once a token exists.
+- `agenda.py`'s cache fallback is right against a direct feed and **wrong** against a mirror: it
+  would mask exactly that staleness. It needs a freshness assertion instead.

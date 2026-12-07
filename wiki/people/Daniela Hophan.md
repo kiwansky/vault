@@ -20,10 +20,6 @@ Keven's **mother**. Lives in **Lingenfeld** in the Pfalz with her husband
   Karlsruhe** (OSRM, checked 2026-12-06). So seeing her is an afternoon's drive, not a trip —
   the opposite situation to Fabiola's parents in Altwarp, 868 km away ([[Heike Pradth]]).
 
-## Open questions
-
-- Birthday.
-
 ## See also
 
 [[About Keven]] · [[Walther Hophan]]

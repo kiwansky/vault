@@ -26,7 +26,6 @@ confidence: high
 ## Open questions
 
 - What he does (or did) for a living, and anything worth remembering about him.
-- Birthday.
 
 ## See also
 

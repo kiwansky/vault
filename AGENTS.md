@@ -116,45 +116,99 @@ fires:
 When nesting: move the files, update this directory map, and change no links. Keep one page per
 cluster as the hub (`[[Home lab]]`-style) regardless of layout.
 
-## Contact data: recorded in the vault, mastered in Proton Contacts
+## Single source of truth: Yuvomi owns the records, the vault owns the reasoning
 
-Keven maintains his contacts in **Proton Contacts** — that is where he edits them, and it stays
-the authoritative copy. But the vault **records these fields too**, because an authoritative copy
-the agent cannot read is useless at the moment a question is asked. (His decision, 2026-12-06,
-reversing a rule set earlier the same day; see `log.md` for both.)
+**Decided 2026-12-07, and it replaces the Proton-contacts rule entirely.** [[Yuvomi]] on the orga
+VM is the system of record for the household's **structured, editable records**: tasks,
+appointments, birthdays and other contact fields, meals, shopping, pantry. The vault **does not
+hold a second copy of any of them.**
 
-So: **record birthday, address, phone, email and similar fields when he volunteers them, and ask
-for them when they matter.** A person page may hold them like any other fact, with the usual
-`(Keven, YYYY-MM-DD)` attribution so a later reader knows where the value came from and when.
+**Proton is out of scope for this agent from here on.** Not deprecated, not contested — simply
+irrelevant to how data reaches the vault. Do not reason about Proton Contacts, do not record
+fields "from Proton", and do not treat it as a conflicting source. If Keven keeps using Proton
+Calendar as his own front end, that is his business and Yuvomi is still where this system reads
+from.
 
-**Why the first rule failed.** The agent cannot read Proton Contacts, by design: the detail fields
-use **zero-access encryption**, decrypted only in his browser with his password; there is no API
-and no CardDAV, and export is a manual click producing a `.vcf` (verified 2026-12-06 against
-Proton's documentation). Third-party bridges exist and are **not** to be suggested — same ToS
-class as hydroxide. A single-source rule therefore did not centralise the data, it just made it
-unavailable here.
+### Why the earlier rule flipped, so nobody flips it back by accident
 
-**The accepted cost is duplication, and with it drift.** Keven's explicit call: duplication is the
-lesser problem, and if the two copies diverge, that gets solved then rather than pre-empted now.
-Two things keep the cost honest in the meantime:
+The vault used to duplicate contact fields **on purpose**, because the authoritative copy was
+Proton Contacts, which uses zero-access encryption and has no API — "an authoritative copy the
+agent cannot read is useless at the moment a question is asked" (2026-12-06). The duplication was
+the lesser evil, and drift was the accepted cost.
 
-- **Attribute and date every such field**, so a stale vault value is visibly a value from a given
-  day rather than a timeless truth. A birthday will not drift; an address or phone number will.
-- **Proton Contacts wins any conflict.** If he says a field differs from what a page holds, the
-  page is wrong — update it, don't record both sides as contested. This is the one exception to
-  the never-overwrite-a-contradiction rule, because here one side is known to be authoritative.
+**That premise is gone.** Yuvomi is readable by this agent through its API. A single source now
+actually delivers what single-sourcing is supposed to deliver, so the reason to duplicate has
+disappeared rather than been overruled. This is not a change of taste; it is the same principle
+applied to a world where the authoritative copy can be read.
 
-**Reminders still come from the calendar, not from a vault page.** Nothing scans person pages for
-upcoming dates, and Proton Contacts birthdays do not reach the published calendar feed either
-(checked 2026-12-06: its only birthday-shaped entry was a manually created party event). A
-birthday that should produce a reminder needs a recurring yearly event in Proton Calendar;
-`agenda.py` resolves `FREQ=YEARLY` all-day events correctly (tested 2026-12-06). A date on a wiki
-page is a *record*, not a reminder — holding one does not mean the morning brief will mention it.
+### The sync is unidirectional: Yuvomi → vault, never the reverse
 
-**Record the inference as well as the field**, since the inference is what answers questions:
-"Altwarp, 868 km from Karlsruhe, so a visit is a planned trip rather than a drop-in" is worth more
-than the town name alone, and "[[Sam]] turned 7 in December 2026, so he is entering the senior half
-of a Golden Retriever's span" is worth more than a date of birth.
+Yuvomi data is **read at the moment it is needed** and used in the answer. It is not copied into
+pages, not mirrored into `data/`, and not committed to git. Nothing in the vault is ever pushed
+*back* into Yuvomi as a sync — see *Writing to Yuvomi* below for the one narrow exception, which
+is an action on request, not a sync.
+
+A useful side effect: household records stop landing in a git repo that clones onto phones.
+
+### The boundary: a record versus a narrative
+
+This rule is about **copies of records**, not about mentioning things. Getting this wrong in
+either direction breaks the vault, so the line is drawn explicitly:
+
+**Do not write into the vault** — a field you would otherwise go to Yuvomi to edit:
+
+- a birthday, address or phone number as a page fact
+- a task, its due date or its status
+- an appointment's date, time or title as a standing record
+- a shopping or pantry item
+
+**Do write into the vault** — everything Yuvomi cannot hold:
+
+- **Inference and consequence.** "[[Sam]] is entering the senior half of a Golden Retriever's
+  span, so vet care matters more from here" is vault material; his date of birth is Yuvomi's.
+  Write the conclusion, not the field it came from.
+- **Relationships, character, history, context** — who someone is, how they know each other, what
+  matters about them. Yuvomi holds a contact row; the vault holds the person.
+- **Journal entries.** A day's record of what happened is not duplication, it is the point of the
+  journal. "Went to the vet with Sam" belongs in the day file even though the appointment came
+  from Yuvomi. Record the event as it was lived, not a copy of the calendar entry.
+- **Decisions, reasoning and open questions**, as always.
+
+So a person page keeps its substance and loses its field list. If a birthday is genuinely needed
+in an answer, read it from Yuvomi then.
+
+### Do not ask for what Yuvomi holds
+
+Fields that live in Yuvomi are **never** to be asked for in a brief, a scaffold or a lint
+finding, and "unknown birthday" is not an open question any more — it is a lookup. Asking Keven
+for data the system can read is exactly the friction this change removes. Equally: an absent
+Yuvomi record is not a gap in the vault and must not be reported as one.
+
+### What stays in the vault, and is not duplication
+
+Yuvomi does not hold these, so the rule does not touch them:
+
+- **`data/` training, nutrition and hydration series.** These carry a `confidence` column,
+  derive targets per week, and are written only through `training.py` / `nutrition.py`. Yuvomi's
+  health module is not a substitute and these are not to be migrated into it without a separate
+  decision — the confidence semantics and the `amend` workflow would be lost.
+- Everything in `wiki/`, `areas/` and `queries/` that is reasoning rather than a record.
+
+### Writing to Yuvomi
+
+Reading is the default and the sync direction. **Writing is a separate capability**, limited to
+acting on an explicit request ("add milk to the shopping list", "put that on the task board") —
+never as a background reconciliation, and never to push a vault page's content into Yuvomi. If
+the API token has no write scope, say so plainly instead of recording the item in the vault as a
+substitute: a task written to a wiki page is precisely the duplicate this rule forbids.
+
+### When Yuvomi is unreachable
+
+Single-sourcing has one real cost and it should be stated rather than discovered: **if Yuvomi is
+down, the agent does not know the household's tasks, appointments or birthdays at all.** Under
+the old duplicated scheme a stale copy was still in the vault. The correct behaviour is to say
+the source is unavailable — never to fall back on a half-remembered value from conversation, and
+never to re-introduce a copy "just in case".
 
 ## Language
 

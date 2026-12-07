@@ -19,7 +19,6 @@ people in his life, though the vault holds nothing else about him yet.
 
 - How Keven knows him, and since when.
 - Whether they are still in regular contact — a Trauzeuge from 2023 is not automatically current.
-- Birthday.
 
 ## See also
 
