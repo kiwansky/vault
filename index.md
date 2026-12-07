@@ -108,4 +108,5 @@ every ingest. Read this first when answering a question, then drill into the pag
 
 ## Filed queries
 
-*(none yet)*
+- [[Yuvomi for shared calendar, tasks and meals]] — 2026-12-07; strong for
+  tasks and meal/shopping planning, poor for the calendar because Proton has no CalDAV.

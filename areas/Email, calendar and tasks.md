@@ -58,6 +58,9 @@ inbox line deleted in the same pass — one owner per pending item, never both.
 ## Open questions
 
 - Which to-do app, and should the assistant read it directly or receive items through chat?
+  Assessed 2026-12-07:
+  [[Yuvomi for shared calendar, tasks and meals]] — Yuvomi would cover this
+  and ships an MCP endpoint, so the assistant could read and write tasks directly. Undecided.
 - What is still left on the Google side, and is there a date by which the migration should be
   finished?
 - Should the older Gmail-era calendar entries be imported into Proton Calendar at all, or is the

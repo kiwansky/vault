@@ -1392,3 +1392,37 @@ the counts actually disagree.
 Left unchanged: the 21:00 evening scaffold still carries meals and bodyweight under `### On
 record`, which is appropriate there — that section is a journalling aid summarising what the vault
 captured, not a briefing. Flagged to him rather than changed unasked.
+
+## [2026-12-07] query | Is Yuvomi a good fit for shared calendar, tasks and meal planning
+Keven asked whether `yuvomi.cloud` would serve three needs self-hosted: a calendar for shared
+appointments, to-do lists for the couple and for each of them, and meal plus shopping planning.
+Filed as [[Yuvomi for shared calendar, tasks and meals]], linked from
+`index.md` (first entry under Filed queries) and from [[Email, calendar and tasks]].
+
+Verdict: strong for tasks and for meal/shopping planning, **poor for the calendar** — and the
+calendar is the one requirement his current setup already meets.
+
+The finding that decides it: **Proton Calendar implements no CalDAV**, so Yuvomi (two-way with
+Google and CalDAV, one-way push to Outlook) can exchange only one-way read-only ICS with it in
+either direction — Proton's published feed in, Yuvomi's export feed out. No appointment can be the
+same editable event in both systems, which forces a choice of owner. Since he and Fabiola already
+share their own Proton calendars with each other, Yuvomi is a downgrade for that specific point.
+Verified against independent 2026 sources, consistent with the Proton Contacts finding of
+2026-12-06.
+
+Recommended: adopt it for meals, shopping and tasks, subscribe both Proton calendars read-only,
+and defer calendar ownership — the only expensive-to-reverse decision in the set.
+
+Two things worth carrying forward. **Yuvomi ships a built-in MCP endpoint** plus OpenAPI 3.1 and
+Bearer tokens, with its task/event visibility enforced on that path too, so it is the cleanest
+answer yet to the to-do integration question raised earlier the same day. And the **project risk is
+real**: repo created 2026-03-24, a release every two to four days (v2.98.0 on 12-02), 98 minor
+versions and 279+ migrations in 8.5 months, ~1654 of ~2100 commits from a single maintainer, 210
+open issues, renamed from Oikos over a trademark conflict. Offset by a genuinely cheap exit — MIT,
+one SQLite file, documented API, backups with pre-restore rollback.
+
+Deployment would land on `orga` (VM 130) per [[Home lab]]'s registry-plus-Traefik pattern. Flagged
+that the SQLCipher `DB_ENCRYPTION_KEY` is unrecoverable and must **not** be stored in this vault.
+
+No decision taken; three open questions recorded on the query page, the first being whether
+Fabiola wants a household app at all — the vault knows nothing about her preference.
