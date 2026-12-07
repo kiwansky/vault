@@ -1936,3 +1936,10 @@ than left implicit.** `call_api_operation` runs with the token's rights, which r
 "act on behalf of me", so the limit is now a rule about which routes are never touched casually —
 and a rule is weaker than a scope. That trade is his to make; it is recorded so nobody later
 mistakes it for an oversight.
+
+## [2026-12-07] journal | Evening scaffold for 2026-12-07
+Appended `## Evening` to `journal/2026-12-07.md` in the fixed shape: on-record carry-over, four
+unticked prompts, and the still-open list. `inbox.md` is empty, so nothing to triage. Prompts
+cover the back-to-back lift/hard-cardio/sauna load, the cable-versus-plate effort finding, where
+the owed easy session goes before the week closes Sunday, and whether the rest of the protein
+shelf gets checked after the collagen in the KoRo bar. No prompt ticked; no other section touched.
