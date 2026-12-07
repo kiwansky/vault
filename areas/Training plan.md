@@ -40,11 +40,15 @@ Workout B's baseline, as logged:
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Suitcase Carry, 20 kg | 30 m per side | 3 × 30 m | Pallof press preferred |
 
-**The session was too long**, and the cause is identifiable rather than vague: the vertical pull
-took **eight sets** because the ramp began far too light and climbed in 5 kg steps with two
-ten-rep warm-up sets inside it. Ramp sets are five reps, and a ramp should reach the working load
-in three or four steps. Now that every machine has a recorded baseline this problem disappears by
-itself — the next B session starts at a known load and needs one warm-up, not five.
+**The session ran long, and his own account is the better explanation.** Asked about it, Keven said
+the time went into **finding the machines and working out how to perform the exercises** — not into
+the sets. That is the correct reading and it reframes the ramp problem: an eight-set vertical pull
+was a symptom of meeting an unfamiliar machine, not of bad ramp discipline. Both matter, but the
+dominant cost on a first-ever session is orientation, and it is a **one-off cost** — the machines
+are now named, the settings recorded, and the loads known. The ramp rule still stands for future
+new machines (five reps per step, working load in three or four steps), but no process change is
+warranted on the basis of this session's duration. **Do not read it as evidence that the template
+is too long**; the next B session is the first one that can be timed meaningfully.
 
 ### Original status, 2026-12-05 (kept for the reasoning)
 
@@ -484,6 +488,28 @@ right now.** Use the lab's numbers instead:
 - Between them sit MDL (130–141) and TDL (142–154), available when the plan grows a third
   cardio session.
 
+### W50's hard session: correctly prescribed, wrongly placed — 2026-12-07
+
+The hard cardio session was done **immediately after Workout B**: 15 min at 7:30/km, HR 160–165.
+Against the prescription this is right on target — 7:30/km is his measured IAS pace, HR 162 sits
+inside the ETL band (155–168), and 15 min is the top of the 10–15 window. **This is the first
+cardio session that matched its own intent**, in contrast to 2026-12-05, where an "easy" session
+was run at threshold.
+
+The one deviation is placement: the rule says the hard session belongs **on a day without a leg
+session**, and Workout B is a leg session — hinge plus hamstrings. So the hamstrings took heavy
+loaded work and then 15 minutes at threshold.
+
+Worth recording but **not worth correcting retroactively**, for two reasons. The constraint exists
+to protect leg-session quality, and here the cardio came *after* the lifting, so nothing was
+compromised in the session that mattered. And W50 opened with B on the Monday, which leaves no
+leg-free day available for a hard session without pushing it to midweek. The honest framing: the
+rule is about not having a hard run *before* leg work, and the ordering here respected the spirit
+of it. If the pattern repeats weekly, the rule needs rewording rather than his schedule needing to
+bend — the plan's cardio section should say *before*, not *on the same day as*.
+
+W50 stands at **1 of 2**, with the easy session still owed: 15–30 min **under 129 bpm**.
+
 ### Week 2026-W49 closed 1 of 2 — recorded, not rolled forward
 
 The first training week ended **Sun 2026-12-06 with one cardio session instead of two**: the
@@ -659,9 +685,11 @@ half of published novice ranges.
 - **Does the effort-calibration split by equipment hold?** Cables underestimated, plate and pin
   machines accurate (2026-12-07, seven data points). Re-check after the next full rotation before
   relying on it.
-- **Session length** — still unsupplied, still not to be estimated; he has no routine yet to judge
-  it by, so derive it from logged sessions instead of asking. **Gym and injuries are answered**
-  (Fit In; none) — see Status.
+- **Session length** — still not to be estimated, and **2026-12-07 does not answer it**: that
+  session's duration was dominated by finding machines and learning the movements (his account),
+  which is a one-off orientation cost. The first B session on known machines is the first timeable
+  one. Derive it from logged sessions then. **Gym and injuries are answered** (Fit In; none) — see
+  Status.
 - **In-person form coaching** — CLOSED 2026-12-04: he does not want a trainer searched for. The
   evidence case remains on record (supervised training beat identical unsupervised training,
   Mazzetti et al. 2000), so it is worth raising again only if technique problems or pain show up

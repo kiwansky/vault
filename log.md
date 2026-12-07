@@ -1627,9 +1627,24 @@ onto the 13 canonical names on file, and corrected the three MTS rows already wr
 anti-extension, which workout A already covers; substituting it would leave anti-rotation
 untrained, the exact gap the core slots exist to close.
 
-Process note: the session ran long, and the vertical pull alone took eight sets because its ramp
-started far too light and carried two ten-rep warm-ups. Ramp sets are five reps and should reach
-the working load in three or four steps. Self-correcting now that every machine has a baseline.
+Process note: the vertical pull took eight sets because its ramp started far too light and carried
+two ten-rep warm-ups - worth fixing for the next new machine. But the session's *length* had a
+different cause, and his is the better account: the time went into **finding the machines and
+working out how to perform the exercises**, a one-off orientation cost now that the registry is
+complete. The session-length open item therefore records that 2026-12-07 does **not** answer it;
+the first B session on familiar machines is the first timeable one. Today's duration is not
+evidence that the template is too long.
+
+**Cardio: the hard W50 session, done straight after Workout B** - 15 min at 7:30/km, HR 160-165,
+logged at the 162 midpoint. The first cardio session that matched its own intent: 7:30/km is his
+measured IAS pace, 162 is inside the ETL band (155-168), 15 min is the top of the 10-15 window.
+The 2026-12-05 error was running an intended easy session at threshold for want of usable numbers;
+these numbers were used. One deviation recorded rather than smoothed over: the plan puts the hard
+session on a non-leg day and B is a leg session. It ran after the lifting, so nothing that mattered
+was compromised, and W50 opening with B left no leg-free slot. The conclusion is about the rule,
+not his choice - the constraint is really "no hard run *before* leg work", and if the placement
+recurs the plan's wording should change. W50 at 1 of 2; the easy session (under 129 bpm) is still
+owed and does belong on a non-leg day.
 
 Left open: the MTS Latzug leg pad is stepless with no scale, so seat 12 is half a setting until a
 reference mark exists; the Gym 80 leg curl's add-ons were not checked; and Workout A's core slot
