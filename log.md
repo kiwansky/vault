@@ -1318,3 +1318,9 @@ Memory updated on this turn's first attempt after yesterday's budget failures: t
 carries the new employer, the remote arrangement and the manager, and four neighbouring entries
 were shortened to make room. Worth noting as a recurring cost - the profile is at 99% of its
 budget, so every future fact there displaces an existing one.
+
+## [2026-12-07] journal | Morning brief for 2026-12-07
+Empty calendar (verified: 20 VEVENTs, all parsed, feed ends 2026-12-06; next is Paartherapie
+11 Jan 2027). Carried forward: Bauhaus callback expected this morning ([[Cargo bike wall anchor]]),
+Workout B with seven unassigned slots, W50 cardio reset to 0/2, and no weigh-in yet this week so
+W50 shows no protein target. Also committed the breakfast row logged before the run.
