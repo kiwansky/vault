@@ -2269,3 +2269,41 @@ does not re-litigate it as taste.
 Also closed on [[About Keven]]: the open question about home-lab read access, wired up 2026-12-04
 and superseded by the clones plus the lab's own pages. One open question remains - goals for the
 next year and what is worth ingesting deeply.
+
+## [2026-12-08] decision | Honcho deriver tuned to extract only durable facts
+Keven asked whether the integration could be adapted to our use case. It could, in one API call,
+and the result is verified rather than asserted.
+
+**Diagnosis.** The upstream extraction prompt (`src/deriver/prompts.py`,
+`minimal_deriver_prompt`) asks for "explicit atomic facts about the target peer" and has **no
+notion of durability**. So "keven requested that the AGENTS.md changes be made" is a correct
+extraction and a useless conclusion. Nothing was broken; the prompt is underspecified for a user
+who already keeps a system of record. The audit earlier today found 21 conclusions, mostly
+conversation logs, plus two harmful ones: an inverted qualifier ("fixed-time recaps are
+impractical" became "recaps are impractical") and a single weigh-in stored as a standing fact.
+
+**The lever:** `reasoning.custom_instructions` and `peer_card.custom_instructions`, set per
+workspace via `PUT /v3/workspaces/hermes`. The workspace configuration had been empty - everything
+ran on defaults. Now ~1,900 chars (~480 of the 2,000-token budget) telling it to keep standing
+preferences, decisions with their reasoning, boundaries and relationships; to skip transient
+conversation state, measurements, planner records and day-level events, each with the owning
+system named; and to preserve qualifiers.
+
+**Verified in a throwaway workspace**, never against the live one - test messages would otherwise
+become fabricated facts in his real memory. Ingested one message mixing six things: a config
+request, a completed dog walk, a bodyweight, a food item, a non-negotiable dietary rule and a
+qualified statement about briefings. Forced a deriver drain. Result: **exactly two conclusions** -
+the dietary rule and the briefing preference with its qualifier intact. Everything transient was
+dropped. Workspace deleted and its removal confirmed by querying the table.
+
+Documented in `/workspace/honcho-deployment.md` (new section, with the read/clear commands and the
+`/v3`-not-`/v2` trap) and generalised into the `hermes-memory-provider` skill, which already
+carried the audit half from an earlier pass.
+
+**Honest assessment of Honcho's value so far, since he asked.** The half that works is hybrid
+search over **raw messages** - it recalled his original Wandanker message and its prior history
+across sessions, which no local file does. The **derived** half has contributed nothing the vault,
+the CSVs or [[Yuvomi]] did not already hold, and actively misled once by injecting yesterday's
+bodyweight. Expected, and worth stating: these systems are built for users without a curated
+knowledge base. Keep it for the cross-session message search; the tuning above is what makes the
+derived half stop costing attention.
