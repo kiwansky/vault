@@ -2215,3 +2215,30 @@ same pass:
 
 Journal files and earlier `log.md` entries that mention the jobs were deliberately **left alone**:
 they record what was true then. `vault_lint.py`: 60 pages, 1 finding ([[Memex]], unchanged).
+
+## [2026-12-08] decision | Memory pruned to 75%; three entries were duplicates of better sources
+Keven asked for the cleanup after the previous consolidation left the store at 99% (2,197/2,200).
+The finding: a full memory store was not holding too many facts, it was holding the same facts
+twice, and the memory copy is the one nobody maintains.
+
+Removed as duplicates, each verified reachable in its surviving home first:
+- the `vault_lint.py` invocation - already in the `second-brain` skill verbatim, which loads on any
+  vault work;
+- the decman rule for `kyi-ws`/`kyi-nb` ("never `pacman -S`") - [[decman]] states it with its
+  reasoning and [[About Keven]] names both machines, so the vault held strictly more;
+- most of the read-only-clone entry - the workspace's own `.hermes.md` is auto-loaded every session
+  and describes `/workspace/homelab` in more detail than memory did.
+
+Shortened: the systemd entry, which **named a runbook that does not exist** (`native+honcho-
+deployment.md`; the real files are `native-deployment.md` and `honcho-deployment.md`). That was the
+actively harmful entry - a pointer to a missing file costs more than no pointer. It now points at
+the real runbooks and says to read them before touching services, instead of carrying a half-copy
+of their `systemctl --user -M hermes@.host` workaround.
+
+The hygiene lesson itself went to the `hermes-agent` skill
+(`references/personal-assistant-setup.md`, under *Keep the four layers distinct*) rather than into
+memory - writing it as a memory entry had consumed 440 chars and immediately re-filled the budget
+to 95%, which proved the point it was making. Memory: 6 entries, 1,657/2,200 chars.
+
+Note for a future session: the **user profile is also at 99%** (1,370/1,375) and was deliberately
+left alone - those are facts about him, so trimming is his call, not a maintenance task.
