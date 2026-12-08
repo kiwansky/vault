@@ -2085,3 +2085,20 @@ marker, `updated:` bumped to 2026-12-08, and an assistant note recording the rev
 21:00 scaffold's 144 g / 2.88 L left as written, since it records what was known then. Weigh-in
 noted under `## The day` in `journal/2026-12-08.md`. No prompts were ticked - none of yesterday's
 four touch the evening meal.
+
+## [2026-12-08] journal | Breakfast logged; 2026-12-07 late dinner amended; Parmesan settled
+`data/nutrition/protein.csv`: amended 2026-12-07 `late dinner` 40 g guessed -> **42 g estimated**
+after he supplied the leftover size ("half a portion"). The grams moved by 2 g; the provenance
+moved from guessed to estimated, so the whole of 2026-12-07 now reads as estimated (186 g total,
+2.28 g/kg). Added 2026-12-08 breakfast at 12 g estimated - the same porridge as yesterday but with
+150 ml vly Barista instead of 125 ml. `hydration.csv`: the breakfast coffee, 250 ml at 07:30,
+volume still guessed because mug sizes have never been measured (same assumption as yesterday).
+**Not logged:** the NoWhey Pro shake he said he was about to drink - a row for an uneaten meal
+would be a fabricated measurement. Pre-computed at ~36 g (30 g powder x 86.7 % = 26 g + 500 ml vly
+= 10 g) for when he confirms.
+Pages touched: [[Fitness and health]] gained the rennet-free Parmesan fact under *Diet*, with the
+reason the question was worth asking - *Parmigiano Reggiano* mandates animal rennet by its DOP
+rules, so a genuine Parmesan is never vegetarian and only the generic German *Parmesan* can be
+rennet-free; the check still applies to Grana Padano and Pecorino Romano. Assistant notes in
+`journal/2026-12-08.md` record the amend, the Parmesan decision, and that he is splitting the
+shake (30 g today vs 75 g yesterday) as his own change of practice rather than advice taken.

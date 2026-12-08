@@ -130,6 +130,15 @@ Verified vegetarian so far: **Barebells Vanilla Milkshake** (low-fat milk 66 %, 
 concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro**, and the
 **Nissin Soba BIG Cup Chili**, which the manufacturer labels vegan.
 
+**The Parmesan in the household is a rennet-free product** (Keven, 2026-12-08), so the cheese
+that turns up on pasta dishes in the log needs no per-meal check. This matters because the
+protected name *Parmigiano Reggiano* mandates animal rennet — a calf-stomach enzyme — so a
+genuine DOP Parmesan is never vegetarian, and the generic German *Parmesan* or *Hartkäse* is the
+only way to get a rennet-free one. The rule for anything else grated onto a meal is unchanged:
+hard Italian cheeses sold under a DOP name (Parmigiano Reggiano, Grana Padano, Pecorino Romano)
+are animal-rennet by regulation, so look for an explicit *mikrobielles Lab* or vegetarian mark
+rather than assuming.
+
 Collagen also happens to be poor protein for the hypertrophy goal — no tryptophan and very
 little leucine — so a bar that leans on it is weaker than its protein number suggests. In the
 KoRo bar it is fifth in the list, after glycerin, with soy and milk protein ahead of it, so most
