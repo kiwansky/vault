@@ -2127,3 +2127,47 @@ key with, which the vault does not hold. Noted that "fixings are included" descr
 product and may not survive a custom build.
 Journal: dog walk and the Wandanker correction added to `## The day` in `journal/2026-12-08.md`.
 No Yuvomi task matched the dog walk, so nothing was ticked and none was created.
+
+## [2026-12-08] decision | Morning brief and evening recap move from cron to on-demand
+Keven's call. Both scheduled jobs are **removed** (`Morning brief`, was `0 6 * * *`, id
+7d1169a7af7a; `Evening journal prompt`, was `0 21 * * *`, id 79091dc11ae5) and replaced by the
+`daily-brief-and-recap` skill, which runs when he asks. The `Weekly review` job (Sundays 17:00) is
+deliberately untouched: the week is genuinely the unit of work, so staleness does not apply.
+
+His reasons, both demonstrated rather than theoretical:
+- **A brief at a fixed hour goes stale before it is read.** Today's 06:00 run was correct when it
+  wrote; five tasks and a stadtmobil booking were created between 06:55 and 07:24, and he read the
+  file at 10:40. Nothing in the file said it was incomplete. The same mechanism had kept the
+  wall-anchor security-class question alive across two briefs.
+- **21:00 is not when he journals** - he does it shortly before bed and is often up later, so the
+  scaffold was either premature or already overtaken.
+- **Both were too wordy.** "Die Infos sind okay, aber zu viel Text drum herum, mehr auf den Punkt."
+  The skill now caps the brief at about fifteen lines, one line per item, tables for anything with
+  a time, and forbids section preambles and hedging that changes nothing.
+
+Two things fixed along the way, neither asked for:
+- **The brief no longer writes to the vault at all.** It had been writing appointments, tasks and
+  due dates into `## Morning brief`, which this schema has forbidden as duplicated Yuvomi records
+  since 2026-12-07; the job predated that rule. A brief is a view of live state, so it is spoken,
+  not stored - which also makes repeat requests harmless. The recap still writes `## Evening`,
+  because its prompts are durable and get ticked later, and it is now required to be idempotent:
+  update an existing section in place, never append a second, never reset a ticked prompt.
+- **The three verified Yuvomi filter quirks moved out of the cron prompt into the skill.** They had
+  been sealed inside a 6,842-character prompt in `~/.hermes/cron/jobs.json` where no interactive
+  session could read them, so they were being rediscovered by hand.
+
+A proposed "tripwire" job - silent unless something hard was pending - was **withdrawn, not
+built.** He asked the right question: how would it notify him? Verified 2026-12-08: this machine
+has no Telegram, Discord, Slack, ntfy or mail transport, only the WebUI and local files, so such a
+job's only output is a file he must remember to open - the failure it was meant to prevent.
+[[Yuvomi]] is the vehicle if push is ever wanted: it exposes notification channels (Gotify, ntfy,
+webhook; email not ready), web push with VAPID, and a reminders module, with **zero channels
+configured and no reminders** as of today.
+
+**Pending protected write to AGENTS.md** (needs his explicit approval, so the schema is currently
+silent on a rule already in force). *Day file format* still attributes the reserved headings to
+the jobs. The new text for that table's "Written by" column: `## Morning brief` becomes
+"the cron job, until 2026-12-08 - no longer written; kept reserved so past day files still parse",
+and `## Evening` becomes "the assistant, on request before bed (was the 21:00 job until
+2026-12-08)". The dashboard needs no change: `vaultdash/journal.py` classifies by heading through
+a dict lookup, so a day file with no `## Morning brief` section is simply a day without one.
