@@ -2,7 +2,7 @@
 title: Cargo bike wall anchor
 type: project
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [home, cargo-bike, security, karlsruhe]
 confidence: high
 ---
@@ -28,15 +28,46 @@ otherwise liftable.
   (task 12, due 2026-12-08, assigned to him) rather than a line on this page — the board is what
   surfaces in the morning brief, a page is not. Nothing bought and nothing mounted yet.
 
-What is left is essentially procurement: get the anchor, then arrange a time with Bob.
+## The real blocker is a custom build, not the security class (2026-12-08)
+
+**Keven corrected this on 2026-12-08, and it changes what the job is.** Two things were wrong on
+this page as written:
+
+- **The anchor's security class is not a problem** and is not the question to put to Bauhaus. This
+  page had it as the thing that mattered more than availability; it does not.
+- **The anchor has to be specially manufactured to fit the household's key system.** It must take
+  the same key as their existing locks rather than arriving with its own, so an off-the-shelf
+  anchor does not fit the requirement at all. What Bauhaus has to clarify is **whether they can
+  set that in motion** — i.e. whether they can place and handle such a special order, not whether
+  they have one in stock.
+
+So this is **not** essentially procurement any more. It is a special order with an open feasibility
+question in front of it, and a supplier who has not called back once. Two consequences worth
+stating rather than rediscovering:
+
+- **A "no" from Bauhaus does not end the project, it redirects it.** Keyed-alike hardware is
+  normally arranged through the lock manufacturer or a locksmith rather than a DIY chain, so the
+  fallback is a different kind of supplier, not a different product.
+- **The fixings and Bob's help are unaffected**, but the "fixings are included" note above
+  describes the catalogue product and may not survive a custom build — re-confirm it when the
+  actual item is specified.
+
+What is left, in order: get an answer on feasibility, then the special order, then a time with Bob.
 
 ## Open questions
 
-- What came back from Bauhaus — do they stock an anchor of the right class, or is this a
-  specialist order? (The sold-security question matters more than availability: an anchor rated
-  for the lock class is a different product from a generic eye bolt.)
+- **Resolved (2026-12-08):** what came back from Bauhaus — nothing, they never called. But the
+  question this page was waiting on was the wrong one. It asked whether they stock an anchor of
+  the right security class, on the reasoning that sold-security rating mattered more than
+  availability. Keven corrected both halves on 2026-12-08: the class is not a problem, and the
+  anchor needs **custom manufacture to match the household's key system**. The live question is
+  therefore whether Bauhaus can set a special order in motion at all.
+- **Which key system is it** that the anchor has to match — manufacturer and the existing locks it
+  has to share a key with? That is the information Bauhaus will need before they can answer, and
+  the vault does not hold it.
 - Which lock pairs with it — the anchor is only as good as the chain or U-lock through it, and the
-  cargo bike's frame geometry limits what fits.
+  cargo bike's frame geometry limits what fits. (Partly subsumed by the key-system requirement:
+  the anchor and the lock are now one keyed set, not two independent purchases.)
 - Insurance: is [[Gudrun]] covered, and does the policy require a particular lock standard or a
   fixed anchor point?
 - Worth asking the neighbours which anchor they bought, given it is already mounted in the same

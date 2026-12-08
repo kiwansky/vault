@@ -2111,3 +2111,19 @@ went in at the pre-computed figure: **36 g, tracked** (30 g powder x 86.7 % pack
 separate events and one 48 g row would hide the very distribution the smaller shake was meant to
 improve - the per-meal grain is what makes the day's spread readable. Said so in the reply rather
 than silently diverging. Day so far: 48 g of 131-163 g, 0.75 L of 2.0-2.5 L.
+
+## [2026-12-08] journal | Wandanker: the blocker is a custom build, not the security class
+Keven corrected two claims on [[Cargo bike wall anchor]] that the page had been carrying since
+2026-12-06 and that two morning briefs had repeated. (1) The anchor's **security class is not a
+problem** - the page had it as mattering more than availability, and it is simply not the question.
+(2) The anchor **has to be specially manufactured to fit the household's key system**, so it takes
+the same key as their existing locks; an off-the-shelf anchor does not meet the requirement at all.
+What Bauhaus has to clarify is therefore whether they can **set such a special order in motion**,
+not whether they stock one. Rewrote the state section: this is no longer "essentially procurement"
+but a special order with an open feasibility question in front of it. Replaced the stale open
+question with a dated `Resolved:` block keeping the evidence trail, and added the question Bauhaus
+will actually need answered - which key system, and which existing locks the anchor must share a
+key with, which the vault does not hold. Noted that "fixings are included" describes the catalogue
+product and may not survive a custom build.
+Journal: dog walk and the Wandanker correction added to `## The day` in `journal/2026-12-08.md`.
+No Yuvomi task matched the dog walk, so nothing was ticked and none was created.
