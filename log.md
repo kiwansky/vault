@@ -2068,3 +2068,20 @@ reservation (urgent), the Bauhaus chase about the Wandanker's security class (hi
 Wed 09 Dec (37), Geburtstagsessen the same evening, Retro Games e.V. mit IONOS Thu 10 Dec,
 Christbaum kaufen due Fri 11 Dec. `inbox.md` empty, so the section was omitted. `vault_lint.py`:
 59 pages, 1 finding ([[Memex]], still the only one).
+
+## [2026-12-08] journal | Backfilled 2026-12-07 evening; bodyweight 2026-12-08
+Reported in conversation the next morning. `data/training/bodyweight.csv`: 81.4 kg on 2026-12-08,
+so W50 now averages 81.6 kg over two readings and the week's protein band is 131-163 g.
+`data/nutrition/hydration.csv`: 200 ml water at 23:30 on 2026-12-07 (estimated, his own figure) -
+day total 2.88 L -> 3.08 L, 80 ml above the training-day band.
+`data/nutrition/protein.csv`: a second evening meal at 21:30 on 2026-12-07 - one portion of vegan
+Spaghetti Bolognese plus a small leftover of spaghetti aglio e olio with Parmesan, 40 g, labelled
+`late dinner` because the writer refuses a duplicate `dinner` label on one date. Logged as
+**guessed**: the bolognese half is carried over from the estimated two-portion meal (~32 g) but the
+leftover was never quantified (~8 g assumed), and a row inherits its weakest component. Day total
+144 g -> 184 g across five rows, i.e. 2.25 g/kg, and the day now reads as guessed rather than
+estimated. Journal: new `## Late evening` section in `journal/2026-12-07.md` with the recounted
+marker, `updated:` bumped to 2026-12-08, and an assistant note recording the revised totals; the
+21:00 scaffold's 144 g / 2.88 L left as written, since it records what was known then. Weigh-in
+noted under `## The day` in `journal/2026-12-08.md`. No prompts were ticked - none of yesterday's
+four touch the evening meal.

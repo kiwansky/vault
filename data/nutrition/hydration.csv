@@ -4,3 +4,4 @@ date,time,drink,slot,volume_ml,factor_override,confidence,items,note
 2026-12-07,15:30,water,3,900,,estimated,,spread across the afternoon; volume his own figure (0.9 L)
 2026-12-07,15:33,shake,4,500,,estimated,500 ml vly Barista with 75 g Rocka NoWhey Pro,"the shake drunk on the way home; counted as a beverage (unlike the 125 ml of vly cooked into the porridge, which is food moisture)"
 2026-12-07,20:00,shake,5,330,,measured,"Barebells Vanilla Milkshake, 330 ml sealed bottle","Volume is the package declaration, not an eyeballed glass - exact rather than estimated. Protein counted in the 20:06 snack row, not here."
+2026-12-07,23:30,water,6,200,,estimated,,reported the next morning; volume his own figure (200 ml)
