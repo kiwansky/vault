@@ -32,6 +32,8 @@ the calendar as "Fabi". Works as a **physiotherapist**.
 - **[[Julia Proest]] ("Jule") was one of her witnesses (Trauzeugin) at the wedding**, and is a
   close friend of them both. Her second witness was **[[Myriam Leyser]]**; Keven's was
   **[[Johannes Reus]]**. See [[Wedding]] for the two dates.
+- She also knows **[[Linus Biffar]]**, Keven's bouldering partner of several years (Keven,
+  2026-12-08), though she was not mentioned as coming to the celebration of his defence.
 
 ## Open questions
 

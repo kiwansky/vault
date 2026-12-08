@@ -2359,3 +2359,54 @@ which is now wrong in detail - he ate it at midday and had a pudding in the even
 plan entry is a record, not a task completion, and the schema permits writes only on an explicit
 request or the completion loop. The "Kochen" task was already `done` when read. Flagged to him
 rather than silently reconciled.
+
+## [2026-12-08] journal | Linus Biffar filled in - and a 3-4 year training history the vault never had
+Pages touched: [[Bouldering]] (new), [[Linus Biffar]], [[Johannes Reus]], [[Fabiola Papke]],
+[[About Keven]], [[Fitness and health]], [[Training plan]], `journal/2026-12-08.md`, `index.md`.
+
+All four open questions on [[Linus Biffar]] closed in one answer: **Verfahrenstechnik at the KIT**,
+known **through [[Johannes Reus]]**, and [[Fabiola Papke]] knows him too. The page is now
+`confidence: high`. Johannes turns out to be the hub of a circle the vault had seen only one name
+from, which is worth remembering the next time an unplaced friend appears.
+
+**The incidental detail was the valuable one.** Keven mentioned in passing that he bouldered with
+Linus **~3x a week for the last three to four years**, and has stopped now that he goes to the gym.
+Nothing in the vault held this - not [[Fitness and health]], not [[About Keven]], not the
+commissioned research. New concept page [[Bouldering]] carries it.
+
+**It corrects a premise, not a detail.** [[Resistance training evidence for beginners]] was
+commissioned 2026-12-04 with a briefing that called him a *novice, ~3 weeks in*, and
+[[Training plan]] inherits that word throughout. The briefing was not wrong - the fact was simply
+not available - but two things follow:
+
+- **He is new to external loads; he is not untrained.** Three to four years of 3x/week climbing is
+  real training for back, arms, grip and trunk, with years of connective-tissue adaptation.
+- **The 3x/week target is not a habit being built.** It is the frequency he already sustained for
+  years in another modality, so the adherence risk is lower than a true beginner's. The
+  "building a gym habit" phrasing on [[Fitness and health]] was understating his position.
+
+**A third explanation for the baseline RPE errors, and it fits better than the one on file.**
+[[Training plan]] held an *equipment* hypothesis (cables misjudged, plate/pin judged correctly),
+itself superseded by his own first-hand account of technique uncertainty on cables. Re-sorting the
+same seven data points by **movement pattern** gives a cleaner fit: **every pull undershot and
+neither push did**, and the equipment hypothesis's two misfits disappear - the Seated Row is
+selectorised and the MTS Latzug is a pin machine, both of which it predicts he judges correctly.
+Bouldering supplies the mechanism the vault lacked: years of bodyweight pulling leave real capacity
+with no reference for where its limit sits under load, while pressing is genuinely new and
+therefore honestly reported.
+
+Recorded as **inference made 2026-12-08, not his claim and not measured**, and explicitly **not**
+displacing his own explanation - that one is first-hand, and the two are compatible. They are left
+to be settled by a prediction rather than an argument: his predicts the error shrinks on every
+unfamiliar movement including pushes; this one predicts it persists on pulls and that **pull loads
+climb faster and settle disproportionately high** against his pressing, visible in
+`data/training/sessions.csv` over the coming months.
+
+**Lesson worth keeping: a passing clause in a social answer can invalidate a page's governing
+premise.** The question asked was who a friend is; the answer rewrote the training history. The
+schema's instruction to harvest passing mentions earned its keep here - had the bouldering been
+left in the journal bullet, every training page would have gone on calling him untrained.
+
+Four open questions on [[Bouldering]] deliberately left open rather than guessed: why he stopped,
+whether it is stopped or paused, what grades (the push/pull reading is stronger the harder the
+sessions were), and whether he ever trained pressing or legs in those years.

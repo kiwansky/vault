@@ -24,7 +24,8 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 - Mother: [[Daniela Hophan]], in Lingenfeld (Pfalz, 38 km) with her husband [[Walther Hophan]].
 - Friends: [[Sven Klein]] & [[Jana Putrenkow]] (a couple), [[Marco Karpowitsch]],
   [[Max Gunzinam]], [[Milena Zbornik]], [[Julia Proest]] and [[Myriam Leyser]] (Fabiola's
-  witnesses), [[Johannes Reus]] (Keven's witness).
+  witnesses), [[Johannes Reus]] (Keven's witness), [[Linus Biffar]] (his bouldering partner of
+  three to four years, met through Johannes).
 
 ## Work
 
@@ -36,7 +37,9 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
 
 ## Life
 
-- [[Fitness and health]] — quit smoking 2026-11-14, building a gym habit, vegetarian.
+- [[Fitness and health]] — quit smoking 2026-11-14, training 3×/week, vegetarian.
+- [[Bouldering]] — 3×/week for three to four years with [[Linus Biffar]], stopped as of 2026-12;
+  the gym replaced it.
 - [[Reaching 62 F]] — his band; he plays bass, and also piano.
 - [[3D printing]] — owns a Bambu Lab H2C.
 - Gaming.

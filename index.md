@@ -39,7 +39,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Rupert Benda]] — keys/synth in [[Reaching 62 F]].
 - [[Christian Zander]] — drums in [[Reaching 62 F]].
 - [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
-- [[Linus Biffar]] — friend; defended his doctoral dissertation, celebrated 2026-12-08.
+- [[Linus Biffar]] — friend; Verfahrenstechnik doctorate at the KIT, and Keven's bouldering
+  partner of three to four years. Met through [[Johannes Reus]].
 - [[Michael Wolber]] — Keven's Engineering Manager at [[Schwarz Digits]] from January 2027.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
@@ -66,6 +67,8 @@ every ingest. Read this first when answering a question, then drill into the pag
   Hofgut Maisenburg 2023-09-03, and the three witnesses.
 - [[Hydration tracking]] — fluid logging and the water-equivalent model; why coffee and tea
   count 1:1 and milk counts more.
+- [[Bouldering]] — Keven's pre-gym training history, 3×/week for three to four years, and the
+  push/pull asymmetry it explains in the baseline data.
 
 ## Projects
 

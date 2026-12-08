@@ -152,6 +152,33 @@ This is a hypothesis with four data points on one side and three on the other �
 the next A/B rotation rather than treating it as settled. If it holds, it is more useful than
 "improve your RIR estimates", because it says *where* to distrust himself.
 
+### A third reading arrived with his training history — 2026-12-08
+
+**Keven has bouldered ~3× a week for the last three to four years** (reported 2026-12-08, see
+[[Bouldering]]). The vault did not know this when either explanation above was written, and it
+reorganises the same seven data points: sorted by **movement pattern** rather than by machine,
+**every pull undershot and neither push did** — and the two misfits of the equipment hypothesis
+disappear, since the Seated Row is selectorised and the MTS Latzug is a pin machine, both of which
+it predicts he judges correctly.
+
+The mechanism is the part the vault previously lacked: years of bodyweight pulling leave real
+capacity in his back and arms with **no reference for where that limit sits under an external
+load**, while pressing is genuinely new and therefore honestly reported. Full table and the
+caveats on [[Bouldering]].
+
+**This does not displace his own cable explanation** — that is first-hand and this is inference —
+and the two are compatible. What separates them is a prediction, not an argument: his explanation
+says the error shrinks on every unfamiliar movement, pushes included; this one says it persists on
+pulls specifically, and that **his pull loads climb faster and settle disproportionately high**
+against his pressing. That is visible in `data/training/sessions.csv` over the next months, so
+neither needs re-arguing now.
+
+**It also corrects the word "novice" that this page uses throughout.** He is new to external loads;
+he is not untrained, and the 3×/week target is the frequency he already sustained for years in
+another modality. The programming below is unaffected — a low-to-middle starting volume is right
+either way — but the adherence risk is lower than a true beginner's, and his pulling capacity is
+probably ahead of his pressing by more than the baseline loads suggest.
+
 **His own read, 2026-12-06:** he has to get better at judging effort and expects that to come with
 time — and, asked what else he is judging by feel, he named **muscular load in training**,
 reasoning that it is the same problem as the cardio pacing. That is the right inference and it

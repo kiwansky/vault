@@ -3,31 +3,37 @@ title: Linus Biffar
 type: person
 created: 2026-12-08
 updated: 2026-12-08
-tags: [friends, people]
-confidence: medium
+tags: [friends, people, bouldering]
+confidence: high
 ---
 
-A friend of Keven's who has just defended his doctoral dissertation.
+A friend of Keven's, a **Verfahrenstechnik** (process engineering) doctoral candidate at the
+**KIT** in Karlsruhe, and for three to four years his regular bouldering partner.
 
 ## Notes
 
-- Keven went into Karlsruhe on the evening of **2026-12-08** to celebrate the defence with him
-  and a group of friends (reported by Keven that afternoon, on his way there).
-- The defence itself had already happened by then — the evening was the celebration, not the
-  examination. Keven did not say on which day it took place.
-- He is the first of Keven's recorded friends to finish a doctorate, which is why the occasion
-  got its own evening rather than folding into a normal meet-up.
+- **Doctorate in Verfahrenstechnik at the KIT**, defended shortly before 2026-12-08 (Keven,
+  2026-12-08). Keven went into Karlsruhe that evening to celebrate the defence with him and a
+  group of friends; the examination itself had already happened and Keven did not say on which day.
+- **They know each other through [[Johannes Reus]]**, Keven's wedding witness — so Linus comes from
+  that circle rather than the band or the couples Keven and [[Fabiola Papke]] see together.
+- **He is the person Keven bouldered with**, roughly three times a week for the last three to four
+  years. By frequency that makes him the friend Keven saw most of in that period, by a wide margin.
+  The sessions have stopped now that Keven trains at the gym instead — see [[Bouldering]] for what
+  that history means for his training.
+- **[[Fabiola Papke]] knows him too** (Keven, 2026-12-08).
+- He is the first of Keven's recorded friends to finish a doctorate, which is why the occasion got
+  its own evening rather than folding into a normal meet-up.
 
 ## Open questions
 
-- In which subject, and at which university, did he do the doctorate? Karlsruhe makes the KIT the
-  obvious guess, but that is an inference from the location of the celebration alone and nothing
-  confirms it.
-- How do Keven and he know each other, and since when?
-- Is he part of a circle the vault already knows — the band around [[Reaching 62 F]], or the
-  friends Keven and [[Fabiola Papke]] share — or a separate thread?
-- Does [[Fabiola Papke]] know him too? She is not mentioned as coming along.
+- Has the bouldering stopped for both of them, or is Linus still going? Keven's "aktuell nicht
+  mehr" describes his own habit only, and a shared three-times-a-week routine ending is a change
+  in the friendship's shape, not just in a training log.
+- Is he staying at the KIT after the doctorate, leaving Karlsruhe, or moving into industry? A
+  Verfahrenstechnik doctorate finishing is usually when that gets decided, and it would determine
+  whether the bouldering could resume at all.
 
 ## See also
 
-[[About Keven]]
+[[About Keven]] · [[Bouldering]] · [[Johannes Reus]] · [[Fitness and health]]

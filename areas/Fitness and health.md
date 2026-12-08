@@ -23,6 +23,12 @@ vault had nothing on how the cessation was going until then.
 Started going to the gym around the same time as quitting. Target: **3 sessions per week**.
 Goals: build muscle and general fitness.
 
+**This is a change of modality, not the start of training** (reported 2026-12-08). He bouldered
+roughly 3× a week for the three to four years before this, with [[Linus Biffar]], and has now
+stopped — so the weekly frequency is one he already sustained for years, and only the external
+load is new. That corrects the "novice" framing the 2026-12-04 research briefing was written
+under, and it has a concrete consequence for how the baseline data reads: see [[Bouldering]].
+
 **Training days are deliberately not fixed** (his decision, 2026-12-06, superseding the
 Mon/Wed/Fri assumption recorded 2026-12-04). What matters is that he goes **regularly** and that
 there are **sensible recovery gaps** between sessions — not which weekdays they land on. The first
