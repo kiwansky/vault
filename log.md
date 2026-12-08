@@ -2058,3 +2058,13 @@ contradicted — eleven tasks, four completed that day, birthdays and a contact.
 part is narrower and now stated as such: whether [[Fabiola Papke]] uses it. The two laundry tasks
 sitting unassigned where every other task names Keven are the first evidence that the shared half
 is unsettled.
+
+## [2026-12-08] journal | Morning brief (06:00 CET, first run at the new time)
+Written to `journal/2026-12-08.md` under `## Morning brief`. Source: [[Yuvomi]] throughout —
+events, tasks and birthdays; subscription `last_sync` 05:57 CET, so the mirror was current and no
+staleness warning was needed. Today: Friseur 16:30–17:30, plus three tasks due — table
+reservation (urgent), the Bauhaus chase about the Wandanker's security class (high), Kochen at
+12:00. No overdue open tasks; yesterday's three were all completed. Coming up: his birthday
+Wed 09 Dec (37), Geburtstagsessen the same evening, Retro Games e.V. mit IONOS Thu 10 Dec,
+Christbaum kaufen due Fri 11 Dec. `inbox.md` empty, so the section was omitted. `vault_lint.py`:
+59 pages, 1 finding ([[Memex]], still the only one).
