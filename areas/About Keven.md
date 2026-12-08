@@ -2,7 +2,7 @@
 title: About Keven
 type: area
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-08
 tags: [profile, meta]
 confidence: high
 ---
@@ -56,12 +56,22 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
 - **Code:** he writes it. Read, research and discuss his projects; don't implement for him.
 - **Work:** he decides what to share; don't interrogate.
 - **Privacy:** vault is a private repo; sensitive content is allowed in full. Credentials never.
-- Communication style will be tuned as we go — he said we'd adjust rather than specify up front.
+- **Communication style:** concise and to the point. No section preambles, no restating the
+  request, no hedging that changes nothing. **Settled 2026-12-08**, replacing "will be tuned as we
+  go" — the trigger was two independent corrections in two days, both about length and neither
+  about content: the morning brief was "too comprehensive" (2026-12-07) and brief plus recap had
+  "zu viel Text drum herum, mehr auf den Punkt" (2026-12-08). The useful reading is that he
+  corrects **verbosity, never missing detail**, so when in doubt cut the framing and keep the
+  facts. Asked directly on 2026-12-08 whether anything else about the manner was wrong (tone,
+  questions, disagreement, formatting): "Sonst passt erst mal alles."
 
 ## Open questions
 
-- Active vs. stalled projects, and what the home lab runs — read access was offered, so getting
-  that wired up is a concrete next step.
+- **Resolved (2026-12-08):** what the home lab runs, and read access to his repos — wired up on
+  2026-12-04. `/workspace/homelab` and `/workspace/dotfiles` are read-only clones, and the lab has
+  its own pages ([[Home lab]], [[Home lab decisions]], [[Home lab open questions]]). The
+  active-vs-stalled half is better answered by the Yuvomi board and the weekly review than by a
+  question on this page.
 - Goals for the next year, and which topics are worth ingesting deeply.
 
 ## See also

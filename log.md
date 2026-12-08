@@ -2242,3 +2242,30 @@ to 95%, which proved the point it was making. Memory: 6 entries, 1,657/2,200 cha
 
 Note for a future session: the **user profile is also at 99%** (1,370/1,375) and was deliberately
 left alone - those are facts about him, so trimming is his call, not a maintenance task.
+
+## [2026-12-08] decision | User profile trimmed to 87%, and the communication style is now settled
+Reworked with Keven in the same pass as the memory prune, by one test applied to every entry:
+**would its absence cause wrong behaviour before there is any reason to open the vault?** If not,
+the vault owns it. That keeps "vegetarian" (a meat suggestion is already made before a lookup
+could happen) and drops "Bambu Lab H2C" (if 3D printing comes up, [[3D printing]] gets read
+anyway). Profile 1,355 -> 1,207 chars.
+
+Trimmed, each verified reachable in the vault **before** removal - the band page, the H2C, the
+cessation date, the 3x/week schedule in `data/training/plan.json`, and Sam's breed were all
+confirmed present: the Schwarz Digits detail (now a pointer to [[Work]]), "Wants Hermes for ..."
+(lived on this page and is a month of lived practice besides), the hobby list, the quit-smoking
+date, the gym frequency, Sam's breed, and the `wiki/people/` pointer.
+
+**Added, and the real yield of the exercise: his communication style.** Concise and to the point;
+no section preambles, no restating the request, no hedging that changes nothing. This closes the
+"will be tuned as we go" placeholder that had sat on [[About Keven]] since 2026-12-03. The
+evidence was two independent corrections in two days, both about length and neither about content
+("too comprehensive" 2026-12-07; "zu viel Text drum herum, mehr auf den Punkt" 2026-12-08) - so
+the operative reading is that he corrects **verbosity, never missing detail**. Asked directly
+whether anything else about the manner was wrong (tone, questions, disagreement, formatting):
+"Sonst passt erst mal alles." Recorded on the page with its date and evidence, so a later session
+does not re-litigate it as taste.
+
+Also closed on [[About Keven]]: the open question about home-lab read access, wired up 2026-12-04
+and superseded by the clones plus the lab's own pages. One open question remains - goals for the
+next year and what is worth ingesting deeply.
