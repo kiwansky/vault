@@ -2171,3 +2171,47 @@ the jobs. The new text for that table's "Written by" column: `## Morning brief` 
 and `## Evening` becomes "the assistant, on request before bed (was the 21:00 job until
 2026-12-08)". The dashboard needs no change: `vaultdash/journal.py` classifies by heading through
 a dict lookup, so a day file with no `## Morning brief` section is simply a day without one.
+
+## [2026-12-08] schema | AGENTS.md updated for the on-demand brief and recap (approval given)
+The protected write named as pending in the previous entry is **done** - Keven approved it
+explicitly. The schema now matches the behaviour that was already in force, so no page reads as
+dangling any more. Changes, all in place rather than appended under the superseded text:
+
+- *Day file format* reserved-headings table: `## Morning brief` is now "nobody - retired
+  2026-12-08", `## Evening` is "the assistant, on request before bed". Added the paragraph saying
+  why the retired heading **stays reserved**: the day files from 2026-12-04 to -08 have one, and
+  dropping the reservation would reclassify those sections as Keven's own entries.
+- *Day file format* intro: dropped "the scheduled jobs ... write into it" and recorded that the
+  weekly review is the only job left, writing to `log.md` rather than a day file.
+- *Journaling*: the evening-scaffold bullet now states the on-demand trigger, his reason (he
+  journals shortly before bed and is often up later than 21:00) and the **idempotency rule** -
+  update an existing `## Evening` in place, never append a second, never reset a ticked prompt.
+  Added a bullet saying the morning brief writes nothing to the vault.
+- The scaffold's example run note changed from the hardcoded `*(21:00 CET scaffold.)*` to
+  `*(Scaffold, written on request at HH:MM CET.)*` - the old template would have had every future
+  scaffold claim a fire time that no longer exists.
+- The prompt-ticking rule now says "a past day's scaffold" rather than "a job-written section",
+  with the carve-out that today's recap may be rewritten in place - otherwise the two rules
+  contradict each other the moment he asks for a recap twice.
+
+Three stale claims elsewhere, found by grepping the vault for the retired jobs and fixed in the
+same pass:
+
+- [[Vault dashboard]] described the journal view as folding away sections written by scheduled
+  jobs. Rewritten: the assistant's only recurring section is `## Evening`, the retired heading
+  still classifies correctly, and a day with no assistant section needs no handling because
+  `vaultdash/journal.py` classifies by dict lookup - an absent heading is a miss, not an error.
+  No code change needed, verified by reading the module.
+- `areas/Email, calendar and tasks.md` claimed the Yuvomi integration was "not built yet - no
+  token exists and nothing in Hermes talks to it", which has been wrong since 2026-12-07. Replaced
+  with the live state and a pointer to the skill's `references/yuvomi-reads.md`; the section
+  heading went from "integration in progress" to "integrated". Its staleness-window section also
+  reasoned about an appointment being invisible "to the morning brief"; now reasons about an
+  on-request read, which genuinely softens the risk - the read happens when he asks, not hours
+  earlier.
+- [[Cargo bike wall anchor]] justified putting the Bauhaus chase on the board because "the board
+  is what surfaces in the morning brief". Reworded to "what a brief reads"; the reasoning survives
+  the trigger change.
+
+Journal files and earlier `log.md` entries that mention the jobs were deliberately **left alone**:
+they record what was true then. `vault_lint.py`: 60 pages, 1 finding ([[Memex]], unchanged).

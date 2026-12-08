@@ -358,15 +358,24 @@ Types: `ingest`, `query`, `lint`, `journal`, `decision`, `schema`.
 Keven wants active help journaling (confirmed 2026-12-03) — this is a first-class use, not a
 side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
 
-- The evening cron job builds a scaffold and offers prompts tailored to what the vault records
-  about that day. It never invents events or feelings. Its shape is fixed; see *Day file format*.
+- **The evening scaffold is produced on request, not on a schedule** (Keven's decision,
+  2026-12-08 — it replaced a 21:00 cron job, because he journals shortly before bed and is often
+  up later than that). He asks; the assistant writes one `## Evening` section with prompts
+  tailored to what the vault records about that day, and never invents events or feelings. Its
+  shape is fixed; see *Day file format*. Because he may ask twice in one evening, the write is
+  **idempotent**: update an existing `## Evening` in place rather than appending a second, and
+  never reset a prompt a later entry already ticked. Procedure in the `daily-brief-and-recap`
+  skill.
+- **The morning brief is an on-demand chat answer and writes nothing here** — see *Day file
+  format* for why the heading stays reserved regardless.
 - When he journals in conversation, write it into the day's file in **his** voice, not yours —
   you are transcribing and lightly organising, not narrating his life back at him.
 - **Entries are bullet lists, not prose** (Keven's preference, decided 2026-12-06). This holds
   however he delivers the day: when he narrates in sentences, convert to bullets at the point of
   writing — the same translation step as German-in/English-stored. One bullet per item, in order,
   his vocabulary. Compression may drop connective filler but never a fact, name, number or reason.
-  Applies to his entries; the cron sections (morning brief, evening scaffold) keep their own shape.
+  Applies to his entries; the assistant's own sections (evening scaffold, assistant notes) keep
+  their own shape.
 - Pull durable material out of journal entries into the wiki (a decision, a person, a project
   update) and link it. The journal is the capture surface; the wiki is where it compounds.
 - **Completed [[Yuvomi]] tasks become bullets in his entry too**, in his voice, whether he reported
@@ -376,10 +385,13 @@ side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
 
 ### Day file format
 
-A day file is shared: the scheduled jobs and the assistant write into it, and so does Keven,
-through conversation. The dashboard at `/vault/journal` and any later reader tell the two apart
-by heading alone, so the headings are a contract (agreed with Keven 2026-12-06). The file stays
-plain Markdown that reads normally in Obsidian.
+A day file is shared: the assistant writes into it, and so does Keven, through conversation. The
+dashboard at `/vault/journal` and any later reader tell the two apart by heading alone, so the
+headings are a contract (agreed with Keven 2026-12-06). The file stays plain Markdown that reads
+normally in Obsidian.
+
+Until 2026-12-08 two cron jobs wrote here on a schedule. Both are gone; the only scheduled job
+left is the weekly review, which writes to `log.md`. Nothing writes a day file unprompted now.
 
 - **All content sits under a level-2 heading.** Nothing goes between the `# YYYY-MM-DD` title
   and the first `##`.
@@ -387,9 +399,17 @@ plain Markdown that reads normally in Obsidian.
 
   | Heading | Written by | Holds |
   |---|---|---|
-  | `## Morning brief` | the 07:00 job | schedule, open items, inbox |
-  | `## Evening` | the 21:00 job | the scaffold, in the fixed shape below |
+  | `## Morning brief` | nobody — **retired 2026-12-08** | schedule, open items, inbox (historical) |
+  | `## Evening` | the assistant, on request before bed | the scaffold, in the fixed shape below |
   | `## Assistant notes` | the assistant, any time | anything else said on its own account |
+
+  **`## Morning brief` is no longer written, and stays reserved anyway.** The brief became an
+  on-demand chat answer on 2026-12-08 (`daily-brief-and-recap` skill) and writes nothing to the
+  vault: it is made of Yuvomi records, which *Single source of truth* forbids the vault to copy,
+  and it is a view of live state that is wrong minutes later. The heading keeps its reserved
+  status so the day files from 2026-12-04 to 2026-12-08 still parse and their sections are never
+  mistaken for his entries. **Never write a new one** — if a brief is wanted in writing, it is
+  spoken in chat instead.
 
 - **Every other level-2 section is Keven's entry.** Never put his words under a reserved
   heading, and never give one of his sections a reserved name.
@@ -399,7 +419,7 @@ plain Markdown that reads normally in Obsidian.
   ```markdown
   ## Evening
 
-  *(21:00 CET scaffold.)*
+  *(Scaffold, written on request at HH:MM CET.)*
 
   ### On record
   What the vault already holds about the day, carried over.
@@ -412,9 +432,10 @@ plain Markdown that reads normally in Obsidian.
   ```
 
 - **A prompt is ticked (`- [x]`) when a later entry of his answers it**, by the session that
-  writes that entry and in the same commit. Ticking is the only change ever made to a
-  job-written section: the prompt's wording is not edited and the item is not removed. A prompt
-  he never answers simply stays unticked; nobody chases it.
+  writes that entry and in the same commit. Ticking is the only change ever made to a past day's
+  scaffold: the prompt's wording is not edited and the item is not removed. A prompt he never
+  answers simply stays unticked; nobody chases it. (Re-asking for *today's* recap is different —
+  that section is updated in place; see *Journaling*.)
 - **An entry written up after the day it describes** carries, as the first line under its
   heading, exactly `*(Recounted on YYYY-MM-DD.)*`, with the date it was written.
 

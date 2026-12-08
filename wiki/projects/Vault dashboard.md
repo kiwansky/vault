@@ -31,8 +31,12 @@ load. The dashboard never writes: the logging tools stay the only writers of `da
 journal is still written through conversation.
 
 The journal view exists to put Keven's own entries in front. A day file is shared with the
-scheduled jobs, which write a morning brief and an evening scaffold into it; those are shown
-folded, and his sections are shown open. Each day also carries small chips for what was logged in
+assistant, whose sections are shown folded while his are shown open. **As of 2026-12-08 the
+assistant's only recurring section is `## Evening`**, written on request rather than by a job;
+`## Morning brief` is retired but still classified as the assistant's, so the day files that have
+one keep rendering correctly. A day with no assistant section at all is normal and needs no
+handling — `vaultdash/journal.py` classifies by a dict lookup on the heading, so an absent
+heading is simply a miss. Each day also carries small chips for what was logged in
 `data/` that day (workout, cardio, protein, bodyweight), which come from the data files and not
 from the journal text. Search, the person filter and the two toggles need JavaScript; everything
 else, including the folding and the calendar links, works without it.

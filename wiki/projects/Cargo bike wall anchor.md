@@ -25,8 +25,8 @@ otherwise liftable.
   the necessary machines — so no hammer drill needs buying or renting either.
 - Phoned **Bauhaus** on 2026-12-05; a callback was expected Monday 2026-12-07, morning.
   **It never came** (Keven, 2026-12-07 evening). Chasing it is now a dated task in [[Yuvomi]]
-  (task 12, due 2026-12-08, assigned to him) rather than a line on this page — the board is what
-  surfaces in the morning brief, a page is not. Nothing bought and nothing mounted yet.
+  (task 12, due 2026-12-08, assigned to him) rather than a line on this page — the board is what a
+  brief reads, a page is not. Nothing bought and nothing mounted yet.
 
 ## The real blocker is a custom build, not the security class (2026-12-08)
 

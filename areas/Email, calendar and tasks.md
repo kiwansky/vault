@@ -45,10 +45,14 @@ Proton-as-front-end decision delivers the calendar, and the design can proceed.
 
 ### The staleness window, and how it is actually checked
 
-Today's path is direct, so the agenda is always current. A mirror refreshes on Yuvomi's own
-schedule, so after the cutover **an appointment added in Proton this morning may not be visible
-to the morning brief** until the subscription next refreshes. For a same-day calendar that is a
-real regression, accepted knowingly.
+A mirror refreshes on Yuvomi's own schedule, so **an appointment added in Proton this morning may
+not be visible yet** when the calendar is read. For a same-day calendar that is a real
+regression, accepted knowingly.
+
+Since 2026-12-08 the calendar is only ever read **on request** (the brief stopped being a 06:00
+job), which softens this considerably: a read happens when he asks, not hours earlier, so the
+mirror has usually had its chance to catch up. The residual risk is an appointment created in the
+minutes before he asks.
 
 **The check is simpler than first proposed.** `GET /api/v1/calendar/subscriptions` reports
 **`last_sync`** per subscription (verified 2026-12-07). Freshness is therefore read from Yuvomi
@@ -75,12 +79,17 @@ Two consequences that already hold and survive the cutover:
 Birthdays are **no longer a calendar problem**: they live in Yuvomi as records and are read
 directly, so they need neither a vault page nor a recurring yearly event to be visible.
 
-## Tasks: Yuvomi, integration in progress
+## Tasks: Yuvomi, integrated
 
 [[Yuvomi]] is the task system as of 2026-12-07 and Keven has already created and completed items
-there. **The integration is not built yet** — no token exists and nothing in Hermes talks to it —
-so there is still no machine-readable task list in a session, and scheduled jobs should not report
-the absence as a finding.
+there. **The integration is live as of 2026-12-07/08** (superseding this page's earlier "not built
+yet — no token exists"): an API token is in `$HERMES_HOME/.env` and the `mcp__yuvomi__*` tools read
+tasks, events and birthdays directly. A session therefore *does* have a machine-readable task
+list, and an absent task is not a vault gap.
+
+Read it through the `daily-brief-and-recap` skill, whose `references/yuvomi-reads.md` holds the
+verified API quirks — several server-side filters are silently ignored, so filtering must happen
+in our own code.
 
 The `inbox.md` + `wiki/projects/` convention described below was the stopgap for having no task
 app. Once the integration reads Yuvomi, **a task belongs in Yuvomi and not in an inbox line**;
