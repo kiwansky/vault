@@ -2307,3 +2307,55 @@ the CSVs or [[Yuvomi]] did not already hold, and actively misled once by injecti
 bodyweight. Expected, and worth stating: these systems are built for users without a curated
 knowledge base. Keep it for the cross-session message search; the tuning above is what makes the
 derived half stop costing attention.
+
+## [2026-12-08] journal | Midday meal substituted and re-divided; Linus Biffar's defence
+Pages touched: [[Linus Biffar]] (new), `journal/2026-12-08.md`, `index.md`,
+`data/nutrition/protein.csv`, `data/nutrition/hydration.csv`.
+
+Keven ate **two portions of the meal [[Yuvomi]] had planned for tonight** at midday instead, and
+reported it in three instalments that each changed the number. The sequence is worth keeping
+because the final correction is not a nutrition fact but a measurement one:
+
+1. **34 g, estimated** - half the recipe (zuckerjagdwurst, 4 servings), udon taken as the
+   pre-cooked vacuum type because the recipe adds them straight into a thickened sauce.
+2. **45 g, estimated** - he had substituted **dried Mie noodles** for the udon, none others being
+   available, and used the full 400 g. Mie declare 10.6-12 g/100 g dry (REWE Beste Wahl, Alnatura,
+   Bon Asia packs, checked 2026-12-08), so 200 g dry carries ~22 g against pre-cooked udon's ~11 g.
+3. **22 g, guessed** - the pot actually yielded **~8 portions, not 4**, because 400 g of dried Mie
+   swells to roughly 900-1000 g. His two portions are therefore a **quarter** of the pot. The
+   ingredient list never changed; the denominator did.
+
+**The lesson for later substitutions: swapping a pre-cooked ingredient for a dried one changes
+the recipe's yield, not only its protein density** - and the yield is the divisor on every portion
+row derived from it. Confidence fell to `guessed` because the row now hangs on his own "bestimmt
+8": at 6 or 10 portions it would read 30 g or 18 g, a factor of 1.7 across a plausible range,
+which swamps the care taken over the pack figures. **A portion row divided by an estimated yield
+is a guessed row however well-sourced its ingredients are.**
+
+Two further rows, both with their own provenance caveat:
+
+- **Water 1200 ml as a single day-aggregate row**, timestamped with the 14:10 report time rather
+  than a drink time, because he gave one round figure for the whole day. The day view's `Spread`
+  reading and its over-1000-ml-in-one-go warning are artefacts of that aggregation. Inventing
+  individual servings to make the spread readable would have been fabricated rows, which the
+  schema forbids outright, so the row carries the caveat instead.
+- **Dinner 14 g, estimated** - one sealed 200 g EDEKA / GUT&GUENSTIG High Protein Griesspudding.
+  A sealed single unit would normally be `tracked`, but the pack was not in hand, the flavour was
+  unnamed, and the sources disagree: EDEKA's own front-of-pack claim is 14 g per cup for both
+  variants (barcodes 4311501022979 and 4311501022986), while Open Food Facts' crowd entries for
+  those same barcodes give 14.2 g and 16 g. EDEKA's figure used, as the brand owner's declaration.
+  Larger unresolved risk: "von Edeka" is read as the own brand, and an Ehrmann cup bought there
+  declares 20 g.
+
+**[[Linus Biffar]] created** - a friend of Keven's whose doctoral defence he went into Karlsruhe to
+celebrate on the evening of 2026-12-08. Full name given, so the page is correctly titled from the
+first write. `confidence: medium` and four open questions: the subject and university (Karlsruhe
+suggests the KIT, but that is an inference from the party's location and nothing more), how they
+know each other, whether he belongs to a circle the vault already holds, and whether
+[[Fabiola Papke]] knows him - she was not mentioned as coming along.
+
+**Nothing written to [[Yuvomi]].** The meal plan still lists the udon one-pot as tonight's dinner,
+which is now wrong in detail - he ate it at midday and had a pudding in the evening - but a meal
+plan entry is a record, not a task completion, and the schema permits writes only on an explicit
+request or the completion loop. The "Kochen" task was already `done` when read. Flagged to him
+rather than silently reconciled.

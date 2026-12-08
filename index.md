@@ -39,6 +39,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Rupert Benda]] — keys/synth in [[Reaching 62 F]].
 - [[Christian Zander]] — drums in [[Reaching 62 F]].
 - [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
+- [[Linus Biffar]] — friend; defended his doctoral dissertation, celebrated 2026-12-08.
 - [[Michael Wolber]] — Keven's Engineering Manager at [[Schwarz Digits]] from January 2027.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
