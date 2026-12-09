@@ -174,7 +174,7 @@
   "energydrink": "energydrink"
  },
  "revisit": {
-  "trigger": "After 2-3 weeks of logging, re-read this against the actual rows. A self-reported series answers a binary question - roughly enough, or nowhere near - and once he knows his own typical day it mostly measures his estimating error instead of any change. At that point either keep it for the distribution signal alone, or stop.",
+  "trigger": "After 2-3 weeks of logging, re-read this against the actual rows. A self-reported series answers a binary question - roughly enough, or nowhere near - and once he knows his own typical day it mostly measures his estimating error instead of any change. At that point either keep it for the distribution signal alone, or stop. NOTE (2026-12-09): the distribution signal was broken until a drink could be logged as a period rather than a moment - he reports day totals, so a single clock time put the whole volume at the reporting hour and the readings were false, not merely vague. Weigh the keep-or-stop decision on readings taken AFTER that change, via the time_end column; the earlier distribution output is not evidence either way.",
   "written": "2026-12-07"
  }
 }

@@ -2,7 +2,7 @@
 title: Hydration tracking
 type: concept
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [hydration, nutrition, tracking, self-report, evidence]
 confidence: high
 ---
@@ -98,6 +98,41 @@ Its second, less obvious use is **distribution**. A day's total hides its shape,
 usually the real problem: 2 L drunk between 19:00 and 23:00 is a broken night rather than good
 hydration. Every row carries a time, and the tool reports the spread, the longest gap, and the
 share taken after 18:00.
+
+### A drink can be a period, not a moment (2026-12-09)
+
+Keven's observation, and his design: he mostly does **not** log drinks as he has them, so what
+arrives is a day total — "900 ml of Holy Energy across the day". A single clock time then claims
+the whole volume landed in one instant, and because that time is when he *reported* it, the
+distribution readings came out actively false rather than merely vague. On 2026-12-09 the tool
+said *59 % after 18:00* and *longest gap ~8 h* about a drink he had spread from morning to night.
+
+So `hydration.csv` carries an optional **`time_end`**. Empty means a moment, which is the old
+behaviour unchanged; present means the period he drank it over, and the derived readings spread
+the volume **evenly** across it.
+
+```
+nutrition.py drink energydrink 900 --from 09:00 --to 22:00
+nutrition.py amend --series hydration --slot 3 --time 09:00 --time-end 22:00
+```
+
+Three consequences worth keeping:
+
+- **Even spreading is a model, not an observation** — he does not sip at a constant rate. It is
+  still the right trade, because a point stamp is *also* a model and a strictly false one: a
+  window is weakly true where a point is strongly wrong. Every reading built on a window says so
+  inline, and the page's own honesty rule applies — the figure is labelled, not quietly improved.
+- **Nothing is written back into the row.** The interpolation happens at read time, exactly like
+  the hydration factors, so a better model later reclassifies the whole history in one edit.
+  Splitting an aggregate into plausible per-serving rows was rejected outright: those would be
+  fabricated observations, which the series must never hold.
+- **The bolus warning became a rate check.** "Over 1000 ml in one go" is a claim about *rate*, so
+  applying it to a period's total would warn about a gulp he explicitly said he did not take. A
+  windowed row is now flagged only when its implied ml/hour exceeds renal clearance — which also
+  catches the genuinely fast case (1.2 L in half an hour) that the old threshold missed entirely.
+
+This is also the answer to the revisit below: the distribution signal is the series' main
+non-obvious value, and with point stamps on aggregates it did not work at all.
 
 ## How volumes get reported
 

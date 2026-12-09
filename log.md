@@ -2525,3 +2525,76 @@ limitation as the 1.2 l water aggregate on 2026-12-08. Two aggregates in two day
 the per-drink grain only exists when he reports drinks as he has them, and he mostly does not.
 
 Protein unchanged at 98 g, guessed. Nothing ticked in [[Yuvomi]].
+
+## [2026-12-09] decision | A drink can be logged as a period, not a moment (time_end)
+
+**Keven's idea, and it was the right diagnosis.** He asked whether reporting the span he drank
+something over would let the distribution be estimated from it. It does, and it fixes a defect
+rather than adding a nicety: he reports day totals, so a single clock time carried the whole volume
+at the hour he *reported* it, and the readings came out FALSE, not merely vague. Today's own data
+is the case in point - "59 % after 18:00" and "longest gap ~8 h" about Holy Energy he drank from
+morning to night.
+
+**Shape.** `data/nutrition/hydration.csv` gains an optional `time_end` after `time`. Empty = a
+moment (old behaviour, unchanged); present = the period, with derived readings spreading the volume
+evenly across it. `nutrition.py drink ... --from 09:00 --to 22:00` on a new row,
+`amend --series hydration --time-end` / `--clear-time-end` on an existing one.
+
+**Four design calls worth keeping:**
+
+- **Even spreading is a model and says so.** Any reading built on a window prints MODELLED with
+  the reason. The justification for accepting a model at all: a point stamp is *also* a model and a
+  strictly false one, so a window is weakly true where a point is strongly wrong.
+- **Interpolation happens at READ time; nothing is written back into the row.** Same pattern as the
+  hydration factors, so a better model later reclassifies the whole history in one edit. Splitting
+  an aggregate into plausible per-serving rows was rejected outright - fabricated observations.
+- **The bolus warning became a rate check.** "Over 1000 ml in one go" is a claim about rate, so
+  applying the single-drink threshold to a period's total warns about a gulp he said he did not
+  take. Windowed rows are now flagged on implied ml/hour against renal clearance - which also
+  catches 1.2 L in 30 min, a genuinely fast case the old threshold missed entirely.
+- **A period may not cross midnight**, at write and at amend: such a drink belongs to two days and
+  neither row would be right. Refused with the reason.
+
+**Verification.** Pure functions unit-checked by loading the module by path: `fmt_hour` round-trips
+every representative HH:MM exactly and renders 24.0 as `24:00` rather than wrapping to `00:00`;
+`late_share` checked across moments, periods spanning the cutoff, and the degenerate end<=start
+case; `longest_dry_gap` checked with overlapping and merged windows (a day-long window correctly
+yields NO gap, where the point stamp manufactured 8 h). Every branch then exercised against a
+THROWAWAY root: window and moment writes, all three write refusals, both amend refusals, dry-run,
+clear-and-restore, the bolus and rate branches separately, the backload line, show and report. The
+before/after was run as two parallel temp stores on today's real drink pattern: the sum is
+identical at 1850 ml and both false readings disappear. Synthetic stores deleted; the real series
+re-read clean afterwards.
+
+**Migration.** 13 existing rows rewritten through the tool's own atomic `rewrite_rows` with
+`time_end` empty - their current semantics exactly, and NO window invented for a row whose period
+was never reported. Asserted afterwards: row count unchanged, every `time_end` empty, volumes
+unchanged. Pre-migration copy kept outside the vault for this session only.
+
+**Pages touched:** [[Hydration tracking]] gains *A drink can be a period, not a moment* and its
+`updated:`; `hydration_plan.json`'s revisit trigger now records that the distribution signal was
+broken before this change, so the keep-or-stop decision is weighed on later readings only. No
+other tool reads `hydration.csv` - checked - so the dashboard needed no change and no service
+restart.
+
+**PENDING, needs Keven's approval: `AGENTS.md` is a protected agent-instruction file** and its
+directory map still lists the old hydration columns. The exact pending edit, under
+*`data/` - structured data, deliberately not prose*, replaces
+
+    data/nutrition/hydration.csv   one row per DRINK:
+                                   date,time,drink,slot,volume_ml,factor_override,
+                                   confidence,items,note
+
+with
+
+    data/nutrition/hydration.csv   one row per DRINK:
+                                   date,time,time_end,drink,slot,volume_ml,
+                                   factor_override,confidence,items,note
+                                   time_end empty = a moment; set = the period it was drunk
+                                   over, spread evenly at read time (never stored)
+
+Until that lands the schema is silent on a column the tooling already writes, which is worth
+knowing when reading the map rather than the directory.
+
+**Open:** the periods for the two aggregates on file - 900 ml Holy Energy today and 1.2 l water on
+2026-12-08 - are NOT invented. Each needs one `amend` once he states the span.
