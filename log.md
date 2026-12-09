@@ -2598,3 +2598,22 @@ knowing when reading the map rather than the directory.
 
 **Open:** the periods for the two aggregates on file - 900 ml Holy Energy today and 1.2 l water on
 2026-12-08 - are NOT invented. Each needs one `amend` once he states the span.
+
+## [2026-12-09] schema | AGENTS.md updated for the hydration time_end column (approval given)
+
+Keven approved the pending write from the `time_end` decision entry above, and it landed exactly
+as proposed - the directory map's `hydration.csv` line now reads
+`date,time,time_end,drink,slot,volume_ml,factor_override,confidence,items,note` with two lines
+stating that an empty `time_end` is a moment while a set one is the period, spread evenly at read
+time and never stored.
+
+Nothing else in the protected file was touched: the diff is 4 insertions and 2 deletions confined
+to that block, and the level-1/2 heading count is unchanged at 30 against HEAD.
+
+**Verified the three copies of the column list now agree**, which is the point of the entry rather
+than the wording: the tool's `HYD_FIELDS`, the live CSV header and the schema map were read back
+and compared programmatically - all three identical. The schema is no longer silent on a column
+the tooling already writes.
+
+Still open and NOT invented: the periods for the two aggregates on file (900 ml Holy Energy
+2026-12-09, 1.2 l water 2026-12-08). One `amend` each once he states the spans.

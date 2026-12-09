@@ -49,8 +49,10 @@ data/training/cardio.csv       one row per cardio SEGMENT:
 data/nutrition/protein.csv     one row per MEAL:
                                date,meal,slot,grams,confidence,items,note
 data/nutrition/hydration.csv   one row per DRINK:
-                               date,time,drink,slot,volume_ml,factor_override,
-                               confidence,items,note
+                               date,time,time_end,drink,slot,volume_ml,
+                               factor_override,confidence,items,note
+                               time_end empty = a moment; set = the period it was drunk
+                               over, spread evenly at read time (never stored)
 data/nutrition/hydration_plan.json
                                the beverage-hydration-index registry, the target band,
                                and the source of every factor
