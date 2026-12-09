@@ -2438,3 +2438,32 @@ Household open for today (read live, not copied): Kueche putzen and "Kueche aufr
 urgent), Staubsaugen, Waesche waschen; undated Waesche falten and Waesche einraeumen; Altpapier
 due tomorrow. Flagged to him that "Kueche aufraeumeb" looks like a typo'd duplicate of the
 Kueche-aufraeumen task he completed on 2026-12-08 - his call, not touched.
+
+## [2026-12-09] journal | Shake and lunch logged; MORE Nutrition, vegan salami and the Gouda question
+
+`data/nutrition/protein.csv` gained two rows, both **estimated**: shake 35 g (~11:30, his own "2
+hours ago") and lunch 28 g. `hydration.csv` gained the 500 ml shake. Day 75 g of a 130-163 g band,
+750 ml of 2000-2500 ml, with the Geburtstagsessen still to come.
+
+**New product: MORE Nutrition.** Not the Rocka NoWhey Pro of 2026-12-07/08 - dairy-based (milk
+protein 91 % as whey concentrate plus calcium caseinate, cream powder, lactase), vegetarian, no
+collagen. Its 30 g serving declares 23-27 g across product lines and flavours, so the powder is
+logged at the ~25 g midpoint and the row reads 33-37 g; not `tracked` because the tub was not in
+hand and neither line nor flavour was named. Added to the verified-vegetarian list on
+[[Fitness and health]] with the dairy-not-vegan distinction stated.
+
+**Vegan salami is a weak protein source, which the name actively hides.** Ruegenwalder Muehle's
+Vegane Muehlen Salami declares 5.7-7.2 g/100 g (manufacturer page and YSF, checked 2026-12-09)
+against ~20 g/100 g for the pork original, while seitan-based vegan salamis run 20-25 g/100 g. The
+class spans 3x, so the brand has to be known before slices can be costed - four slices are ~2 g or
+~6 g. Recorded on [[Fitness and health]]; the low figure was used because the supermarket
+mainstream is the soy/pea type.
+
+**Open question: the household Gouda's rennet.** Plain *Gouda* is not a protected name, so unlike
+*Parmigiano Reggiano* - which mandates calf rennet, and which is why the 2026-12-08 Parmesan
+clearance was worth asking for - the coagulant is a per-producer fact that the name cannot settle.
+Both animal-rennet and *mikrobielles Lab* Goudas are sold in German supermarkets. Recorded as
+unverified on [[Fitness and health]] rather than assumed in either direction; one look at the pack
+makes it a standing clearance.
+
+Nothing ticked in [[Yuvomi]] - no task matches either item.

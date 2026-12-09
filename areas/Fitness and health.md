@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-07
+updated: 2026-12-09
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -133,8 +133,24 @@ selling point. So: check the ingredients of any new bar or powder before it is l
 and do not infer vegetarian status from a brand's vegan range existing alongside it.
 
 Verified vegetarian so far: **Barebells Vanilla Milkshake** (low-fat milk 66 %, milk protein
-concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro**, and the
-**Nissin Soba BIG Cup Chili**, which the manufacturer labels vegan.
+concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro**, the
+**Nissin Soba BIG Cup Chili**, which the manufacturer labels vegan, and **MORE Nutrition Total
+Protein** (milk protein 91 % as whey concentrate plus calcium caseinate, cream powder, lactase —
+dairy only, no collagen; shop-apotheke ingredient list, checked 2026-12-09). MORE is dairy-based
+rather than vegan, unlike the Rocka powder, so it is vegetarian but not interchangeable with it
+for anyone avoiding dairy.
+
+**A MORE serving is 30 g and declares 23–27 g of protein depending on product line and flavour**
+(Total Protein 24–26 g, More Protein Milkshake Style 23–27 g; retailer and manufacturer tables
+checked 2026-12-09), so a shake row from it is logged at ~25 g from the powder until the line and
+flavour are named. Naming them once makes every later row `tracked`.
+
+**Vegan salami is a weak protein source, not a strong one** — worth knowing because the name
+suggests otherwise. Rügenwalder Mühle's *Vegane Mühlen Salami* declares only 5.7–7.2 g/100 g
+(manufacturer page and YSF Lebensmittelcheck, checked 2026-12-09), against ~20 g/100 g for the
+pork original, while seitan-based vegan salamis run ~20–25 g/100 g. The class therefore spans a
+threefold range and the brand has to be known before slices can be costed: four slices are ~2 g
+on a soy/pea product and ~6 g on a seitan one.
 
 **The Parmesan in the household is a rennet-free product** (Keven, 2026-12-08), so the cheese
 that turns up on pasta dishes in the log needs no per-meal check. This matters because the
@@ -144,6 +160,13 @@ only way to get a rennet-free one. The rule for anything else grated onto a meal
 hard Italian cheeses sold under a DOP name (Parmigiano Reggiano, Grana Padano, Pecorino Romano)
 are animal-rennet by regulation, so look for an explicit *mikrobielles Lab* or vegetarian mark
 rather than assuming.
+
+**The household Gouda's rennet is unverified** (2026-12-09). Unlike Parmesan, plain *Gouda* is
+not a protected name, so its coagulant is a per-producer fact rather than a regulatory one and
+cannot be settled by the name: German supermarket Goudas exist in both animal-rennet and
+*mikrobielles Lab* versions. One look at the pack turns this into a standing clearance like the
+Parmesan; until then any meal with Gouda grated over it carries the open question rather than an
+assumption in either direction.
 
 Collagen also happens to be poor protein for the hypertrophy goal — no tryptophan and very
 little leucine — so a bar that leans on it is weaker than its protein number suggests. In the
