@@ -2507,3 +2507,21 @@ level-2 headings verified present. **Lesson: never append to a vault file with a
 whose content expression reads the same path - read into a variable first, or open in append
 mode.** The vault's own rule to use `read_file`/`patch` rather than shell or ad-hoc Python for
 page edits exists for exactly this; `patch` was used for the day's other edits and was safe.
+
+## [2026-12-09] journal | Evening drinks logged; the day's distribution readings are artefacts
+
+`data/nutrition/hydration.csv` gained two rows: **energydrink 900 ml, guessed** (Holy Energy across
+the day, stamped 22:39 = the REPORT time) and **softdrink 200 ml, estimated** (lemonade with
+dinner, ~19:30 as a midpoint of the 18:30-21:00 meal, not a reported clock time). Day closes at
+**1850 ml of a 2000-2500 ml band**, 150 ml short - a near miss, where the pre-report 750 ml read
+as a serious deficit. Both factors 1.0; the energy drink's is the registry's unmeasured-but-reasoned
+figure, the soft drink's is measured (Maughan 2016).
+
+**The day's distribution output is an aggregation artefact and was disowned in the reply rather
+than quoted.** One row carrying 900 ml at the report time makes the tool print "59 % after 18:00"
+and "longest gap ~8 h", neither of which describes his drinking - he had the Holy Energy spread
+across the day. Today therefore cannot answer the distribution question at all, which is the same
+limitation as the 1.2 l water aggregate on 2026-12-08. Two aggregates in two days is worth noting:
+the per-drink grain only exists when he reports drinks as he has them, and he mostly does not.
+
+Protein unchanged at 98 g, guessed. Nothing ticked in [[Yuvomi]].
