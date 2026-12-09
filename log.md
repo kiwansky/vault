@@ -2669,3 +2669,27 @@ end-to-end including duplicate refusal and amend dry-runs. If Yuvomi is unreacha
 exit 4 and the dashboard shows an explicit warning — the series are then UNKNOWN, not zero and
 not the last cached number. Raw data in Yuvomi, reasoning here: journal and area pages keep
 referencing the numbers, they just cite a different store.
+
+## [2026-12-09] journal | Birthday evening recorded; sushi piece count lifts the day off guessed
+
+His entry for the day, in his voice: the birthday dinner was good, with [[Fabiola Papke]],
+[[Daniela Hophan]] and [[Walther Hophan]] at the table. The broken heating and the bathroom grout
+go to the landlords tomorrow with photos, and who repairs them follows from their answer rather
+than being assumed here. Next training session planned for tomorrow. Tomorrow's Retro Games e.V.
+event is **not confirmed** - he has to check with a colleague whether it is happening, so it is
+recorded as in the balance rather than as a plan.
+
+**The platter was ~26 pieces, not the 16 I assumed, and that reverses the dinner reading.** The
+row went from a GUESSED 23 g to an estimated 32 g and the day from a guessed 98 g to an estimated
+**107 g**, because the dominant component is now his stated count instead of my assumption. Read
+the row as 28-36 g: the per-piece weight and filling mix are still estimates. This is the
+clearest case yet for the convention of naming a row's weak point - the 23 g row said which
+single field would move it, so one answer fixed it instead of a plausible figure standing
+unchallenged.
+
+**He declined to evaluate the tracking split**: one day is too short. Filed as deliberately
+unsettled and carried to the weekly review rather than written up as a verdict either way.
+
+Pages touched: [[Daniela Hophan]], [[Walther Hophan]] - both now record the birthday dinner.
+Walther's page keeps its open question open on purpose: being at a family occasion is not evidence
+that Keven sees him independently of Daniela.
