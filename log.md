@@ -2427,3 +2427,14 @@ assumption as the previous two days; the timestamp is the report time, not a dri
 
 Day so far: 12 g against a 130-163 g band (1.6-2.0 g/kg at the W50 average), 250 ml against
 2000-2500 ml. The thin first meal is unchanged from 2026-12-08.
+
+## [2026-12-09] journal | Dog walk; household starting
+
+Two bullets appended to `journal/2026-12-09.md`: dog walk done, household next. **Nothing ticked
+in [[Yuvomi]]** - the walk has no task on the board, and the household work was reported as
+starting, not finished, so there is nothing to complete yet.
+
+Household open for today (read live, not copied): Kueche putzen and "Kueche aufraeumeb" (both
+urgent), Staubsaugen, Waesche waschen; undated Waesche falten and Waesche einraeumen; Altpapier
+due tomorrow. Flagged to him that "Kueche aufraeumeb" looks like a typo'd duplicate of the
+Kueche-aufraeumen task he completed on 2026-12-08 - his call, not touched.
