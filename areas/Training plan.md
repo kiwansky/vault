@@ -713,7 +713,8 @@ training.py amend --exercise "Lateral Raise (Gym 80)" --rpe 8        # late-arri
 training.py amend --series cardio --modality Treadmill --index 2 --avg-hr 167
 ```
 
-**Cardio is one row per segment, not per session** (`data/training/cardio.csv`). A single mean
+**Cardio is one row per segment, not per session** (Yuvomi `/health/activities` since
+2026-12-09; previously `data/training/cardio.csv`). A single mean
 heart rate over 30 minutes hides whether it was a steady easy run or 20 minutes in Z5 with a
 walk either side — which was exactly the question on 2026-12-05. Distance is derived from
 duration and pace, never entered by hand.

@@ -1,5 +1,0 @@
-date,modality,segment,duration_min,distance_km,avg_hr,note
-2026-12-05,Treadmill,1,5,0.4167,,"after Workout A; intended as the easy session, ran at Z5 for 20 min"
-2026-12-05,Treadmill,2,20,2.6667,165,"after Workout A; intended as the easy session, ran at Z5 for 20 min"
-2026-12-05,Treadmill,3,5,0.4167,135,"after Workout A; intended as the easy session, ran at Z5 for 20 min"
-2026-12-07,Treadmill,1,15,2.0000,162,"the hard session for W50, done right after Workout B; HR reported as 160-165, logged at the 162 midpoint - squarely in the measured ETL band (155-168) and 7:30/km is his measured IAS pace, so this one was correctly prescribed, unlike 2026-12-05; 15 min is the top of the 10-15 range; CAVEAT: it landed on a leg day (hinge + hamstrings), which the plan says to avoid - unavoidable this week since W50 opened with B"

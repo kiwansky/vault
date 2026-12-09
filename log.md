@@ -2639,3 +2639,33 @@ than a missing field. Left unamended.
 The day file's earlier "readings are artefacts" note was **replaced in place with a dated
 `Resolved:` block** keeping the evidence trail - what was recorded, what contradicted it, what
 settled it - rather than appending a third layer underneath it.
+
+
+## [2026-12-09] decision | Bodyweight, cardio and protein moved from vault CSVs to Yuvomi
+
+Keven noticed Yuvomi (v2.98.0) tracks vitals, activities and nutrition, and asked whether the
+raw series could live there instead of the vault. Agreed and executed for **bodyweight →
+`/health/vitals`** (type=weight), **cardio → `/health/activities`** (one record per SEGMENT)
+and **protein → `/health/nutrition/entries`** (one record per MEAL). **Strength sets
+(`sessions.csv`) and hydration stay in the vault** — Yuvomi has no fields for set/reps/RPE or
+for the hydration factor registry, and bending the schema would lose exactly the structure the
+series exist for.
+
+Fields Yuvomi lacks ride as note tags: `[segment: N] [avg_hr: X]` on activities;
+`[confidence: c] [slot: N] [time: nominal|reported|logged] [label: …]` on nutrition entries.
+`[time: nominal]` marks the migrated rows' placeholder slot times — the CSV era never stored
+clock times, so those are stated as approximations rather than laundered into facts.
+
+**Order was migrate → verify → only then delete.** All history written (5 weigh-ins, 4 cardio
+segments, 21 meals), read back and field-compared against the CSVs programmatically: 0
+mismatches in all three series. Only after that were `data/training/bodyweight.csv`,
+`data/training/cardio.csv` and `data/nutrition/protein.csv` removed.
+
+Tooling: new `/workspace/tools/yuvomi_health.py` is the single API client; its loaders return
+rows in the exact old CSV dict shapes, so every downstream computation (weekly averages,
+derived protein targets, e1RM context, dashboard) survived unchanged. `training.py`,
+`nutrition.py` and `dashboard.py` now read/write those series via Yuvomi; smoke-tested
+end-to-end including duplicate refusal and amend dry-runs. If Yuvomi is unreachable the tools
+exit 4 and the dashboard shows an explicit warning — the series are then UNKNOWN, not zero and
+not the last cached number. Raw data in Yuvomi, reasoning here: journal and area pages keep
+referencing the numbers, they just cite a different store.

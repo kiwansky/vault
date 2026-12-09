@@ -44,8 +44,9 @@ Decided approach: structured data in CSV, narrative in the wiki.
   `python3 -I /workspace/tools/training.py log …`. Only the server writes the files, so a
   phone-side clone can never cause a git conflict. His idea, and a better one than logging into
   markdown by hand.
-- **Data:** `data/training/sessions.csv` (one row per set), `data/training/bodyweight.csv`, and
-  `data/training/cardio.csv` (one row per cardio segment, added 2026-12-05). Core metrics only, by
+- **Data:** `data/training/sessions.csv` (one row per set) in the vault; bodyweight and cardio
+  (one record per segment, added 2026-12-05) live in Yuvomi's health modules since 2026-12-09,
+  written through the same tools via `/workspace/tools/yuvomi_health.py`. Core metrics only, by
   his choice: weight × reps × RPE per set, plus bodyweight. No sleep/soreness/photo tracking —
   deliberately excluded to keep the habit cheap.
 - **Analysis:** `training.py report` gives estimated 1RM per lift over time, adherence against
@@ -184,7 +185,8 @@ python3 -I /workspace/tools/nutrition.py meal breakfast 33 --items "…"
 python3 -I /workspace/tools/nutrition.py day          # running total against target
 ```
 
-writes one row per meal to `data/nutrition/protein.csv` and sums the day on read. A day total
+writes one record per meal to Yuvomi (`/health/nutrition/entries`, since 2026-12-09; previously
+`data/nutrition/protein.csv`) and sums the day on read. A day total
 could only be written once the day was over, which meant either waiting until bedtime or filing a
 number the next meal made wrong. Every report is now saved the moment it arrives, and the running
 total against target comes back after each one. Shown on the dashboard alongside training.

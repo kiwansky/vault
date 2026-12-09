@@ -43,11 +43,6 @@ while the wiki holds the narrative, the reasoning and the decisions that the dat
 
 ```
 data/training/sessions.csv     one row per SET: date,exercise,set,weight_kg,reps,rpe,note
-data/training/bodyweight.csv   one row per weigh-in: date,weight_kg,note
-data/training/cardio.csv       one row per cardio SEGMENT:
-                               date,modality,segment,duration_min,distance_km,avg_hr,note
-data/nutrition/protein.csv     one row per MEAL:
-                               date,meal,slot,grams,confidence,items,note
 data/nutrition/hydration.csv   one row per DRINK:
                                date,time,time_end,drink,slot,volume_ml,
                                factor_override,confidence,items,note
@@ -58,6 +53,18 @@ data/nutrition/hydration_plan.json
                                and the source of every factor
 ```
 
+**Bodyweight, cardio and protein moved to Yuvomi on 2026-12-09** (log.md entry of that day):
+bodyweight is `/health/vitals` (type=weight), cardio `/health/activities` (one record per
+SEGMENT), protein `/health/nutrition/entries` (one record per MEAL). Fields Yuvomi has no
+column for — confidence, slot, segment, avg_hr, meal labels outside its enum — ride as
+`[key: value]` tags at the front of the record's note. The same tools remain the only
+sanctioned writers; they go through `/workspace/tools/yuvomi_health.py`, whose loaders
+return rows in the exact old CSV shapes. Every rule below (confidence, derived targets,
+amend-not-edit, segmentation) still applies to those series, just with Yuvomi as the store.
+If Yuvomi is unreachable, those series are UNKNOWN — report that, never a stale or guessed
+number. Strength sets and hydration stay in the CSVs above because Yuvomi's schemas cannot
+hold their fields.
+
 Rules for `data/`:
 
 - **Only this agent writes these files**, always through
@@ -66,8 +73,8 @@ Rules for `data/`:
   and never
   from a phone-side clone. That is what keeps the files conflict-free (Keven's design,
   2026-12-04: he messages his sets from the gym and the server appends them).
-- **Record how a number was obtained when self-report is the source.** `protein.csv` has a
-  mandatory `confidence` column (guessed / estimated / tracked / weighed) because a guessed
+- **Record how a number was obtained when self-report is the source.** The protein series has a
+  mandatory `confidence` field (guessed / estimated / tracked / weighed) because a guessed
   150 g and a weighed 150 g are not the same measurement, and without the field nothing
   downstream can tell which rows carry weight. A series of soft numbers that looks precise is
   worse than one that admits its error.
