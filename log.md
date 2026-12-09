@@ -2617,3 +2617,25 @@ the tooling already writes.
 
 Still open and NOT invented: the periods for the two aggregates on file (900 ml Holy Energy
 2026-12-09, 1.2 l water 2026-12-08). One `amend` each once he states the spans.
+
+## [2026-12-09] journal | Holy Energy span recorded; today's distribution readable for the first time
+
+He gave the span as "etwa 9 bis 22 Uhr", so the 900 ml energydrink row was amended from the 22:39
+point stamp to **09:00-22:00** via `amend --time --time-end` (dry-run first, one row selected).
+Applied to **today's row only** - he answered with one span where two aggregates were open, so
+nothing was assumed for the 2026-12-08 water.
+
+**The figures reversed, which is the point of the change rather than a detail.** Stamped at the
+reporting hour the day read *59 % after 18:00* and a *~8 h gap*; with the period recorded it reads
+**25.8 % after 18:00** and a longest dry gap of **0.93 h**. Computed by loading the module by path
+rather than eyeballed, because the number quoted back to him is now the one he will act on. The
+row stays `guessed`: the span is his approximation and the even spread is MODELLED.
+
+**2026-12-08 is still a point stamp at 14:10, and its reading is an artefact in the OTHER
+direction** - 14:10 sits before the cutoff, so that day reports *0 % after 18:00*, which is no more
+a finding than yesterday's 59 % was. Worth stating because a 0 % looks like a clean result rather
+than a missing field. Left unamended.
+
+The day file's earlier "readings are artefacts" note was **replaced in place with a dated
+`Resolved:` block** keeping the evidence trail - what was recorded, what contradicted it, what
+settled it - rather than appending a third layer underneath it.
