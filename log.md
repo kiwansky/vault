@@ -2493,3 +2493,17 @@ No vegetarian question arises here: a vegetarian platter is rice, nori and veget
 rice flour with bean paste or ice cream. The Gouda rennet question from the lunch row stands.
 
 Nothing ticked in [[Yuvomi]] - no task matches a meal.
+
+## [2026-12-09] lint | Day file truncated by a write bug, restored from git
+
+`journal/2026-12-09.md` lost its frontmatter, title and every earlier section in the dinner
+commit: the append was written as `open(p,"w").write(open(p).read() + note)`, and Python opens the
+file for writing - truncating it - BEFORE the read inside the argument list is evaluated, so the
+file was reduced to the new note alone. `vault_lint.py` caught it as NO FRONTMATTER on the next
+run, which is the only reason it did not survive the night.
+
+Restored from `HEAD~1` and re-applied both edits; the full file was then read back and its two
+level-2 headings verified present. **Lesson: never append to a vault file with a `w`-mode open
+whose content expression reads the same path - read into a variable first, or open in append
+mode.** The vault's own rule to use `read_file`/`patch` rather than shell or ad-hoc Python for
+page edits exists for exactly this; `patch` was used for the day's other edits and was safe.
