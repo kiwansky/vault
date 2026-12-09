@@ -2467,3 +2467,29 @@ unverified on [[Fitness and health]] rather than assumed in either direction; on
 makes it a standing clearance.
 
 Nothing ticked in [[Yuvomi]] - no task matches either item.
+
+## [2026-12-09] journal | Dinner logged; the day drops to guessed
+
+`data/nutrition/protein.csv` gained a **dinner row, 23 g, guessed**: miso soup, a vegetarian sushi
+platter and 3 mochi. Day total **98 g of a 130-163 g band**, 32 g short.
+
+**The row's confidence is the finding, not its value.** The day read estimated across breakfast,
+shake and lunch; a period inherits its weakest row, so the day is now guessed. The cause is one
+unquantified item - the only figure he stated was the mochi count (3), while the platter carries
+~16 g of the ~23 g on an ASSUMED 16 pieces. Recorded in the row note with the alternatives: 12
+pieces = 19 g, 20 pieces = 27 g. One answer converts the row to estimated and the day with it.
+
+Figures used: cooked sushi rice 2.7 g/100 g (range 2-3 g, ReisBereich and EAT SMARTER, checked
+2026-12-09); nori 40 g/100 g on ~8 g; mochi at the ice-cream figure ~1 g each (Edeka 35 g cup,
+fatsecret) rather than daifuku's ~2.4 g (Vytal), the conservative direction. Miso soup ~4 g from
+paste and tofu cubes.
+
+**The miso soup is deliberately absent from `hydration.csv`** - soup is food moisture, as the vly
+cooked into the porridge was, and *soup* is not in the beverage registry. No improvised row.
+**The evening's drinks were not reported at all**, so the day's 750 ml is an undercount and must
+not be read as his intake; said so in the reply rather than filling the gap.
+
+No vegetarian question arises here: a vegetarian platter is rice, nori and vegetables, and mochi is
+rice flour with bean paste or ice cream. The Gouda rennet question from the lunch row stands.
+
+Nothing ticked in [[Yuvomi]] - no task matches a meal.
