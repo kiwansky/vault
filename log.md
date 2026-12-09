@@ -2410,3 +2410,20 @@ left in the journal bullet, every training page would have gone on calling him u
 Four open questions on [[Bouldering]] deliberately left open rather than guessed: why he stopped,
 whether it is stopped or paused, what grades (the push/pull reading is stronger the harder the
 sessions were), and whether he ever trained pressing or legs in those years.
+
+## [2026-12-09] journal | Bodyweight 81.4 kg; breakfast carried over from yesterday's row
+
+Created `journal/2026-12-09.md` with his two bullets. `data/training/bodyweight.csv` gained
+81.4 kg (unchanged from 2026-12-08); the W50 average is now 81.5 kg over three readings and the
+tool's ~+0.63 kg/week figure spans a single week of averages, so it is not yet a measurable trend.
+
+Breakfast logged to `data/nutrition/protein.csv` at **12 g, estimated — carried over from the
+2026-12-08 row rather than re-derived**, because he reported it as "das uebliche Porridge und
+Kaffee" with no amounts. The note records that "the usual" is ambiguous between the two logged
+variants (150 ml vly Barista on 2026-12-08 = 12 g, 125 ml on 2026-12-07 = 11 g), that the more
+recent one was used, and that this is one observation carried forward rather than a second
+confirming estimate. Coffee logged to `hydration.csv` at 250 ml, guessed, the same unmeasured mug
+assumption as the previous two days; the timestamp is the report time, not a drink time.
+
+Day so far: 12 g against a 130-163 g band (1.6-2.0 g/kg at the W50 average), 250 ml against
+2000-2500 ml. The thin first meal is unchanged from 2026-12-08.
