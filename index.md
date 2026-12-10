@@ -83,6 +83,9 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass
   synth.
+- [[Local wearable data capture]] — getting resting HR, HRV and sleep off a wrist device without a
+  vendor cloud. Researched 2026-12-10, nothing bought: his Pixel Watch cannot do it, Garmin plus
+  Gadgetbridge can. Holds the selection criteria and why wrist calorie figures stay unused.
 - [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
   awaiting the part.
 - [[Vault dashboard]] — read-only web view of this vault at `vault.iwansky.dev`: overview,

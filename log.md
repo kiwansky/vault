@@ -3009,3 +3009,68 @@ Pages touched: [[Grundumsatz measurement KIT 2025]] (new PAL section), [[Fitness
 CLI and HTML quoting the same six figures, no drift-prone literals, the estimate labelled
 everywhere it appears with all three assumptions rendered, and the energy column still returning
 no verdict.
+
+
+## [2026-12-10] decision | Wearable data capture researched and parked as a future option
+
+Keven: *"Notiere das als ein Projekt fuer die Zukunft, ich werde jetzt keine neue Uhr und keinen
+Gurt kaufen, aber in der Zukunft ist das eine Option."* Filed as
+[[Local wearable data capture]].
+
+**The question arrived as "would heart rate help us?" and the useful answer inverted it.** For the
+energy question — the one it was asked in service of — **no**: wrist energy expenditure is
+unusable, with validation across 29 brands putting the error above 30 % for all of them. The
+decisive point is not the width but the **authority**: the vault already carries an 811 kcal band
+that openly shows its assumptions, and a device figure of similar width rendered like a
+measurement would be strictly worse. What the device *would* fix is the **assumed PAL base**, via
+measured steps — and separately it would supply a **resting-heart-rate trend**, which is the
+cheapest objective evidence that training is working before the spring 2027 repeat measurement.
+That is a better answer to his underlying question than the metric he asked about.
+
+**The hardware decided itself, and the right move was to say so rather than engineer around it.**
+He owns a Pixel Watch and wants the data out of Google's cloud. That path is closed by
+construction: the watch syncs only through the companion app, which needs network access, and
+Gadgetbridge does not support Wear OS health data — its own maintainers recommend Garmin for local
+ownership. The Health Connect route would have delivered *a second local copy*, not *instead of the
+cloud*, and was doubly dead on a /e/OS Fairphone with no Play Services. **His "that complicates
+things" was wrong in a useful direction**: the de-googled phone did not complicate the problem, it
+eliminated the branch that could not satisfy his own constraint.
+
+**His own log picked the model, against the price ladder.** His cardio is treadmill work
+([[Training plan]]: LT1 6.3 km/h, LT2 8.0 km/h, both indoor), so GPS quality — the feature the
+entire Garmin price ladder is built on — buys nothing, which is what justifies the cheapest
+supported model (Forerunner 165, 159 €) over the mid tier (Forerunner 255, 245–287 €). And since
+his cardio is **prescribed by heart rate**, the 26,99 € chest strap fixes the measurement the
+prescription consumes, which beats any tier upgrade. Reading the log before specifying the device
+is what produced both calls.
+
+**Written so it survives: the selection criteria are separated from the picks.** Prices and models
+turn over within months while the criteria (local extraction without an account, the specific
+metric in the client's matrix, the eliminated feature, fix accuracy before buying a tier) stay
+valid — so a later session re-derives the pick instead of inheriting a stale recommendation. Three
+risks are named rather than hedged, the unverified pairing question foremost.
+
+Also recorded: the vendor landscape moved under this question — the **Fitbit Web API shut down
+2026-11-02**, Google Fit's REST API is ending, and the successor Google Health API gates health
+scopes behind review with a **personal-use exemption** for single-user clients. Irrelevant once
+the cloud is the objection, but worth having written down before the next such question.
+
+**Sleep has no home yet, and that is left open rather than solved.** [[Yuvomi]]'s health module has
+no sleep endpoint, so sleep would need a new vault series — a protected schema write with its own
+approval — and the page asks the prior question instead: what decision would actually rest on
+sleep data? Nothing does today.
+
+Pages touched: [[Local wearable data capture]] (new), [[index]], [[Fitness and health]].
+
+## [2026-12-10] journal | Dog walk, and tonight's event confirmed
+
+Day file for 2026-12-10 created with his entry: weigh-in at 82 kg, the porridge breakfast, a dog
+walk 08:35–09:10, and the **Retro Games e.V. event tonight confirmed** — the one item carried over
+unresolved from 2026-12-09's *Still open*. [[Yuvomi]] already held the appointment; what was open
+was only whether it would go ahead, so his check closes it and the time and place stay in Yuvomi.
+
+**The walk is journalled but deliberately not logged as cardio.** The cardio series is one row per
+segment with a prescribed heart-rate zone, and daily dog walks are the routine movement the
+activity-factor base is *assembled from* — logging them as sessions would double-count them in the
+PAL construction and dilute the adherence figure against a 3/week target. No Yuvomi task matched
+either report, so nothing was ticked.
