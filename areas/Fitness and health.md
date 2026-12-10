@@ -252,6 +252,39 @@ One correction came out of building it: the porridge rows of 2026-12-07/08/09 co
 generic 12.5 g/100 g, where **ja! Zarte Haferflocken declares 13.5 g**. Those rows are ~0.4 g low
 on that component, inside their stated error, so they were left as written.
 
+#### Ranges and colour coding — added 2026-12-10
+
+The dashboard shows one consolidated table per day (protein plus the seven other nutrients) and
+colours each figure against a range — but **only where a range is defensible**, because a colour
+reads as a verdict and an invented target is worse than an uncoloured number.
+
+| Nutrient | Range | Authority |
+|---|---|---|
+| Protein | 1.6–2.0 g/kg/day | derived per week from his bodyweight average ([[Vegetarian nutrition for muscle gain]]) |
+| Fibre | ≥ 30 g/day | DGE Richtwert for adults, reaffirmed 2021 |
+| Salt | ≤ 6 g/day | DGE Orientierungswert (WHO is stricter at < 5 g) |
+| Saturated fat | ≤ 10 % of energy | DGE Richtwert; needs that day's energy to be complete |
+
+**Deliberately uncoloured, each for a stated reason** (the page shows the reason on hover):
+
+- **Energy** — there is no measured requirement and no calorie goal on file, so any verdict would
+  rest on a constant nobody measured.
+- **Sugar** — the stored column is *total* sugar, while WHO's < 10 % limit applies to **free**
+  sugars: added sugar and juice, not the sugar in a banana, raisins or milk. Judging the total
+  against it would flag fruit as a problem — faithful arithmetic, wrong verdict.
+- **Fat and carbohydrate** — the reference values are shares of energy, which is distribution
+  guidance rather than a target, and there is no energy goal to anchor them.
+
+Two gates stop the colours from lying:
+
+- **A part-summed day gets no verdict at all.** If any meal left the nutrient undeclared there is
+  no day total, so there is nothing to judge — otherwise every day the registry does not yet cover
+  would glow red.
+- **A minimum is never judged on today; a maximum is.** At breakfast every daily minimum is
+  unmet and saying so is noise, whereas exceeding a ceiling is already true and nothing later in
+  the day undoes it. That asymmetry is why the model distinguishes floors from ceilings instead
+  of running one generic range check.
+
 ### Hydration tracking — started 2026-12-07
 
 He asked for fluid intake tracked across the day, coffee and shakes included, converted into a

@@ -2828,3 +2828,56 @@ writes a credential must create it *after* the point where the script can still 
 
 `dashboard.py` was confirmed byte-identical to its pre-test state afterwards (the test edits it on
 purpose), no stray listener remains, and the live unit on port 8789 was untouched throughout.
+
+
+## [2026-12-10] build | Nutrition tables consolidated; colour coding only where a range is defensible
+
+Keven asked to merge the Protein and "Other nutrients" tables into one overview and to
+colour-code the nutrients "where it makes sense". The merge was mechanical; **which nutrients
+get a range was the actual work**, because a colour reads as a verdict and a target invented to
+fill a column is worse than an uncoloured number.
+
+**Coloured, with the authority recorded in the tooling and shown in the page's legend:**
+protein 1.6-2.0 g/kg/day (derived per week from bodyweight, as before), fibre >= 30 g/day (DGE
+Richtwert, reaffirmed 2021), salt <= 6 g/day (DGE Orientierungswert; WHO is stricter at < 5 g,
+and the German figure is used because his labels and national guidance are written against it),
+saturated fat <= 10 % of energy (DGE Richtwert). All checked 2026-12-10.
+
+**Left uncoloured on purpose**, each with its reason on hover so an uncoloured figure does not
+read as an oversight:
+
+- **Energy** - no measured requirement and no calorie goal on file, so a verdict would rest on a
+  constant nobody measured. The vault already records that a large surplus is not wanted.
+- **Sugar** - the stored column is TOTAL sugar while WHO's < 10 % limit is on FREE sugars (added
+  sugar and juice, not the sugar in a banana, raisins or milk). This is the wrong-constant trap
+  in its purest form: the arithmetic would be faithful and the verdict still wrong, and it would
+  flag fruit as a problem every day he eats porridge.
+- **Fat and carbohydrate** - the reference values are shares of energy, which is distribution
+  guidance rather than a target, and there is no energy goal to anchor them.
+
+**Two gates stop the colours from lying, and the second is the one worth remembering:**
+
+1. *A part-summed day gets no verdict at all.* With no day total there is nothing to judge;
+   without this gate every day the food registry does not yet cover would glow red.
+2. *A minimum is never judged on today, a maximum always is.* At breakfast every daily minimum
+   is unmet and saying so is noise, whereas exceeding a ceiling is already true and nothing later
+   in the day undoes it. Floors and ceilings are therefore separate kinds in the model rather
+   than one generic range check - a single "is it in the band" test would have marked today's
+   41 g of protein as a failure at 08:00 every single morning.
+
+Verified over ten branches on synthetic fixtures: floor pending on today vs. under on a past day,
+ceiling judged on today, part-summed day yielding no verdicts, saturated fat withheld when the
+day's energy is incomplete, the four no-range nutrients each having a documented reason, no
+bodyweight yielding no protein verdict rather than a guessed band, and both boundary cases
+(exactly 30 g fibre and exactly 6 g salt count as met, not missed). Then checked over HTTP
+against a throwaway instance: the colours, the legend, the DGE citation, the free-sugar caveat
+and the absence of the old duplicate section are all actually served, and today's row carries no
+"under" mark.
+
+Two layout defects were caught by **looking at the rendered page**, not by the assertions: the
+coverage cells wrapped onto two lines, and spelling out "% of energy" inside a cell widened the
+column enough to wrap every neighbouring figure. Both fixed; this is the second time in one day
+that the screenshot found what the tests could not.
+
+The served-page check was rebuilt after being deleted in the previous pass - it has now caught a
+defect on both occasions, so it is worth keeping rather than treating as throwaway scaffolding.
