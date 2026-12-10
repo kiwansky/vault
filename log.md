@@ -2958,3 +2958,54 @@ Pages touched: [[Grundumsatz measurement KIT 2025]] (new status section),
 [[Leistungsdiagnostik KIT IfSS 2025]] (the dangling repeat recommendation now resolved to a
 date), `dashboard.py`'s energy hover text. Nothing was written to Yuvomi: he said he will plan
 the appointment himself, and a write needs an actual request.
+
+
+## [2026-12-10] decision | A PAL band assembled for comparison — stated as a construction, not a calculation
+
+Keven: *"Lass uns fuers erste den PAL berechnen damit wir wenigstens etwas zum Vergleichen
+haben."* Done, with one correction built into the answer: **PAL cannot be calculated.** It is
+defined as total expenditure ÷ basal rate, and the total is exactly the unknown. The band below
+is *assembled* from DGE reference categories, which makes it an estimate with assumptions, and
+saying so is the difference between a usable reference and a fabricated target.
+
+**PAL 1.58–1.73**, from a base of 1.45–1.60 plus a training increment of 0.13:
+
+- **The base straddles two DGE bands on purpose.** He works **fully remote, five days a week,
+  with no commute** — the most sedentary reading of a desk job, at the floor of DGE's 1.4–1.5.
+  But the journal records **2–3 dog walks a day**, which is real daily movement and argues up
+  into 1.6–1.7. Picking either band would have thrown away half the evidence.
+- **The sport increment is 0.13, not the DGE's 0.3.** That 0.3 is for 30–60 min of exercise
+  **4–5×/week**; the live log shows **2 sessions/week** (1 strength, 1 cardio) against targets of
+  3 and 2. Judging the increment off the *plan* rather than the *log* would have inflated the
+  whole band — the figure has to come from what he actually did. Pro-rating a categorical
+  increment is itself an assumption, recorded as such, and it rises on its own as adherence does.
+- **Both basal anchors are carried**, so the result is **2297–3109 kcal/d**: 2297–2515 on the
+  measured GU, 2839–3109 on the predicted norm.
+
+**811 kcal wide, and that width is the finding.** A band that cannot separate a surplus from a
+deficit cannot be a calorie target, so the dashboard shows it as a labelled estimate below the
+table and the energy column **stays uncoloured** — consistent with the rule set this morning that
+a colour is a verdict. Useful as a sanity check on a logged day; useless as a goal.
+
+**The empirical route will beat it and needs no new data source:** intake at stable bodyweight
+*is* the expenditure. Once logged energy covers whole days and the weight trend is long enough to
+read, energy balance measures the requirement directly — no activity factor, no basal anchor, no
+DGE category. That makes consistent logging worth more than any refinement of these figures, and
+it is the reason not to invest further in the PAL construction.
+
+Stored as `ENERGY_REFERENCE` in `dashboard.py`, flagged `measured: False` with its assumptions
+and sources, rendered identically in the CLI and the served page.
+
+**One near-miss worth recording.** The first version hardcoded the band into the energy column's
+hover text ("2300–3115") while the renderer computed 2297–3109 from the constant — the identical
+drift-by-duplication bug that produced the CLI/HTML contradiction earlier today, caught this time
+by a test that greps the source for kcal literals that could diverge from the computed band. The
+prose now names no figures at all. A second finding from the same check was **my own test being
+wrong, not the code**: its first regex flagged every year (2026, 2025) as a stray kcal literal.
+Fixed the check rather than reporting a defect.
+
+Pages touched: [[Grundumsatz measurement KIT 2025]] (new PAL section), [[Fitness and health]],
+`dashboard.py`. Verified over six assertions: arithmetic against the constant, the measured flag,
+CLI and HTML quoting the same six figures, no drift-prone literals, the estimate labelled
+everywhere it appears with all three assumptions rendered, and the energy column still returning
+no verdict.

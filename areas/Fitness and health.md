@@ -267,11 +267,11 @@ reads as a verdict and an invented target is worse than an uncoloured number.
 
 **Deliberately uncoloured, each for a stated reason** (the page shows the reason on hover):
 
-- **Energy** — a measured *basal* rate now exists
-  ([[Grundumsatz measurement KIT 2025]], 1454 kcal/d, 2025-08-22) but a daily *requirement* does
-  not: that is GU × an activity factor nobody has established, and the measurement carries the
-  lab's own quality warning. Still uncoloured as of 2026-12-10; see that page for what it would
-  take to change.
+- **Energy** — a PAL band was assembled on 2026-12-10 for comparison
+  ([[Grundumsatz measurement KIT 2025]]): PAL 1.58–1.73 gives **2297–3109 kcal/d** across both
+  basal anchors. It is shown on the dashboard as a labelled **estimate** and the column stays
+  uncoloured: 811 kcal wide cannot separate a surplus from a deficit, which is what a target
+  would have to do. The bodyweight trend plus logged energy will measure this far better.
 - **Sugar** — the stored column is *total* sugar, while WHO's < 10 % limit applies to **free**
   sugars: added sugar and juice, not the sugar in a banana, raisins or milk. Judging the total
   against it would flag fruit as a problem — faithful arithmetic, wrong verdict.
