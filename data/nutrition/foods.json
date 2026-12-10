@@ -206,7 +206,7 @@
         "pizza margarita",
         "margarita pizza"
       ],
-      "typical_serving": "a slice is 40-110 g depending on how the pizza was cut: ~50 g for an eighth of a 30 cm round, ~80 g for a generous cut piece, ~100 g for a quarter. ALWAYS ask how it was cut - the slice weight scales the whole row.",
+      "typical_serving": "SLICE WEIGHT DEPENDS ON THE CUT AND SCALES THE WHOLE ROW - always ask which. Round pizza: ~50 g an eighth, ~100 g a quarter. TRAY (Blech) piece: 120-200 g, midpoint 150 g - a tray holds 1.2 kg or more and is cut into 8-12 pieces, so a tray piece is roughly twice a cut slice of a round pizza.",
       "energy_kcal": 240,
       "fat_g": 9.5,
       "saturated_fat_g": 4.5,
@@ -215,7 +215,7 @@
       "protein_g": 8.5,
       "salt_g": 1.2,
       "fiber_g": 2.0,
-      "source": "Composition tables for baked Margherita, checked 2026-12-10: Fddb 240 kcal / 9.0 g protein per 100 g, Fddb 'Pizza (Restaurant) Margherita' 250 kcal / 7.8 g, EatBetter 235 kcal / 9.25 g (from 7.4 g per 80 g slice). Midpoints used; protein spans 7.8-9.3 g/100 g across the three.",
+      "source": "Composition tables for baked Margherita, checked 2026-12-10: Fddb 240 kcal / 9.0 g protein per 100 g, Fddb 'Pizza (Restaurant) Margherita' 250 kcal / 7.8 g, EatBetter 235 kcal / 9.25 g (from 7.4 g per 80 g slice). Midpoints used; protein spans 7.8-9.3 g/100 g across the three. TRAY PIECE WEIGHTS (checked 2026-12-10): pizzeria-ferrari.at 100-200 g per tray piece, 8-12 pieces per tray; pizzasensation.de 120-200 g; personenwaage-online.de 250 g on a 1.2 kg tray; super-pizza.app 130-150 g for Roman al taglio. 150 g used as the midpoint of the converging 120-200 g range.",
       "note": "REFERENCE class, so any row containing it is capped at 'estimated' - and in practice such a row is usually GUESSED anyway, because the slice weight is a larger uncertainty than the per-100 g figures. The mozzarella's rennet is unverifiable for restaurant or catered pizza, so vegetarian status is assumed rather than established; recorded as vegan: false because of the cheese."
     }
   },
