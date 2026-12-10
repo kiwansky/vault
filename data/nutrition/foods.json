@@ -55,7 +55,11 @@
       "prepared_basis": false,
       "vegetarian": true,
       "vegan": true,
-      "aliases": ["vly", "vly barista 1l", "vly drink"],
+      "aliases": [
+        "vly",
+        "vly barista 1l",
+        "vly drink"
+      ],
       "typical_serving": "125 ml in porridge, 40 ml splash in a coffee, 500 ml as a shake base",
       "energy_kcal": 45,
       "fat_g": 3.2,
@@ -75,7 +79,11 @@
       "prepared_basis": false,
       "vegetarian": true,
       "vegan": false,
-      "aliases": ["oetker griesspudding", "high protein griess pudding", "griesspudding"],
+      "aliases": [
+        "oetker griesspudding",
+        "high protein griess pudding",
+        "griesspudding"
+      ],
       "typical_serving": "400 g tub (one tub = 30 g protein)",
       "energy_kcal": 81,
       "fat_g": 1.5,
@@ -95,7 +103,13 @@
       "prepared_basis": false,
       "vegetarian": true,
       "vegan": true,
-      "aliases": ["haferflocken", "zarte haferflocken", "oats", "ja haferflocken", "rolled oats"],
+      "aliases": [
+        "haferflocken",
+        "zarte haferflocken",
+        "oats",
+        "ja haferflocken",
+        "rolled oats"
+      ],
       "typical_serving": "50 g in porridge",
       "energy_kcal": 372,
       "fat_g": 7.0,
@@ -115,7 +129,11 @@
       "prepared_basis": false,
       "vegetarian": true,
       "vegan": true,
-      "aliases": ["rosinen", "sultanas", "sultaninen"],
+      "aliases": [
+        "rosinen",
+        "sultanas",
+        "sultaninen"
+      ],
       "typical_serving": "25 g in porridge (previously logged as 'half a handful', unweighed, ~20 g)",
       "energy_kcal": 299,
       "fat_g": 0.46,
@@ -135,7 +153,10 @@
       "prepared_basis": false,
       "vegetarian": true,
       "vegan": true,
-      "aliases": ["banane", "bananen"],
+      "aliases": [
+        "banane",
+        "bananen"
+      ],
       "typical_serving": "half a banana ~50 g of flesh (a medium peeled banana is ~100-120 g)",
       "energy_kcal": 89,
       "fat_g": 0.33,
@@ -147,6 +168,55 @@
       "fiber_g": 2.6,
       "source": "USDA FoodData Central 'Bananas, raw' (FDC 173944), per 100 g, via multiple citing tables checked 2026-12-10. Salt derived from 1 mg sodium x 2.5.",
       "note": "Two separate softnesses: the composition is a reference value (ripeness shifts starch to sugar without changing the totals much), AND the portion is estimated - 'half a banana' is taken as 50 g of peeled flesh. The portion is the larger error of the two."
+    },
+    "fritz-kola original": {
+      "name": "fritz-kola Original",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "fritz kola",
+        "fritz-kola",
+        "fritz cola",
+        "fritzkola"
+      ],
+      "typical_serving": "one 0.33 l glass bottle",
+      "energy_kcal": 40,
+      "fat_g": 0.0,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 9.9,
+      "sugar_g": 9.9,
+      "protein_g": 0.0,
+      "salt_g": 0.0,
+      "fiber_g": 0.0,
+      "source": "Open Food Facts barcode 4260107220015 (fritz-kola Original, 0.33 l), label transcription, checked 2026-12-10. Secondary tables disagree slightly at 42-43 kcal and 10.5 g sugar per 100 ml (wikifit, kohlenhydrate.de, nutrola), so read a bottle as 132-142 kcal and 33-35 g sugar. The label figure is used per the standing rule that the pack's own declaration wins.",
+      "note": "Original only. fritz-kola also sells zuckerfrei (near zero) and other flavours (Karamell-Kaffee, barcode 4260107220039, 43 kcal / 11 g sugar) - check which bottle before reusing. 25 mg caffeine/100 ml. Bottle sizes are 0.2, 0.33 and 0.5 l; 0.33 is the standard single-serve and is assumed when he reports 'a Fritz Cola' without a volume. ALL of its carbohydrate is FREE sugar, which is the figure WHO's <10 % of energy limit actually addresses - unlike the sugar in fruit or milk that makes the stored total-sugar column unjudgeable."
+    },
+    "pizza margherita": {
+      "name": "Pizza Margherita (restaurant or event, baked)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": true,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "margherita",
+        "pizza margarita",
+        "margarita pizza"
+      ],
+      "typical_serving": "a slice is 40-110 g depending on how the pizza was cut: ~50 g for an eighth of a 30 cm round, ~80 g for a generous cut piece, ~100 g for a quarter. ALWAYS ask how it was cut - the slice weight scales the whole row.",
+      "energy_kcal": 240,
+      "fat_g": 9.5,
+      "saturated_fat_g": 4.5,
+      "carbs_g": 26.0,
+      "sugar_g": 2.5,
+      "protein_g": 8.5,
+      "salt_g": 1.2,
+      "fiber_g": 2.0,
+      "source": "Composition tables for baked Margherita, checked 2026-12-10: Fddb 240 kcal / 9.0 g protein per 100 g, Fddb 'Pizza (Restaurant) Margherita' 250 kcal / 7.8 g, EatBetter 235 kcal / 9.25 g (from 7.4 g per 80 g slice). Midpoints used; protein spans 7.8-9.3 g/100 g across the three.",
+      "note": "REFERENCE class, so any row containing it is capped at 'estimated' - and in practice such a row is usually GUESSED anyway, because the slice weight is a larger uncertainty than the per-100 g figures. The mozzarella's rennet is unverifiable for restaurant or catered pizza, so vegetarian status is assumed rather than established; recorded as vegan: false because of the cheese."
     }
   },
   "recipes": {
@@ -163,10 +233,22 @@
       "yuvomi_recipe_id": 5,
       "servings": 1,
       "components": [
-        {"food": "ja zarte haferflocken", "amount": 50},
-        {"food": "raisins", "amount": 25},
-        {"food": "vly barista", "amount": 125},
-        {"food": "banana", "amount": 50}
+        {
+          "food": "ja zarte haferflocken",
+          "amount": 50
+        },
+        {
+          "food": "raisins",
+          "amount": 25
+        },
+        {
+          "food": "vly barista",
+          "amount": 125
+        },
+        {
+          "food": "banana",
+          "amount": 50
+        }
       ],
       "note": "As saved in Yuvomi on 2026-12-10 (recipe 5, 1 serving, breakfast). The banana is 'half a banana' taken as 50 g of flesh, which is the recipe's softest input. Contains two reference-class foods, so a row built from this recipe cannot be better than `estimated` however exactly the oats and the vly are measured."
     }
