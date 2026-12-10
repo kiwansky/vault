@@ -48,7 +48,7 @@
     "Laundry: wash": {
       "category": "household",
       "aliases": ["waesche waschen", "wasche waschen", "laundry wash"],
-      "scope_note": "Hands-on time only, never the machine's running time - the machine does not occupy him."
+      "scope_note": "Hands-on time only, never the machine's running time - the machine does not occupy him (confirmed by Keven, 2026-12-10)."
     },
     "Laundry: fold": {
       "category": "household",
@@ -60,11 +60,16 @@
       "aliases": ["waesche einraeumen", "wasche einraumen", "laundry put away"],
       "scope_note": ""
     },
-    "Dog blankets": {
+    "Dog blankets: freshen on the couch": {
       "category": "pets",
-      "aliases": ["hundedecken auf der couch frisch machen", "hunde decken waschen",
-                  "hundedecken waschen", "dog blankets"],
-      "scope_note": "Yuvomi ids 17 and 32 look like the same job under two titles - unconfirmed, ask before merging the series."
+      "aliases": ["hundedecken auf der couch frisch machen", "hundedecken frisch machen",
+                  "decken frisch machen", "freshen dog blankets"],
+      "scope_note": "NOT the same job as washing them (Keven, 2026-12-10) - Yuvomi id 17 versus id 32. The two were initially suspected of being one job and are deliberately kept apart."
+    },
+    "Dog blankets: wash": {
+      "category": "pets",
+      "aliases": ["hunde decken waschen", "hundedecken waschen", "wash dog blankets"],
+      "scope_note": "NOT the same job as freshening them on the couch (Keven, 2026-12-10). Hands-on time only, as for the household laundry."
     },
     "Take out the rubbish": {
       "category": "household",

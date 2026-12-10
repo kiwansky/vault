@@ -40,8 +40,10 @@ This is the finding that shaped the design, and it came straight off his live bo
 
 - `Spülmaschine aus- und einräumen` (id 13) and `Geschirrspülmaschine Ein und Ausräumen` (id 33)
   are **one job under two titles**.
-- `Hundedecken auf der Couch frisch machen` (17) and `Hunde Decken Waschen` (32) look like one
-  job under two titles — unconfirmed, so the registry says so rather than merging them.
+- `Hundedecken auf der Couch frisch machen` (17) and `Hunde Decken Waschen` (32) looked like one
+  job under two titles. **They are not** (Keven, 2026-12-10): they are separate activities and now
+  have separate canonical names. Recording the suspicion as an open question rather than merging
+  the series was what made this a one-line correction instead of unrecoverable data loss.
 - `Küche aufräumen` (14, 28, 37) and `Küche putzen` (29) are **two different jobs** whose titles
   differ by one word.
 
@@ -86,12 +88,12 @@ itself worth knowing.
 
 ## Open questions
 
-- Are `Hundedecken auf der Couch frisch machen` (17) and `Hunde Decken Waschen` (32) the same job?
-  If so the aliases merge; if not they need separate canonical names.
-- Does `Laundry: wash` mean hands-on time only? Recorded that way — the machine's running time
-  does not occupy him — but unconfirmed.
 - Will the bands narrow enough to plan with? Deliberately unanswered; revisit after ~3 weeks of
   observations.
+
+Answered since, kept as a record of what closed (both by Keven, 2026-12-10): the two dog-blanket
+jobs are **not** the same activity and were split into separate canonical names; `Laundry: wash`
+means **hands-on time only**, not the machine's running time.
 
 ## See also
 

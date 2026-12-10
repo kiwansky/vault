@@ -3132,3 +3132,29 @@ guessing, a 13-hour chore refused as a typo, and every stored value round-trippi
 
 Schema: `AGENTS.md` directory map gained both files with their columns, and `chores.py` was added
 to the list of sanctioned writers. Keven approved the protected write.
+
+
+## [2026-12-10] decision | Both registry open questions answered; the blanket jobs are split
+
+Keven: *"'Hundedecken Waschen' ist nicht der selbe Job wie 'Hundedecken frisch machen'. 'Wäsche
+waschen': Nur die Handarbeitszeit."* Both open questions on
+[[Activity duration tracking]] closed within an hour of the series being built.
+
+- **`Dog blankets` became `Dog blankets: freshen on the couch` and `Dog blankets: wash`**, each
+  with its own aliases. Verified by resolving both Yuvomi titles through the registry and
+  asserting they return *different* canonical names, and that the retired merged alias
+  `dog blankets` is now refused rather than silently resolving to one of them — a stale alias
+  would re-merge the series invisibly. `board` now prices them separately.
+- **`Laundry: wash` is hands-on time only, confirmed** — the machine's running time does not
+  occupy him. The note now records it as confirmed rather than assumed.
+
+**The design choice paid for itself immediately.** The suspicion that the two blanket jobs were
+one was recorded as an open question instead of being acted on, so the correction cost one edit.
+Had the aliases been merged on the guess, the two jobs' observations would have been pooled into a
+single series with no way to separate them afterwards — the spread would have looked like scope
+variance in one activity rather than two distinct activities, and nothing in the data would have
+revealed the error. This is the general case for *asking* about an ambiguous key rather than
+picking the likelier reading.
+
+Also recorded in `references/tracked-data-and-dashboards.md` (skill), so the next series keyed on
+free-text titles starts from the collision check rather than discovering it.
