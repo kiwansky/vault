@@ -2881,3 +2881,47 @@ that the screenshot found what the tests could not.
 
 The served-page check was rebuilt after being deleted in the previous pass - it has now caught a
 defect on both occasions, so it is worth keeping rather than treating as throwaway scaffolding.
+
+
+## [2026-12-10] ingest | Grundumsatz measurement (KIT, 2025-08-22): a measured basal rate that does not settle the energy question
+
+Keven supplied a PDF of an indirect-calorimetry measurement to answer the gap the nutrition
+dashboard had just documented — that the energy column carried no range because nothing measured
+existed. Filed as [[Grundumsatz measurement KIT 2025]]; raw at
+`raw/assets/2025-08-22-kit-grundumsatz-measurement.pdf`. No PDF or OCR tooling is installed on
+this machine, so it was read by rendering it in the browser and looking at the pages.
+
+**Measured GU 1454 kcal/d against a predicted norm of 1797, i.e. −19 %.** MetaLyzer 3B-R2 via
+mask, 39:58 recording, 79.0 kg / 176 cm, RQ 0.85, substrate split 172 g carbohydrate, 73 g fat,
+16 g protein per day.
+
+**The finding that matters more than the headline is the report's own quality score: 14, on a
+scale it defines as 100 perfect and 40 the edge of admissible.** V̇O₂ deviation 27.7 % and V̇CO₂
+28.7 % across the analysed window say the same; the page-2 trace is visibly spiky. The −19 % gap
+is therefore *not* established as a feature of his metabolism — it is equally consistent with a
+measurement that never settled. This is the issuer's-own-caveat rule in its sharpest form: the
+number is quotable, the confidence is not, and dropping the score would have presented an
+unsettled reading as a fact for every later page to reason from.
+
+**It also does not answer the question it was sent to answer, for a structural reason.** GU is
+*basal* metabolic rate; a daily requirement is GU × an activity factor, and no PAL for Keven has
+been measured or agreed. At a plausible sedentary-plus-training PAL of 1.4–1.7 the requirement is
+~2000–2500 kcal/d on the measured basal rate and ~2500–3050 on the predicted one. **The choice
+between those two anchors is worth about 500 kcal/day**, and the quality score is precisely what
+stops it being made confidently — so the dashboard's energy column stays uncoloured and its
+hover reason now states this instead of "nothing measured exists".
+
+Three reasons it does not describe him today, pulling in opposite directions so they cannot be
+netted into a correction: it predates his smoking cessation (2026-11-14, and nicotine raises
+resting expenditure, so the figure reads high for a non-smoker), his bodyweight has moved 79.0 →
+81.7 kg (raising absolute GU), and sixteen months of elapsed time now include structured
+resistance training.
+
+Also recorded: the two KIT reports disagree on his height (176 cm here, 174 cm three weeks later
+in [[Leistungsdiagnostik KIT IfSS 2025]]). Noted on the page as a transcription matter affecting
+nothing the vault computes, so a later reader does not re-raise it as a finding.
+
+Pages touched: [[Grundumsatz measurement KIT 2025]] (new), [[Fitness and health]] (the energy
+bullet now cites the measurement rather than claiming none exists), `index.md`, and
+`dashboard.py`'s no-range reason for energy. Open: whether to adopt a PAL and switch the column
+on — put to Keven rather than decided here, because the assumption is his to make.

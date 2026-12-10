@@ -110,6 +110,9 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Leistungsdiagnostik KIT IfSS 2025]] — treadmill lactate test, KIT/IfSS, 2025-09-09; measured
   LT1/LT2 and the heart-rate zones the cardio prescription now uses.
   Raw: `raw/assets/2025-09-09-leistungsdiagnostik-kit-ifss.pdf`
+- [[Grundumsatz measurement KIT 2025]] — indirect calorimetry, KIT, 2025-08-22; basal rate
+  1454 kcal/d, 19 % under the predicted norm, but the lab scored its own steady state at 14
+  where 40 is the edge of admissible. Raw: `raw/assets/2025-08-22-kit-grundumsatz-measurement.pdf`
 - [[Dotfiles repository]] — `kiwansky/dotfiles`, declarative Arch config, read at `80f1b93`.
   Secret scan clean. Raw: `raw/clippings/2026-12-04-dotfiles-repo.md`
 - [[Home lab repository]] — `kiwansky/home-lab`, the Ansible source of truth, read at `9557d89`.
