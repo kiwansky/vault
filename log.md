@@ -3195,3 +3195,34 @@ substitution invalidates the serving count while leaving the ingredient list int
 
 Pages touched: `journal/2026-12-08.md` (dated `Resolved:` block under the existing account, which
 was left in place), `journal/2026-12-10.md`.
+
+
+## [2026-12-10] journal | Day written up; three recap prompts closed
+
+His answers to tonight's scaffold, all three ticked in the same commit as the entry.
+
+**Retro Games e.V. kept, the IONOS meeting deliberately not.** *"Ich mag das Retro Games sehr,
+leider war das IONOS Treffen dort heute sehr distanziert und abgekuehlt."* The sentence contains
+two different kinds of fact and they go to different places. The **club** is a durable interest
+and was added to the hobby list on [[About Keven]], refining the bare "Gaming" line rather than
+sitting beside it as a second bullet. The **meeting** is current-role detail, which his explicit
+2026-12-06 decision keeps out of [[Work]] — he leaves in January 2027 and does not want the vault
+filled with what he will not need in four weeks. It stays in his day entry, because a journal
+records what happened while a `Work` page documents the job; those are not the same write. Open
+question added: member or visitor, which decides whether the club earns its own page.
+
+**The two landlord reports did not happen and were NOT re-dated.** Both Yuvomi tasks lapse
+tonight. Moving a due date is a write that needs his word, and a task silently pushed forward
+every evening it is missed stops binding at all — so they were named in the chat reply, where
+overdue records belong, and left alone in the system of record.
+
+**Training: Friday and Sunday, which the plan actually permits.** W50 holds 1 of 3 strength
+sessions (Mon 2026-12-07, workout B), so Fri 11 + Sun 13 closes the week with Saturday between
+them, satisfying `min_rest_days_between: 1`. Tomorrow is **workout A**, Sunday B. Checked rather
+than assumed: **the easy cardio is also still owed** — the plan asks two cardio sessions a week
+and W50's only one was the 2026-12-07 treadmill run at **HR 162**, 33 beats above the 129 bpm
+ceiling, so it was the hard session again, not the easy one. Reading the adherence line alone
+would have missed that.
+
+Pages touched: `journal/2026-12-10.md` (his entry, three prompts ticked, assistant notes),
+[[About Keven]] (hobby list + open question).

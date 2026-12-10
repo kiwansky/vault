@@ -42,7 +42,9 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
   the gym replaced it.
 - [[Reaching 62 F]] — his band; he plays bass, and also piano.
 - [[3D printing]] — owns a Bambu Lab H2C.
-- Gaming.
+- Gaming, including **Retro Games e.V.** in Karlsruhe (Schauenburgstraße 5) — *"Ich mag das Retro
+  Games sehr"* (2026-12-10). Worth separating from the occasion: the IONOS team meeting held there
+  on 2026-12-10 was his employer's, the club is his own interest.
 - Owns an **e-cargo bike**, kept in the building's Tiefgarage — see
   [[Cargo bike wall anchor]].
 - [[Household]] — the flat, its appliances (incl. the robot vacuum *Rocky*) and recurring chores.
@@ -76,6 +78,9 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
   active-vs-stalled half is better answered by the Yuvomi board and the weekly review than by a
   question on this page.
 - Goals for the next year, and which topics are worth ingesting deeply.
+- Is he a **member** of Retro Games e.V. or a visitor? He likes it a lot (2026-12-10) but the only
+  logged visit so far was an employer's meeting held there, so the nature of the connection is
+  unrecorded — one answer decides whether the club earns a page of its own.
 
 ## See also
 
