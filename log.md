@@ -3158,3 +3158,40 @@ picking the likelier reading.
 
 Also recorded in `references/tracked-data-and-dashboards.md` (skill), so the next series keyed on
 free-text titles starts from the collision check rather than discovering it.
+
+
+## [2026-12-10] decision | Pot yield confirmed: two protein rows lifted to estimated, grams unchanged
+
+Keven, after eating two more portions of the 2026-12-08 one-pot noodles: *"Es kommt ziemlich genau
+auf 8 Portionen raus."* Both affected rows amended `guessed` -> `estimated`; **22 g stands on
+each.**
+
+**Why this counts as evidence and the earlier "bestimmt 8" did not.** The original figure rested
+on a yield he estimated *before* the pot was eaten, and that denominator scales the entire row —
+at 6 or 10 portions it would read 30 g or 18 g. With four portions now out, the remaining food
+*measures* the yield, so the division is observed rather than assumed. Same number, different
+standing.
+
+**The grams not moving is the finding.** The 2026-12-08 row was written to name its weak component
+rather than to look precise ("weigh or count the portions next time and this becomes estimated
+again"), and that is what made one answer enough to settle it. Had the row simply carried a
+plausible 22 g with no stated denominator problem, nothing would have prompted the question and
+the confidence would have been wrong in both directions — overstated then, unimprovable now. This
+is the clearest instance so far of the rule paying out: **record the assumption, not just the
+number.**
+
+Still **not `tracked`**: the ingredient figures are pack declarations and reference tables (Mie
+10.6-12 g/100 g dry across three brands, midpoint used; fried tofu ~16 g/100 g; vegetables
+~1.5 g/100 g), and the portions were counted rather than weighed. Both rows read 20-25 g.
+
+Knock-on worth stating: **2026-12-08's whole-day confidence rises with it**, since an aggregate
+takes its weakest row and that lunch was the only `guessed` entry on the day. The day now reads 84
+g `estimated` rather than `guessed`.
+
+The recipe's own serving count stayed unused throughout, and the confirmation vindicates that:
+Yuvomi recipe 1 and zuckerjagdwurst.com both say **4 servings**, the pan produced **8**, exactly
+the doubling predicted from substituting 400 g of dried Mie for pre-cooked udon. An ingredient
+substitution invalidates the serving count while leaving the ingredient list intact.
+
+Pages touched: `journal/2026-12-08.md` (dated `Resolved:` block under the existing account, which
+was left in place), `journal/2026-12-10.md`.
