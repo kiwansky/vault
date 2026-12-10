@@ -79,6 +79,27 @@ confidently.
 - **Sixteen months have passed**, including the start of structured resistance training
   ([[Training plan]]), which adds lean mass and with it resting expenditure.
 
+## Status: superseding it is deferred to spring 2027 (Keven, 2026-12-10)
+
+He read the caveats above and decided **not** to re-measure yet: train for a while first and
+regain a base level of fitness, then book the repeat for **spring 2027**. That is the right order
+— a measurement taken now would describe a detraining baseline he is actively leaving behind, and
+would be superseded by the training itself within months.
+
+Consequences to hold to until then:
+
+- **The energy column on the nutrition dashboard stays uncoloured**, and no PAL is adopted. The
+  gap is a known, accepted gap, not an oversight to be fixed by picking a factor.
+- **Do not re-raise this as an open question** in a brief, a scaffold or a lint pass before
+  spring 2027. The answer is on this page.
+- When the repeat happens, the honest comparison needs the same protocol (MetaLyzer, mask,
+  fasted, morning) and a steady-state quality score worth trusting — ask for the score, not just
+  the kcal figure.
+
+The same reasoning applies to [[Leistungsdiagnostik KIT IfSS 2025]], whose lactate thresholds are
+stale for the same two reasons (smoking cessation, elapsed time). Both are candidates for one
+visit.
+
 ## Minor discrepancy with the other KIT report
 
 This report records **176 cm**; [[Leistungsdiagnostik KIT IfSS 2025]], three weeks later, records

@@ -2,7 +2,7 @@
 title: Leistungsdiagnostik KIT IfSS 2025
 type: source
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-10
 tags: [fitness, cardio, lactate-test, running, diagnostics, health]
 sources: [raw/assets/2025-09-09-leistungsdiagnostik-kit-ifss.pdf]
 confidence: high
@@ -78,6 +78,12 @@ climb. Treat individual derived figures as indicative rather than precise.
 are not** — and cardiovascular capacity improves sharply in the months after quitting. The
 thresholds here are best read as a **floor**, not as current values. Repeating the test after six
 to twelve smoke-free months would be the honest way to update them.
+
+**Scheduled: spring 2027** (Keven, 2026-12-10). He chose to train first and regain a base level of
+fitness before re-testing, which also puts the repeat at roughly sixteen smoke-free months. The
+[[Grundumsatz measurement KIT 2025]] is stale for the same reasons and is due in the same visit.
+Until then these thresholds remain the working anchors — a floor, used deliberately rather than
+for lack of anything better — and the staleness is **not** an open question to re-raise.
 
 ## What it changed
 

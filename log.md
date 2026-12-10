@@ -2925,3 +2925,36 @@ Pages touched: [[Grundumsatz measurement KIT 2025]] (new), [[Fitness and health]
 bullet now cites the measurement rather than claiming none exists), `index.md`, and
 `dashboard.py`'s no-range reason for energy. Open: whether to adopt a PAL and switch the column
 on — put to Keven rather than decided here, because the assumption is his to make.
+
+
+## [2026-12-10] decision | Re-measurement deferred to spring 2027; train first
+
+Keven's answer to the open question from the ingest above: **no PAL, no repeat measurement yet.**
+Train for a while and regain a base level of fitness first, then book the repeat for **spring
+2027**.
+
+The reasoning is sound enough to write down rather than just record: a measurement taken now would
+describe a detraining baseline he is actively leaving behind, and the training itself would
+supersede it within months. Deferring is not avoidance here — it is waiting for the measurement to
+be worth taking.
+
+What this closes, and must stay closed:
+
+- **The nutrition dashboard's energy column stays uncoloured, and no activity factor is adopted.**
+  This is now an *accepted* gap with a date on it, not an unfinished item. The hover reason in
+  `dashboard.py` says so, so a later session does not read the blank as something to fix by
+  picking a PAL.
+- **Neither staleness is an open question any more.** Not in a brief, not in an evening scaffold,
+  not in a lint pass, until spring 2027. Both source pages carry the decision and the date.
+- [[Leistungsdiagnostik KIT IfSS 2025]] is stale for the same two reasons (smoking cessation,
+  elapsed time) and its own "repeat after six to twelve smoke-free months" recommendation now has
+  a date attached. **Both tests belong in one visit** — the lactate thresholds keep driving the
+  cardio prescription as an explicit floor until then.
+- When the repeat happens: ask for the **steady-state quality score**, not only the kcal figure,
+  and insist on the same protocol (MetaLyzer, mask, fasted, morning). Without the score the new
+  number is as unfalsifiable as the old one.
+
+Pages touched: [[Grundumsatz measurement KIT 2025]] (new status section),
+[[Leistungsdiagnostik KIT IfSS 2025]] (the dangling repeat recommendation now resolved to a
+date), `dashboard.py`'s energy hover text. Nothing was written to Yuvomi: he said he will plan
+the appointment himself, and a write needs an actual request.
