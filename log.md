@@ -2775,3 +2775,56 @@ data/nutrition/foods.json      per-100-g/ml nutrients for recurring products and
                                record: Yuvomi stores nutrients only per consumed meal and
                                its recipe schema has no nutrient fields (OpenAPI 2.98.0).
 ```
+
+
+## [2026-12-10] build | Dashboard gains an "Other nutrients" section; a CLI/HTML contradiction caught and fixed
+
+Keven asked for the dashboard to show the new nutrient figures. Added to both the served Health
+page and `dashboard.py overview`, deliberately conservative because exactly **1 of 22 meals**
+carries nutrients so far:
+
+- **No part-sums.** A day total is shown only when *every* meal of that day declares the
+  nutrient; otherwise an em-dash plus the coverage ratio (`0/1`), so the page says *why* a figure
+  is missing instead of leaving a gap that reads like a zero.
+- **No averages or trends** — a banner states the coverage ("1 of 22 meals, on 1 of 6 logged
+  days") and that these are single days.
+- **The section is omitted entirely** when no meal has nutrients, rather than rendering a
+  scaffold of zeroes.
+- **Energy split** by Atwater factors (4/9/4), shown only where energy and all three
+  macronutrients are complete, with a note that the shares need not total 100 %.
+
+**The defect worth recording: the two views disagreed about the same number.** The HTML gated the
+energy split on a day being *complete across all seven nutrients*, while the CLI gated on the
+split being *computable* (energy plus the three macronutrients). Today's row has no fibre figure,
+so the terminal printed "protein 24 %, fat 19 %, carbs 57 %" while the served page said there was
+no split yet. Both gates were individually defensible, which is what made it invisible in review —
+and two tools contradicting each other on one number is worse than either verdict alone, because
+nothing on the page tells the reader which is the bug. **It was caught by looking at the rendered
+page, not by the assertions**, which had only ever checked each view against itself.
+
+Fixed by gating both on `shares` itself. Verified against live data and synthetic fixtures: the
+two views now agree, the rendered percentages equal the CLI's, the contradictory "no split yet"
+note is gone, a day with energy but a missing macronutrient still yields no split in *both*
+views, and a fully complete day still renders.
+
+**Second defect, in the reload path.** `vault_server.py` watched `dashboard.py` and `training.py`
+but not `nutrition.py` or `yuvomi_health.py`, so a change to the adapter left the running process
+serving the version it started with — the data files are re-read every request, which is exactly
+what makes such a page look current while its code is stale. Both added to the watchlist. Note
+that `vault_server.py` is the outer process and does not reload itself, so that fix needs a unit
+restart to take effect.
+
+Served-page verification ran against a **throwaway instance on port 8899 with a random
+credential** generated for the test and deleted afterwards — the real dashboard is password
+protected, that password is Keven's, and guessing or inventing one is not an option. Proven over
+HTTP, not just in the renderer: the section is actually served, touching `dashboard.py` makes the
+running process re-import it, and a deliberately broken renderer returns 200 from the previous
+module instead of taking the page down. Three failures on the way there, each a wrong assumption
+rather than a code fault: the login is HTTP Basic rather than a form POST, the credential file is
+a flat record rather than a `users` map, and a stray server from an earlier aborted run still held
+the port. The first aborted run also left its `auth.json` behind because the cleanup block
+referenced a variable that did not exist yet — shredded, and the lesson is that a test which
+writes a credential must create it *after* the point where the script can still fail.
+
+`dashboard.py` was confirmed byte-identical to its pre-test state afterwards (the test edits it on
+purpose), no stray listener remains, and the live unit on port 8789 was untouched throughout.
