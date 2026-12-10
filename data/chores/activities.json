@@ -1,0 +1,91 @@
+{
+  "_comment": [
+    "Canonical activity names and their aliases, so one job is one series.",
+    "Why this file exists: Yuvomi task titles are not stable keys. The live board holds",
+    "'Spuelmaschine aus- und einraeumen' (id 13) and 'Geschirrspuelmaschine Ein und Ausraeumen'",
+    "(id 33) for ONE job, and 'Kueche aufraeumen' (14/28/37) next to 'Kueche putzen' (29) for TWO",
+    "DIFFERENT jobs. Keying on the title alone would split one activity into two series and merge",
+    "two activities into one. Same pattern as data/nutrition/foods.json.",
+    "Aliases are matched case-insensitively and umlaut-folded, so 'Kueche' finds 'Kuche'/'Kuche'.",
+    "scope_note records WHY a duration varies, so a wide spread can be read as information",
+    "rather than noise.",
+    "Written by hand or by chores.py; read by chores.py only. Keven's request, 2026-12-10."
+  ],
+  "activities": {
+    "Dog walk": {
+      "category": "pets",
+      "aliases": ["gassi", "gassi gehen", "hunderunde", "mit dem hund raus", "walk the dog",
+                  "dog walk", "hund gassi"],
+      "scope_note": "Varies with route and weather; 2-3 per day per the journal. The daily walks are what the PAL activity base is assembled from - see 'Grundumsatz measurement KIT 2025'."
+    },
+    "Tidy the kitchen": {
+      "category": "household",
+      "aliases": ["kueche aufraeumen", "kuche aufraumen", "tidy kitchen", "tidy the kitchen"],
+      "scope_note": "NOT the same job as 'Clean the kitchen'. Scope swings hard: wiping a worktop versus clearing up after cooking for four. Record the scope or the spread is unreadable."
+    },
+    "Clean the kitchen": {
+      "category": "household",
+      "aliases": ["kueche putzen", "kuche putzen", "clean kitchen", "clean the kitchen"],
+      "scope_note": "Deeper than tidying - surfaces, hob, floor. Kept separate from 'Tidy the kitchen' on purpose."
+    },
+    "Clean the bathroom": {
+      "category": "household",
+      "aliases": ["bad putzen", "badezimmer putzen", "clean bathroom", "clean the bathroom"],
+      "scope_note": "Two bathrooms in the flat; note which one, or whether both."
+    },
+    "Dishwasher in and out": {
+      "category": "household",
+      "aliases": ["spuelmaschine aus- und einraeumen", "spulmaschine aus- und einraumen",
+                  "geschirrspuelmaschine ein und ausraeumen", "geschirrspulmaschine ein und ausraumen",
+                  "spuelmaschine ausraeumen", "spuelmaschine einraeumen", "dishwasher"],
+      "scope_note": "Yuvomi carries this under two different titles (ids 13 and 33); both map here."
+    },
+    "Vacuum": {
+      "category": "household",
+      "aliases": ["staubsaugen", "vacuum", "hoovering"],
+      "scope_note": "Note whether the whole flat or single rooms."
+    },
+    "Laundry: wash": {
+      "category": "household",
+      "aliases": ["waesche waschen", "wasche waschen", "laundry wash"],
+      "scope_note": "Hands-on time only, never the machine's running time - the machine does not occupy him."
+    },
+    "Laundry: fold": {
+      "category": "household",
+      "aliases": ["waesche falten", "wasche falten", "laundry fold", "fold laundry"],
+      "scope_note": "Scales with the load size."
+    },
+    "Laundry: put away": {
+      "category": "household",
+      "aliases": ["waesche einraeumen", "wasche einraumen", "laundry put away"],
+      "scope_note": ""
+    },
+    "Dog blankets": {
+      "category": "pets",
+      "aliases": ["hundedecken auf der couch frisch machen", "hunde decken waschen",
+                  "hundedecken waschen", "dog blankets"],
+      "scope_note": "Yuvomi ids 17 and 32 look like the same job under two titles - unconfirmed, ask before merging the series."
+    },
+    "Take out the rubbish": {
+      "category": "household",
+      "aliases": ["muell raus bringen", "mull raus bringen", "muell rausbringen",
+                  "take out rubbish", "take out the rubbish", "bins"],
+      "scope_note": ""
+    },
+    "Take out the paper recycling": {
+      "category": "household",
+      "aliases": ["altpapier weg bringen", "altpapier wegbringen", "paper recycling"],
+      "scope_note": ""
+    },
+    "Grocery shopping": {
+      "category": "errands",
+      "aliases": ["einkaufen", "einkauf", "grocery shopping", "groceries", "shopping"],
+      "scope_note": "Depends on the shop and whether the cargo bike is used; a big shop and a top-up are not the same activity."
+    },
+    "Cooking": {
+      "category": "household",
+      "aliases": ["kochen", "cooking", "cook"],
+      "scope_note": "Record the dish - a porridge and a multi-course meal share a title and nothing else."
+    }
+  }
+}

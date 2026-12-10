@@ -59,6 +59,19 @@ data/nutrition/foods.json      per-100-g/ml nutrients for recurring products and
                                its weakest component's class. NOT a copy of a Yuvomi
                                record: Yuvomi stores nutrients only per consumed meal and
                                its recipe schema has no nutrient fields (OpenAPI 2.98.0).
+data/chores/durations.csv      one row per PERFORMANCE of a recurring activity:
+                               date,activity,start,end,minutes,confidence,scope,note
+                               start/end empty = a duration he recalled rather than a
+                               clocked one; `minutes` is then his figure, not arithmetic.
+                               confidence is guessed|reported|clocked (weakest first).
+                               `scope` records what the job actually covered that time,
+                               so a wide spread reads as information rather than noise.
+data/chores/activities.json    canonical activity names, their aliases and a scope note.
+                               Exists because Yuvomi task titles are NOT stable keys: the
+                               board holds one job under two titles (ids 13 and 33) and two
+                               different jobs under near-identical ones (`Küche aufräumen`
+                               vs `Küche putzen`), so keying on the title would both split
+                               and merge series. Aliases match umlaut-folded.
 ```
 
 **Bodyweight, cardio and protein moved to Yuvomi on 2026-12-09** (log.md entry of that day):
@@ -76,8 +89,9 @@ hold their fields.
 Rules for `data/`:
 
 - **Only this agent writes these files**, always through
-  `python3 -I /workspace/tools/training.py` (training, bodyweight, cardio) or
-  `python3 -I /workspace/tools/nutrition.py` (protein, hydration) — never by hand-editing CSV,
+  `python3 -I /workspace/tools/training.py` (training, bodyweight, cardio),
+  `python3 -I /workspace/tools/nutrition.py` (protein, hydration) or
+  `python3 -I /workspace/tools/chores.py` (activity durations) — never by hand-editing CSV,
   and never
   from a phone-side clone. That is what keeps the files conflict-free (Keven's design,
   2026-12-04: he messages his sets from the gym and the server appends them).

@@ -83,6 +83,9 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass
   synth.
+- [[Activity duration tracking]] — how long chores, walks and errands actually take, so a day can
+  be planned against evidence. Yuvomi has no duration field for a task, so the series lives in
+  `data/chores/`; the registry exists because board titles are not stable keys.
 - [[Local wearable data capture]] — getting resting HR, HRV and sleep off a wrist device without a
   vendor cloud. Researched 2026-12-10, nothing bought: his Pixel Watch cannot do it, Garmin plus
   Gadgetbridge can. Holds the selection criteria and why wrist calorie figures stay unused.

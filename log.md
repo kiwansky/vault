@@ -3074,3 +3074,61 @@ segment with a prescribed heart-rate zone, and daily dog walks are the routine m
 activity-factor base is *assembled from* — logging them as sessions would double-count them in the
 PAL construction and dilute the adherence figure against a 3/week target. No Yuvomi task matched
 either report, so nothing was ticked.
+
+
+## [2026-12-10] schema | Activity durations tracked, with a name registry because titles are not keys
+
+Keven asked whether reported activity durations could be tracked and then used when planning his
+day. Built: `data/chores/durations.csv`, `data/chores/activities.json`, and
+`/workspace/tools/chores.py` as their sole writer. Page: [[Activity duration tracking]].
+
+**Checked [[Yuvomi]] first, and it cannot hold this.** `TaskCreateInput` (OpenAPI 2.98.0) has no
+duration field, and `GET /tasks/completions` records who and when but not how long. The API's
+three minute-fields all belong elsewhere: `minutes_worked` is the **paid** housekeeper with an
+hourly rate — logging his own chores there would corrupt billing data — `duration_min` is the
+cardio series, `goal_minutes` is fasting. So this is the sanctioned case for a vault series, and
+the schema entry says *why* rather than just *what*, so a later session does not "tidy" it into
+Yuvomi.
+
+**The design was decided by his own board, not by preference.** Reading the live task list turned
+up three things at once: `Spülmaschine aus- und einräumen` (13) and `Geschirrspülmaschine Ein und
+Ausräumen` (33) are **one job under two titles**; `Küche aufräumen` (14/28/37) and `Küche putzen`
+(29) are **two jobs whose titles differ by one word**; `Hundedecken auf der Couch frisch machen`
+(17) and `Hunde Decken Waschen` (32) are probably one job but unconfirmed. A title-keyed series
+would therefore have **split one activity and merged two others in the same dataset**. Hence
+canonical names plus umlaut-folded aliases — the `foods.json` pattern. The unconfirmed pair is
+recorded as an open question instead of being merged on a guess.
+
+**Three gates, each because the alternative lies.** Confidence is mandatory and ordered
+`guessed < reported < clocked`, with `clocked` *refused* unless start and end times are actually
+on the row — a recalled figure cannot be laundered into a measurement. **No typical figure under
+three observations**: a mean of one has no spread and still renders like an answer, so the tool
+prints "1 observation (35 min) — too few" and says how many more it needs. And the band is the
+answer, never the midpoint: a plan sums lows and highs separately, and flags any activity whose
+spread exceeds 2.5x as scope-dominated.
+
+**`chores.py board` is the payoff and it is deliberately honest about its gaps.** It prices
+today's open tasks through the registry and **separates priced from unpriced**, stating that the
+true total is higher by an unknown amount — a partial sum presented as a total would be worse than
+no estimate at all. First live run: 10 open items, 4 decodable but unpriced, 6 unmapped. Most of
+the 6 are **one-off errands** (a Bauhaus enquiry, reporting the broken heating, mounting a kitchen
+panel), which belong *outside* the registry: a registry of things that happen once predicts
+nothing.
+
+First row: **Dog walk, 2026-12-10, 08:35-09:10, 35 min, clocked** — his own report, and the tool
+correctly refused to turn it into a planning figure.
+
+**The doubt is written on the page rather than discovered later:** the spread may prove too wide to
+plan against, exactly as this morning's 811 kcal energy band is too wide to be a target. The
+difference is that collecting these costs nothing, so two or three weeks settles it empirically.
+
+Verified with 25 assertions against a throwaway vault, since deleted: alias resolution in both
+spellings, the two kitchen jobs staying separate, the observation floor suppressing then enabling
+a band, `clocked` refused without times, `--start/--end` plus `--minutes` refused as
+contradictory, an unregistered name refused *with* a near-match suggestion, a walk across midnight
+yielding 20 min rather than a negative, the duplicate guard and its `--allow-duplicate` override,
+`amend` recomputing minutes and lifting confidence, an ambiguous `amend` refusing rather than
+guessing, a 13-hour chore refused as a typo, and every stored value round-tripping.
+
+Schema: `AGENTS.md` directory map gained both files with their columns, and `chores.py` was added
+to the list of sanctioned writers. Keven approved the protected write.
