@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -219,6 +219,38 @@ Three things that shape how this is read:
 Distribution matters too: ~30–40 g per eating occasion across 3–4 occasions beats the same total
 concentrated at dinner, and a thin breakfast is the common vegetarian pattern. The tool flags
 occasions under 20 g when he reports the breakdown.
+
+#### The food registry — added 2026-12-10
+
+A recurring product was being researched again on every report, so its per-100-g figures now live
+once in `data/nutrition/foods.json` with each food's source and the date checked, and a meal is
+computed from it:
+
+```
+python3 -I /workspace/tools/nutrition.py foods                     # the registry
+python3 -I /workspace/tools/nutrition.py foods --show haferflocken  # one food's caveats
+python3 -I /workspace/tools/nutrition.py meal breakfast --from "@bananen porridge, vly:40"
+```
+
+This also fills **all eight of Yuvomi's nutrient columns** rather than protein alone — energy,
+fat, saturated fat, carbs, sugar, protein, salt, fibre. Yuvomi stores those only per *consumed
+meal*; its recipe schema has no nutrient fields at all, which is why the reusable figures sit in
+the vault and are not a second copy of a household record.
+
+Two properties worth keeping straight, because they are easy to collapse into one:
+
+- **Provenance of a figure is not provenance of an amount.** Each food is `label` (this product's
+  own declaration) or `reference` (a composition table for a generic food, ±10 % at best). A row
+  inherits its **weakest** component's class, so one reference food caps it at `estimated` however
+  carefully it was weighed — the same shape as a day inheriting its weakest meal. The amounts are
+  a separate softness the tool cannot see, so an estimated portion lowers confidence further.
+- **A nutrient that any component leaves undeclared is stored as null for the whole meal**, never
+  part-summed. The Dr. Oetker pudding declares no fibre, so a breakfast containing it records no
+  fibre figure at all rather than the amount its other components contribute.
+
+One correction came out of building it: the porridge rows of 2026-12-07/08/09 costed oats at a
+generic 12.5 g/100 g, where **ja! Zarte Haferflocken declares 13.5 g**. Those rows are ~0.4 g low
+on that component, inside their stated error, so they were left as written.
 
 ### Hydration tracking — started 2026-12-07
 

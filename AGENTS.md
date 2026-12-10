@@ -51,6 +51,14 @@ data/nutrition/hydration.csv   one row per DRINK:
 data/nutrition/hydration_plan.json
                                the beverage-hydration-index registry, the target band,
                                and the source of every factor
+data/nutrition/foods.json      per-100-g/ml nutrients for recurring products and foods,
+                               each with `source_class` (label|reference), its source and
+                               the date checked; plus component lists for repeated meals.
+                               Read by nutrition.py `foods`, `meal --from`, `amend --from`
+                               to fill all eight Yuvomi nutrient columns. A row inherits
+                               its weakest component's class. NOT a copy of a Yuvomi
+                               record: Yuvomi stores nutrients only per consumed meal and
+                               its recipe schema has no nutrient fields (OpenAPI 2.98.0).
 ```
 
 **Bodyweight, cardio and protein moved to Yuvomi on 2026-12-09** (log.md entry of that day):

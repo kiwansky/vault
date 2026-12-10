@@ -2693,3 +2693,85 @@ unsettled and carried to the weekly review rather than written up as a verdict e
 Pages touched: [[Daniela Hophan]], [[Walther Hophan]] - both now record the birthday dinner.
 Walther's page keeps its open question open on purpose: being at a family occasion is not evidence
 that Keven sees him independently of Daniela.
+
+
+## [2026-12-10] decision | A per-food nutrient registry: products researched once, not per report
+
+Keven, reporting breakfast: *"Speichere die Naehrwerte (nicht nur Protein) ab, so dass wir diese
+nicht jedes mal berechnen muessen."* So the derivation behind a figure now lives in
+`data/nutrition/foods.json`, with each food's source and the date it was checked.
+
+**Where it had to live, and why that was his question.** He asked whether Yuvomi could hold the
+nutrients for a *recipe* — he suspected it only did so for tracked meals, and he was right.
+Checked against OpenAPI 2.98.0: `/health/nutrition/entries` stores all eight nutrients
+(energy, fat, saturated fat, carbs, sugar, protein, salt, fibre) **per consumed meal**, and
+`null` there means "not stated" rather than zero; the recipe schema has nutrient fields for
+none of them (title, notes, recipe_url, meal_types, servings, ingredients, image), and pantry
+rows are inventory. So there is nowhere in the system of record for a reusable per-100-g figure,
+and the registry is not a second copy of a record — it holds the *research behind* a number,
+which is reasoning and therefore vault material. Logged meals still go only to Yuvomi.
+
+**Provenance of a figure is a separate axis from provenance of an amount**, and conflating them
+was the trap worth avoiding. Each food is `label` (this product's own declaration) or `reference`
+(a composition table for a generic food, +-10 % at best). A row inherits its weakest component's
+class — one reference food caps it at `estimated` however carefully it was weighed — mirroring
+the rule that a day inherits its weakest meal. The amounts are a softness the tool cannot see,
+so `--confidence` stays a judgement call and the computed ceiling is only an upper bound.
+
+**A nutrient that any component leaves undeclared is written null for the whole meal, never
+part-summed.** The Dr. Oetker pudding declares no fibre, so today's breakfast stores fibre as
+null rather than the 7.3 g its other components contribute — a partial sum presented as a total
+is the error the field exists to prevent.
+
+Tooling (`/workspace/tools/`, vault-owned): `nutrition.py foods` lists the registry,
+`--show` explains one entry, `--compute` totals a component list without logging;
+`meal --from` and `amend --from` compute a row and fill all eight Yuvomi columns.
+`yuvomi_health.log_protein`/`amend_protein` gained an optional `macros` argument. Recipes are
+stored as **components and computed at read time**, never as a frozen total — the same reason
+the protein target is derived rather than stored.
+
+Verified: registry list/show/compute, alias resolution, near-match hints, and every refusal
+branch (unknown food, malformed component, unknown recipe, `--from` with `--grams`, neither
+given, `--from` on the hydration series, multi-row `--from`); the write path was exercised
+against a stubbed API in a temp dir so no fabricated rows reached Yuvomi, asserting that the
+seven columns are present, that `fiber_g` is absent rather than zero, that the confidence
+ceiling applies, and that a label-only meal may stay `tracked`. The whole tool surface was
+re-run afterwards (`day`, `report`, `show`, `drinks`, `amend --dry-run`, `training.py`,
+`dashboard.py next/overview/html`). Temp dir deleted.
+
+**First entries, with the figures that moved.** vly Barista (Open Food Facts 4280001939066),
+Dr. Oetker High Protein Pudding Griess (oetker.de table, 7.5 g/100 g, consistent with its
+"30 g Protein pro Becher" claim for the 400 g tub), ja! Zarte Haferflocken (rewe.de 6343171),
+raisins and banana (USDA FoodData Central, the two reference-class entries). Two corrections
+fell out of the research:
+
+- **The oats were being costed with a generic 12.5 g/100 g; ja! declares 13.5 g.** The porridge
+  rows of 2026-12-07/08/09 are therefore ~0.4 g low on that component — inside their stated
+  error, so they were left as written rather than amended, and the registry entry says so.
+- **Two Open Food Facts barcodes for the same ja! article carry a different recipe version**
+  (371 kcal, 6.7 g fat, 13.2 g protein). REWE's live page is used because it describes the
+  article currently sold; the alternative is recorded on the entry.
+
+Today's breakfast (porridge, coffee, one 400 g tub of the pudding) was logged at 41 g and then
+amended from the registry to **41.4 g with all seven other columns** — 704 kcal, 15.1 g fat,
+100.3 g carbs, 41.2 g sugar, 0.94 g salt, fibre null. Read back from Yuvomi field by field
+rather than trusted from the writer's success message. Confidence stays `estimated`: the raisins
+and banana are reference-class, and "half a banana" is a portion estimate read as 50 g of flesh.
+
+The *Bananen Porridge* recipe he saved is in Yuvomi as recipe 5 (1 serving, breakfast, 50 g oats
+/ 25 g raisins / 125 ml vly Barista / half a banana) — it was absent when he mentioned it, and
+the registry mirrors it as `@bananen porridge` for the arithmetic only.
+
+**Pending protected write:** `AGENTS.md`'s directory map does not yet list `foods.json`. The
+exact text to add under the `data/` block is:
+
+```
+data/nutrition/foods.json      per-100-g/ml nutrients for recurring products and foods,
+                               each with `source_class` (label|reference), its source and
+                               the date checked; plus component lists for repeated meals.
+                               Read by nutrition.py `foods`, `meal --from`, `amend --from`
+                               to fill all eight Yuvomi nutrient columns. A row inherits
+                               its weakest component's class. NOT a copy of a Yuvomi
+                               record: Yuvomi stores nutrients only per consumed meal and
+                               its recipe schema has no nutrient fields (OpenAPI 2.98.0).
+```
