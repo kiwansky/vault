@@ -241,6 +241,31 @@
       "fiber_g": 7,
       "source": "korodrogerie.de product page 'Crispy Protein Bar Salted Caramel Style | 60 g' (product no. PBAR_002, EAN 4255582819953), nutrition table per 100 g, read off the live page 2026-12-11. The 60 g bar is a sealed single unit, so 18 g protein per bar is exact arithmetic on a declaration, not a portion estimate.",
       "note": "NOT VEGETARIAN. The ingredient list on that page contains 'Kollagenhydrolysat³' and the page carries 'Enthält Kollagenhydrolysat' as a product bullet; collagen is an animal slaughter by-product from hide and bone. KoRo's own specification sheets for the sibling Crispy bars (PROTEIN_061 Dark Chocolate, PROTEIN_062 Peanut, PROTEIN_063 Vanilla Cookie Dough) spell the same footnote out as '³nicht vegetarisch', and the REWE listing for Chocolate Caramel Style does too, so the marker's meaning is KoRo's own wording, not an inference about collagen in general. VERIFIED here: the ingredient is in this product. INFERRED here: the footnote text itself is not rendered on this page, it is taken from the line's other spec sheets. Second KoRo bar of this kind in the series - see the 2026-12-07 snack row (Crispy Protein Bar Vanilla Cookie Dough Style), same issue. DO NOT trust aggregator claims here: a comparison site stated on 2026-11-24 that KoRo's Crispy line is 'kollagenfrei' per the category description; the product page disproves it for this bar. Read the product page, not a round-up. Of the 34 g carbs per 100 g, 28 g are polyols (Maltit, Sorbit) - EU labelling counts them as carbohydrate, and the declared 370 kcal already prices them at their lower energy value, so no correction is needed. Maltitol is laxative in quantity (KoRo says so). Dairy and soy protein carry the 30 g; collagen sits 6th in the list."
+    },
+    "rocka pro protein vanilla": {
+      "name": "Rocka Nutrition Pro Protein Vanilla",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "rocka pro protein",
+        "pro protein vanilla",
+        "rocka vanilla",
+        "rocka pro protein vanille"
+      ],
+      "typical_serving": "30 g scoop (24 g protein), his report 2026-12-11: 30 g in 600 ml vly Barista",
+      "energy_kcal": 406,
+      "fat_g": 5.8,
+      "saturated_fat_g": 1.1,
+      "carbs_g": 7.6,
+      "sugar_g": 0.6,
+      "protein_g": 80.0,
+      "salt_g": 2.4,
+      "fiber_g": 1.9,
+      "source": "Manufacturer declaration, rockanutrition.de/products/pro-protein, Vanilla variant (?variant=53295966585099), checked 2026-12-11. Ingredients: plant protein blend 83 % (faba bean, pea), flavouring, L-leucine, L-valine, L-isoleucine, sweeteners (sucralose, steviol glycosides), ground vanilla 0.1 %, lecithin emulsifier. Labelled 100 % vegan, free of soy and whey protein; may contain traces of milk and soy.",
+      "note": "PER-FLAVOUR figures differ - the Chocolate variant of the same product declares 404 kcal, 6.1 g fat, 5.9 g carbs, 2.7 g fibre, 2.5 g salt per 100 g. Protein is 80 g/100 g in both. Read the flavour before reusing this entry. DISTINCT PRODUCT from Rocka 'No Whey Pro': that is the other performance line (24-26 g protein per serving depending on flavour) and earlier vault rows wrote the two as 'NoWhey Pro / Pro Protein', which conflated them. Both are vegan."
     }
   },
   "recipes": {

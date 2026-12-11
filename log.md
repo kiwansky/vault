@@ -3545,3 +3545,44 @@ The cardio chart added earlier today still refuses to draw at 3 sessions (5 need
 gate working as designed rather than a gap.
 
 Pages touched: [[Training plan]] (Cardio section).
+
+## [2026-12-11] journal | Session length answered; Rocka product confusion resolved
+Three writes off one message, plus a correction nobody asked for.
+
+SESSION LENGTH, the open item on [[Training plan]] since 2026-12-04, now has its first usable
+observation: 1 h 8 min, 14:52-16:00, workout A, lifting only. He answered the start by saying he
+began the session with this chat session, and the session's first message is timestamped
+14:52:04; the end is bounded by the last strength set reported at 15:59:36 and cardio announced
+at 16:01:40. Logged `reported`, NOT `clocked` - message timestamps measure messages, not a
+session, and the distinction is the whole value of the confidence column here.
+
+It needed a new `Strength training` activity in `data/chores/activities.json`, category
+`training` - the registry held only household and pets. Its scope_note records the rule that
+matters: the LIFTING portion only, because cardio is its own Yuvomi series with its own
+durations, and counting it here would double-count the same hour. `chores.py` then refused to
+derive a planning figure from one observation (floor is three), which is the tool working.
+
+ROCKA: "Rocka Nutrition NoWhey Pro / Pro Protein" in earlier shake rows was one name for two
+different products. Pro Protein (faba bean + pea, 80 g protein/100 g, 24 g per 30 g scoop) and
+No Whey Pro (the other performance line, 24-26 g per serving) are distinct. Both 100 % vegan and
+soy/whey-free, so his dietary status is unaffected - but the per-100 g figures differ, and they
+differ BY FLAVOUR too: Pro Protein Vanilla declares 406 kcal / 5.8 g fat / 7.6 g carbs / 1.9 g
+fibre / 2.4 g salt against Chocolate's 404 / 6.1 / 5.9 / 2.7 / 2.5. Protein is 80 g/100 g in
+both, which is exactly why a protein-only row never exposed the difference and the first
+eight-column row did. Vanilla added to `data/nutrition/foods.json` from the manufacturer
+declaration, checked today.
+
+Today's shake logged `tracked` from the registry: 36 g protein, 392 kcal across all eight
+columns (30 g powder in 600 ml vly Barista). Fluid logged separately at 600 ml - same event,
+two measurements, the split in use since 2026-12-08.
+
+Also amended: the training-session Holy Energy row ran 15:43-16:40, a window taken from a photo
+timestamp because the session start was unknown. Now 14:52-16:40. The volume stays `guessed` -
+knowing the window does not make the spread observed.
+
+Bodyweight 84.4 kg CONFIRMED by him as what the scale showed, against a series whose day-to-day
+spread is 0.3-0.7 kg. The row stands as measured and is no longer a suspected typo.
+
+Pages touched: [[Training plan]] (session-length open item), [[Fitness and health]] (vegetarian
+list, new section on the two Rocka lines), `data/chores/activities.json`,
+`data/nutrition/foods.json`.

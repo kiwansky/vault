@@ -159,12 +159,33 @@ for two flavours. Read the manufacturer's product page or spec sheet; an aggrega
 is not evidence.
 
 Verified vegetarian so far: **Barebells Vanilla Milkshake** (low-fat milk 66 %, milk protein
-concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro**, the
+concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro** and
+**Rocka Pro Protein** (two distinct vegan lines — see below), the
 **Nissin Soba BIG Cup Chili**, which the manufacturer labels vegan, and **MORE Nutrition Total
 Protein** (milk protein 91 % as whey concentrate plus calcium caseinate, cream powder, lactase —
 dairy only, no collagen; shop-apotheke ingredient list, checked 2026-12-09). MORE is dairy-based
 rather than vegan, unlike the Rocka powder, so it is vegetarian but not interchangeable with it
 for anyone avoiding dairy.
+
+**"Rocka NoWhey Pro / Pro Protein" was one name for two products — separated 2026-12-11.** Earlier
+shake rows wrote the powder that way because the line had never been pinned down. They are
+different products: **Pro Protein** (faba-bean and pea protein blend 83 %, added L-leucine,
+L-valine and L-isoleucine, **80 g protein/100 g**, 24 g in a 30 g scoop) and **No Whey Pro**, the
+other performance line at 24–26 g per serving depending on flavour. Both are 100 % vegan and free
+of soy and whey, so nothing about his dietary status changes — but the per-100 g figures do, which
+is what a shake row is computed from.
+
+**Figures are per flavour, so the flavour has to be named.** Pro Protein Vanilla declares 406 kcal,
+80 g protein, 5.8 g fat, 7.6 g carbs, 1.9 g fibre and 2.4 g salt per 100 g; the Chocolate variant
+of the *same* product declares 404 kcal, 6.1 g fat, 5.9 g carbs, 2.7 g fibre and 2.5 g salt
+(manufacturer declaration, rockanutrition.de, checked 2026-12-11). Protein is 80 g/100 g in both,
+which is why a protein-only row never exposed the difference and a full eight-column row does.
+Vanilla is now in `data/nutrition/foods.json`, so a row from it is one lookup and `tracked`.
+
+The general trap, the same one the KoRo aggregator case produced in the other direction: **a
+brand plus a vague line name is not an identification.** Two product lines from one maker can
+share a flavour, a serving size and a protein figure while differing everywhere else, and the row
+that averages them looks exactly like the row that got it right.
 
 **A MORE serving is 30 g and declares 23–27 g of protein depending on product line and flavour**
 (Total Protein 24–26 g, More Protein Milkshake Style 23–27 g; retailer and manufacturer tables

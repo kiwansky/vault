@@ -91,6 +91,12 @@
       "category": "household",
       "aliases": ["kochen", "cooking", "cook"],
       "scope_note": "Record the dish - a porridge and a multi-course meal share a title and nothing else."
+    },
+    "Strength training": {
+      "category": "training",
+      "aliases": ["krafttraining", "strength training", "gym session", "workout a", "workout b",
+                  "training session", "trainingseinheit"],
+      "scope_note": "The LIFTING portion only - cardio is its own series in Yuvomi (/health/activities) with its own duration per segment, so counting it here would double-count the same hour. Scope swings with how much of the session goes on finding machines, choosing an exercise for an unassigned slot, or waiting for an occupied one; record which, or the spread is unreadable. 'Training plan' asks for this figure as an open item and forbids estimating it - only logged sessions may answer it."
     }
   }
 }

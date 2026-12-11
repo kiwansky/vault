@@ -916,11 +916,16 @@ plan for the lower half of published novice ranges.
   account — uncertainty about *execution* on cables, not misread effort — predicts the error
   **shrinks** as the movements become familiar, while the perceptual explanation predicts it
   persists. Re-check after the next full rotation and read the direction, not just the size.
-- **Session length** — still not to be estimated, and **2026-12-07 does not answer it**: that
-  session's duration was dominated by finding machines and learning the movements (his account),
-  which is a one-off orientation cost. The first B session on known machines is the first timeable
-  one. Derive it from logged sessions then. **Gym and injuries are answered** (Fit In; none) — see
-  Status.
+- **Session length** — **first observation on file, 2026-12-11: 1 h 8 min** (14:52–16:00, workout
+  A, lifting only). Logged to `data/chores/durations.csv` under the new `Strength training`
+  activity; the 25 min of cardio that followed is a Yuvomi record and is deliberately not counted
+  into it, or the two series would double-count the same hour. Confidence `reported`, not
+  `clocked`: the start is his own statement that the session began with the chat session, and both
+  bounds are message timestamps, which measure messages rather than the session. **One observation
+  is not a figure** — `chores.py` refuses to produce a planning band under three, which is correct,
+  and this one still carries a new-exercise decision and a wait for an occupied leg press.
+  2026-12-05 (baseline ramp) and 2026-12-07 (dominated by one-off orientation, his account) remain
+  unusable for this. **Gym and injuries are answered** (Fit In; none) — see Status.
 - **In-person form coaching** — CLOSED 2026-12-04: he does not want a trainer searched for. The
   evidence case remains on record (supervised training beat identical unsupervised training,
   Mazzetti et al. 2000), so it is worth raising again only if technique problems or pain show up
