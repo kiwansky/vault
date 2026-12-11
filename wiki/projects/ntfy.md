@@ -107,15 +107,24 @@ single-node dependence, not an oversight.
 Acceptable at household scale, and it buys the simplicity above; worth remembering before trusting
 an alert's contents rather than its existence.
 
-**3. Alert delivery is unverified end to end.** Posting to a write-only topic succeeds whether or
-not anyone is subscribed. `-f` on the units' `curl` makes a refused post fail the unit, which
-catches a broken server — but not an unsubscribed phone. The README's test
-(`systemctl start orga-backup-alert.service`) is the only check that the whole chain works.
+**3. Alert delivery is verified once, per sender not per topic.** Posting to a write-only topic
+succeeds whether or not anyone is subscribed, so `-f` on the units' `curl` catches a broken server
+but never an unsubscribed app. **Keven ran the README test on 2026-12-11 and the alert arrived on
+the phone**, which settles the half that could not be checked from here: the account, the
+subscription and the delivery path work.
+
+What that test does *not* cover is worth keeping straight, because the senders are built
+differently: it exercised `orga-backup-alert.service`, which posts from the same node the server
+runs on. The [[Media VM]]'s two senders reach it across the network with `ntfy.iwansky.dev` pinned
+in `/etc/hosts`, and pve's is a webhook with base64-encoded templates — a different mechanism
+again. The topic and the phone are proven for all three; each sender's own path is proven only for
+orga.
 
 ## Open questions
 
-- Is the Android app actually set up and subscribed to `lab-alerts`? The service is deployed and
-  healthy; **deployment is not adoption**, and an alert nobody receives is the same as no alert.
+- ~~Is the Android app actually set up and subscribed to `lab-alerts`?~~ **Answered 2026-12-11:**
+  Keven ran the README test and the alert reached the phone, so the app, the account and the
+  subscription are in place. Deployment *and* adoption confirmed for `lab-alerts`.
 - Should [[Yuvomi]] reminders go to `lab-family`? Its `NOTIFICATION_ALLOW_PRIVATE_NETWORK=true` was
   set in anticipation of exactly this and now has a concrete target in its own Compose network.
 - Should Hermes send to a `lab-*` topic? See [[Hermes VM]] — this is the first push channel the

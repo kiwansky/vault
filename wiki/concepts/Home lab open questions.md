@@ -112,11 +112,12 @@ README names: a Proxmox backup of orga failing *while orga is down* is reported 
 *Status: documented in the repo and therefore accepted; worth a second opinion on whether a
 dead-man's check from another node is wanted.*
 
-**21. Alert delivery is unverified end to end, and that is the one thing that matters.** The
-senders post to a write-only topic, which succeeds whether or not any phone is subscribed. `curl -f`
-catches a broken server but never an unsubscribed app, so the entire alerting chain rests on the
-README's manual test having been run. **Deployment is not adoption:** the service is verified
-healthy, the subscription is not verified at all.
+**21. ~~Alert delivery is unverified end to end~~ — CLOSED 2026-12-11.** Keven ran the README test
+(`systemctl start orga-backup-alert.service`) and the alert arrived on his phone, so the account,
+the subscription and the delivery path are confirmed. Residual, and narrower than the original
+finding: the test exercised the sender that runs *on* the orga node. The [[Media VM]]'s two senders
+cross the network using the `/etc/hosts` pin, and pve's is a base64-templated webhook — the topic
+and the phone are proven for all of them, each sender's own path only for orga.
 
 **22. Any device on the LAN or NetBird can forge an alert.** `everyone:lab-*:wo` is what frees the
 senders from needing credentials, so this is the deliberate price, not a slip. It means an alert's
@@ -124,8 +125,9 @@ senders from needing credentials, so this is the deliberate price, not a slip. I
 
 ## Questions for Keven
 
-- Is the ntfy app on the phone actually subscribed to `lab-alerts`, and has the README's test fired
-  once? Until then the lab has an alerting system nobody has seen work (findings 20–21).
+- ~~Is the ntfy app on the phone actually subscribed to `lab-alerts`?~~ **Answered 2026-12-11:**
+  yes, tested by Keven, the alert arrived (finding 21). Follow-up worth one check some day: the
+  media node's and pve's senders use different mechanisms and have not each been fired once.
 - Should [[Yuvomi]] reminders and the [[Media VM]]'s *arr apps be pointed at `lab-family` /
   `lab-media`? The server supports it; nothing is configured.
 - Should Hermes be given a `lab-*` topic to push to? See [[Hermes VM]] — it would be the agent's

@@ -80,7 +80,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry.
   Deployed 2026-12-07; adoption unproven.
 - [[ntfy]] — the lab's own push server on the orga VM; every alert goes to it.
-  Deployed and healthy 2026-12-11; phone subscription unverified.
+  Deployed, healthy and delivery-tested to his phone 2026-12-11.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass

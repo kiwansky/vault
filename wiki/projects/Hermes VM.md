@@ -148,10 +148,11 @@ The [[ntfy]] rollout changes what is *possible*, and nothing yet about what is *
   topic buzzes his phone, which is not something to try unannounced. So "Hermes could notify him"
   is a reading of the configuration, not a verified capability.
 
-Two caveats that survive even if it is wired up: delivery depends on the orga node being up
-([[Home lab open questions]] 20), and it depends on the phone being subscribed, which is itself
-unverified (finding 21). Nothing about this is Ansible-managed on this VM — like the Traefik route
-above, any sender would live only in the image and the runbook.
+Two caveats that survive even if it is wired up. Delivery depends on the orga node being up
+([[Home lab open questions]] 20) — but **not** on an unverified subscription any more: Keven tested
+the alert chain on 2026-12-11 and the message reached his phone, so the receiving half of a
+hypothetical Hermes push is already known to work. Nothing about this is Ansible-managed on this VM
+— like the Traefik route above, any sender would live only in the image and the runbook.
 
 ## See also
 

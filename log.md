@@ -3276,3 +3276,27 @@ secret-scan note), [[Home lab]] (registry map, alert section, bounded claim), [[
 (image table, monitoring path, finding closed), [[Yuvomi]] (2.99.0, concrete notification target),
 [[Home lab decisions]] (two new decisions), [[Home lab open questions]] (findings 10, 20-22,
 questions), [[Hermes VM]] (push channel), `index.md`.
+
+## [2026-12-11] query | ntfy alert chain confirmed working by Keven
+He reported that he had already tested the [[ntfy]] alerting and it works; asked which of two
+possible tests he meant, he confirmed: the **alert chain to the phone** — the app is subscribed to
+`lab-alerts`, and the README test (`systemctl start orga-backup-alert.service`) arrived.
+
+This closes [[Home lab open questions]] 21, raised only hours earlier in the same day's repo
+refresh. First-hand report, and it settles exactly the half that cannot be checked from this VM: a
+write-only topic accepts a post whether or not anyone is listening, so no amount of probing from
+here could have distinguished a working subscription from none.
+
+**Deliberately recorded narrower than "it works".** The test exercised the sender that runs on the
+orga node itself. The [[Media VM]]'s two senders reach ntfy across the network via the
+`/etc/hosts` pin, and pve's is a base64-templated webhook — different mechanisms. So the topic, the
+account and the phone are proven for all senders; each sender's own path is proven only for orga.
+Left as a minor follow-up rather than a finding.
+
+**What this does NOT change:** Hermes still has no push channel. The agent publishing to a `lab-*`
+topic remains untested and unconfigured — his test was of the lab's own alert units, not of
+anything this agent sends. The receiving half is now known to work, which is worth having, but the
+standing rule stands: never promise him a notification.
+
+Pages touched: [[ntfy]] (fragility 3 and its open question), [[Home lab open questions]]
+(finding 21 closed, question answered), [[Hermes VM]] (push-channel caveats narrowed), `index.md`.
