@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -217,6 +217,30 @@
       "fiber_g": 2.0,
       "source": "Composition tables for baked Margherita, checked 2026-12-10: Fddb 240 kcal / 9.0 g protein per 100 g, Fddb 'Pizza (Restaurant) Margherita' 250 kcal / 7.8 g, EatBetter 235 kcal / 9.25 g (from 7.4 g per 80 g slice). Midpoints used; protein spans 7.8-9.3 g/100 g across the three. TRAY PIECE WEIGHTS (checked 2026-12-10): pizzeria-ferrari.at 100-200 g per tray piece, 8-12 pieces per tray; pizzasensation.de 120-200 g; personenwaage-online.de 250 g on a 1.2 kg tray; super-pizza.app 130-150 g for Roman al taglio. 150 g used as the midpoint of the converging 120-200 g range.",
       "note": "REFERENCE class, so any row containing it is capped at 'estimated' - and in practice such a row is usually GUESSED anyway, because the slice weight is a larger uncertainty than the per-100 g figures. The mozzarella's rennet is unverifiable for restaurant or catered pizza, so vegetarian status is assumed rather than established; recorded as vegan: false because of the cheese."
+    },
+    "koro crispy protein bar salted caramel": {
+      "name": "KoRo Crispy Protein Bar Salted Caramel Style",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": false,
+      "vegan": false,
+      "aliases": [
+        "koro salted caramel",
+        "koro crispy salted caramel",
+        "crispy protein bar salted caramel"
+      ],
+      "typical_serving": "60 g bar, sealed single unit (one bar = 18 g protein)",
+      "energy_kcal": 370,
+      "fat_g": 16,
+      "saturated_fat_g": 8,
+      "carbs_g": 34,
+      "sugar_g": 3.2,
+      "protein_g": 30,
+      "salt_g": 1.19,
+      "fiber_g": 7,
+      "source": "korodrogerie.de product page 'Crispy Protein Bar Salted Caramel Style | 60 g' (product no. PBAR_002, EAN 4255582819953), nutrition table per 100 g, read off the live page 2026-12-11. The 60 g bar is a sealed single unit, so 18 g protein per bar is exact arithmetic on a declaration, not a portion estimate.",
+      "note": "NOT VEGETARIAN. The ingredient list on that page contains 'Kollagenhydrolysat³' and the page carries 'Enthält Kollagenhydrolysat' as a product bullet; collagen is an animal slaughter by-product from hide and bone. KoRo's own specification sheets for the sibling Crispy bars (PROTEIN_061 Dark Chocolate, PROTEIN_062 Peanut, PROTEIN_063 Vanilla Cookie Dough) spell the same footnote out as '³nicht vegetarisch', and the REWE listing for Chocolate Caramel Style does too, so the marker's meaning is KoRo's own wording, not an inference about collagen in general. VERIFIED here: the ingredient is in this product. INFERRED here: the footnote text itself is not rendered on this page, it is taken from the line's other spec sheets. Second KoRo bar of this kind in the series - see the 2026-12-07 snack row (Crispy Protein Bar Vanilla Cookie Dough Style), same issue. DO NOT trust aggregator claims here: a comparison site stated on 2026-11-24 that KoRo's Crispy line is 'kollagenfrei' per the category description; the product page disproves it for this bar. Read the product page, not a round-up. Of the 34 g carbs per 100 g, 28 g are polyols (Maltit, Sorbit) - EU labelling counts them as carbohydrate, and the declared 370 kcal already prices them at their lower energy value, so no correction is needed. Maltitol is laxative in quantity (KoRo says so). Dairy and soy protein carry the 30 g; collagen sits 6th in the list."
     }
   },
   "recipes": {

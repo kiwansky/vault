@@ -3353,3 +3353,44 @@ Pages touched: [[ntfy]] (topics table, chatter tuning, where-the-config-lives + 
 unverifiability section, open questions), [[Home lab open questions]] (findings 23-24, finding 3
 widened, question closed), [[Media VM]] (app notifications), [[Yuvomi]] (channel in use),
 [[Hermes VM]] (reminders are Yuvomi's job; what a Hermes topic should carry).
+
+## [2026-12-11] journal | Holy Energy period, KoRo bar - and the collagen finding generalised
+Two logs he reported at 14:30: 600 ml Holy Energy over 08:00-14:30 (hydration CSV, guessed - a
+round recalled total; it is a PERIOD row so the day's spread is modelled, not stamped at the
+reporting hour), and one KoRo protein bar (Yuvomi, snack, 18 g, tracked).
+
+**The bar is NOT VEGETARIAN, and that is the second one in five days.** He named the flavour as
+Salted Caramel when asked, which mattered: KoRo's range splits by LINE, so the flavour alone could
+not settle it. The **Crispy Protein Bar Salted Caramel Style** (PBAR_002, EAN 4255582819953) lists
+`Kollagenhydrolysat` in its ingredients and carries "Enthaelt Kollagenhydrolysat" as a product
+bullet - read off the live product page today, since no extract backend is configured and the
+spec PDF could not be parsed (no pdftotext or python pdf lib on this host).
+
+**Generalised from one product to a rule, which is the part worth keeping.** The 2026-12-07 finding
+read as "this flavour has collagen". Checking KoRo's own spec sheets across the range shows it is
+the line: Crispy (all five flavours checked) and Deluxe both contain it, while the Deluxe Vegan and
+the Veganer/Bio bars do not. Shorthand now on [[Fitness and health]]: **at KoRo only the explicitly
+vegan or Bio bars are vegetarian**, and the cost of switching is small - the vegan line is
+21-25 g/100 g against Crispy's 30-32, about 4-6 g per bar.
+
+**A secondary source was wrong and the primary one caught it.** A comparison round-up (checked
+2026-11-24) stated KoRo's Crispy line is "kollagenfrei" per the category description. Two product
+pages disprove it. Recorded as a reading pitfall: an aggregator's vegan column is not evidence.
+
+Precision kept straight on both the page and the registry entry: VERIFIED is that this product
+contains the ingredient (its own page). INFERRED is the footnote's wording - the "³nicht
+vegetarisch" text is not rendered on this page and is taken from KoRo's sheets for PROTEIN_061/062/
+063 plus the REWE listing for Chocolate Caramel Style.
+
+Registry: added `koro crispy protein bar salted caramel` to `data/nutrition/foods.json`
+(370 kcal, 30 g protein, 16 g fat, 34 g carbs of which 28 g polyols, 7 g fibre, 1.19 g salt per
+100 g; `vegetarian: false`), so the next such row is one lookup and carries the flag. Read back
+through `nutrition.py foods` before logging. The polyols need no energy correction - EU labelling
+counts them as carbohydrate and the declared kcal already prices them lower.
+
+Day so far: 29 g protein across 2 occasions against a 132-164 g band, 850 ml fluid against
+2000-2500 ml. Both still open.
+
+Pages touched: `data/nutrition/foods.json` (new entry), [[Fitness and health]] (collagen section
+generalised to a line table, aggregator pitfall, amino-acid note updated). No journal day file
+written - he reported measurements, not a day.

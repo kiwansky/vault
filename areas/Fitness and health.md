@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -133,6 +133,31 @@ Cookie Dough Style** — KoRo's own product page states "Mit tierischem Kollagen
 selling point. So: check the ingredients of any new bar or powder before it is logged as eaten,
 and do not infer vegetarian status from a brand's vegan range existing alongside it.
 
+**It is the product line, not the flavour — established 2026-12-11 after a second bar.** He ate a
+**KoRo Crispy Protein Bar Salted Caramel Style** that day; its page lists `Kollagenhydrolysat`
+too, so changing flavour inside the line changes nothing. Reading KoRo's own specification sheets
+across the range gives a rule that actually transfers:
+
+| KoRo line | Collagen? | Vegetarian |
+|---|---|---|
+| **Crispy Protein Bar** (Vanilla Cookie Dough, Salted Caramel, Dark Chocolate, Peanut, Chocolate Caramel) | yes, every sheet checked | **no** |
+| **Protein Bar Deluxe** (Pistachio, Peanut, Hazelnut Butter) | yes | **no** |
+| **Protein Bar Deluxe Vegan** (Raspberry Choc, Peanut) | no | yes, vegan |
+| **Veganer / Bio Proteinriegel** (Schokolade Brownie, Salted Peanut, Raspberry, Haselnuss) | no | yes, vegan |
+
+So the usable shorthand: **at KoRo, only the explicitly vegan or Bio bars are vegetarian.** The
+vegan line runs 21–25 g/100 g against the Crispy line's 30–32, which is the real trade — about a
+4–6 g difference on a bar, not a reason to keep buying the Crispy one.
+
+KoRo marks the ingredient with a footnote its spec sheets spell out as "³**nicht vegetarisch**" —
+the manufacturer's own word, in sheets for PROTEIN_061/062/063 and on the REWE listing for
+Chocolate Caramel Style. This is a labelling fact, not an argument about whether collagen counts.
+
+**A comparison site claimed the opposite and was wrong.** A round-up checked 2026-11-24 stated
+KoRo's Crispy line is "kollagenfrei" per the category description. The product pages disprove it
+for two flavours. Read the manufacturer's product page or spec sheet; an aggregator's vegan column
+is not evidence.
+
 Verified vegetarian so far: **Barebells Vanilla Milkshake** (low-fat milk 66 %, milk protein
 concentrate 31 %, stabilisers, cocoa butter — dairy only), **Rocka NoWhey Pro**, the
 **Nissin Soba BIG Cup Chili**, which the manufacturer labels vegan, and **MORE Nutrition Total
@@ -170,9 +195,10 @@ Parmesan; until then any meal with Gouda grated over it carries the open questio
 assumption in either direction.
 
 Collagen also happens to be poor protein for the hypertrophy goal — no tryptophan and very
-little leucine — so a bar that leans on it is weaker than its protein number suggests. In the
-KoRo bar it is fifth in the list, after glycerin, with soy and milk protein ahead of it, so most
-of the 19.8 g is complete protein. The vegetarian question is the real one, not the amino acids.
+little leucine — so a bar that leans on it is weaker than its protein number suggests. In both
+KoRo bars it sits well down the list (fifth in the Vanilla Cookie Dough, sixth in the Salted
+Caramel), with soy and milk protein ahead of it, so most of the 18–20 g is complete protein. The
+vegetarian question is the real one, not the amino acids.
 
 ### Protein tracking — started 2026-12-05
 
