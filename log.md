@@ -3461,3 +3461,23 @@ a supported back makes hip-flexor-only reps easy, which would leave the anti-ext
 nominally filled and functionally empty.
 
 Pages touched: [[Training plan]] (core section rewritten, registry row), `data/training/plan.json`.
+
+## [2026-12-11] journal | First captain's chair sets, and two follow-up fixes
+Logged BWx15/12/8, knee-raise variant. The drop-off is the finding: 15 to 8 reps across three
+sets, -47 %, on a slot with no load to lower. On a loaded lift that pattern means the load is too
+heavy; here it can only mean the pattern is untrained, so the next sessions progress by holding
+the reps UP across all three sets rather than by changing anything.
+
+Two fixes followed from the first bodyweight row the vault has ever held:
+
+1. `dashboard.py prescribe()` rendered it as "0 kg, aim for 15 reps" - a load of zero reads as a
+   load rather than as its absence. Now "bodyweight". Same class as the metres (suitcase carry)
+   and seconds (plank) exceptions: when a series carries something other than kilograms, the
+   output has to say so.
+2. The progression note said "reps, then a dumbbell between the feet", which skips a step for the
+   bent-knee variant he actually performed. The ladder is now explicit: 15 reps on all three sets
+   bent-knee, then straight legs (expect ~8-10), then 15 again, and only then external load.
+   Loading a bent-knee raise would buy less than straightening the legs, for free.
+
+Pages touched: [[Training plan]], `data/training/plan.json`, `/workspace/tools/dashboard.py`,
+`data/training/sessions.csv`.

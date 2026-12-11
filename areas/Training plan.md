@@ -496,8 +496,10 @@ Consequences for the series, all applied:
 - **Bodyweight, so it is logged `BW×reps` and load is 0.** e1RM, PR calls and load-progression are
   meaningless here — **the rep count is the entire signal**, the same exception already carried by
   the suitcase carry (metres) and a plank (seconds).
-- **Progression is reps to the top of 10–15 first, then a dumbbell held between the feet.**
-  `increment_kg` applies only once external load starts.
+- **Progression ladder, and it has two free steps before load:** hold 15 reps across **all three**
+  sets with bent knees → straighten the legs (expect a fall back to ~8–10) → hold 15 again → only
+  then a dumbbell between the feet. `increment_kg` applies from that last step and not before.
+  Adding load to a bent-knee raise skips the cheaper and more useful progression.
 - **The form cue is stricter on this station than on a bar, not looser: the pelvis must curl off
   the back pad at the top.** A supported back makes it easy to raise the legs from the hip alone,
   which is hip-flexor work with the trunk braced — it would leave the anti-extension slot
