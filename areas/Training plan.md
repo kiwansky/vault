@@ -266,7 +266,7 @@ Rules:
 | Vertical pull | MTS Latzug (Hammer Strength) | 12 | leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg pin steps + 2.5 kg add-ons |
 | Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg** |
 | Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
-| Triceps | Cable Pushdown — tower not identified | — | V-bar; cable set just above forehead height; 1.25 kg stack steps |
+| Triceps | Cable Pushdown — tower not identified | — | **rope** handle (since 2026-12-11); pulley at the **top** position; 1.25 kg stack steps |
 | Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
 | Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; 1.25 kg stack steps |
 | Calves | Calf Raise (Leg Press, Hammer Strength) | 14 | balls of feet on plate; same machine as Squat but **seat 14, not 6** |
@@ -283,6 +283,24 @@ the numbers by a factor rather than a rounding:
 - **Shoulder Press: plate weight only.** The empty sled's tare is unknown, so this lift's numbers
   are *internally* comparable and comparable to nothing else. Do not read it against the
   selectorised presses.
+
+### The pushdown moved from the V-bar to the rope — 2026-12-11
+
+**Keven's decision, made mid-session and for availability rather than preference:** the gym has
+exactly one V-bar and many ropes, so the V-bar is the attachment most likely to be in use when he
+arrives. A handle he can only sometimes get is a worse standard than a slightly different handle he
+can always get — an attachment substituted ad hoc every second session forks the series exactly as
+a machine change would, with nothing on the row to say which it was.
+
+The cost is one discontinuity rather than a recurring one: **rows up to 2026-12-05 are V-bar, rows
+from 2026-12-11 are rope**, and the break is recorded in the row notes and in
+`plan.json`'s `equipment.settings`. The rope removes the rigid support and allows the hands to
+separate and rotate at lockout, which is why the same 18.75 kg gave 12 reps on the V-bar and 10
+then 7 on the rope. Read the drop as the handle, not as a regression — and read the pre- and
+post-switch rows as two segments of the series, not one trend.
+
+The general rule this instance illustrates: **an attachment is a setting until it changes often,
+and then it becomes the thing to fix.** Prefer the attachment the gym has in quantity.
 
 ### Not every machine can do the plan's increment — 2026-12-07
 

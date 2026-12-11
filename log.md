@@ -3394,3 +3394,19 @@ Day so far: 29 g protein across 2 occasions against a 132-164 g band, 850 ml flu
 Pages touched: `data/nutrition/foods.json` (new entry), [[Fitness and health]] (collagen section
 generalised to a line table, aggregator pitfall, amino-acid note updated). No journal day file
 written - he reported measurements, not a day.
+
+## [2026-12-11] decision | Cable Pushdown: V-bar -> rope, permanently
+Keven switched the triceps pushdown attachment mid-session. Reason is availability, not
+preference: the gym holds exactly one V-bar and many ropes, so the V-bar is the attachment most
+likely to be occupied when he arrives. A handle he can only sometimes get is a worse standard than
+a slightly different handle he can always get, because an ad-hoc substitution every second session
+forks the series with nothing on the row to say which handle was used.
+
+Consequence recorded rather than discovered: rows up to 2026-12-05 are V-bar, rows from 2026-12-11
+are rope, and the two are not directly comparable. The rope removes the rigid support and lets the
+hands separate at lockout, so the same 18.75 kg gave 12 reps on the V-bar and 10 then 7 on the
+rope. The drop is the handle, not a regression.
+
+Pages touched: [[Training plan]] (registry row, new dated section under the measurement
+conventions), `data/training/plan.json` (`equipment.settings`), and the 2026-12-11 row notes in
+`data/training/sessions.csv`.
