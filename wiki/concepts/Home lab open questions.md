@@ -2,18 +2,21 @@
 title: Home lab open questions
 type: concept
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-11
 tags: [home-lab, risks, open-questions, backlog]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
 ---
 
 Risk register and backlog for the [[Home lab]], from a full read of the repository at commit
-`9557d89` (2026-12-04). Ordered by consequence, not effort.
+`9557d89` (2026-12-04), **re-verified at `7464bed` (2026-12-11)**. Ordered by consequence, not
+effort.
 
 Two items were already discussed with Keven and are **accepted**, recorded here so they are not
 re-raised as news: `keep-daily=3` on the [[Hermes VM]] image, and the NAS being the single backup
-target (offsite is future work).
+target (offsite is future work). A third now joins them: the alert path depending on the orga node
+(finding 20) is **documented in the repo's own README**, so it is a stated trade-off rather than a
+discovery.
 
 ## Highest consequence
 
@@ -66,7 +69,9 @@ in 2.0. Any *other* 2.x break lands unannounced on the next `ansible-galaxy coll
 
 ## Operational papercuts
 
-**10. Unpinned images:** `seerr:latest` and `autopulse:latest` on the [[Media VM]].
+**10. ~~Unpinned images:~~ CLOSED 2026-12-11** (`8c83175`). `seerr` → `v3.5.2`,
+`autopulse` → `v2.1.0`, `postgres` → `18.7-alpine`, both Traefiks → `v3.8.2`. Every image in the
+lab is now pinned to an exact release or digest, and the compose file's `TODO (M4)` is gone.
 
 **11. Timer schedule vs documentation.** The README says backups run at "03:30 UTC"; both timers
 use a bare `OnCalendar`, which systemd evaluates in **local** time (`Europe/Berlin`) — 02:30 UTC
@@ -99,8 +104,32 @@ as a self-mapping). Harmless now, a divergence risk later.
 **19. Stale comments:** `mnt-nas-media.automount` still talks about "NFS mount" and "NFS caches"
 although the unit it arms is cifs.
 
+## Added 2026-12-11, from the [[ntfy]] rollout
+
+**20. Every alert in the lab now depends on the orga node.** The notification server runs there, so
+an orga outage silences media's alerts, pve's `vzdump` alerts and orga's own. The specific hole the
+README names: a Proxmox backup of orga failing *while orga is down* is reported to nobody.
+*Status: documented in the repo and therefore accepted; worth a second opinion on whether a
+dead-man's check from another node is wanted.*
+
+**21. Alert delivery is unverified end to end, and that is the one thing that matters.** The
+senders post to a write-only topic, which succeeds whether or not any phone is subscribed. `curl -f`
+catches a broken server but never an unsubscribed app, so the entire alerting chain rests on the
+README's manual test having been run. **Deployment is not adoption:** the service is verified
+healthy, the subscription is not verified at all.
+
+**22. Any device on the LAN or NetBird can forge an alert.** `everyone:lab-*:wo` is what frees the
+senders from needing credentials, so this is the deliberate price, not a slip. It means an alert's
+*existence* is trustworthy and its *contents* are not.
+
 ## Questions for Keven
 
+- Is the ntfy app on the phone actually subscribed to `lab-alerts`, and has the README's test fired
+  once? Until then the lab has an alerting system nobody has seen work (findings 20–21).
+- Should [[Yuvomi]] reminders and the [[Media VM]]'s *arr apps be pointed at `lab-family` /
+  `lab-media`? The server supports it; nothing is configured.
+- Should Hermes be given a `lab-*` topic to push to? See [[Hermes VM]] — it would be the agent's
+  first push channel, and it is currently neither configured nor tested.
 - Mirror the deleted `media/README.md` NFS diagnosis into the vault?
 - Is the media rebuild checklist worth turning into a script or a playbook step, given finding 3?
 - Should `terminal.backend` go back to `docker` on the [[Hermes VM]], now that the container
@@ -109,5 +138,5 @@ although the unit it arms is cifs.
 
 ## See also
 
-[[Home lab]] · [[Home lab decisions]] · [[Media VM]] · [[Deck Lotus]] · [[DNS VM]] ·
-[[NetBird VM]] · [[Hermes VM]] · [[Home lab repository]]
+[[Home lab]] · [[Home lab decisions]] · [[Media VM]] · [[Deck Lotus]] · [[Yuvomi]] · [[ntfy]] ·
+[[DNS VM]] · [[NetBird VM]] · [[Hermes VM]] · [[Home lab repository]]

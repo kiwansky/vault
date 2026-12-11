@@ -2,7 +2,7 @@
 title: Home lab decisions
 type: concept
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-11
 tags: [home-lab, decisions, architecture, post-mortem]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -150,6 +150,47 @@ The newest machine. Notably, the routes and access policies deliberately live in
 dashboard, **not** modelled in Ansible — a conscious boundary on what config-as-code should own.
 See [[NetBird VM]].
 
+## Bring the notification server into the lab (2026-12-11)
+
+> `feat(orga): run the lab's own ntfy server and send every alert to it (#4)`
+
+The lab's alerts used to go to a topic on the public `ntfy.sh`. That worked, but the **topic URL
+was the access control** — holding it granted both read and write — so it had to be prompted per
+node, gitignored, and kept out of the containers' `.env`.
+
+Running [[ntfy]] on the orga node inverts the model: `deny-all` by default, `everyone:lab-*:wo`,
+one reading account. The topic names stop being secret, which is the whole payoff — **the senders
+need no credential at all**, so the alert target becomes ordinary registry data (`ntfy_alert_url`)
+rendered into the systemd units, and three env-file keys disappear.
+
+Two things make this a decision rather than a swap:
+
+- **It accepts a new single point of failure to remove a third party.** If orga is down, no alert
+  from any machine reaches anyone — pve's and media's included. The README says so in as many
+  words, which is the right way to ship a trade-off.
+- **The server's own state is declared, not preserved.** The admin account is re-applied from
+  `.env` on every start, so `auth.db` holds nothing reproducible and `/srv/orga/ntfy` is left out
+  of the backup on purpose. Compare [[Yuvomi]], whose database is the one thing that cannot be
+  rebuilt — the same node now holds both a pet database and a deliberately disposable service.
+
+The iOS carve-out is instructive too: `NTFY_UPSTREAM_BASE_URL` is the one setting that would leak
+message metadata to `ntfy.sh`, it exists only so iPhones can wake, and it is omitted with the
+consequence named. Self-hosting held exactly where it could be held.
+
+## Pin everything, and never downwards (2026-12-11)
+
+> `Chore/bump images (#3)` — *"Pin every image exactly; four tags floated until now."*
+
+The forward-only lesson from the 2026-11-08 Jellyfin incident above was already written as a rule;
+this commit finishes applying it. `seerr:latest`, `autopulse:latest`, `postgres:18-alpine` and
+`traefik:v3.7` all moved to exact releases, closing a recorded finding
+([[Home lab open questions]] 10) and the compose file's own `TODO (M4)`.
+
+The reasoning attached to `autopulse` is the transferable part: upstream's `latest` is a build of
+`main`, **not a release**, so "latest" was never the conservative choice it looks like. The commit
+also records what it checked rather than only what it changed — that Immich v3.4.2's upstream
+compose leaves the pg14 and Valkey digests untouched, and that gluetun was already current.
+
 ## Toolchain churn, resolved by simplifying (2026-11-04)
 
 Four commits in one day: `Declare the control-machine toolchain in a flake; drop the .pyenv hack`
@@ -162,5 +203,5 @@ single control machine, and removed. The final commit in the whole history is in
 
 ## See also
 
-[[Home lab]] · [[Media VM]] · [[Hermes VM]] · [[NetBird VM]] · [[Deck Lotus]] ·
-[[Home lab open questions]] · [[Home lab repository]]
+[[Home lab]] · [[Media VM]] · [[Hermes VM]] · [[NetBird VM]] · [[Deck Lotus]] · [[Yuvomi]] ·
+[[ntfy]] · [[Home lab open questions]] · [[Home lab repository]]

@@ -79,6 +79,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Deck Lotus]] — the household card collection on the orga VM.
 - [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry.
   Deployed 2026-12-07; adoption unproven.
+- [[ntfy]] — the lab's own push server on the orga VM; every alert goes to it.
+  Deployed and healthy 2026-12-11; phone subscription unverified.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass

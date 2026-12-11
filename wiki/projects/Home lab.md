@@ -2,7 +2,7 @@
 title: Home lab
 type: project
 created: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-11
 tags: [home-lab, proxmox, ansible, debian, infrastructure, self-hosting]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -69,7 +69,14 @@ Exercised twice on 2026-12-07, which is the clearest demonstration of the claim 
 `yuvomi: orga` and `vault: hermes` were each a single line, and both names existed after one
 `dns/deploy.yml` — no zone file, no second place to edit. As of 2026-12 the map holds
 `jellyfin`, `prowlarr`, `sonarr`, `radarr`, `bazarr`, `sabnzbd`, `seerr`, `autopulse` and
-`immich` on media, `decklotus` and `yuvomi` on orga, `vault` on hermes, and `home-assistant`.
+`immich` on media, `decklotus`, `yuvomi` and `ntfy` on orga, `vault` on hermes, and
+`home-assistant`.
+
+**And bounded on 2026-12-11, which is worth more than a third confirmation.** `ntfy: orga` really
+was one registry line for the *name* — but the service it names also needed `/etc/hosts` pins on
+pve, media and orga, because an alert path must not depend on the [[DNS VM]] and pve knows no lab
+names at all. So the claim is exact as stated and no wider than stated: one line buys a DNS record,
+not reachability under every failure mode a service may need. See [[ntfy]].
 
 ## The control machine
 
@@ -147,8 +154,13 @@ Vault; secrets are prompted interactively or restored from backup.
 | hermes whole VM | NAS via Proxmox `vzdump` | 03:30 pve time | `keep-daily=3` |
 | dns, netbird | *nothing* — by design | — | — |
 
-Failures alert to an **ntfy** topic. `keep-daily` counts backup *days*, not calendar days, so
-three failed nights still leave three good images — a thoughtful detail.
+Failures alert to the lab's **own [[ntfy]] server** on the orga node (topic `lab-alerts`), as of
+2026-12-11 — until then they went to a topic on the public `ntfy.sh` whose secret URL was prompted
+per node. `keep-daily` counts backup *days*, not calendar days, so three failed nights still leave
+three good images — a thoughtful detail.
+
+The new arrangement has one cost the repo states plainly: **an orga outage silences every alert in
+the lab**, pve's and media's included, because the server that would report them runs on orga.
 
 The orga job now archives two databases with **two different mechanisms**, because they are not
 interchangeable: Deck Lotus is copied by the host with SQLite's online-backup API, while
@@ -161,6 +173,6 @@ once ([[Home lab open questions]]).
 
 ## See also
 
-[[Hermes VM]] · [[Media VM]] · [[Deck Lotus]] and [[Yuvomi]] (orga VM) · [[DNS VM]] ·
+[[Hermes VM]] · [[Media VM]] · [[Deck Lotus]], [[Yuvomi]] and [[ntfy]] (orga VM) · [[DNS VM]] ·
 [[NetBird VM]] · [[Home lab decisions]] · [[Home lab open questions]] ·
 [[Home lab repository]] · [[Dotfiles]] (the control machines) · [[About Keven]]

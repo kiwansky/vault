@@ -2,7 +2,7 @@
 title: Media VM
 type: project
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-11
 tags: [home-lab, media, docker, jellyfin, immich, traefik, smb]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -14,21 +14,30 @@ Traefik. Cattle — rebuildable, with application data restored from NAS backups
 
 ## Services
 
+Versions as of commit `7464bed` (2026-12-11); the 2026-12-11 bump pinned every tag exactly, so
+nothing in this table floats any more.
+
 | Service | Image | Role |
 |---|---|---|
-| traefik | `traefik:v3.7` | sole ingress; 80 → 443, wildcard cert via DNS-01/IONOS |
-| jellyfin | LSIO `12.4ubu2604-ls58` | media server |
-| sonarr / radarr | LSIO pinned | TV / film automation |
-| prowlarr | LSIO pinned | indexer aggregation |
-| bazarr | LSIO `v1.6.2-ls371` | subtitles |
-| sabnzbd | LSIO `5.1.3-ls280` | usenet — **inside the VPN netns** |
+| traefik | `traefik:v3.8.2` | sole ingress; 80 → 443, wildcard cert via DNS-01/IONOS |
+| jellyfin | LSIO `12.4ubu2604-ls63` | media server |
+| sonarr | LSIO `4.0.20.3014-ls8` | TV automation |
+| radarr | LSIO `7.0.3.10918-ls330` | film automation |
+| prowlarr | LSIO `3.1.0.5799-ls172` | indexer aggregation |
+| bazarr | LSIO `v1.6.2-ls376` | subtitles |
+| sabnzbd | LSIO `5.1.3-ls285` | usenet — **inside the VPN netns** |
 | vpn | `qmcgaw/gluetun:v3.41.3` | OpenVPN kill-switch |
-| seerr | `ghcr.io/seerr-team/seerr:latest` | request portal (**unpinned**) |
-| autopulse | `ghcr.io/dan-online/autopulse:latest` | library-change → Jellyfin rescan (**unpinned**) |
-| postgres | `postgres:18-alpine` | autopulse's DB only; internal network |
-| immich-server / -machine-learning | `v3.4.0` | photos + CLIP/face ML |
+| seerr | `ghcr.io/seerr-team/seerr:v3.5.2` | request portal |
+| autopulse | `ghcr.io/dan-online/autopulse:v2.1.0` | library-change → Jellyfin rescan |
+| postgres | `postgres:18.7-alpine` | autopulse's DB only; internal network |
+| immich-server / -machine-learning | `v3.4.2` | photos + CLIP/face ML |
 | immich-postgres | digest-pinned pg14 + VectorChord | Immich's own DB |
 | immich-redis | Valkey 9, digest-pinned | Immich job queue, **no volume** |
+
+**The 2026-12-11 bump carried two major upgrades**, both onto .NET 10: prowlarr 2.7 → 3.1 and
+radarr 6.4 → 7.0. Given the forward-only migration rule below, these are the two services with no
+way back other than a restore — worth remembering if either misbehaves. `autopulse` moved off
+`latest` for a reason worth keeping: upstream's `latest` is a build of `main`, not a release.
 
 **Traefik is the only container publishing ports.** Every UI is `https://<service>.iwansky.dev`
 on one wildcard certificate declared on the entrypoint's default TLS, so no router needs its own
@@ -99,9 +108,18 @@ the surviving canary from the NFS incident, now protocol-agnostic. It logs to
 Blind spot: it **exits 0 whenever Jellyfin is not running**, so a Jellyfin outage also blinds the
 canary.
 
+Since 2026-12-11 both this canary and `media-backup-alert.service` report to the lab's own
+[[ntfy]] on the orga node instead of a `ntfy.sh` topic, and they take the target from their own
+systemd units (rendered from the registry) rather than from `/etc/media-backup.env` — that file now
+holds only the Jellyfin API key. The alert `curl` gained `-f`, so a refused or failed post fails
+the unit instead of passing silently. The new dependency: **if the orga node is down, this node's
+alerts reach nobody.**
+
 ## Fragilities
 
-- **Unpinned images:** `seerr:latest` and `autopulse:latest` can change under a `compose pull`.
+- ~~**Unpinned images:** `seerr:latest` and `autopulse:latest` can change under a `compose pull`.~~
+  **Resolved 2026-12-11** (`8c83175`): both are pinned to releases, as is the Traefik tag that
+  carried a `TODO (M4)`. No image on this node floats any more.
 - **Jellyfin/*arr databases migrate forward only** — never pin to an older tag than what runs
   (2026-11-08: Jellyfin 12.4 → 10.9.7 could not open its database).
 - **Immich's version coupling is manual**: server, machine-learning and the digest-pinned pg14

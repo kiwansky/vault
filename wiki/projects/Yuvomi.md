@@ -2,7 +2,7 @@
 title: Yuvomi
 type: project
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-11
 tags: [home-lab, orga, yuvomi, household, tasks, meal-planning, calendar, sqlcipher, traefik]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -32,9 +32,12 @@ household mattered more than best-of-breed per module.
 Joins the existing `proxy` network beside [[Deck Lotus]] and the node's Traefik, reusing that
 wildcard certificate — no new ACME order.
 
-- **yuvomi** `ghcr.io/ulsklyc/yuvomi:2.98.0@sha256:de4b4595…` — pinned to the release **and** the
-  digest of its multi-arch index (2.98.0, 2026-12-02, tag `v2.98.0`, commit `1207e54`). Runs as
-  `1000:1000`, publishes no port, reached only through Traefik.
+- **yuvomi** `ghcr.io/ulsklyc/yuvomi:2.99.0@sha256:8201cd7e…` — pinned to the release **and** the
+  digest of its multi-arch index (2.99.0, 2026-12-07, tag `v2.99.0`, commit `5305e44`). Runs as
+  `1000:1000`, publishes no port, reached only through Traefik. Bumped from 2.98.0 in commit
+  `8c83175` (2026-12-11) and **confirmed live** — the API's own `openapi.json` reports `2.99.0`.
+  Forward-only: an older Yuvomi refuses to start on a database a newer one has opened, so the way
+  back after a bad update is the pre-update backup, never an older tag.
 - State in two bind mounts: `/srv/orga/yuvomi:/data` (the database) and
   `/srv/orga/yuvomi-backups:/backups` (the app's own dumps). Node-local, **never on the NAS** —
   SQLite on a network filesystem corrupts.
@@ -56,7 +59,7 @@ the service block is really unset in the app rather than silently inherited.
 | `SESSION_SECURE=true` | the session cookie needs the Secure flag behind HTTPS |
 | `BASE_URL=https://yuvomi.iwansky.dev` | the calendar export feed builds links from it, and passkeys bind to it |
 | `MCP_INTERNAL_BASE_URL=http://127.0.0.1:3000` | the MCP endpoint calls the REST API back; loopback keeps that inside the container instead of out through Traefik |
-| `NOTIFICATION_ALLOW_PRIVATE_NETWORK=true` | lets reminders reach a LAN notification host (ntfy, Gotify, Home Assistant) — it lifts the SSRF guard for channel URLs, so any household admin can point a channel at a LAN address |
+| `NOTIFICATION_ALLOW_PRIVATE_NETWORK=true` | lets reminders reach a LAN notification host — it lifts the SSRF guard for channel URLs, so any household admin can point a channel at a LAN address. **Since 2026-12-11 there is a concrete target**: the lab's own [[ntfy]] runs in this same Compose stack at `http://ntfy:8080`, so a reminder channel needs no DNS and no TLS hop. Still unconfigured — the setting is the permission, not the channel |
 | `MAX_UPLOAD_MB=10` | admits a phone-scanned PDF; each upload is buffered in memory as base64 (×1.4), which a 4 GiB node can afford |
 
 **Documents are kept in the database** (`DOCUMENT_STORAGE_LOCAL_*` deliberately unset), so the
@@ -257,5 +260,5 @@ day-file contract needs no fourth reserved heading.
 
 ## See also
 
-[[Yuvomi for shared calendar, tasks and meals]] · [[Home lab]] · [[Deck Lotus]] ·
+[[Yuvomi for shared calendar, tasks and meals]] · [[Home lab]] · [[Deck Lotus]] · [[ntfy]] ·
 [[Household]] · [[Email, calendar and tasks]] · [[Home lab repository]]

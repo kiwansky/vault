@@ -3226,3 +3226,53 @@ would have missed that.
 
 Pages touched: `journal/2026-12-10.md` (his entry, three prompts ticked, assistant notes),
 [[About Keven]] (hobby list + open question).
+
+## [2026-12-11] ingest | Home lab repository refreshed: 0bf34f4 -> 7464bed
+Pulled `/workspace/homelab` on request (`git pull --ff-only`, fast-forward, read-only clone
+unchanged in that respect). Two new commits, both deployed already, neither previously mentioned:
+
+- `8c83175` (#3) **Chore/bump images.** Every image pinned exactly; four tags floated until now.
+  Traefik v3.7 -> v3.8.2 on both nodes (closes the repo's own `TODO (M4)`), prowlarr 2.7 -> 3.1 and
+  radarr 6.4 -> 7.0 (majors, .NET 10), LSIO rebuilds for sonarr/bazarr/sabnzbd/jellyfin,
+  seerr `latest` -> v3.5.2, autopulse `latest` -> v2.1.0, postgres 18-alpine -> 18.7-alpine,
+  Immich v3.4.0 -> v3.4.2, Yuvomi 2.98.0 -> 2.99.0, Deck Lotus to the 2026-12-10 digest
+  (migrations 027-040).
+- `7464bed` (#4) **The lab runs its own ntfy** at `ntfy.iwansky.dev` (v2.38.4, digest-pinned), a
+  service of the orga stack. Every repo-owned alert (media backup, NAS share check, orga backup,
+  Proxmox vzdump) moves off a secret `ntfy.sh` topic URL onto `lab-alerts`. Access is `deny-all`
+  plus `everyone:lab-*:wo`, so senders need no credential and only the operator's account reads;
+  the server's state is declared from `.env` on every start and is in no backup.
+
+**Verified live rather than assumed:** `https://ntfy.iwansky.dev/v1/health` returns
+`{"healthy":true,"role":"active"}`, the name resolves to `fd9c:bcf1:429a::17` (the orga VM's ULA),
+and Yuvomi's own `openapi.json` reports `2.99.0`. So both commits are deployed, not just merged.
+
+**Secret scan at `7464bed`: clean, tree and full history.** The keyword hits in the diff are
+variable names, `no_log` prompts, `.env.example` keys and prose; nothing credential-shaped has ever
+been added on any branch.
+
+What the refresh actually changed in the vault, beyond version numbers:
+
+- **A recorded finding closed.** [[Home lab open questions]] 10 (`seerr:latest`,
+  `autopulse:latest`) is resolved by #3. Marked closed on that page and on [[Media VM]] rather than
+  deleted, so the arc stays readable.
+- **A vault claim bounded.** [[Home lab]] said adding a service is "one registry line plus a dns
+  deploy". `ntfy: orga` exercised that a third time and also needed `/etc/hosts` pins on pve, media
+  and orga, because an alert path must not depend on the dns VM. The claim is exact as stated and
+  no wider: one line buys a name, not reachability under every failure mode.
+- **Three new risks** (20-22): the alert path now depends on the orga node (documented in the repo,
+  so accepted rather than a discovery); alert delivery is unverified end to end because a
+  write-only topic accepts a post whether or not a phone is subscribed; and anyone on the LAN or
+  NetBird can forge an alert, which is the deliberate price of credential-free senders.
+- **Deployment recorded separately from adoption.** The server is healthy; whether the Android app
+  is subscribed to `lab-alerts` is unknown and is now a question for Keven.
+- **It changes an answer about this agent.** The lab now has a push server that the [[Hermes VM]]
+  can reach, and whose ACL would let it publish without a token - the first push channel the agent
+  could technically use. **Not tested**: a post to a subscribed topic would buzz his phone
+  unannounced, so the page records a reading of the configuration, not a verified capability.
+
+Pages touched: [[ntfy]] (new), [[Home lab repository]] (new SHA, counts, changes-since table,
+secret-scan note), [[Home lab]] (registry map, alert section, bounded claim), [[Media VM]]
+(image table, monitoring path, finding closed), [[Yuvomi]] (2.99.0, concrete notification target),
+[[Home lab decisions]] (two new decisions), [[Home lab open questions]] (findings 10, 20-22,
+questions), [[Hermes VM]] (push channel), `index.md`.

@@ -2,7 +2,7 @@
 title: Hermes VM
 type: project
 created: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-11
 tags: [home-lab, hermes, agent, proxmox-backup, pet, capacity]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -131,7 +131,29 @@ a separate origin has no such worker. `lab_services` gained `vault: hermes` in h
 because this VM's interior is manual by design, so they live only in the nightly image and in the
 runbook.
 
+## A push channel became technically possible on 2026-12-11
+
+Until now this agent has had **no way to reach Keven unprompted** — no Telegram, Discord, Slack,
+mail or notification transport is configured, so everything it produces waits in the WebUI or on
+disk until he opens it. That is why nothing here ever promises a notification, and why the morning
+brief is on demand rather than scheduled.
+
+The [[ntfy]] rollout changes what is *possible*, and nothing yet about what is *configured*:
+
+- The server is **reachable from this VM** — `ntfy.iwansky.dev` resolves to `fd9c:bcf1:429a::17`
+  and its health endpoint answers, checked 2026-12-11.
+- Its ACL is `everyone:lab-*:wo`, so publishing to a `lab-*` topic **requires no credential**. No
+  token would have to be issued or stored for this to work.
+- **An actual publish from here has not been attempted**, deliberately: a message to a subscribed
+  topic buzzes his phone, which is not something to try unannounced. So "Hermes could notify him"
+  is a reading of the configuration, not a verified capability.
+
+Two caveats that survive even if it is wired up: delivery depends on the orga node being up
+([[Home lab open questions]] 20), and it depends on the phone being subscribed, which is itself
+unverified (finding 21). Nothing about this is Ansible-managed on this VM — like the Traefik route
+above, any sender would live only in the image and the runbook.
+
 ## See also
 
-[[Home lab]] · [[Vault dashboard]] · [[Home lab decisions]] · [[Home lab open questions]] ·
-[[About Keven]]
+[[Home lab]] · [[Vault dashboard]] · [[ntfy]] · [[Home lab decisions]] ·
+[[Home lab open questions]] · [[About Keven]]
