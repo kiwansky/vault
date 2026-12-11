@@ -258,7 +258,7 @@ Rules:
 
 | Pattern | Machine / implement | Seat | Pin / other settings |
 |---|---|---|---|
-| Squat | Seated Leg Press (Hammer Strength) | 6 | 10 kg pin steps + 2 × 2.5 kg add-ons |
+| Squat | Leg Press (Hammer Strength) | 6 | 10 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Hinge | Pull Through (Cable) | — | cable at **knee height**; straight bar, normal grip; 1.25 kg stack steps |
@@ -357,6 +357,21 @@ collapse to 3. The add-ons are the difference between double progression working
 lurching between loads that are too easy and too hard.
 
 Also still unknown: whether anything finer than 2.5 kg exists anywhere in the gym.
+
+**`plan.json` kept the pre-add-on increments for two weeks — corrected 2026-12-11.** The paragraph
+above was written on 2026-12-05 and settled that the add-ons make 2.5 kg available on the leg
+press, chest press and seated row. The machine-readable mirror was never updated: it still carried
+the bare pin steps (`7.0` on both upper-body machines, `10.0` on the leg press and calf raise), so
+every load the dashboard proposed for those four slots was a whole pin step. On a seated row at
+40 kg that is 47 kg, a +17.5 % jump the page explicitly warns against — *"use the add-ons rather
+than jumping a pin step"*.
+
+Now `2.5` upper body and `5.0` lower body, which is what both this page and the plan's progression
+section always said. The lesson is about the failure mode, not the numbers: **a reasoned
+correction written only in prose leaves the tooling computing from the superseded figure, and the
+tool's output looks authoritative either way.** When a measurement changes a rule, change
+`plan.json` in the same pass — the page says "keep the two in sync" and this is what the drift
+costs.
 
 **Finer steps do exist — 2026-12-05.** The cable tower used for triceps pushdowns moves in
 **1.25 kg** steps (logged loads 16.25 and 18.75 kg). So increment granularity varies by equipment
@@ -681,6 +696,15 @@ the increment step, which did not answer "what am I lifting right now?".
 - at the top of the range but RPE ≥9 → **hold and consolidate**
 - otherwise → **same load, add a rep**
 - never logged → **ramp to a working load** (no invented starting number)
+
+> **The code disagreed with the second rule until 2026-12-11.** `prescribe()` tested
+> `max(rpe) <= 8.0`, so it held the load from RPE 8.5 upward while this page and `plan.json`
+> both put the cut at 9 (RPE 8.5 is 1.5 RIR, which satisfies "≤2 RIR"). The gap caught exactly
+> the half-steps a verbal *"1–2 reps left"* gets logged as — found on a seated row at
+> 40 kg × 10/10/10 @8.5, where the tool said repeat and the rule said add load. Now `< 9.0`.
+> Worth knowing for the rows logged before that date: no wrong load was ever lifted, but any
+> *recommendation* for a top-of-range set logged at RPE 8.5 or 8.75 was one session too
+> conservative.
 
 It also reports **which cardio session type is still owed this week**, bounded by heart rate
 rather than by feel: a logged session counts as *hard* if its duration-weighted mean HR exceeds

@@ -3410,3 +3410,31 @@ rope. The drop is the handle, not a regression.
 Pages touched: [[Training plan]] (registry row, new dated section under the measurement
 conventions), `data/training/plan.json` (`equipment.settings`), and the 2026-12-11 row notes in
 `data/training/sessions.csv`.
+
+## [2026-12-11] decision | Two progression bugs found mid-session: RPE cut and stale increments
+Logging workout A exposed a disagreement between the plan and the tool that computes from it.
+Both were fixed and both are recorded on [[Training plan]].
+
+1. `dashboard.py prescribe()` tested `max(rpe) <= 8.0` for "effort low enough to add load", while
+   the page and `plan.json` put the cut at RPE 9 ("<=2 RIR"; 8.5 is 1.5 RIR). The gap caught
+   exactly the half-steps a verbal "1-2 reps left" gets logged as. Found on Seated Row
+   40x10/10/10 @8.5: the tool said repeat, the rule said add load. Now `< 9.0`. No wrong load was
+   ever lifted - the defect was in recommendations, which were one session too conservative.
+
+2. `plan.json`'s `increment_kg` still carried the bare pin steps (7.0 chest press and seated row,
+   10.0 leg press and calf raise) from 2026-12-05, although the SAME DAY's reasoning established
+   that the 2x2.5 kg add-ons make 2.5 kg available on those machines and the page says to use them
+   rather than jump a pin step. Every load the dashboard proposed for those four slots was a whole
+   pin step: 47 kg off a 40 kg seated row, +17.5 %. Now 2.5 upper body, 5.0 lower body.
+
+The second is the more general lesson, and it is why both were worth a log entry: a reasoned
+correction written only in prose leaves the machine-readable mirror computing from the superseded
+figure, and the tool's output looks authoritative either way. The page already said "keep the two
+in sync"; this records what the drift cost.
+
+Also: the registry table named the squat machine "Seated Leg Press (Hammer Strength)" while the
+series is logged as "Leg Press (Hammer Strength)". Unified to the logged name, since wikilink-style
+near-duplicates in an exercise name fork the history.
+
+Pages touched: [[Training plan]] (progression section, increment section, registry row),
+`data/training/plan.json`, `/workspace/tools/dashboard.py`.

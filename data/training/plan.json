@@ -64,7 +64,7 @@
           5,
           8
         ],
-        "increment_kg": 10.0,
+        "increment_kg": 5.0,
         "muscles": "quads, glutes, core (isometric)"
       },
       {
@@ -82,7 +82,7 @@
           5,
           8
         ],
-        "increment_kg": 7.0,
+        "increment_kg": 2.5,
         "muscles": "chest, front delts, triceps"
       },
       {
@@ -100,7 +100,7 @@
           6,
           10
         ],
-        "increment_kg": 7.0,
+        "increment_kg": 2.5,
         "muscles": "lats, mid back, rhomboids, biceps"
       },
       {
@@ -151,7 +151,7 @@
           10,
           15
         ],
-        "increment_kg": 10.0,
+        "increment_kg": 5.0,
         "muscles": "calves"
       },
       {
