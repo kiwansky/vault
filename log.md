@@ -3586,3 +3586,30 @@ spread is 0.3-0.7 kg. The row stands as measured and is no longer a suspected ty
 Pages touched: [[Training plan]] (session-length open item), [[Fitness and health]] (vegetarian
 list, new section on the two Rocka lines), `data/chores/activities.json`,
 `data/nutrition/foods.json`.
+
+## [2026-12-11] journal | The 2026-12-08 pot closes out at exactly 8 portions
+Last portion eaten and logged (11 g, estimated). The batch's denominator is now confirmed from
+both ends and the question is closed.
+
+What made it worth raising: the logged portions summed to 5 (2 on 12-08, 2 on 12-10, 1 now)
+against the "ziemlich genau 8 Portionen" he read off the pot on 12-10 - and that yield is exactly
+what had lifted both earlier rows from guessed to estimated. The gap had two readings with very
+different consequences: either ~3 portions went unlogged, in which case 8 holds, or the pot
+yielded ~5, in which case the whole-pot 88 g divides by 5 and every row from the batch was ~13 g
+per day too low. Logged the new row as `guessed` and asked rather than picking one.
+
+He answered: Fabiola Papke ate 3. So 5 + 3 = 8, the yield is corroborated by the portion count
+rather than only by his estimate, and today's row was amended back up to `estimated` - the same
+standing as the other two, not a downgrade.
+
+The generalisable part, and it is the second time this batch has paid out: a portion-counted
+batch is self-auditing, because the portions eaten accumulate toward a yield that was stated
+once. That only works if every portion is logged AND the yield is written down as a number rather
+than folded into the grams. A row that had simply carried a plausible 22 g with no stated
+denominator would have made this arithmetic impossible to run.
+
+Worth noting for future batch rows: household members eating from the same pot is now a known
+source of the discrepancy, so the question to ask is "did anyone else eat from it", not "did you
+mis-estimate the yield".
+
+Pages touched: none - this is a data correction with its reasoning, and the rows carry it.
