@@ -59,7 +59,7 @@ the service block is really unset in the app rather than silently inherited.
 | `SESSION_SECURE=true` | the session cookie needs the Secure flag behind HTTPS |
 | `BASE_URL=https://yuvomi.iwansky.dev` | the calendar export feed builds links from it, and passkeys bind to it |
 | `MCP_INTERNAL_BASE_URL=http://127.0.0.1:3000` | the MCP endpoint calls the REST API back; loopback keeps that inside the container instead of out through Traefik |
-| `NOTIFICATION_ALLOW_PRIVATE_NETWORK=true` | lets reminders reach a LAN notification host — it lifts the SSRF guard for channel URLs, so any household admin can point a channel at a LAN address. **Since 2026-12-11 there is a concrete target**: the lab's own [[ntfy]] runs in this same Compose stack at `http://ntfy:8080`, so a reminder channel needs no DNS and no TLS hop. Still unconfigured — the setting is the permission, not the channel |
+| `NOTIFICATION_ALLOW_PRIVATE_NETWORK=true` | lets reminders reach a LAN notification host — it lifts the SSRF guard for channel URLs, so any household admin can point a channel at a LAN address. **Used as of 2026-12-11**: a notification channel points at the lab's own [[ntfy]] at `http://ntfy:8080` (same Compose stack, so no DNS and no TLS hop) on topic `lab-family`, which is how reminders now reach his phone |
 | `MAX_UPLOAD_MB=10` | admits a phone-scanned PDF; each upload is buffered in memory as base64 (×1.4), which a 4 GiB node can afford |
 
 **Documents are kept in the database** (`DOCUMENT_STORAGE_LOCAL_*` deliberately unset), so the

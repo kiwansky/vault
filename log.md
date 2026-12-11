@@ -3300,3 +3300,56 @@ standing rule stands: never promise him a notification.
 
 Pages touched: [[ntfy]] (fragility 3 and its open question), [[Home lab open questions]]
 (finding 21 closed, question answered), [[Hermes VM]] (push-channel caveats narrowed), `index.md`.
+
+## [2026-12-11] ingest | Per-app ntfy notifications configured; two new findings
+Keven reported that he has set up the remaining senders against the lab's [[ntfy]], one day after
+the server went up: Sonarr/Radarr/Prowlarr via *Settings -> Connect*, Bazarr via Apprise
+(`ntfys://`), Seerr, Jellyfin via the Webhook plugin -> `lab-media`; [[Yuvomi]] via a notification
+channel at `http://ntfy:8080` -> `lab-family`. Closes the open question raised the same morning.
+
+**Closed his own open item on Seerr.** He noted he was unsure whether his version has an ntfy
+agent. It does: upstream PR #1599 added a native one (merged 2025-05, released), so the pinned
+v3.5.2 offers *Settings -> Notifications -> ntfy.sh* with server, topic, tags and priority. No
+webhook workaround needed.
+
+Two findings came out of checking what a rebuild does to this, which is the part nobody would
+check later:
+
+- **Finding 23 (new): the Jellyfin Webhook plugin's config is in no backup.** Not a guess - his own
+  `backup.sh` states it as verified: *"Jellyfin's own backup does NOT include plugin data (verified:
+  0 plugin files in the archive, no plugin toggle in its manifest)"*, and the script compensates for
+  exactly ONE plugin by name (`Jellyfin.Plugin.JellyfinEnhanced.xml`). So a media rebuild returns
+  with Jellyfin notifications silently absent, the failed-sign-in alert included. Suggested fix is
+  one line of scope: back up the whole `plugins/configurations` directory. The plugin's exact
+  filename is INFERRED from standard Jellyfin layout, not read off the node; the backup exclusion is
+  the verified half, and it is the half that matters.
+- **Finding 24 (new): every per-app notification is unmanaged state with no test.** These live in
+  each app's own UI, so no playbook creates them and no scenario covers them - same category as the
+  [[NetBird VM]] dashboard. Filed with a per-sender survival table on the [[ntfy]] page: the *arr
+  apps' and Bazarr's settings ride in the databases that need a HAND restore, Seerr's are in the
+  `settings.json` that `backup.sh` copies, Yuvomi's are in its SQLCipher dump, Jellyfin's are
+  nowhere.
+- **Existing finding 3 widened** rather than duplicated: a media rebuild that skips the manual *arr
+  restore now also loses the health-issue notifications, so the thing that would report a problem
+  is itself missing.
+
+Also recorded: keeping `lab-alerts` separate from `lab-media` is what makes the scheme work (a
+quiet channel is informative, a merged one is not), and `lab-media` only stays useful if Grab and
+Import stay off - those fire per episode while Health Issue fires twice a month.
+
+**Noted as unverifiable rather than assumed.** `everyone:lab-*:wo` is write-only: this agent can
+publish but cannot read a topic, only his account can. So all of the above rests on his report and
+no probe from this VM can confirm it - stated on the page instead of being quietly treated as
+checked.
+
+**A standing fact changed, and memory was corrected.** Reminders now reach him from Yuvomi, the
+system that owns tasks and appointments - so reminding him is explicitly NOT this agent's job, or
+one reminder arrives twice from two sources. The remainder worth a Hermes topic is narrow: failure
+states only this VM knows about (a cron job that errored, a broken vault push), never briefs or
+logged numbers. Memory's "Yuvomi could push but zero channels configured" was stale and is fixed;
+"Hermes has no push channel" stands.
+
+Pages touched: [[ntfy]] (topics table, chatter tuning, where-the-config-lives + survival table,
+unverifiability section, open questions), [[Home lab open questions]] (findings 23-24, finding 3
+widened, question closed), [[Media VM]] (app notifications), [[Yuvomi]] (channel in use),
+[[Hermes VM]] (reminders are Yuvomi's job; what a Hermes topic should carry).

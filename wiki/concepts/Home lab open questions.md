@@ -36,6 +36,11 @@ asserts the expected state, or a monitor on `/api/auth/config`.
 through their own UIs, plus the Jellyfin API key, `vpn.conf` and the Immich dump setting. An
 operator who stops after `configure.yml` gets a green run and a hollow library.
 
+*Widened 2026-12-11:* since the [[ntfy]] rollout the same gap also takes the **application
+alerting** with it. The *arr apps' ntfy connections live in the databases that need the hand
+restore, so a skipped restore now loses the health-issue notifications too — and the thing that
+would have told you something is wrong is itself the thing that is missing.
+
 **4. The 772-line NFS→SMB diagnosis is only in git history.**
 `media/README.md` was deleted in commit `fb3c46f`, yet a dozen comments across the compose file,
 mount units and scripts still point readers at it. Verified recoverable with
@@ -123,13 +128,32 @@ and the phone are proven for all of them, each sender's own path only for orga.
 senders from needing credentials, so this is the deliberate price, not a slip. It means an alert's
 *existence* is trustworthy and its *contents* are not.
 
+**23. The Jellyfin Webhook plugin's config is in no backup, and its loss is silent.** Keven wired
+Jellyfin to `lab-media` on 2026-12-11 through the Webhook plugin. `backup.sh` records as verified
+that *"Jellyfin's own backup does NOT include plugin data (verified: 0 plugin files in the archive,
+no plugin toggle in its manifest)"* — and the script compensates for exactly **one** plugin, by
+name (`Jellyfin.Plugin.JellyfinEnhanced.xml` plus that plugin's data dir). So a media rebuild
+restores everything else and comes back with Jellyfin notifications simply absent, including the
+failed-sign-in alert. *Cheapest fix: widen `svc_jellyfin_enhanced()` to the whole
+`plugins/configurations` directory, which is small XML/JSON either way.* The plugin's exact
+filename is inferred from standard Jellyfin layout, not read off the node; the backup exclusion is
+the verified half.
+
+**24. Every per-app notification is unmanaged state with no test.** The `lab-media` and
+`lab-family` senders live in each application's own UI, so no playbook creates them, no scenario
+script covers them, and a fresh app comes up silent. Same category as the [[NetBird VM]] dashboard
+(finding 8) — acceptable, but it should be a known category rather than a surprise. See [[ntfy]]
+for the per-sender survival table.
+
 ## Questions for Keven
 
 - ~~Is the ntfy app on the phone actually subscribed to `lab-alerts`?~~ **Answered 2026-12-11:**
   yes, tested by Keven, the alert arrived (finding 21). Follow-up worth one check some day: the
   media node's and pve's senders use different mechanisms and have not each been fired once.
-- Should [[Yuvomi]] reminders and the [[Media VM]]'s *arr apps be pointed at `lab-family` /
-  `lab-media`? The server supports it; nothing is configured.
+- ~~Should [[Yuvomi]] reminders and the [[Media VM]]'s *arr apps be pointed at `lab-family` /
+  `lab-media`?~~ **Done 2026-12-11**, all of it, in each app's own UI. Two follow-ups it raises:
+  whether the chatty *arr events are off (finding 24's useful half), and the Jellyfin plugin
+  backup gap (finding 23).
 - Should Hermes be given a `lab-*` topic to push to? See [[Hermes VM]] — it would be the agent's
   first push channel, and it is currently neither configured nor tested.
 - Mirror the deleted `media/README.md` NFS diagnosis into the vault?

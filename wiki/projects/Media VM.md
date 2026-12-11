@@ -115,6 +115,13 @@ holds only the Jellyfin API key. The alert `curl` gained `-f`, so a refused or f
 the unit instead of passing silently. The new dependency: **if the orga node is down, this node's
 alerts reach nobody.**
 
+**The applications on this node also notify now, on a separate topic.** Keven configured
+Sonarr/Radarr/Prowlarr (*Settings → Connect*), Bazarr (Apprise `ntfys://`), Seerr (its native ntfy
+agent) and Jellyfin (Webhook plugin) to `lab-media` on 2026-12-11. That is deliberately not
+`lab-alerts`: application chatter must not bury an infrastructure failure. **None of it is
+Ansible-managed** — it lives in each app's own database or config, so it is unmanaged state with no
+test, and the Jellyfin half is in no backup at all ([[Home lab open questions]] 23–24).
+
 ## Fragilities
 
 - ~~**Unpinned images:** `seerr:latest` and `autopulse:latest` can change under a `compose pull`.~~

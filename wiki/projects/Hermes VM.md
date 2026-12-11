@@ -154,6 +154,21 @@ the alert chain on 2026-12-11 and the message reached his phone, so the receivin
 hypothetical Hermes push is already known to work. Nothing about this is Ansible-managed on this VM
 — like the Traefik route above, any sender would live only in the image and the runbook.
 
+### Reminders are [[Yuvomi]]'s job, not this agent's
+
+Also on 2026-12-11, Yuvomi gained a notification channel to `lab-family`, so **task and
+appointment reminders now reach his phone from the system that owns those records.** That settles a
+boundary rather than merely adding a feature: this agent reads those records and must not also
+remind him about them, or one reminder arrives twice from two sources — exactly the duplication the
+single-source rule exists to remove (schema, *Single source of truth*).
+
+So the useful remainder for a Hermes topic is narrow, and it is **failure states of things only
+this VM knows about**: a cron job that errored, a vault push that stopped working. Not briefs, not
+recaps, not logged measurements — he abandoned fixed-hour briefs on 2026-12-08 precisely because a
+scheduled summary goes stale, and a push carrying one would repeat that mistake with a vibration
+attached. The honest limit: `OnFailure=` catches a job that *crashed*, never one that never
+started, and an absence check on this VM cannot be run *by* this VM.
+
 ## See also
 
 [[Home lab]] · [[Vault dashboard]] · [[ntfy]] · [[Home lab decisions]] ·
