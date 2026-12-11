@@ -158,7 +158,7 @@
         "slot": 7,
         "pattern": "Core (anti-extension)",
         "role": "accessory",
-        "exercise": null,
+        "exercise": "Captain's Chair Leg Raise",
         "examples": [
           "cable crunch",
           "plank",
@@ -171,7 +171,7 @@
           15
         ],
         "increment_kg": 2.5,
-        "note": "Prefer the cable crunch: it can be progressed with load. If a plank is used instead, record seconds rather than reps."
+        "note": "Chosen 2026-12-11, filling the plan's last unassigned slot. CAPTAIN'S CHAIR (vertical knee raise station): forearms on the pads, back against the pad - NOT a free hang. Agreed as Hanging Leg Raise first and corrected the same minute when he sent a photo of the station; the two are different exercises and must not share a series. BODYWEIGHT: logged as BWxreps, so load is 0 and e1RM is meaningless - the rep count is the whole signal. Progression is reps to 15, then a dumbbell between the feet (increment_kg applies only from that point). Cue, and it decides what this trains: the PELVIS MUST CURL OFF THE BACK PAD at the top. The back support makes it easy to lift the legs from the hip alone, which is hip-flexor work with the trunk braced and leaves the anti-extension slot functionally empty. Knee-raise variant is fine; log it as such."
       }
     ],
     "B": [

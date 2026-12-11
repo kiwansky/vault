@@ -3438,3 +3438,26 @@ near-duplicates in an exercise name fork the history.
 
 Pages touched: [[Training plan]] (progression section, increment section, registry row),
 `data/training/plan.json`, `/workspace/tools/dashboard.py`.
+
+## [2026-12-11] decision | A's core slot filled: Captain's Chair Leg Raise
+The plan's last unassigned slot closed. Keven asked for alternatives to the cable crunch, chose a
+hanging leg raise, then sent a photo of the station he was at - a captain's chair (forearm pads,
+back pad, footplates), not a free hang. Corrected before anything was logged.
+
+The reusable lesson is the correction, not the choice: an exercise agreed in words is not the
+exercise until the equipment is seen. Hanging and captain's chair are used interchangeably in
+conversation but are different exercises, and one name over both would fork the series exactly as
+two machines would.
+
+It also retires the argument that selected it. The hanging variant was picked because ~4 years of
+bouldering mean grip and hang time are not his limiter - the usual reason the movement fails for
+beginners. On a captain's chair the forearms rest on pads, so that advantage is simply unused. A
+later session should not cite the bouldering reasoning for this slot.
+
+Logged as bodyweight (BWxreps, load 0): e1RM and PR calls are meaningless, the rep count is the
+whole signal. Progression is reps to 15, then a dumbbell between the feet. Form cue recorded
+because it decides what the exercise trains: the pelvis must curl off the back pad at the top -
+a supported back makes hip-flexor-only reps easy, which would leave the anti-extension slot
+nominally filled and functionally empty.
+
+Pages touched: [[Training plan]] (core section rewritten, registry row), `data/training/plan.json`.

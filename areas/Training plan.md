@@ -270,6 +270,7 @@ Rules:
 | Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
 | Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; 1.25 kg stack steps |
 | Calves | Calf Raise (Leg Press, Hammer Strength) | 14 | balls of feet on plate; same machine as Squat but **seat 14, not 6** |
+| Core (anti-extension) | Captain's Chair Leg Raise | — | **bodyweight** (logged `BW×reps`); vertical knee-raise station, forearms on the pads, back against the pad; progression is reps first, then a dumbbell between the feet |
 | Core (anti-rotation) | Pallof Press *(preferred)* / Suitcase Carry | — | Pallof: cable at chest height. Carry: single dumbbell, **metres per side**, not reps |
 
 Three measurement conventions in that table are load-bearing, because getting them wrong changes
@@ -467,6 +468,44 @@ Two patterns rather than one exercise, because they do different jobs:
 
 Conventional crunches are not wrong, just harder to progress — past a point the only lever left is
 adding reps, which runs out quickly.
+
+### The A core slot is filled: Captain's Chair Leg Raise — 2026-12-11
+
+**The plan's last unassigned slot.** The template nominated the cable crunch because load is
+progressible; Keven asked what else would work, chose a hanging leg raise, and then sent a photo
+of the station he was standing at — a **captain's chair** (vertical knee-raise frame: forearms on
+pads, back against a pad, footplates to step up). Not a free hang.
+
+**The correction matters more than the choice, and it is the reusable part: an exercise agreed in
+words is not the exercise until the equipment is seen.** Hanging and captain's chair train the
+same pattern and are commonly used interchangeably in conversation, but they are different
+exercises — different shoulder and lat involvement, different stability demand, different
+progression ceiling. Logged under one name they would fork the series exactly as two machines
+would. The photo arrived within the minute, so nothing was logged wrong; had he simply done it,
+the row would have read as a hang forever.
+
+**It also retires the reason the exercise was picked.** The hanging variant was argued for
+specifically because ~4 years of bouldering 3×/week ([[Bouldering]]) mean grip and hang time are
+not his limiter, which is what makes the movement fail for most beginners. On a captain's chair
+the forearms rest on pads and grip never enters it — so the advantage is simply unused. That is
+not an argument against the station; it is a note that the justification on this page no longer
+transfers, and a later session should not cite it.
+
+Consequences for the series, all applied:
+
+- **Bodyweight, so it is logged `BW×reps` and load is 0.** e1RM, PR calls and load-progression are
+  meaningless here — **the rep count is the entire signal**, the same exception already carried by
+  the suitcase carry (metres) and a plank (seconds).
+- **Progression is reps to the top of 10–15 first, then a dumbbell held between the feet.**
+  `increment_kg` applies only once external load starts.
+- **The form cue is stricter on this station than on a bar, not looser: the pelvis must curl off
+  the back pad at the top.** A supported back makes it easy to raise the legs from the hip alone,
+  which is hip-flexor work with the trunk braced — it would leave the anti-extension slot
+  nominally filled and functionally empty, the same failure the slot was created to avoid. The
+  knee-raise variant is fine and is logged as such.
+
+The ab machine remains a legitimate choice for *this* slot — unlike in workout B, where it cannot
+substitute (see above).
 
 **The ab machine is not a substitute for the Pallof press — asked and answered 2026-12-07.** He
 asked mid-session whether the B core slot could be done on the ab crunch machine. It cannot, and
