@@ -758,6 +758,46 @@ Rotation comes from the `workout` column in `sessions.csv`, so log with `--worko
 The HTML page is self-contained (no network, no JS) and safe to open from the filesystem or
 serve. It renders only logged data and states plainly when the baseline is missing.
 
+### Charts: the gate is the feature — 2026-12-11
+
+Series that change over time are drawn as inline SVG (`tools/charts.py`). Inline SVG rather than
+a charting library because it needs no JavaScript at all, so the standalone file keeps its
+self-contained guarantee and the file, the served page and a PDF export render identically.
+Keven allowed JavaScript when he asked for this; none was needed.
+
+**The module's main job is refusing to draw.** A line through two points is indistinguishable
+from a trend, which is exactly the claim this page forbids for the first 3–4 weeks — early
+numbers rise partly from adaptation and partly from effort calibration improving, and the two
+look identical in the data. So a chart needs **5 observations spanning 6 days**, and below that
+the page prints *why* there is no chart instead of nothing: an absent chart and a broken one look
+the same otherwise.
+
+On the day it was built, that gate did most of the work — two of four charts correctly refused:
+
+| Chart | State on 2026-12-11 |
+|---|---|
+| Bodyweight, daily | **drawn** — 7 readings, with the weekly average dashed over the daily dots |
+| Protein per day | **drawn** — 7 days against the derived band |
+| Estimated 1RM per exercise | **refused** — best lift has 2 sessions |
+| Mean HR per cardio session | **refused** — 2 sessions |
+
+Four conventions carried over from the `data/` rules, because a chart can launder away exactly
+the caveats the columns exist to preserve:
+
+- **A soft row must look soft.** `confidence` is rendered as fill — hatched for guessed or
+  estimated — so a chart cannot present a guess at the same visual weight as a weighed figure.
+- **A period still being reported is not a low reading.** Today's protein bar is drawn open and
+  dashed; a solid short bar would read as a collapse rather than as a day in progress.
+- **The target band is per-day, not a constant line**, recomputed from that week's bodyweight
+  average. A week with no bodyweight shows a gap in the band rather than carrying the last one
+  forward.
+- **e1RM is not plotted where it is meaningless**: sets above 12 reps are excluded, and lifts
+  whose reps column holds metres (suitcase carry) are excluded entirely via `NO_E1RM` in
+  `dashboard.py`. That set must be extended whenever a slot adopts metres or seconds.
+
+The bodyweight chart earned its keep immediately: it makes the 2026-12-11 reading of 84.4 kg
+visible as the outlier it is against a series whose day-to-day spread is 0.3–0.7 kg.
+
 **Organised into tabs** (2026-12-05, at his request — the page had grown to seven sections):
 *Next session · Strength · Cardio · Nutrition · Body · Plan*, with the headline cards and the
 baseline warning pinned above the bar so they are visible from every tab. The counter on each tab

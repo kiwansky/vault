@@ -3481,3 +3481,39 @@ Two fixes followed from the first bodyweight row the vault has ever held:
 
 Pages touched: [[Training plan]], `data/training/plan.json`, `/workspace/tools/dashboard.py`,
 `data/training/sessions.csv`.
+
+## [2026-12-11] decision | Dashboard charts, and why most of them refuse to draw
+Keven asked for series that change over time to be visualised "at least where it makes sense".
+The qualifier turned out to be the whole job: on the day it was built, two of the four charts
+correctly declined.
+
+Implemented as inline SVG in a new `tools/charts.py`. He explicitly allowed JavaScript; none was
+needed, and avoiding it keeps the standalone HTML file's self-contained guarantee intact while
+the file, the served page and a PDF export render identically.
+
+The gate: 5 observations spanning 6 days before a trend may be drawn, and a stated reason
+printed instead when the series is shorter - an absent chart is otherwise indistinguishable from
+a broken one. Drawn: bodyweight (7 daily readings, weekly average overlaid) and protein per day
+(7 days against the derived band). Refused: estimated 1RM (best lift has 2 sessions) and mean
+cardio HR (2 sessions). This is the same rule [[Training plan]] already states in words - no
+progress claim is meaningful in the first 3-4 weeks, because adaptation and improving effort
+calibration look identical in the data.
+
+Four `data/` rules had to be carried into the rendering, because a chart can launder away the
+caveats the columns exist to preserve: confidence is drawn as fill (hatched = guessed) so a soft
+row looks soft; today's partial day is an open dashed bar, not a short solid one; the protein
+band is per-day and recomputed, showing a gap where a week has no bodyweight rather than
+carrying one forward; and e1RM is omitted above 12 reps and for lifts whose reps column holds
+metres (NO_E1RM).
+
+Two defects found and fixed while building: the target band was drawn centre-to-centre and so
+stopped half a bar short at each end, reading as though the target did not apply on the first
+and last day; and `vault_server._scan()` had to gain `charts.py`, or the running service would
+have kept serving the previous renderer while the page still looked current.
+
+Side finding, not acted on: the bodyweight chart makes 2026-12-11's 84.4 kg visible as an
+outlier against a series whose day-to-day spread is 0.3-0.7 kg (previous day 82.0). The row
+stands as measured and he was asked to confirm it; nothing was altered.
+
+Pages touched: [[Training plan]] (Dashboard section). Code: `tools/charts.py` (new),
+`tools/dashboard.py`, `tools/vault_server.py`.
