@@ -653,6 +653,33 @@ bend — the plan's cardio section should say *before*, not *on the same day as*
 
 W50 stands at **1 of 2**, with the easy session still owed: 15–30 min **under 129 bpm**.
 
+### W50 closed 2 of 2, and the easy session finally matched its prescription — 2026-12-11
+
+The owed easy session was run straight after Workout A: **25 min treadmill, 5 × 5-min segments,
+5.5 → 6.5 km/h, HR 110 / 110 / 115 / 118 / 120**, duration-weighted mean 115 bpm.
+
+**This is the first easy session that was actually easy**, and it is worth stating against the
+two that were not. On 2026-12-05 an intended easy session ran at HR 165 — his measured threshold
+— because it was prescribed by feel; on 2026-12-07 the hard session was correctly placed but
+there was no easy one. Here every single segment sat under the 129 ceiling with ten beats to
+spare, which is what prescribing by heart rate instead of by feel is for.
+
+Two details worth keeping:
+
+- **He raised the speed within the session and the heart rate stayed in band** — 5.5 km/h at 110
+  to 6.5 km/h at 120. The last two segments are *above* his measured LT1 pace of 6.3 km/h while
+  his HR remained well below the LT1 heart rate of 130. That is the first direct evidence for
+  what *Measured thresholds* predicts in words: the 2025 test predates his cessation by 14
+  months and reads as a **floor**, so his easy pace today is genuinely faster than 6.3 km/h.
+  One session is not a retest, but it points the same way.
+- **Placement after lifting, which the reworded cardio rule permits.** Workout A contains leg
+  press and calf raise; the rule only forbids a hard run *before* leg work, and this was an easy
+  run after it. No deviation to record — exactly the outcome the 2026-12-07 rewording predicted,
+  which is the point of having reworded it rather than treating his schedule as the problem.
+
+W50 therefore closes cardio at **2 of 2**. Strength stands at 2 of 3 with workout B planned for
+Sunday 13 Dec.
+
 ### Week 2026-W49 closed 1 of 2 — recorded, not rolled forward
 
 The first training week ended **Sun 2026-12-06 with one cardio session instead of two**: the

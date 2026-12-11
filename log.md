@@ -3517,3 +3517,31 @@ stands as measured and he was asked to confirm it; nothing was altered.
 
 Pages touched: [[Training plan]] (Dashboard section). Code: `tools/charts.py` (new),
 `tools/dashboard.py`, `tools/vault_server.py`.
+
+## [2026-12-11] journal | W50 cardio closed 2 of 2; the first genuinely easy session
+25 min treadmill after Workout A, five 5-min segments, 5.5 -> 6.5 km/h, HR 110/110/115/118/120,
+duration-weighted mean 115. Every segment under the 129 bpm ceiling.
+
+Two findings, both recorded on [[Training plan]]:
+
+The prescription-by-heart-rate change has now paid off. On 2026-12-05 an intended easy session
+ran at HR 165 - his measured threshold - because it was prescribed by feel. This one sat ten
+beats under the ceiling throughout.
+
+More interesting: he raised the speed through the session while the heart rate stayed in band,
+and the last two segments ran at 6.5 km/h - ABOVE his measured LT1 pace of 6.3 km/h - with HR at
+118-120 against an LT1 heart rate of 130. That is the first direct evidence for what the page so
+far only asserted in words: the 2025-09-09 lab test predates his 2026-11-14 cessation by 14
+months, so its thresholds are a floor rather than current physiology, and his easy pace today is
+faster than the test says. One session is not a retest, but it points the same way.
+
+Placement needed no caveat, which is itself the result: the rule was reworded on 2026-12-07 to
+forbid a hard run BEFORE leg work rather than on the same day, and an easy run after Workout A is
+squarely inside it. The earlier wording would have flagged this as a deviation.
+
+W50: cardio 2 of 2, strength 2 of 3 with workout B planned for Sunday 13 Dec.
+
+The cardio chart added earlier today still refuses to draw at 3 sessions (5 needed), which is the
+gate working as designed rather than a gap.
+
+Pages touched: [[Training plan]] (Cardio section).
