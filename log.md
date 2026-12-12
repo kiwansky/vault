@@ -3709,3 +3709,21 @@ Fixed `check_patch_seams.py` in the `second-brain` skill: it applied markdown ch
 given to it and so reported a confident "no YAML frontmatter" against `foods.json`. A `.json`
 argument is now checked for parse validity instead, other non-markdown files are skipped, and
 SKILL.md says to pass the patched `data/` files too. Verified in both directions.
+
+## [2026-12-12] journal | Dinner row lifted guessed -> estimated on his confirmation
+Asked the two open terms of the dinner row the same evening and both came back confirming the
+assumptions, so **confidence lifted `guessed` -> `estimated`, grams unchanged at 37.7 g**:
+
+- **The batch filled '~8' wraps** - his own count, where the row had been resting on my forward
+  inference from the pack size. This is the term that scales the entire filling share: at 6 wraps
+  the row would have been 42.6 g / 720 kcal. Corroborated from two independent directions (the
+  EDEKA pack holds 8 pieces; the parent recipe calls for 8 tortillas), which is why the '~' is
+  good enough here.
+- **The product was the plain LikeMeat Like Chicken strips**, not the Like Chicken Filet, which
+  would have read 35.0 g.
+
+It stays short of `tracked`: the vegetable gram weights and tablespoon conversions are still the
+registry's assumptions rather than measurements, and reference-class components cap any row built
+from this recipe at `estimated` regardless. Read it as 35-41 g. The recipe note in `foods.json`
+now records the yield as CONFIRMED rather than assumed, so a later session does not re-open the
+same arithmetic - the failure the 2026-12-08 Udon batch rows already cost a correction for.
