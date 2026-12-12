@@ -3613,3 +3613,34 @@ source of the discrepancy, so the question to ask is "did anyone else eat from i
 mis-estimate the yield".
 
 Pages touched: none - this is a data correction with its reasoning, and the rows carry it.
+
+## [2026-12-12] journal | 2026-12-11 and 2026-12-12 day files created
+
+Neither day had a file: nothing writes one unprompted since the 2026-12-08 cron retirement, and
+nobody had journalled either day. Both created from scratch.
+
+2026-12-11 holds a single recounted bullet (the paper recycling), marked `*(Recounted on
+2026-12-12.)*`. 2026-12-12 holds the weigh-in, the breakfast, the finished meal planning and the
+three things he named as still ahead (shopping, cooking, measuring the cellar).
+
+**Contradiction recorded rather than resolved.** He recounted the paper recycling as "gestern"
+(the 11th); Yuvomi's task 31 carries due date 2026-12-10 and completion id 24 is stamped
+2026-12-10T20:25:53Z, i.e. 21:25 CET on the 10th. Filed under his date with a dated `Contested`
+block on the 11th, because a completion timestamp records when the box was ticked, not when the
+bin went out. One word from him moves it.
+
+**Nothing was ticked off in Yuvomi by this agent.** He had created the missing tasks himself
+(41 Essensplanung, 42 Einkaufen, 43 Kochen) and had already ticked Essensplanung. Einkaufen,
+Kochen and `Keller ausmessen` (id 40) stay open on purpose: work he reported as *about to start*
+is not a completion, and the board holds several open items in those categories.
+
+**Nothing reached `data/chores/durations.csv`.** The paper recycling, the shopping and the cooking
+are all registered activities, but he reported that they happened (or will), never how long they
+took, and a duration row needs minutes.
+
+**Backlog found in the completion loop:** `~/.hermes/state/yuvomi-journalled.json` recorded
+completions only to id 5 (2026-12-07) while Yuvomi is at id 28, so completions 6-27 never reached
+any day file. Not bulk-imported - several belong to days whose entries are already written. The
+file now also records ids 24 and 28, the two this session journalled.
+
+Pages touched: journal/2026-12-11.md (new), journal/2026-12-12.md (new).
