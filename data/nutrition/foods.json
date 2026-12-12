@@ -493,6 +493,31 @@
       "fiber_g": 0.0,
       "source": "USDA FoodData Central SR Legacy 'Oil, canola' (fdc 171030), per 100 g, retrieved 2026-12-12. Pure fat, so the figures are essentially definitional and vary only in the fatty-acid split.",
       "note": "Used for the frying fat of fried eggs and pan dishes when he names the fat. Butter is a DIFFERENT entry and would carry ~717 kcal, 51 g saturated fat and a little salt - do not substitute one for the other, the saturated-fat column changes by a factor of seven."
+    },
+    "barebells milkshake vanilla": {
+      "name": "Barebells Milkshake Vanilla",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "barebells",
+        "barebells vanilla",
+        "barebells milkshake",
+        "barebells vanilla milkshake"
+      ],
+      "typical_serving": "330 ml sealed bottle = 24 g protein, 191 kcal. A sealed single unit, so the volume is a package declaration and never an estimate.",
+      "energy_kcal": 58,
+      "fat_g": 1.4,
+      "saturated_fat_g": 0.9,
+      "carbs_g": 3.8,
+      "sugar_g": 3.8,
+      "protein_g": 7.3,
+      "salt_g": 0.22,
+      "fiber_g": null,
+      "source": "Manufacturer declaration, barebells.com Vanilla Milkshake product page, per 100 ml and per 330 ml (247 kJ / 58 kcal, fat 1.4 g, saturated 0.9 g, carbs 3.8 g, protein 7.3 g), checked 2026-12-12. Independently confirmed by Open Food Facts barcode 7340001805420 (the 330 ml bottle), which matches every column exactly including salt 0.22 g and sugar 3.8 g. Front of pack declares '24 g protein', 'LACTOSE FREE' and 'NO ADDED SUGAR'; 330 x 7.3/100 = 24.1 g, so the badge and the table agree.",
+      "note": "VEGETARIAN BUT NOT VEGAN - dairy based (low-fat milk ~66 %, milk protein concentrate ~31 %), lactose-free rather than milk-free. All 3.8 g/100 ml of sugar is intrinsic milk sugar, consistent with the 'no added sugar' claim, so this product's sugar column carries no free-sugar verdict. Fibre is not declared and stays null. PER-FLAVOUR figures differ across the Milkshake line - read the bottle before reusing this entry. A smaller 165 ml bottle exists (EAN 7340001800975) with the same per-100-ml figures; check which size he had, because it halves the row. HYDRATION FACTOR CAVEAT: the hydration registry's 'shake' factor of 1.0 is explicitly justified by his usual shakes being PEA-PROTEIN based, which does not describe this product - it is real dairy, and dairy milk is the measured 1.50. See the 2026-12-12 hydration row."
     }
   },
   "recipes": {

@@ -3644,3 +3644,26 @@ any day file. Not bulk-imported - several belong to days whose entries are alrea
 file now also records ids 24 and 28, the two this session journalled.
 
 Pages touched: journal/2026-12-11.md (new), journal/2026-12-12.md (new).
+
+## [2026-12-12] decision | Barebells added to the food registry; its hydration factor left open
+
+Barebells Milkshake Vanilla added to `data/nutrition/foods.json` from the photo he sent: 58 kcal
+and 7.3 g protein per 100 ml, manufacturer's table confirmed column-for-column by Open Food Facts
+barcode 7340001805420 (the 330 ml bottle). Logged as a `tracked` snack, 24.1 g protein, and as a
+`measured` 330 ml hydration row. Same product as the 2026-12-07 row.
+
+**Open design question, deliberately not decided alone.** The hydration row uses the registry's
+`shake` factor of **1.0**, whose own source note justifies that figure by his shakes being
+PEA-PROTEIN based (vly Barista) with no plant-milk BHI available. Barebells is not that - it is
+dairy (low-fat milk ~66 %, milk protein concentrate ~31 %), and the registry's `milk` entry carries
+a MEASURED 1.50 from Maughan 2016. At 1.5 this row would count 495 ml instead of 330 ml.
+
+Left at the default so the series does not fork from the identically-handled 2026-12-07 row; both
+would move together if Keven decides a dairy protein drink takes the milk factor. Flagged to him
+in chat. The honest framing: `shake` is currently a factor named after a *vessel* rather than a
+composition, and it now holds two products whose only shared property is the word "shake".
+
+Also logged: 600 ml Holy Energy over 10:00-17:17, a period row with BOTH ends reported by him -
+the first Holy row where the start is his rather than assumed.
+
+Pages touched: none - registry and series rows carry their own reasoning.
