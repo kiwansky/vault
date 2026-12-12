@@ -3667,3 +3667,45 @@ Also logged: 600 ml Holy Energy over 10:00-17:17, a period row with BOTH ends re
 the first Holy row where the start is his rather than assumed.
 
 Pages touched: none - registry and series rows carry their own reasoning.
+
+## [2026-12-12] journal | Dinner: 3 fajita wraps with Like Chicken, 8 new registry foods
+Logged dinner **37.7 g protein / 633 kcal, `guessed`** (Yuvomi health entry; 2026-12-12 now
+109 g across 3 meals, 23 g below the 132-165 g band). He ate 3 of the wraps from the Vegane
+Fajitas planned as Yuvomi recipe 2 / meal 3, with two substitutions he reported: 200 g Portobello
+Pilze -> a 180 g pack of LikeMeat Like Chicken, and plain tortillas -> EDEKA Herzstuecke High
+Protein Wraps. That pair changes the dish nutritionally (the mushrooms carried ~3 g protein, the
+Like Chicken carries 32 g), so it is registered as its own fork rather than derived in chat:
+`@vegane fajitas mit like chicken` in `data/nutrition/foods.json`, counted in **filled wraps (8)**
+because that is the unit he reports in, while Yuvomi counts 4 servings of 2 wraps.
+
+Registry grew by eight foods: **EDEKA Herzstuecke High Protein Wraps** (edeka24.de own table,
+310 kcal / 19 g protein per 100 g, 8 pieces per 320 g pack = 40 g and 7.6 g protein each) and
+**LikeMeat Like Chicken** (likeyoulikeit.de, 104 kcal / 18 g protein), plus USDA SR Legacy
+references for red bell pepper, onion, garlic, olive oil, shoyu soy sauce and lime juice, each
+with its fdc id and a sugar cross-check.
+
+Three judgements worth keeping:
+
+- **`guessed`, and one term is why**: the filling share divides by however many wraps the batch
+  actually filled. 8 assumed (pack of 8, recipe calls for 8 tortillas); 6 would make his three
+  wraps 42.6 g / 720 kcal. Asked him the same evening, together with the SKU question - plain
+  Like Chicken strips (18 g/100 g) assumed over the sibling **Like Chicken Filet** (14 g/100 g,
+  173 kcal), which would read 35.0 g. Two 180 g packs sold under almost the same name, so the
+  registry note forbids substituting one entry for the other.
+- **The wraps' `vegan` field is `null`, not `true`.** Declared allergens are gluten and wheat
+  only so vegetarian is certain, but emulsifier E471 may be animal- or plant-derived, EDEKA does
+  not say which, and the pack carries no vegan logo. Recording the unknown as false or true would
+  both be wrong.
+- **Salt: 4.08 g in this meal alone** (batch share of 2 EL soy sauce at 13.7 g salt/100 g, plus
+  the three wraps), after 4.40 g at breakfast - against WHO's < 5 g/day.
+
+`Kochen` (task 43, due today) ticked in Yuvomi on his report; completion 31. Found `Keller
+ausmessen` (40) already completed by him at 17:11 CET without a mention (completion 30) and
+folded it into his day entry as a bullet. **There is no completion-loop state file on this
+machine**, so the day file's assistant note is the only record that completions 30 and 31 have
+reached the journal.
+
+Fixed `check_patch_seams.py` in the `second-brain` skill: it applied markdown checks to any file
+given to it and so reported a confident "no YAML frontmatter" against `foods.json`. A `.json`
+argument is now checked for parse validity instead, other non-markdown files are skipped, and
+SKILL.md says to pass the patched `data/` files too. Verified in both directions.

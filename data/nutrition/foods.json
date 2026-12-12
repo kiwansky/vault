@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -518,6 +518,204 @@
       "fiber_g": null,
       "source": "Manufacturer declaration, barebells.com Vanilla Milkshake product page, per 100 ml and per 330 ml (247 kJ / 58 kcal, fat 1.4 g, saturated 0.9 g, carbs 3.8 g, protein 7.3 g), checked 2026-12-12. Independently confirmed by Open Food Facts barcode 7340001805420 (the 330 ml bottle), which matches every column exactly including salt 0.22 g and sugar 3.8 g. Front of pack declares '24 g protein', 'LACTOSE FREE' and 'NO ADDED SUGAR'; 330 x 7.3/100 = 24.1 g, so the badge and the table agree.",
       "note": "VEGETARIAN BUT NOT VEGAN - dairy based (low-fat milk ~66 %, milk protein concentrate ~31 %), lactose-free rather than milk-free. All 3.8 g/100 ml of sugar is intrinsic milk sugar, consistent with the 'no added sugar' claim, so this product's sugar column carries no free-sugar verdict. Fibre is not declared and stays null. PER-FLAVOUR figures differ across the Milkshake line - read the bottle before reusing this entry. A smaller 165 ml bottle exists (EAN 7340001800975) with the same per-100-ml figures; check which size he had, because it halves the row. HYDRATION FACTOR CAVEAT: the hydration registry's 'shake' factor of 1.0 is explicitly justified by his usual shakes being PEA-PROTEIN based, which does not describe this product - it is real dairy, and dairy milk is the measured 1.50. See the 2026-12-12 hydration row."
+    },
+    "edeka herzstuecke high protein wraps": {
+      "name": "EDEKA Herzstücke High Protein Wraps",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": null,
+      "aliases": [
+        "edeka protein wraps",
+        "edeka protein wrap",
+        "protein wraps",
+        "protein wrap",
+        "edeka eiweiss wraps",
+        "edeka herzstuecke protein wraps"
+      ],
+      "typical_serving": "one wrap = 40 g (320 g pack of 8 pieces), so 7.6 g protein and 124 kcal per wrap. The piece weight is a pack declaration divided by a declared count, not an estimate.",
+      "energy_kcal": 310,
+      "fat_g": 7.8,
+      "saturated_fat_g": 1.4,
+      "carbs_g": 38.0,
+      "sugar_g": 2.4,
+      "protein_g": 19.0,
+      "salt_g": 1.0,
+      "fiber_g": 5.8,
+      "source": "EDEKA's own shop edeka24.de, product 'EDEKA Herzstücke High Protein Wraps 8ST 320G', table 'Nährwertinformationen je 100 g (unzubereitet)': 1304 kJ / 310 kcal, fat 7.8 g, saturated 1.4 g, carbs 38 g, of which sugar 2.4 g, fibre 5.8 g, protein 19 g, salt 1 g; read 2026-12-12. Legal name 'Proteinreicher Weizen-Tortilla-Wrap'. Third-party trackers (wikifit, kaloriendb under EAN 4311501704318) give 319 kcal / 18.4 g protein for an 'Edeka Protein Wraps' entry - 0.6 g/100 g apart and probably an earlier pack run; the brand owner's own figure is the one used.",
+      "note": "Ingredients: 38 % WEIZENMEHL, water, yellow linseed flour, stabiliser glycerin, rapeseed oil, 5.1 % WEIZENGLUTEN, 4.7 % WEIZENPROTEIN, pea flour, sugar, acidity regulator malic acid, salt, raising agent sodium carbonates, emulsifier mono- and diglycerides of fatty acids, preservatives potassium sorbate and calcium propionate. Declared allergens are gluten and wheat only - no milk, no egg - so VEGETARIAN is certain. VEGAN IS UNRESOLVED and therefore null, not true: the emulsifier E471 can be of animal or plant origin, EDEKA does not state which, and the pack carries no vegan logo. The front-of-pack protein claim is an absolute one here (19 g/100 g), so it holds per piece as well as per 100 g."
+    },
+    "likemeat like chicken": {
+      "name": "LikeMeat Like Chicken",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "like chicken",
+        "like meat like chicken",
+        "like chicken geschnetzeltes",
+        "likemeat chicken"
+      ],
+      "typical_serving": "180 g pack = 32.4 g protein, 187 kcal",
+      "energy_kcal": 104,
+      "fat_g": 1.7,
+      "saturated_fat_g": 0.2,
+      "carbs_g": 1.1,
+      "sugar_g": 0.0,
+      "protein_g": 18.0,
+      "salt_g": 1.8,
+      "fiber_g": 5.9,
+      "source": "Manufacturer page likeyoulikeit.de/produkt/like-chicken/ (LikeMeat), 'Durchschnittliche Nährwerte pro 100 g': 435 kJ / 104 kcal, fat 1.7 g, of which saturated 0.2 g, carbs 1.1 g, of which sugar 0 g, fibre 5.9 g, protein 18 g, salt 1.8 g; read 2026-12-12. Sold as a 180 g pack (REWE article 7704499). Third-party trackers list 120 kcal for the same product name; the manufacturer's own table is used.",
+      "note": "Ingredients: water, SOJAproteinkonzentrat 27 %, sunflower oil, natural flavour, salt, flavour. Vegan. THIS IS THE STRIPS PRODUCT (plain 'Like Chicken', the Geschnetzeltes-style one), NOT 'Like Chicken Filet': the Filet is a separate SKU at 173 kcal, 9.0 g fat and only 14 g protein per 100 g. Both come as 180 g packs called 'Like Chicken', so they are easy to confuse and must never be substituted for one another - protein differs by 4 g/100 g and energy by 69 kcal/100 g. Further siblings (Nuggets, Gyros, Filet) differ again; read the pack before reusing this entry."
+    },
+    "bell pepper red raw": {
+      "name": "Bell pepper, red, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "paprika",
+        "paprika rot",
+        "red pepper",
+        "bell pepper",
+        "sweet pepper red"
+      ],
+      "typical_serving": "one medium pepper ~150 g of flesh",
+      "energy_kcal": 26,
+      "fat_g": 0.3,
+      "saturated_fat_g": 0.06,
+      "carbs_g": 6.03,
+      "sugar_g": 4.2,
+      "protein_g": 0.99,
+      "salt_g": 0.01,
+      "fiber_g": 2.1,
+      "source": "USDA FoodData Central, SR Legacy 'Peppers, sweet, red, raw' (fdc 170108), per 100 g, retrieved 2026-12-12. Salt derived from sodium 4 mg (x 2.5 / 1000). Sugars 4.2 g cross-checked against the same dataset via nutritionvalue.org, which states 6.26 g per 149 g cup.",
+      "note": "Raw basis. Peppers lose water when fried, so a cooked dish weighs less than the raw input while carrying the same nutrients - always enter the RAW weight, never the weight of the finished pan."
+    },
+    "onion raw": {
+      "name": "Onion, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "zwiebel",
+        "onion",
+        "rote zwiebel",
+        "red onion"
+      ],
+      "typical_serving": "one medium onion ~110 g peeled",
+      "energy_kcal": 40,
+      "fat_g": 0.1,
+      "saturated_fat_g": 0.04,
+      "carbs_g": 9.34,
+      "sugar_g": 4.24,
+      "protein_g": 1.1,
+      "salt_g": 0.01,
+      "fiber_g": 1.7,
+      "source": "USDA FoodData Central, SR Legacy 'Onions, raw' (fdc 170000), per 100 g, retrieved 2026-12-12. Salt derived from sodium 4 mg. Sugars 4.24 g cross-checked via nutritionvalue.org (6.78 g per 160 g cup).",
+      "note": "Used for yellow and red onions alike; USDA's 'Onions, sweet, raw' is a lower-sugar, lower-energy row and is a different food. Raw basis - see the pepper entry on frying losses."
+    },
+    "garlic raw": {
+      "name": "Garlic, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "knoblauch",
+        "garlic",
+        "knoblauchzehe"
+      ],
+      "typical_serving": "one clove ~3 g",
+      "energy_kcal": 149,
+      "fat_g": 0.5,
+      "saturated_fat_g": 0.09,
+      "carbs_g": 33.1,
+      "sugar_g": 1.0,
+      "protein_g": 6.36,
+      "salt_g": 0.04,
+      "fiber_g": 2.1,
+      "source": "USDA FoodData Central, SR Legacy 'Garlic, raw' (fdc 169230), per 100 g, retrieved 2026-12-12. Salt derived from sodium 17 mg. Sugars 1.0 g cross-checked via nutritionvalue.org (1.36 g per 136 g cup).",
+      "note": "The per-100-g figures look substantial but a clove is ~3 g, so garlic contributes a fraction of a gram of protein to any normal dish. Entered for completeness of the energy and carbohydrate columns, not because it moves the protein row."
+    },
+    "olive oil": {
+      "name": "Olive oil",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "olivenoel",
+        "olive oil"
+      ],
+      "typical_serving": "1 EL ~13 g, 1 TL ~4.5 g",
+      "energy_kcal": 884,
+      "fat_g": 100.0,
+      "saturated_fat_g": 13.8,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 0.0,
+      "salt_g": 0.005,
+      "fiber_g": 0.0,
+      "source": "USDA FoodData Central, SR Legacy 'Oil, olive, salad or cooking' (fdc 171413), per 100 g, retrieved 2026-12-12. Pure fat, so the figures are essentially definitional and vary only in the fatty-acid split. Salt derived from sodium 2 mg.",
+      "note": "A DIFFERENT entry from rapeseed oil: same 884 kcal and 100 g fat, but saturated fat is 13.8 g here against 7.4 g for rapeseed - do not substitute one for the other when the saturated-fat column matters. Carries no protein at all, so in a protein row oil only moves the energy and fat columns - which is exactly why it must still be entered: 3 EL is ~354 kcal."
+    },
+    "soy sauce": {
+      "name": "Soy sauce (shoyu, soy and wheat)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "sojasauce",
+        "sojasosse",
+        "soy sauce",
+        "shoyu"
+      ],
+      "typical_serving": "1 EL ~16 g, 50 ml ~54 g",
+      "energy_kcal": 53,
+      "fat_g": 0.57,
+      "saturated_fat_g": 0.07,
+      "carbs_g": 4.93,
+      "sugar_g": 0.4,
+      "protein_g": 8.14,
+      "salt_g": 13.73,
+      "fiber_g": 0.8,
+      "source": "USDA FoodData Central, SR Legacy 'Soy sauce made from soy and wheat (shoyu)' (fdc 174277), per 100 g, retrieved 2026-12-12. Salt derived from sodium 5490 mg (x 2.5 / 1000). Sugars 0.4 g cross-checked via nutritionvalue.org (0.06 g per 16 g tablespoon).",
+      "note": "THE SALT COLUMN OF ANY DISH USING THIS IS DOMINATED BY IT: 13.7 g salt/100 g means 2 EL adds ~4.4 g salt to a pan, more than a day's guideline intake, before anything else on the plate. Protein 8.1 g/100 g is real but small in absolute terms at tablespoon doses (~1.3 g per EL). Reduced-salt shoyu is a different USDA row (fdc 172473, ~9.0 g salt equivalent) - check the bottle if the salt figure ever has to carry a verdict."
+    },
+    "lime juice raw": {
+      "name": "Lime juice, raw",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "limettensaft",
+        "lime juice"
+      ],
+      "typical_serving": "juice of one lime ~30 ml; 1 EL ~15 ml",
+      "energy_kcal": 25,
+      "fat_g": 0.07,
+      "saturated_fat_g": 0.01,
+      "carbs_g": 8.42,
+      "sugar_g": 1.69,
+      "protein_g": 0.42,
+      "salt_g": 0.005,
+      "fiber_g": 0.4,
+      "source": "USDA FoodData Central, SR Legacy 'Lime juice, raw' (fdc 168156), per 100 g, retrieved 2026-12-12, treated as per 100 ml (density ~1.0). Salt derived from sodium 2 mg. Sugars 1.69 g cross-checked via nutritionvalue.org (4.09 g per 242 g cup).",
+      "note": "The JUICE, not the whole fruit: USDA's 'Limes, raw' (fdc 168155) is 30 kcal with 2.8 g fibre and is a different food. Negligible in every column at culinary doses; entered so a recipe's component list is complete rather than silently part-summed."
     }
   },
   "recipes": {
@@ -552,6 +750,46 @@
         }
       ],
       "note": "As saved in Yuvomi on 2026-12-10 (recipe 5, 1 serving, breakfast). The banana is 'half a banana' taken as 50 g of flesh, which is the recipe's softest input. Contains two reference-class foods, so a row built from this recipe cannot be better than `estimated` however exactly the oats and the vly are measured."
+    },
+    "vegane fajitas mit like chicken": {
+      "name": "Vegane Fajitas mit Like Chicken (EDEKA Protein Wraps)",
+      "yuvomi_recipe_id": 2,
+      "servings": 8,
+      "components": [
+        {
+          "food": "bell pepper red raw",
+          "amount": 300
+        },
+        {
+          "food": "onion raw",
+          "amount": 110
+        },
+        {
+          "food": "garlic raw",
+          "amount": 6
+        },
+        {
+          "food": "olive oil",
+          "amount": 40
+        },
+        {
+          "food": "soy sauce",
+          "amount": 32
+        },
+        {
+          "food": "lime juice raw",
+          "amount": 30
+        },
+        {
+          "food": "likemeat like chicken",
+          "amount": 180
+        },
+        {
+          "food": "edeka herzstuecke high protein wraps",
+          "amount": 320
+        }
+      ],
+      "note": "THIS IS THE AS-COOKED FORK, not Yuvomi recipe 2 itself. Keven cooked it on 2026-12-12 with two substitutions he reported: the recipe's 200 g Portobello Pilze were replaced by a 180 g pack of LikeMeat Like Chicken, and the plain tortillas by a 320 g / 8-piece pack of EDEKA Herzstücke High Protein Wraps. Both swaps raise protein substantially (the mushrooms carried ~3 g, the Like Chicken carries 32 g), which is why the fork gets its own entry rather than an amended copy of the parent. SERVINGS ARE COUNTED AS 8 FILLED WRAPS, one per wrap, because that is the unit he reports in; Yuvomi's own recipe counts 4 servings of 2 wraps each, so '1 Yuvomi serving' = 'x2' here. Scale with 'x<wraps eaten>/8', e.g. 'x0.375' for three wraps. THE SOFT TERMS, in order of how much they move the row: (1) how many wraps the filling was actually spread over - the whole filling share divides by it, and 6 instead of 8 raises a three-wrap row from ~38 g to ~43 g protein; (2) the gram weights behind '2 Paprika', '1 Zwiebel', '2 Zehen', '3 EL' and '2 EL', which are this registry's own assumptions (150 g per pepper, 110 g per onion, 3 g per clove, 13 g per EL oil, 16 g per EL soy sauce) and not his measurements; (3) the spices (1.5 TL Kreuzkümmel, 1 TL Paprikapulver, 1 TL Chilipulver) are OMITTED, which understates the batch by roughly 1 g protein and 25 kcal. Vegetable weights are RAW. Contains reference-class foods, so a row built from this recipe can never be better than `estimated`, and while the wrap count is unconfirmed it is `guessed`."
     }
   }
 }
