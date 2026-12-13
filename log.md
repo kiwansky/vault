@@ -3727,3 +3727,39 @@ registry's assumptions rather than measurements, and reference-class components 
 from this recipe at `estimated` regardless. Read it as 35-41 g. The recipe note in `foods.json`
 now records the yield as CONFIRMED rather than assumed, so a later session does not re-open the
 same arithmetic - the failure the 2026-12-08 Udon batch rows already cost a correction for.
+
+## [2026-12-13] journal | Dinner of 2026-12-12 completed: the two recommended sides added
+He reported the morning after that the wraps had been eaten **with the guacamole and the
+lime-coriander rice, "as recommended in the recipe"**. Those were missing from the row entirely,
+so the 2026-12-12 dinner went **37.7 -> 46.5 g protein and 633 -> 1188 kcal**, and the day closed
+at **118 g, 14 g below the 132-164 g band** (it had read 109 g).
+
+Registry additions, bringing the day's total to fifteen foods and three recipes: `@guacamole`
+(Yuvomi recipe 4) and `@limetten koriander reis` (Yuvomi recipe 3), plus USDA SR Legacy entries
+for avocado, tomato, jalapeno, fresh coriander leaves, dry basmati rice, spring onion and table
+salt. Per-unit weights are USDA's own servings wherever one exists - 1 lime yields 44 g of juice,
+1 TL salt 6 g, 1 EL olive oil 13.5 g, 1 medium spring onion 15 g, 1 jalapeno 14 g, 1 medium tomato
+123 g, 1 EL chopped coriander 1 g - so the EL/TL conversions are sourced rather than assumed.
+
+Three judgements:
+
+- **The side multiplier is record-derived, not invented.** All three Yuvomi recipes count 4
+  servings and were saved within six minutes of each other on 2026-12-07, which is itself evidence
+  that he saved them as one meal; so a serving is 2 wraps plus a quarter of each side, and his 3
+  wraps are 1.5 servings = x0.375 of all three batches. The same multiplier across the plate falls
+  out of the records rather than being chosen.
+- **CONFIDENCE WENT BACK DOWN estimated -> guessed, hours after being lifted.** That is not a
+  reversal of the earlier judgement: the terms that were settled (the ~8 wrap yield, the Like
+  Chicken SKU) are still settled, and a NEW unreported term entered with the sides - how much rice
+  and guacamole he actually put on his plate. It scales 554 of the row's 1188 kcal, so half a
+  proportional share reads 42 g / 911 kcal and a double share 55 g / 1742 kcal. Worth recording
+  because a confidence that moves twice in one evening looks like indecision in the series
+  unless the reason is written down: each flag was correct for what was known at the time.
+- **Salt crossed the guideline inside a single meal: 5.26 g** against WHO's < 5 g/day, after a
+  breakfast row of 4.40 g. The rice's half-teaspoon of salt (1.13 g of his share) is why
+  `table salt` is in the registry at all - omitting a recipe's salt line understates exactly the
+  column this household's data keeps flagging.
+
+Open, and cheap to close: whether his share of the sides was roughly proportional, and the flesh
+weight of the avocados (300 g assumed for two, USDA's own per-fruit serving would make it 402 g
+and +163 kcal). Both asked.
