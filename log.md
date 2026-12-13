@@ -3875,3 +3875,17 @@ comparable segment and all three 2026-12-07 rows were amended retroactively.
 UNANSWERED AFTER THREE ASKS: Gym 80 Leg Curl add-on weights, which now block a real decision
 (without them the only step is 20 -> 25 kg, the 25 % jump that already failed on 2026-12-07), and
 the MTS Latzug leg pad still has no reference mark.
+
+## [2026-12-13] journal | Voluntary third cardio session after Workout B
+15 min treadmill, 3 x 5 min at 6 km/h, HR 115 throughout - logged as three segments because that
+is how he reported it, though a single row would have said the same: identical pace and HR, no
+internal structure. Easy by any reading: 115 bpm is ~15 bpm BELOW the measured LT1 of 130, so
+active recovery rather than a second stimulus.
+Order is what the plan's reworded cardio rule permits - no hard run BEFORE leg work, same day
+after lifting is fine. W50 was already 2/2 on cardio, so this was voluntary and nothing was owed;
+the week closes 3/3 strength and 3 cardio sessions.
+TOOL INCONSISTENCY NOTED, not yet fixed: `training.py cardio` printed zones as % of the observed
+peak (190 bpm -> 61 %, Z2) while `dashboard.py next` reports the measured LT1 130 / LT2 155 bands
+from the 2025-09-09 KIT test. The plan's own rule is that lab bands beat percentage-of-max
+arithmetic, so the cardio writer is using the weaker model. It changed nothing here - 115 bpm is
+easy under both - but it will misclassify sessions near the thresholds. Worth aligning.
