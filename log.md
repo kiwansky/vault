@@ -3763,3 +3763,31 @@ Three judgements:
 Open, and cheap to close: whether his share of the sides was roughly proportional, and the flesh
 weight of the avocados (300 g assumed for two, USDA's own per-fruit serving would make it 402 g
 and +163 kcal). Both asked.
+
+## [2026-12-13] journal | All four open terms of the 2026-12-12 dinner closed; row now estimated
+Asked the remaining questions and every one came back confirming the assumption, so the row went
+**`guessed` -> `estimated` with the figures unchanged at 46.5 g protein / 1188 kcal**. The terms,
+and what each would have cost if the answer had gone the other way:
+
+- **his share of both sides was roughly proportional** (1.5 of 4 servings, matching 3 of 8 wraps),
+  which validates the x0.375 multiplier that had been derived from the three recipes' matching
+  4-serving counts. Half a share would have read 42 g / 911 kcal, double 55 g / 1742 kcal.
+- **the avocados were normal-sized**, confirming the registry's 150 g of flesh per fruit against
+  USDA's larger 201 g serving (+163 kcal).
+- the **~8 wrap yield** and the **plain Like Chicken SKU**, both already settled on 2026-12-12.
+
+**The useful lesson is an answer that looked like a correction and was not.** Asked about avocado
+size he volunteered that he had made the guacamole at DOUBLE quantity - four avocados. The tempting
+read is "the row is understated, double the guacamole term", and it would have been wrong: he
+served himself a normal portion, so the second batch is leftovers rather than extra on the plate.
+A batch multiplier and a portion multiplier are different numbers, and here the two readings were
+17 % apart on energy (46.5 g / 1188 kcal versus 49.6 g / 1391 kcal). One question separated them,
+and the answer left the row untouched. Rule now in the `@guacamole` registry note: a bigger batch
+scales the BATCH, so ask whether it reached the plate before scaling any row.
+
+**Leftover guacamole exists from that double batch**, and per the batch rule a later row from it
+carries this row's per-portion figure (202 kcal, 3.0 g protein per 3/8 batch) rather than a second
+derivation.
+
+Nothing left open on this meal. The day's softest row is now the breakfast, still `guessed` on the
+homemade hummus placeholder alone - his own recipe quantities would lift it.
