@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -891,6 +891,239 @@
       "fiber_g": 0.0,
       "source": "Salt equivalent is DEFINITIONAL at 100 g/100 g - the food is sodium chloride. USDA FoodData Central, SR Legacy 'Salt, table' (fdc 173468) declares sodium 38758 mg/100 g, which converts to 96.9 g salt and is within 3 % of the theoretical 39340 mg, so the definitional figure is used rather than letting USDA's rounding and residual moisture look like a measurement. Every other column is zero in the same source. Teaspoon weights are USDA's own servings, read 2026-12-12.",
       "note": "ENTERED BECAUSE THE SALT COLUMN IS THE ONLY ONE IT TOUCHES, AND IT DOMINATES IT: half a teaspoon in a 4-serving recipe is 3 g of salt, which is already 60 % of WHO's 5 g daily guideline spread over four plates. Leaving the salt out of a recipe's component list understates exactly the figure most worth watching in this household's data, where soy sauce and bread already push single meals past 4 g. Contributes nothing to energy, so it never affects the kcal column."
+    },
+    "penne dry": {
+      "name": "Penne, dry (durum wheat semolina, generic)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "penne",
+        "penne roh",
+        "nudeln",
+        "nudeln roh",
+        "pasta",
+        "pasta trocken"
+      ],
+      "typical_serving": "DRY weight. Restaurant main course 100-125 g dry; 125 g assumed for a baked al forno plate. Dry pasta takes up roughly its own weight again in water, so 125 g dry finishes at ~275 g cooked.",
+      "energy_kcal": 359,
+      "fat_g": 2.0,
+      "saturated_fat_g": 0.5,
+      "carbs_g": 71.2,
+      "sugar_g": 3.5,
+      "protein_g": 12.5,
+      "salt_g": 0.012,
+      "fiber_g": 3.0,
+      "source": "Fddb generic average 'Durchschnittswert, Penne, roh', per 100 g, checked 2026-12-13: 359 kcal, 12.5 g protein, 2.0 g fat, 71.2 g carbohydrate of which 3.5 g sugar, 3.0 g fibre, 0.012 g salt. Fddb publishes no saturated-fat figure for it; 0.5 g is taken from converging penne labels via Open Food Facts (codes 8076802085738 and 8076800105735, both 0.5 g at 2.0 g fat) and is consistent with USDA SR Legacy 'Pasta, dry, enriched' (fdc 169736), which gives 0.277 g against 1.51 g fat.",
+      "note": "DRY basis. A cooked-pasta row must pass the DRY amount, never the cooked weight, or it is overstated by roughly a factor of two - the single most expensive mistake available in this entry. Plain durum semolina pasta contains no egg, hence vegan; egg pasta (Bandnudeln, fresh pasta) is a different food and must not reuse this row."
+    },
+    "cream whipping 30": {
+      "name": "Cream, whipping, 30 % fat (Schlagsahne, generic)",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "sahne",
+        "schlagsahne",
+        "rahm",
+        "schlagobers",
+        "sahnesosse",
+        "sahnesauce",
+        "cream"
+      ],
+      "typical_serving": "A restaurant cream-sauce portion runs ~120-150 ml; 125 ml assumed for one pasta plate. A standard German retail cup is 200 ml.",
+      "energy_kcal": 290,
+      "fat_g": 30.0,
+      "saturated_fat_g": 20.7,
+      "carbs_g": 3.2,
+      "sugar_g": 3.2,
+      "protein_g": 2.4,
+      "salt_g": 0.1,
+      "fiber_g": 0.0,
+      "source": "Converging German 30 % Schlagsahne labels via Open Food Facts, checked 2026-12-13 (codes 20039547, 4311501490426, 4335619327542, 4061462357626, 4061458032452): 30 g fat, 2.3-2.5 g protein, 3.2 g carbohydrate entirely lactose, 19.7-22 g saturated fat, ~0.1 g salt. Saturated fat 20.7 g is code 4311501490426, the midpoint of that 19.7-22 spread. Energy 290 kcal is the Atwater sum of those macros and agrees with Fddb's 288 kcal for 30 % Schlagsahne.",
+      "note": "Fddb's 'Hofgut, Schlagsahne, 30% Fett' entry was REJECTED rather than averaged in: it declares 3.2 g fibre and 0 g sugar against 3.2 g carbohydrate, which is impossible for cream and identifies the row as a transcription error (the carbohydrate figure duplicated into the fibre cell) rather than a reformulation. Cream has no fibre, and its whole carbohydrate is lactose - milk sugar, NOT free sugar, so it is outside what WHO's free-sugar guideline addresses. Cooking cream (Kochsahne, 15 % fat) is a different food at roughly half the fat and energy: do not substitute this row for it."
+    },
+    "mozzarella": {
+      "name": "Mozzarella, 45 % fat i.Tr. (generic)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": false,
+      "vegan": false,
+      "aliases": [
+        "mozzarella",
+        "bueffelmozzarella",
+        "mozzarella di bufala"
+      ],
+      "typical_serving": "A retail ball drained is 125 g; as one of several cheeses in a sauce or gratin, 30-40 g.",
+      "energy_kcal": 267,
+      "fat_g": 21.0,
+      "saturated_fat_g": 14.3,
+      "carbs_g": 1.0,
+      "sugar_g": 1.0,
+      "protein_g": 19.0,
+      "salt_g": 0.475,
+      "fiber_g": 0.0,
+      "source": "Fddb generic average 'Durchschnittswert, Mozzarella, 45% Fett i.Tr.', per 100 g, checked 2026-12-13: 267 kcal, 19 g protein, 21 g fat, 1.0 g carbohydrate all sugar, 0.475 g salt. Fddb publishes no saturated-fat figure; 14.3 g is 0.68 x total fat, the ratio converging across Open Food Facts mozzarella labels (codes 20002268 and 20851750 at 0.679, 8000430133035 at 0.688, 8000430132267 at 0.667, 8000430138719 at 0.722).",
+      "note": "VEGETARIAN STATUS IS RECORDED FALSE AS THE CONSERVATIVE DEFAULT, NOT AS AN ESTABLISHED FACT. Cow's-milk mozzarella is frequently made with microbial rennet and would then be suitable, while Mozzarella di Bufala Campana DOP uses calf rennet by its specification. The rennet is invisible in a nutrition table, so it must be read off the specific product's ingredient list; for restaurant or delivery food it is normally unverifiable. The sugar is lactose, not free sugar."
+    },
+    "gorgonzola": {
+      "name": "Gorgonzola (generic, rindless)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": false,
+      "vegan": false,
+      "aliases": [
+        "gorgonzola",
+        "blauschimmelkaese",
+        "blue cheese"
+      ],
+      "typical_serving": "As one of several cheeses in a four-cheese sauce, 20-30 g; it is the most strongly flavoured of them and is used sparingly.",
+      "energy_kcal": 361,
+      "fat_g": 31.0,
+      "saturated_fat_g": 21.4,
+      "carbs_g": 0.6,
+      "sugar_g": 0.5,
+      "protein_g": 19.0,
+      "salt_g": 2.5,
+      "fiber_g": 0.0,
+      "source": "Fddb 'Diverse, Gorgonzola, ohne Rinde', per 100 g, checked 2026-12-13: 361 kcal, 19 g protein, 31 g fat, 0.6 g carbohydrate of which 0.5 g sugar, 2.5 g salt. Fddb publishes no saturated-fat figure; 21.4 g is 0.69 x total fat, the ratio converging across Open Food Facts gorgonzola labels (codes 20053468 and 4061461577643 at 0.69, 8000430058765 at 0.692, 20053475 and 20245894 at 0.655).",
+      "note": "NOT VEGETARIAN BY SPECIFICATION, not merely by convention: the Gorgonzola DOP disciplinare lists caglio di vitello - calf rennet - among the only permitted inputs alongside milk, lactic cultures, Penicillium spores and salt, and allows no alternative (checked 2026-12-13). A vegetarian Gorgonzola DOP therefore cannot exist; only a non-DOP blue cheese sold under another name could be microbial. Salt is high at 2.5 g/100 g, so even 20 g contributes 0.5 g."
+    },
+    "gouda": {
+      "name": "Gouda, 45 % fat i.Tr. (young to medium, generic)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": false,
+      "vegan": false,
+      "aliases": [
+        "gouda",
+        "gouda jung",
+        "gouda mittelalt",
+        "schnittkaese"
+      ],
+      "typical_serving": "One sandwich slice is ~25-30 g. Diced or julienned onto a main-course salad, 40-60 g.",
+      "energy_kcal": 364,
+      "fat_g": 30.8,
+      "saturated_fat_g": 21.4,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 21.9,
+      "salt_g": 1.96,
+      "fiber_g": 0.0,
+      "source": "Fddb generic 'Käserei, Gouda, 45% Fett i.Tr.', per 100 g, checked 2026-12-13: 364 kcal, 21.9 g protein, 30.8 g fat, 0 g carbohydrate, 1.96 g salt. Fddb publishes no saturated-fat figure; 21.4 g is 0.695 x total fat, the ratio converging across Open Food Facts Gouda labels (codes 4061462314568 and 4311501063507 at 0.692-0.695, 20362843 at 0.695, 8710912042907 at 0.70, 20011581 at 0.717).",
+      "note": "DISTINCT FROM THE 'old amsterdam' ENTRY, which is a matured Gouda at 26 g protein and 33 g fat - do not substitute one for the other, the difference is a fifth of the protein. Vegetarian status recorded false as the CONSERVATIVE DEFAULT rather than as a finding: Dutch and German Gouda is commonly made with microbial rennet and is then suitable, but it must be checked per product and is unverifiable for restaurant food."
+    },
+    "emmentaler": {
+      "name": "Emmentaler, 45 % fat i.Tr. (generic)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": false,
+      "vegan": false,
+      "aliases": [
+        "emmentaler",
+        "emmental",
+        "hartkaese"
+      ],
+      "typical_serving": "One sandwich slice is ~25-30 g. Diced or julienned onto a main-course salad, 40-60 g.",
+      "energy_kcal": 396,
+      "fat_g": 31.0,
+      "saturated_fat_g": 21.4,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 29.0,
+      "salt_g": 0.698,
+      "fiber_g": 0.0,
+      "source": "Fddb generic 'Käserei, Emmentaler, 45% Fett i.Tr.', per 100 g, checked 2026-12-13: 396 kcal, 29 g protein, 31 g fat, 0 g carbohydrate, 0.698 g salt. Fddb publishes no saturated-fat figure; 21.4 g is 0.69 x total fat, the ratio converging across Open Food Facts Emmentaler labels (codes 4061459287974 and 4388844007567 at 0.71, 4056489972129 and 4337185626104 at 0.70, 4061458046367 at 0.655).",
+      "note": "CARRIES A THIRD MORE PROTEIN THAN GOUDA at a nearly identical fat figure (29 g vs 21.9 g), so a row that cannot tell the two apart is uncertain by ~3.5 g of protein per 50 g of cheese - say which was assumed. Vegetarian status recorded false as the conservative default: Allgäuer Emmentaler and Swiss Emmentaler AOP use animal rennet, and EAT SMARTER lists Emmentaler among the cheeses that almost always do, though microbial-rennet products exist and must be checked individually."
+    },
+    "parmesan": {
+      "name": "Parmesan, 35 % fat i.Tr. (grated, generic)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": false,
+      "vegan": false,
+      "aliases": [
+        "parmesan",
+        "parmigiano",
+        "parmigiano reggiano",
+        "grana",
+        "grana padano"
+      ],
+      "typical_serving": "Grated over one restaurant pasta plate, 15-25 g; 1 EL grated is ~6 g.",
+      "energy_kcal": 374,
+      "fat_g": 25.8,
+      "saturated_fat_g": 17.2,
+      "carbs_g": 4.1,
+      "sugar_g": 0.9,
+      "protein_g": 35.6,
+      "salt_g": 1.524,
+      "fiber_g": 0.0,
+      "source": "Fddb generic 'Käserei, Parmesan, 35% Fett i.Tr.', per 100 g, checked 2026-12-13: 374 kcal, 35.6 g protein, 25.8 g fat, 4.1 g carbohydrate of which 0.9 g sugar, 1.524 g salt. Fddb publishes no saturated-fat figure; 17.2 g is 0.667 x total fat, the ratio declared almost uniformly across Open Food Facts Parmigiano Reggiano labels (codes 8010721001509, 3760056260076, 8001230000787, 3564700203156 and 3560070157198 all give 20 g saturated against 30 g fat).",
+      "note": "NOT VEGETARIAN BY SPECIFICATION. The Parmigiano Reggiano PDO product specification states that coagulation is obtained exclusively by the use of calf rennet and permits no alternative (checked 2026-12-13), so a vegetarian Parmigiano Reggiano PDO cannot exist. This matters more than it looks in Germany: since the ECJ ruling of 2008 the name 'Parmesan' is legally reserved for Parmigiano Reggiano DOP, so a German menu that says 'Parmesan' is naming a cheese made with calf rennet. Grana Padano DOP and Pecorino use animal rennet likewise. A generically named 'geriebener Hartkäse' may be microbial and is a different question. The 4.1 g carbohydrate is unusually high for a hard cheese and comes from the grated product's anti-caking starch or cellulose in some declarations - treat it as the softest column here."
+    },
+    "lettuce iceberg": {
+      "name": "Iceberg lettuce, fresh",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "eisbergsalat",
+        "eisberg",
+        "kopfsalat",
+        "blattsalat",
+        "salat",
+        "lettuce",
+        "gruener salat"
+      ],
+      "typical_serving": "The leaf base of a restaurant main-course salad is ~120-180 g; 150 g assumed. A side salad (Beilagensalat) is ~60-80 g.",
+      "energy_kcal": 13,
+      "fat_g": 0.2,
+      "saturated_fat_g": 0.03,
+      "carbs_g": 2.4,
+      "sugar_g": 1.6,
+      "protein_g": 1.1,
+      "salt_g": 0.03,
+      "fiber_g": 0.5,
+      "source": "Fddb 'Eisbergsalat, frisch', per 100 g, checked 2026-12-13: 13 kcal, 1.1 g protein, 0.2 g fat, 2.4 g carbohydrate of which 1.6 g sugar, 0.5 g fibre, 0.03 g salt. Saturated fat is not declared; 0.03 g is scaled from USDA SR Legacy iceberg lettuce, which gives 0.018 g against 0.14 g total fat.",
+      "note": "STANDS IN FOR A MIXED LEAF BASE, which is what a German restaurant salad actually is - iceberg plus whatever else the kitchen has. Every column is negligible except that it carries the water and bulk, so it is entered to keep a component list complete rather than part-summed. Picking a different leaf (romaine, lamb's lettuce) would move the row by well under a gram in any column."
+    },
+    "coca-cola original taste": {
+      "name": "Coca-Cola Original Taste",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "cola",
+        "coca cola",
+        "coca-cola",
+        "coke",
+        "cola classic",
+        "coca-cola classic"
+      ],
+      "typical_serving": "0.33 l can = 139 kcal / 35 g sugar. 0.4 l poured glass = 168 kcal / 42.4 g sugar. 1.0 l PET bottle = 420 kcal / 106 g sugar - and 1.0 l is the ONLY size Die Zwiebel in Karlsruhe delivers, so a reported glass from that source is a pour from a litre bottle and the remainder is still open.",
+      "energy_kcal": 42,
+      "fat_g": 0.0,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 10.6,
+      "sugar_g": 10.6,
+      "protein_g": 0.0,
+      "salt_g": 0.0,
+      "fiber_g": 0.0,
+      "source": "Manufacturer label figures as transcribed by Fddb 'Coca-Cola, Original Taste', read 2026-12-13: 42 kcal (176 kJ), 0 g protein, 0 g fat, 10.6 g carbohydrate of which 10.6 g sugar, 0 g fibre, 0 g salt, plus 8 mg caffeine and 91 % water. Corroborated at 42 kcal / 10.6 g by myfoodfact.de (17 Oct 2026, stated as from the pack) and at 42 kcal / 10.5 g by wikifit, so the sugar figure spreads only 10.5-10.6 g.",
+      "note": "ALL OF ITS CARBOHYDRATE IS FREE SUGAR - the figure WHO's <10 % of energy guideline actually addresses, unlike the lactose in cream or the sugar in fruit. On a 2500 kcal day the whole guideline is ~62 g, which a single 0.4 l glass spends two thirds of. ZERO AND LIGHT VARIANTS ARE A DIFFERENT PRODUCT at near-zero energy and sugar, and must never be substituted for this row: always settle which one before logging. Counts 1:1 for hydration (registry key `softdrink`, measured by Maughan 2016), so a cola is both a nutrition row and a fluid row and neither is a double count."
     }
   },
   "recipes": {
@@ -1037,6 +1270,64 @@
         }
       ],
       "note": "Yuvomi recipe 3, 4 servings, from biancazapatka.com/de/koriander-limetten-reis. The second recommended side; scale it with the same multiplier as the fajitas, which he confirmed on 2026-12-13 matches how he fills his plate. THE 200 g OF RICE IS A DRY WEIGHT, exactly as the recipe states, and it must stay dry - the registry entry carries raw-basis figures and a cooked weight here would treble the row. Sourced USDA serving weights: 0.5 TL salt = 3 g (1 TL = 6 g), 1.5 EL olive oil = 20 g (1 EL = 13.5 g), 2 medium spring onions = 30 g (1 medium = 15 g), 1 pepper 14 g, 1 lime yields 44 g of juice, 1 clove garlic 3 g. ONE UNSOURCED WEIGHT: 'half a bunch' of coriander taken as 12 g, since German bunches are sold by piece - it is worth 3 kcal and 0.3 g protein, so it cannot matter. THE SALT IS WHY THIS RECIPE IS NOT OPTIONAL TO MODEL: 3 g in the batch is 0.75 g per serving, and this household's rows already run above 4 g of salt per meal. Energy is dominated by the rice (730 kcal) and the oil (177 kcal). Reference-class throughout, so `estimated` is the ceiling."
+    },
+    "penne al forno quattro formaggi die zwiebel": {
+      "name": "Penne al Forno - Quattro Formaggi (Die Zwiebel, Karlsruhe)",
+      "servings": 1,
+      "components": [
+        {
+          "food": "penne dry",
+          "amount": 125
+        },
+        {
+          "food": "cream whipping 30",
+          "amount": 125
+        },
+        {
+          "food": "mozzarella",
+          "amount": 30
+        },
+        {
+          "food": "gorgonzola",
+          "amount": 20
+        },
+        {
+          "food": "gouda",
+          "amount": 20
+        },
+        {
+          "food": "parmesan",
+          "amount": 20
+        }
+      ],
+      "note": "A DELIVERED RESTAURANT DISH, NOT A HOUSEHOLD RECIPE: there is no Yuvomi recipe id and never will be, so this entry exists purely to stop the derivation being redone on the next order. Ordered 2026-12-13 from Die Zwiebel, Karlsruhe (gaststaette-zwiebel-karlsruhe.de, 13.40 EUR), whose menu describes it as 'In Sahnesoße, mit vier Käsesorten überbacken und Curry verfeinert' and states for the whole Pasta section that 'Alle Gerichte werden mit Penne und Parmesan zubereitet'. THE FOUR CHEESES ARE NOT NAMED ON THE MENU and the amounts are a MODEL, not a report: mozzarella, gorgonzola and a semi-hard gratin cheese are the conventional four alongside the stated parmesan, and the restaurant's own Pizza Quattro Formaggi uses Büffelmozzarella, Mozzarella, Gorgonzola and Schafskäse, which is the closest evidence of what is in the kitchen. THE DOMINANT UNCERTAINTY IS THE PORTION, not the composition - 125 g dry pasta, ~125 ml cream and ~90 g of cheese is a standard Gaststätte main and finishes at roughly 490 g on the plate, but none of it was weighed, so any row from this recipe is GUESSED rather than estimated however exact the per-100-g figures are. CROSS-CHECK THAT LICENSED THE MODEL: it computes to ~227 kcal/100 g of finished dish, and recomputing the eatbetter.de 'Rigatoni Quattro Formaggi' recipe from its own ingredient list gives ~217 kcal/100 g - two independent component lists agreeing within 5 %. That site's PUBLISHED figure of 534 kcal per portion was rejected as internally impossible: it declares 34.5 g carbohydrate per portion against 100 g of dry pasta, which alone carries ~71 g, and its own ingredients sum to ~771 kcal. Chilled ready meals sold as 'Pasta Quattro Formaggi' sit near 142 kcal/100 g and are NOT a valid proxy for a restaurant dish baked with cream and a cheese gratin. NOT VEGETARIAN as modelled, and the menu does not badge it as such: see the `parmesan` and `gorgonzola` notes - both are made with calf rennet by their DOP specifications."
+    },
+    "italienischer veggie salat die zwiebel": {
+      "name": "Italienischer Veggie Salat (Die Zwiebel, Karlsruhe)",
+      "servings": 1,
+      "components": [
+        {
+          "food": "lettuce iceberg",
+          "amount": 150
+        },
+        {
+          "food": "tomato raw",
+          "amount": 80
+        },
+        {
+          "food": "gouda",
+          "amount": 50
+        },
+        {
+          "food": "egg",
+          "amount": 55
+        },
+        {
+          "food": "rapeseed oil",
+          "amount": 12
+        }
+      ],
+      "note": "A DELIVERED RESTAURANT DISH, no Yuvomi recipe id. Ordered 2026-12-13 from Die Zwiebel, Karlsruhe (12.30 EUR), listed as 'Italienischer Veggie Salat - mit Käse, Ei und Tomaten' and BADGED `vegetarisch` BY THE RESTAURANT ITSELF, which is the authority for its own kitchen and is why this entry is modelled with the vegetarian-flagged leaf and tomato plus a cheese whose flag is only a conservative default. It is a DIFFERENT DISH from the plain 'Italienischer Salat' one line above it on the same menu, which contains Schinken - do not conflate the two. THE CHEESE IS THE OPEN TERM: Keven reported it as 'Gouda oder Emmentaler'; Gouda is modelled, and Emmentaler would add ~3.5 g protein and ~16 kcal at 50 g, so the row is uncertain by about that much and no more. THE BAGUETTE IS DELIBERATELY ABSENT. The menu serves every salad 'mit frischen Kräutern und hausgemachtem Essig-Öl-Dressing ... und mit Baguette', but he confirmed on 2026-12-13 that he did not eat it; adding it back would be worth roughly 190 kcal and 6 g protein. The herbs and the vinegar are negligible in every column; only the dressing's oil is modelled, at 12 g, and the oil type is assumed rapeseed because that is the German default for a house Essig-Öl dressing. THE PORTION IS THE DOMINANT UNCERTAINTY: 150 g of leaf, 80 g of tomato, 50 g of cheese and one 55 g egg is a plausible main-course salad at ~347 g, but nothing was weighed, so a row from this recipe is GUESSED."
     }
   }
 }
