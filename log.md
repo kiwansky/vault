@@ -3848,3 +3848,30 @@ standing Leg Curl, which are per side.
 Session results: Pull Through 8/8/12 @31.25 (slot retired, see the decision entry), Shoulder Press
 6/6/5 @20 kg (RPE 9.75 on set 3, hold), Face Pull 13/15 @11.25 (RPE 6 - step to 12.5 kg next time
 despite the formal condition not being met), Cable Curl 12/12 @16.25 (RPE 8 then 9, hold).
+
+## [2026-12-13] journal | Workout B complete: all seven slots, W50 target closed
+Second full B session, logged live slot by slot; written up on [[Training plan]] as its own dated
+section. 10/10/8 MTS Latzug @30 kg per side, 13/12/12 Leg Curl @20 kg per leg, plus the earlier
+Pull Through, Shoulder Press, Cable Curl, Face Pull and Pallof rows. THIS IS THE FIRST WEEK TO
+HIT 3 SESSIONS - W49 managed one, W50 now reads 3/3.
+Every slot gained reps at an unchanged load and only two of seven earn more weight next time
+(Face Pull 12.5 kg, Pallof 12.5 kg per side). That is double progression working, not a stall.
+THE RPE COLUMN OVERRULED TWO PRE-WRITTEN FIGURES. The Latzug's planned 32.5 kg and the Leg Curl's
+planned 22.5 kg are SUPERSEDED, not deferred: both came from 2026-12-07 ramps with a maxed final
+set and no effort recorded anywhere, which is exactly what an RPE column replaces. Both lifts
+reported effort for the first time today (RPE 9, RPE 8) and both read as hold. The Face Pull went
+the other way - 15 reps at RPE 6 steps up despite set 1's 13 leaving the formal condition unmet.
+CONTRADICTION LEFT STANDING: on the Latzug, set 2 (10 reps) was RPE 9 and set 3 (8 reps, stopped
+at form limit) was RPE 8 - the shorter form-limited set reported as easier. Either an RPE is off
+or 'form limit' means a technique stop with effort in reserve. Not reinterpreted; one question
+next session. The load holds under either reading.
+PATTERN FORMING: push finishes near failure (Shoulder Press RPE 9.75 today, 9 on 12-07; Chest
+Press >=9.5 in both A sessions) while every pull finishes with reps in reserve. Two sessions per
+pattern, so a watch item rather than a finding.
+EQUIPMENT CORRECTIONS, both his own observation: Shoulder Press increment 5 -> 4 kg (2 kg plates
+the earlier inventory missed) and its logged load confirmed as the SUM of both sides; MTS Latzug
+seat 12 -> 9, confirmed a mis-record rather than a changed setting, so the rows stay ONE
+comparable segment and all three 2026-12-07 rows were amended retroactively.
+UNANSWERED AFTER THREE ASKS: Gym 80 Leg Curl add-on weights, which now block a real decision
+(without them the only step is 20 -> 25 kg, the 25 % jump that already failed on 2026-12-07), and
+the MTS Latzug leg pad still has no reference mark.

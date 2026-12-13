@@ -429,7 +429,7 @@
       "Cable Curl": "rope handle, low pulley; 1.25 kg stack steps",
       "Face Pull (Cable)": "rope handle, pulley at face height; 1.25 kg stack steps",
       "Suitcase Carry": "single dumbbell, one side at a time; distance logged in the reps column as METRES per side",
-      "MTS Latzug (Hammer Strength)": "seat 12; leg pad stepless (no scale - needs a reference mark); grip not adjustable; separate stack per side, load logged PER SIDE; 5 kg pin steps + 2.5 kg add-ons"
+      "MTS Latzug (Hammer Strength)": "SEAT 9 (corrected 2026-12-13: the 2026-12-07 rows and this registry said seat 12, which he confirmed was a mis-record rather than a setting he has since changed - so all rows from 2026-12-07 on are ONE comparable segment); leg pad stepless (no scale - needs a reference mark); grip not adjustable; separate stack per side, load logged PER SIDE; 5 kg pin steps + 2.5 kg add-ons"
     },
     "increment_note": "Finest step anywhere in the gym is 1.25 kg, on the cable towers. It is NOT gym-wide: pin machines with add-ons do 2.5 kg, the Gym 80 leg curl 5 kg, and the plate-loaded shoulder press 5 kg with no finer step possible. Treat the increment as a per-machine property recorded in workouts[].increment_kg, not as a gym constant."
   },

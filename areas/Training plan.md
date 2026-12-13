@@ -39,11 +39,73 @@ Workout B's baseline, as logged:
 |---|---|---|---|---|
 | Hinge | Pull Through (Cable), knee height | 26.25 kg | 5 / 8 / 12 | **retired after 2026-12-13 — re-baseline, see below** |
 | Vertical push | Shoulder Press (Hammer Strength), seat 3 | 20 kg *(plate weight)* | 5 / 5 / 4 | hold 20 kg until 3 × 8 |
-| Vertical pull | MTS Latzug (Hammer Strength), seat 12 | 30 kg **per side** | 5 / 10 / 10 | **32.5 kg** per side |
-| Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | **22.5 kg** per leg |
+| Vertical pull | MTS Latzug (Hammer Strength), **seat 9** | 30 kg **per side** | 5 / 10 / 10 | hold 30 kg until 3 × 10 |
+| Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | hold 20 kg until 3 × 15 |
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
-| Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 1 × 15 | hold, confirm over 3 sets |
+| Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
+
+### Workout B, 2026-12-13 — the second full B session
+
+Logged live, slot by slot. **All seven slots done, and it closed the 3×/week target for W50** —
+the first week to hit it; W49 managed one session. Two slots were occupied when the rotation
+reached them, so the three cable-tower slots were pulled forward and the MTS Latzug and standing
+Leg Curl ran last.
+
+| Lift | This session | Against 2026-12-07 | Next B |
+|---|---|---|---|
+| Pull Through | 8 / 8 / 12 @ 31.25 kg, RPE 8 | 5 / 8 / 12 @ 26.25 kg | **retired** — see the section above |
+| Shoulder Press | 6 / 6 / 5 @ 20 kg, RPE 9.75 | 5 / 5 / 4 @ 20 kg | hold 20 kg |
+| MTS Latzug | 10 / 10 / 8 @ 30 kg per side, RPE 9 then 8 | 5 / 10 / 10 | hold 30 kg |
+| Leg Curl, standing | 13 / 12 / 12 @ 20 kg per leg, RPE 8 | 8 @ 25, then 10 / 12 @ 20 | hold 20 kg |
+| Cable Curl | 12 / 12 @ 16.25 kg, RPE 8 then 9 | 10 / 9 | hold 16.25 kg |
+| Face Pull | 13 / 15 @ 11.25 kg, RPE 6 | 12 / 12 | **12.5 kg** |
+| Pallof Press | 15 / 15 / 15 @ 11.25 kg per side | — (new) | **12.5 kg** per side |
+
+**Every slot gained reps at an unchanged load, and only two of seven earn more weight.** That is
+the double-progression scheme working as intended rather than a stall: the reps are the currency
+until they reach the top of the range at ≤2 RIR.
+
+**The RPE column did the deciding this session, and twice it overruled a figure the previous
+session had already written down.** The MTS Latzug's planned 32.5 kg and the Leg Curl's planned
+22.5 kg were both **superseded, not deferred** — each came from a 2026-12-07 ramp with a maxed
+final set and *no effort recorded on any set*, which is precisely the evidence an RPE column
+exists to replace. Today both lifts reported for the first time (RPE 9 and RPE 8) and both read
+as hold. The Face Pull moved the other way: 15 reps at **RPE 6** is not a slot that needs another
+consolidation session, so it steps up even though set 1's 13 reps leave the formal condition
+unmet.
+
+**One reading does not add up and is left standing rather than reinterpreted.** On the MTS Latzug
+he logged set 2 (10 reps) at RPE 9 and set 3 (8 reps, stopped at form limit) at RPE 8 — the
+shorter, form-limited set reported as *easier* than the longer one before it. Either an RPE is
+off, or "form limit" meant he stopped on technique with effort still in reserve, which is a
+different stop from failure and would make the 8 an understatement. Worth one question next
+session; the load holds under either reading, since 10/10/8 is short of the range top regardless.
+
+**Push is finishing near failure while pull finishes inside the range.** Shoulder Press ended at
+RPE 9.75 today and had RPE 9 on 2026-12-07; Chest Press ended at RPE ≥9.5 in both A sessions
+(2026-12-05 and 2026-12-11). The pulls — Latzug, Seated Row, Face Pull, Cable Curl — all finish
+with reps in reserve. Two sessions per pattern is not a finding, but it is now a pattern across
+the rotation rather than a property of one machine.
+
+**Equipment facts corrected mid-session, both by his own observation:**
+
+- **Shoulder Press increment is 4 kg, not 5** — the machine carries 2 kg plates that the
+  2026-12-07 inventory missed, so the step is 2 kg per side (20 → 24 kg, a 20 % jump rather than
+  25 %). An answer given earlier in the same session asserted there was no sub-5 kg option; wrong
+  on the plates, though the hold at 20 kg follows from reps and RPE either way.
+- **Its logged load is the SUM of both sides** (10 kg per side), settling an ambiguity he raised.
+  Unlike the MTS Latzug and the standing Leg Curl, this machine is not per-side — the sum reading
+  had been *inferred* from the 5 kg step out of 2.5 kg plate pairs and is now his own report.
+- **MTS Latzug seat is 9, not 12.** He confirmed the 12 was a mis-record rather than a setting he
+  has since changed, which matters more than the number: the rows stay **one comparable segment**,
+  where a moved seat would have split 2026-12-07 from everything after it, since seat height
+  changes the pull angle and range of motion. Corrected retroactively on all three baseline rows.
+
+**Still unreproducible, and still unanswered after three asks:** the MTS Latzug's leg pad is
+stepless with no scale, and the Gym 80 Leg Curl's add-on weights have not been checked. The
+latter now blocks a real decision — without add-ons the only step is 20 → 25 kg, a 25 % jump on a
+10–15 rep accessory, and that is exactly the jump that failed on 2026-12-07.
 
 ### The hinge slot is being re-based — decided 2026-12-13
 
