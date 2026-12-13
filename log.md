@@ -3809,3 +3809,19 @@ figures without mentioning that the same paper reports the 36 h return to baseli
 Consequence for tooling: none - nutrition.py already renders the band per day from the week's
 bodyweight average and ignores training status, which is the correct behaviour. Only the hydration
 target rises on a session day.
+
+## [2026-12-13] decision | Hinge slot: cable pull-through retired, replacement still open
+Keven's call mid-session ("notiere dass wir naechstes mal das Geraet wechseln"). Recorded on
+[[Training plan]] (new dated section plus the Workout B table), in `data/training/plan.json`
+slot B1, and as an open item. Evidence: two AMRAPs that refused to move - 12 reps at 26.25 kg
+@RPE 8 on 2026-12-07, then 12 reps at 31.25 kg @RPE 8 today after a deliberate four-step jump.
++5 kg bought zero reps and no extra perceived effort, which is the ceiling the slot note
+predicted when the lift was chosen: the limiter is the cable pulling him forward, not his hips.
+The reported e1RM (43.8 kg, up from 36.8) therefore measures the apparatus, and carrying the
+arithmetic forward would have prescribed ~37.5 kg for 5 reps - five stack steps at once.
+NOT a failed progression: 8/8/12 at max RPE 8 formally satisfied double progression, and the
+rows stay as logged. Rows to 2026-12-13 are a CLOSED segment of the hinge series; the
+replacement starts a new baseline.
+REPLACEMENT NOT CHOSEN - he said the machine changes, not which one. plan.json keeps the slot
+pending with an explicit do-not-prescribe-from-these-rows note rather than a guessed exercise;
+hip thrust and RDL are the candidates from the 2026-12-07 selection. Put to him for a decision.

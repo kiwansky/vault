@@ -37,13 +37,36 @@ Workout B's baseline, as logged:
 
 | Pattern | Machine | Baseline | Sets logged | Next session |
 |---|---|---|---|---|
-| Hinge | Pull Through (Cable), knee height | 26.25 kg | 5 / 8 / 12 | **31.25 kg** |
+| Hinge | Pull Through (Cable), knee height | 26.25 kg | 5 / 8 / 12 | **retired after 2026-12-13 — re-baseline, see below** |
 | Vertical push | Shoulder Press (Hammer Strength), seat 3 | 20 kg *(plate weight)* | 5 / 5 / 4 | hold 20 kg until 3 × 8 |
 | Vertical pull | MTS Latzug (Hammer Strength), seat 12 | 30 kg **per side** | 5 / 10 / 10 | **32.5 kg** per side |
 | Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | **22.5 kg** per leg |
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Suitcase Carry, 20 kg | 30 m per side | 3 × 30 m | Pallof press preferred |
+
+### The hinge slot is being re-based — decided 2026-12-13
+
+**Keven's call, made mid-session after the third set: the machine changes next B session.** The
+cable pull-through is retired from slot 1; which movement replaces it is **still open** (see
+*Open questions*).
+
+The evidence is two AMRAPs that refused to move. On 2026-12-07 the AMRAP gave **12 reps at
+26.25 kg at RPE 8**; on 2026-12-13, after a deliberate four-step jump, it gave **12 reps at
+31.25 kg at RPE 8**. A 5 kg load rise bought exactly zero reps and no extra perceived effort,
+which is not what a strength gain looks like.
+
+That is the ceiling the slot note predicted when the lift was chosen on 2026-12-07: **the limiter
+on a cable pull-through is the cable pulling him forward, not his hips.** An AMRAP that lands on
+12 regardless of load is the position failing, so the e1RM the series now reports for this lift
+(43.8 kg, up from 36.8) measures the apparatus rather than him. Carrying the arithmetic forward
+would have prescribed **~37.5 kg for 5 reps — five stack steps at once**, which is exactly the
+blind extrapolation the re-baseline exists to avoid.
+
+Today's rows stay as logged: double progression *was* formally satisfied (8/8/12, all at or above
+the top of the 5–8 range, max RPE 8 < 9). The slot is being retired despite a clean progression
+pass, not because of a failed one, and **rows up to and including 2026-12-13 are one segment of
+the hinge series; whatever replaces it starts a new baseline** rather than continuing these loads.
 
 **The session ran long, and his own account is the better explanation.** Asked about it, Keven said
 the time went into **finding the machines and working out how to perform the exercises** — not into
@@ -904,6 +927,11 @@ plan for the lower half of published novice ranges.
 
 ## Open items
 
+- **Which movement replaces the cable pull-through in the hinge slot** — he decided 2026-12-13
+  that the machine changes next B session but did not name the replacement, and the slot in
+  `plan.json` is deliberately left pending rather than guessed. Candidates recorded when the lift
+  was chosen: hip thrust and Romanian deadlift. Decide before the next B session, then ramp a new
+  baseline rather than carrying the 31.25 kg across.
 - **Workout B baseline** — CLOSED 2026-12-07. All seven slots have a machine, a setting and a
   logged load; `baseline_captured: true`. See Status above.
 - **Equipment registry** — CLOSED 2026-12-07, all fourteen rows filled with the measured increment
