@@ -3825,3 +3825,26 @@ replacement starts a new baseline.
 REPLACEMENT NOT CHOSEN - he said the machine changes, not which one. plan.json keeps the slot
 pending with an explicit do-not-prescribe-from-these-rows note rather than a guessed exercise;
 hip thrust and RDL are the candidates from the 2026-12-07 selection. Put to him for a decision.
+
+## [2026-12-13] journal | Workout B: Pallof press takes the anti-rotation slot, two machine slots deferred
+Live-logged session. Slots 3 (MTS Latzug) and 4 (standing Leg Curl) were occupied, so the three
+cable-tower slots were pulled forward and those two deferred - face pull before cable curl so the
+curl would not pre-fatigue it.
+PALLOF PRESS now owns slot 7, replacing the Suitcase Carry that substituted for it on 2026-12-07.
+Baseline 11.25 kg PER SIDE x 15, pulley at chest height, set on his decision. The ramp (6.25 x 5,
+8.75 x 5, then 11.25) never found a position limit - he ran the third set to the top of the
+working range instead - so the baseline rests on a HELD position rather than on one step below a
+failure, and three-set capacity is still unobserved. He confirmed, asked twice, that he actively
+watched the three breakdown signs and none occurred, so the rows say 'checked, none present'
+rather than 'not reported'; the two are indistinguishable in data afterwards.
+The carry stays a SEPARATE series: different movement (loaded carry vs anti-rotation press) and
+its reps column holds metres. Recorded in plan.json so no later session merges them.
+Also corrected mid-session: the Shoulder Press increment is 4 kg total (2 kg per side), not 5 kg -
+he spotted 2 kg plates the 2026-12-07 inventory missed. An earlier reply this session asserted
+'no 2.5 kg option, the step is 5 kg'; wrong on the plates, but the hold at 20 kg is unaffected
+because it follows from reps and RPE, not from the step size. Its logged load is also confirmed as
+the SUM of both sides (10 kg per side), settling an ambiguity he raised - unlike MTS Latzug and the
+standing Leg Curl, which are per side.
+Session results: Pull Through 8/8/12 @31.25 (slot retired, see the decision entry), Shoulder Press
+6/6/5 @20 kg (RPE 9.75 on set 3, hold), Face Pull 13/15 @11.25 (RPE 6 - step to 12.5 kg next time
+despite the formal condition not being met), Cable Curl 12/12 @16.25 (RPE 8 then 9, hold).

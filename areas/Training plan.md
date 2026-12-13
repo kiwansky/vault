@@ -43,7 +43,7 @@ Workout B's baseline, as logged:
 | Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | **22.5 kg** per leg |
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
-| Core (anti-rotation) | Suitcase Carry, 20 kg | 30 m per side | 3 × 30 m | Pallof press preferred |
+| Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 1 × 15 | hold, confirm over 3 sets |
 
 ### The hinge slot is being re-based — decided 2026-12-13
 

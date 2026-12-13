@@ -209,9 +209,9 @@
           5,
           8
         ],
-        "increment_kg": 5.0,
+        "increment_kg": 4.0,
         "muscles": "shoulders, triceps, upper core",
-        "note": "Chosen 2026-12-07. PLATE-LOADED: smallest increment is 5 kg (plates in pairs of 2.5), so the plan's nominal +2.5 kg upper-body step is NOT available here. Logged load is plate weight only; the empty sled tare is unknown, so these numbers are not comparable to selectorised machines."
+        "note": "Chosen 2026-12-07. PLATE-LOADED: smallest symmetric increment is 4 kg total (2 kg per side). CORRECTED 2026-12-13 from 5 kg - he spotted 2 kg plates at the machine, which the 2026-12-07 inventory missed, so the plan's nominal +2.5 kg upper-body step is still unavailable but the real step is 4 kg rather than 5 kg (20 -> 24 kg, a 20 % jump). Logged load is plate weight only; the empty sled tare is unknown, so these numbers are not comparable to selectorised machines. LOGGED LOAD IS THE SUM OF BOTH SIDES (confirmed by him 2026-12-13), unlike MTS Latzug and the standing Leg Curl, which are per side."
       },
       {
         "slot": 3,
@@ -291,7 +291,7 @@
         "slot": 7,
         "pattern": "Core (anti-rotation)",
         "role": "accessory",
-        "exercise": "Suitcase Carry",
+        "exercise": "Pallof Press (Cable)",
         "examples": [
           "Pallof press",
           "side plank",
@@ -303,8 +303,8 @@
           10,
           15
         ],
-        "increment_kg": 2.0,
-        "note": "Suitcase carry logged 2026-12-07 as a substitute. PALLOF PRESS IS THE PREFERRED VARIANT. The ab machine is NOT an acceptable substitute: it is anti-extension, which workout A already covers, and anti-rotation appears nowhere else in the plan. For carries the reps column holds METRES per side, not repetitions."
+        "increment_kg": 1.25,
+        "note": "Pallof press is the slot's intended exercise and took it over on 2026-12-13, when the cable tower was finally free; baseline 11.25 kg PER SIDE for 15 reps, pulley at CHEST HEIGHT, load and reps logged per side. The ab machine is NOT an acceptable substitute: it is anti-extension, which workout A already covers, and anti-rotation appears nowhere else in the plan. SUITCASE CARRY IS A SEPARATE SERIES, not this lift's history - it was a 2026-12-07 substitute when the tower was occupied, it is a loaded carry rather than an anti-rotation press, and for carries the reps column holds METRES per side. Never carry loads or reps between the two. STOP CRITERION ON THIS LIFT IS POSITION, NOT EFFORT: torso rotating toward the tower, hips bracing away, shoulder pulling forward. RPE is a poor limiter here because the movement can feel easy while the position has already failed, and e1RM is meaningless because the limiter is position rather than force."
       }
     ]
   },
@@ -423,7 +423,8 @@
       "Cable Pushdown": "ROPE handle (switched 2026-12-11 - only one V-bar in the gym, ropes are plentiful); pulley at the TOP position of the tower (his report 2026-12-11; supersedes the earlier 'just above forehead height', which was body-relative and so not reproducible), upper arms fixed; 1.25 kg stack steps. Rows up to 2026-12-05 used the V-bar and are not directly comparable: the rope gives away the rigid support and costs 1-2 reps at the same load.",
       "Calf Raise (Leg Press, Hammer Strength)": "seat 14 (NOT the squat setting of 6); balls of feet on plate",
       "Pull Through (Cable)": "cable at knee height, straight bar, normal grip; 1.25 kg stack steps",
-      "Shoulder Press (Hammer Strength)": "seat 3; PLATE-LOADED (no pin stack), plates 2.5/5/10/15/20 kg -> smallest step 5 kg; logged load is plate weight only, sled tare unknown",
+      "Pallof Press (Cable)": "pulley at CHEST HEIGHT; cable tower, 1.25 kg stack steps; load and reps logged PER SIDE, so one set is both sides. Stop criterion is POSITION, not effort - torso rotating toward the tower, hips bracing away, shoulder pulling forward. Baseline 11.25 kg per side set 2026-12-13 with the position verified by him.",
+      "Shoulder Press (Hammer Strength)": "seat 3; PLATE-LOADED (no pin stack), plates 2/2.5/5/10/15/20 kg -> smallest symmetric step 4 kg total (2 kg per side; the 2 kg plates were spotted by him 2026-12-13, correcting the 5 kg recorded from an incomplete inventory on 2026-12-07); logged load is plate weight only, sled tare unknown; LOGGED LOAD IS THE SUM OF BOTH SIDES (he confirmed 2026-12-13: 20 kg logged = 10 kg per side) - this machine is NOT per-side, unlike MTS Latzug and the standing Leg Curl",
       "Leg Curl, Standing (Gym 80)": "leg pad 5; standing = unilateral, load and reps logged PER LEG",
       "Cable Curl": "rope handle, low pulley; 1.25 kg stack steps",
       "Face Pull (Cable)": "rope handle, pulley at face height; 1.25 kg stack steps",
