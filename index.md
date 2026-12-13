@@ -133,3 +133,6 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Yuvomi for shared calendar, tasks and meals]] — 2026-12-07; strong for
   tasks and meal/shopping planning, poor for the calendar because Proton has no CalDAV.
   **Acted on: deployed the same day**, see [[Yuvomi]].
+- [[Protein target applies every day, not only on training days]] — 2026-12-13; the
+  1.6–2.0 g/kg figure is daily by construction of the evidence, cycling it is untested, and the
+  MPS time course is contested past 24 h. Confirms the tracker's per-day band needs no change.

@@ -3791,3 +3791,21 @@ derivation.
 
 Nothing left open on this meal. The day's softest row is now the breakfast, still `guessed` on the
 homemade hummus placeholder alone - his own recipe quantities would lift it.
+
+## [2026-12-13] query | Is the protein requirement raised only on training days?
+Answer: no, it is a daily target. Filed as
+[[Protein target applies every day, not only on training days]], linked from [[index]],
+[[Vegetarian nutrition for muscle gain]], [[Training plan]] and [[Fitness and health]].
+Core point: Morton et al. 2018's ~1.62 g/kg plateau is a TOTAL DAILY figure by construction -
+every trial in the pool measured intake averaged across training and rest days - and no RCT has
+tested between-day cycling at all (the distribution literature is within-day only). Recorded a
+CONTRADICTION rather than smoothing it: Phillips et al. 1997 report FSR still +34 % at 48 h,
+MacDougall et al. 1995 report a return to near baseline by 36 h; left unresolved because the daily
+target does not depend on the tail. Also recorded Moore et al. 2024, the one study comparing rest
+against training days, which found requirements LOWER on training days (n=7 endurance runners,
+IAAO - caveated, not prescriptive). CORRECTION logged on the page: an earlier answer in the
+session presented the MPS time course as a settled 24-48 h and cited MacDougall for the 4 h/24 h
+figures without mentioning that the same paper reports the 36 h return to baseline.
+Consequence for tooling: none - nutrition.py already renders the band per day from the week's
+bodyweight average and ignores training status, which is the correct behaviour. Only the hydration
+target rises on a session day.

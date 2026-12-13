@@ -16,6 +16,11 @@ Evidence base and the reasoning behind every choice here:
 [[Resistance training evidence for beginners]]. Nutrition:
 [[Vegetarian nutrition for muscle gain]]. Context: [[Fitness and health]].
 
+The protein band the tracker renders is **per day regardless of whether a session falls on it**,
+and the reasoning is in
+[[Protein target applies every day, not only on training days]]. Only fluid and energy rise on a
+training day.
+
 `confidence: high` as of 2026-12-07 — the template is sound and grounded, **and the baseline is
 now complete**: both halves of the rotation have been run and every one of the fourteen slots has
 a named machine, a recorded setting and a logged working load. What remains uncertain is no longer

@@ -124,6 +124,10 @@ nutrition coaching.
 
 Any recipe or meal suggestions must be vegetarian.
 
+**The protein target is a daily one, not a training-day one** — asked and answered 2026-12-13 in
+[[Protein target applies every day, not only on training days]], which also records that the
+one study comparing rest against training days found requirements *lower* on training days.
+
 **Protein supplements need their ingredient list read, not just their macro table.** Collagen
 (`Kollagenhydrolysat`, hydrolysed collagen, sometimes "collagen peptides") is an animal
 slaughter by-product from hide and bone, and it appears in protein bars that are otherwise

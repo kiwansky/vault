@@ -52,6 +52,12 @@ above 1.0, so the rationale is much weaker for him.
 **Working target: 1.6–2.0 g/kg/day**, upper half if a large share of intake comes from legumes and
 grains rather than dairy and eggs. Above ~2.2 g/kg there is no demonstrated benefit.
 
+**This is a target for every day, not for training days** — the trials behind the figure measured
+total daily intake averaged across training and rest days alike, and no trial has tested cycling
+it between them. Worked through with the contested MPS time course and one study pointing the
+other way in
+[[Protein target applies every day, not only on training days]].
+
 ## Protein quality: real on paper, mostly solved by dairy
 
 The mechanistic concern is genuine. Leucine — the amino acid most implicated in triggering muscle
