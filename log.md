@@ -3889,3 +3889,38 @@ peak (190 bpm -> 61 %, Z2) while `dashboard.py next` reports the measured LT1 13
 from the 2025-09-09 KIT test. The plan's own rule is that lab bands beat percentage-of-max
 arithmetic, so the cardio writer is using the weaker model. It changed nothing here - 115 bpm is
 easy under both - but it will misclassify sessions near the thresholds. Worth aligning.
+
+## [2026-12-13] lint | Weekly review
+Window 2026-12-07 to 2026-12-13 (W50), run at 17:00 CET. Busiest week on record: 82 `log.md`
+entries, against 67 for the whole vault before it. `vault_lint.py`: 71 pages, **one finding** —
+[[Memex]] still `confidence: low` pending its primary source. `inbox.md` empty, no untriaged
+lines, and **no unticked journal prompt anywhere** in the series.
+
+Fixed mechanically in this pass:
+
+- `index.md` described `data/` as holding bodyweight, cardio and protein, which stopped being true
+  on 2026-12-09 when those moved to [[Yuvomi]]; it also omitted `foods.json` and the `chores/`
+  series entirely. Rewritten, `updated:` bumped, and two summary lines corrected — the
+  [[Email, calendar and tasks]] line still called the to-do integration "still-missing" (live since
+  2026-12-07/08) and the [[Yuvomi]] line understated its scope.
+- [[Training plan]]'s 2026-12-05 resolution block still asserted in the present tense that cardio
+  lives in `data/training/cardio.csv`; now carries the dated move to Yuvomi `/health/activities`.
+- Outside the vault: `~/.hermes/state/yuvomi-journalled.json` was missing completions 29, 30 and 31
+  although `journal/2026-12-12.md` documents all three as journalled — a later importing pass would
+  have written yesterday's shopping, cellar measurement and cooking into the journal a second time.
+  Backfilled, plus an explicit note that ids <= 27 predate the file and must not be read as
+  "needs journalling".
+- The `second-brain` skill still pointed at `agenda.py` as the calendar read. It reads the upstream
+  feed directly with the last-good-copy fallback the 2026-12-07 decision requires removing, so the
+  skill now routes calendar reads through the system of record and marks the tool as a deliberate
+  cross-check only. (`daily-brief-and-recap` already said this; the two skills disagreed.)
+- Committed one uncommitted hydration row (the 12:28-14:19 Holy Energy period of 2026-12-13),
+  written by the 14:19 session and left unstaged.
+
+Surfaced for Keven, not acted on: the only contested block in the vault (the paper-recycling date, in
+`journal/2026-12-11.md`) stays open; the completion-loop backlog of ids 6-27 needs his call before
+any import; the hinge slot and two deferred B machines are open on [[Training plan]]; the
+`training.py cardio` zone model disagrees with the measured LT1/LT2 bands (noted 2026-12-13, still
+unfixed); [[Cargo bike wall anchor]] is blocked on his key-system information with task 12 five
+days overdue, and Tuesday's CARGOESBIKE handover is the cheap place to ask. Nothing was deleted and
+no contradiction was resolved.

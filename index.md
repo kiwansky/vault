@@ -1,7 +1,7 @@
 ---
 title: Index
 type: index
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 # Index
@@ -14,10 +14,12 @@ every ingest. Read this first when answering a question, then drill into the pag
 - Start here (`index.md`) for *what exists*; `log.md` for *what happened when*.
 - `AGENTS.md` is the schema — the conventions the agent follows.
 - `inbox.md` is untriaged capture. `journal/` is daily notes. `raw/` is immutable sources.
-- `data/` holds the numeric series (training, bodyweight, cardio, protein, hydration) as CSV,
-  written only
-  through the tools in `/workspace/tools/`. The pages below hold the narrative; the CSVs hold the
-  numbers.
+- `data/` holds the numeric series written only through the tools in `/workspace/tools/`: strength
+  sets (`training/sessions.csv`), hydration (`nutrition/hydration.csv` + its factor registry), the
+  per-food nutrient registry (`nutrition/foods.json`) and activity durations (`chores/`). As of
+  2026-12-09 **bodyweight, cardio and protein no longer live here** — they are Yuvomi records,
+  read through the same tools (see [[Yuvomi]]). The pages below hold the narrative; the series hold
+  the numbers.
 
 ## People
 
@@ -77,8 +79,9 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Hermes VM]] — the VM this assistant runs on; the lab's only pet.
 - [[Media VM]] — Jellyfin/*arr/Immich stack, SMB storage, gluetun VPN.
 - [[Deck Lotus]] — the household card collection on the orga VM.
-- [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry.
-  Deployed 2026-12-07; adoption unproven.
+- [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry, and since
+  2026-12-09 the store for bodyweight, cardio and protein. Deployed 2026-12-07; household adoption
+  beyond Keven himself still unproven.
 - [[ntfy]] — the lab's own push server on the orga VM; every alert goes to it.
   Deployed, healthy and delivery-tested to his phone 2026-12-11.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
@@ -107,7 +110,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Household]] — the flat, Tiefgarage space, appliances (Roborock S8 Max V Ultra "Rocky"),
   recurring chores.
 - [[Email, calendar and tasks]] — Proton Mail (migrated from Gmail, unfinished), the read-only
-  calendar feed and why it looks empty, and the still-missing to-do integration.
+  calendar feed and why it looks thin, and the task integration (live since 2026-12-07/08 through
+  [[Yuvomi]]).
 
 ## Sources
 

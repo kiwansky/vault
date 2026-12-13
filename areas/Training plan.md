@@ -818,8 +818,9 @@ this session exists in `journal/2026-12-05.md` and here, not in `data/`. If card
 tracked as a series (duration, pace, mean HR), that is a tooling change — don't improvise rows
 into `sessions.csv`, whose schema is per-set resistance work.
 
-**Resolved the same day:** cardio now has its own series, `data/training/cardio.csv`, written by
-`training.py cardio`. See Dashboard below.
+**Resolved the same day:** cardio got its own series, written by `training.py cardio`. It lived in
+`data/training/cardio.csv` until 2026-12-09, when it moved to Yuvomi `/health/activities` — the
+command is unchanged. See Dashboard below.
 
 ### A measured HRmax and lactate test exist — 2026-12-05
 
