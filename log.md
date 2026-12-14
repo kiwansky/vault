@@ -3978,3 +3978,20 @@ the adjacent-mechanism question raised rather than guessed after the Leg Curl co
 today. Recorded in the registry row and `plan.json`: the setting is therefore REPRODUCIBLE, which
 the bare "grip position 2" did not establish. Asking rather than inferring was the right call
 twice out of two.
+
+## [2026-12-14] journal | Eye doctor: foreign body removed; day file opened
+Pages touched: [[2026-12-14]]. He reported an unplanned eye-doctor visit - a foreign body in the
+eye, removed under a topical anaesthetic. NOT on the Yuvomi calendar and no task matched, so
+nothing was ticked off there; the only record near that window is the stadtmobil booking
+07:00-10:00 CET (event 38), which is NOT assumed to be the trip. No diagnosis, no follow-up and
+no instructions were reported - absent rather than negative, and flagged as such on the day file.
+
+## [2026-12-14] decision | Garlic baguette enters foods.json as a class proxy
+`data/nutrition/foods.json` gained `garlic baguette`: the MEDIAN of ten German part-baked frozen
+garlic/herb-butter baguette labels off Open Food Facts (309 kcal, 7.2 g protein, 8.3 g saturated
+fat, 1.04 g salt per 100 g), source_class `reference`. The class is tight (302-332 kcal, 6.4-8.6 g
+protein), so the brand barely matters; the PIECE WEIGHT is what multiplies a row - 44-48 g as a
+declared serving versus 18-22 g cut at the table. His "maybe a small baguette" re-read five pieces
+as one whole pack, bounding the total at 160-180 g: the 2026-12-14 snack row was amended 150 ->
+170 g (12.2 g protein / 525 kcal) and deliberately LEFT `guessed`, because a hedge is not an
+observation. Same failure mode as the 2026-12-10 pizza piece and the 2026-12-11 chips bag.
