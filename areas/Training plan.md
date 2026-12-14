@@ -353,8 +353,8 @@ Rules:
 | Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Hinge | Pull Through (Cable) | — | cable at **knee height**; straight bar, normal grip; 1.25 kg stack steps |
 | Vertical push | Shoulder Press (Hammer Strength) | 3 | **plate-loaded, no pin stack** — plates 2.5/5/10/15/20 kg, so smallest step is **5 kg**; logged load is plate weight only |
-| Vertical pull | MTS Latzug (Hammer Strength) | 12 | leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg pin steps + 2.5 kg add-ons |
-| Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg** |
+| Vertical pull | MTS Latzug (Hammer Strength) | **9** | seat on a **ratcheted rack** — discrete notches, unlabelled, so countable from the stop; leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg plates + 2.5 kg add-on (stack sticker: `2.5 KG INCREMENT WEIGHT`); **stack max 60 kg per side**. Photo: `raw/assets/2026-12-07-mts-latzug-hammer-strength.jpg` |
+| Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg**; stack fully enclosed by a mesh guard, so add-ons are not visible from the side. Photo: `raw/assets/2026-12-07-leg-curl-standing-gym80.jpg` |
 | Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
 | Triceps | Cable Pushdown — tower not identified | — | **rope** handle (since 2026-12-11); pulley at the **top** position; 1.25 kg stack steps |
 | Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
@@ -374,6 +374,32 @@ the numbers by a factor rather than a rounding:
 - **Shoulder Press: plate weight only.** The empty sled's tare is unknown, so this lift's numbers
   are *internally* comparable and comparable to nothing else. Do not read it against the
   selectorised presses.
+
+### Photographs of the machines — 2026-12-14
+
+Keven offered to photograph the machines he uses, and the first two are filed in `raw/assets/`
+and linked from the registry rows above. The precedent is the captain's chair on 2026-12-11:
+an exercise agreed in words is not the exercise until the equipment is seen.
+
+What the two photos actually settled, which is less than a photo appears to promise:
+
+- **MTS Latzug** — the `2.5 KG INCREMENT WEIGHT` sticker and a stack labelled in fives are now
+  *read* rather than inferred, and the stack's ceiling of **60 kg per side** is new information:
+  his 30 kg sits at half the machine's range, so there is plenty of room above the slot.
+- **Standing Leg Curl** — confirms the unilateral station (two footplates, one roller), so the
+  per-leg convention rests on the equipment rather than on the exercise's name. It did **not**
+  answer the add-on question, which was the reason to take it.
+
+**A photo answers a question about geometry, not about a number behind a guard**, and the two
+failures here were worth more than the confirmations. An inference drawn from the Leg Curl image —
+that its ratcheted rack meant the registry's "stepless" was wrong — was **mistaken, and he
+corrected it**: on the MTS Latzug the ratchet is the *seat*, the leg pad really is stepless. The
+general rule: a photo taken for one question will contain a second mechanism that invites a guess
+about an adjacent one, and the guess is worth asking about rather than writing. Ask which pad the
+mechanism belongs to before recording it.
+
+Useful for future photos: frame the **selector pin and the plates above it** head-on when the
+question is an increment, since side-on shots of a guarded stack show nothing.
 
 ### The pushdown moved from the V-bar to the rope — 2026-12-11
 
@@ -1004,9 +1030,13 @@ plan for the lower half of published novice ranges.
   cessation by 14 months** and give no true HRmax. Retest after six to twelve smoke-free months
   if cardio becomes a focus; until then the thresholds are a floor, not current values.
 - **MTS Latzug leg pad has no scale** — the setting is stepless and currently not reproducible.
-  Find a reference mark next session, or the seat-12 row is only half a setting.
+  Find a reference mark next session, or the seat-9 row is only half a setting. **Narrowed
+  2026-12-14 by photo**: the *seat* runs on a ratcheted rack, so its notches are countable and
+  seat 9 is reproducible; the leg pad is genuinely stepless, which is the half that stays open.
 - **Leg Curl (Gym 80) add-on weights not checked** — the pin step looks like 5 kg, which is coarse
-  for a 10–15 rep accessory. Check for add-ons at the next B session.
+  for a 10–15 rep accessory. Check for add-ons at the next B session. **The 2026-12-14 photo did
+  not settle it**: the stack sits behind a mesh guard and neither the plates nor the selector pin
+  are visible from the side. A frontal shot through the pin opening is what would answer it.
 - **Does the effort-calibration split by equipment hold, and which explanation is right?** Cables
   underestimated, plate and pin machines accurate (2026-12-07, seven data points). Keven's own
   account — uncertainty about *execution* on cables, not misread effort — predicts the error

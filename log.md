@@ -3924,3 +3924,29 @@ any import; the hinge slot and two deferred B machines are open on [[Training pl
 unfixed); [[Cargo bike wall anchor]] is blocked on his key-system information with task 12 five
 days overdue, and Tuesday's CARGOESBIKE handover is the cheap place to ask. Nothing was deleted and
 no contradiction was resolved.
+
+## [2026-12-14] decision | Machine photographs enter the vault as equipment evidence
+Keven offered to photograph the gym machines; first two filed immutably as
+`raw/assets/2026-12-07-leg-curl-standing-gym80.jpg` and
+`raw/assets/2026-12-07-mts-latzug-hammer-strength.jpg`, linked from the equipment registry on
+[[Training plan]]. New section *Photographs of the machines*.
+
+Confirmed by photo, previously inferred: the MTS Latzug's 2.5 kg add-on (stack sticker
+`2.5 KG INCREMENT WEIGHT`) and its 5 kg plates; the standing Leg Curl's unilateral station, so the
+per-leg convention rests on the equipment rather than the exercise name. New fact: the Latzug
+stack tops out at **60 kg per side**, so his 30 kg is mid-range.
+
+Two things the photos did NOT settle, both recorded as still open: the Gym 80 Leg Curl's add-on
+weights (stack behind a mesh guard, invisible side-on — needs a frontal shot through the pin
+opening), and the Latzug's stepless leg pad.
+
+**A wrong inference was drawn and he corrected it**, which is the reusable part: the ratcheted rack
+visible in the images adjusts the SEAT, not the leg pad, so the registry's "leg pad stepless" was
+right all along and the agent's proposed correction was wrong. Narrowing retained: the seat's
+notches are countable, so seat 9 is reproducible and only the leg pad lacks a reference mark.
+A photo taken for one question contains mechanisms that invite guesses about adjacent ones — ask,
+don't record.
+
+Also fixed: the registry table still read **seat 12** for the MTS Latzug, superseded on 2026-12-13
+in the prose, the session rows and `plan.json` but never in the table itself — the same
+prose-corrected-but-mirror-stale failure this page documents for `plan.json` increments.
