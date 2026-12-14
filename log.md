@@ -3950,3 +3950,24 @@ don't record.
 Also fixed: the registry table still read **seat 12** for the MTS Latzug, superseded on 2026-12-13
 in the prose, the session rows and `plan.json` but never in the table itself — the same
 prose-corrected-but-mirror-stale failure this page documents for `plan.json` increments.
+
+## [2026-12-14] decision | Third machine photo: Lateral Raise
+`raw/assets/2026-12-05-lateral-raise.jpg` filed and linked from the equipment registry on
+[[Training plan]].
+
+Settled: the station is a **seated machine with upper-arm pads driven by a single shared stack**,
+so its logged load is a TOTAL and must not be read like the MTS Latzug's per-side figures.
+
+NOT settled, for the second machine running: the **increment**. The stack is a background object
+in the frame; the selector pin is visible but the printed plate numbers are ~10 px tall and
+resolve at no crop. The cause is framing, not the machines, which promotes the earlier
+"photograph the selector pin head-on" note from an aside to the practical lesson of all three
+photos.
+
+No manufacturer branding is in frame, so the registry's "Gym 80" is unconfirmed by this image
+(the Leg Curl photo did carry a visible gym80 logo). Left as written rather than questioned in
+the page — it was his own entry.
+
+Both pivot discs carry an engraved **2** beside a detent hole. Consistent with the registry's
+"grip position 2", but NOT recorded as the same adjustment: that is exactly the adjacent-mechanism
+guess the 2026-12-14 Leg Curl correction warns against, so it is a question to him instead.

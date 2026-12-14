@@ -355,7 +355,7 @@ Rules:
 | Vertical push | Shoulder Press (Hammer Strength) | 3 | **plate-loaded, no pin stack** — plates 2.5/5/10/15/20 kg, so smallest step is **5 kg**; logged load is plate weight only |
 | Vertical pull | MTS Latzug (Hammer Strength) | **9** | seat on a **ratcheted rack** — discrete notches, unlabelled, so countable from the stop; leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg plates + 2.5 kg add-on (stack sticker: `2.5 KG INCREMENT WEIGHT`); **stack max 60 kg per side**. Photo: `raw/assets/2026-12-07-mts-latzug-hammer-strength.jpg` |
 | Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg**; stack fully enclosed by a mesh guard, so add-ons are not visible from the side. Photo: `raw/assets/2026-12-07-leg-curl-standing-gym80.jpg` |
-| Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; increment not yet checked |
+| Lateral delt | Lateral Raise (Gym 80) | — | grip position 2; **increment still not checked** — the 2026-12-05 photo shows the selector pin but the stack sits in the background and its printed numbers do not resolve. Seated machine with upper-arm pads, **one shared stack for both arms** ⇒ load is the total, not per side. Photo: `raw/assets/2026-12-05-lateral-raise.jpg` |
 | Triceps | Cable Pushdown — tower not identified | — | **rope** handle (since 2026-12-11); pulley at the **top** position; 1.25 kg stack steps |
 | Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
 | Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; 1.25 kg stack steps |
@@ -400,6 +400,14 @@ mechanism belongs to before recording it.
 
 Useful for future photos: frame the **selector pin and the plates above it** head-on when the
 question is an increment, since side-on shots of a guarded stack show nothing.
+
+**Third photo, 2026-12-05 Lateral Raise — and the increment question failed the same way again.**
+The stack is a background object in that frame: the selector pin is visible, the printed numbers
+are about ten pixels tall and do not resolve at any crop. Two machines in a row have now left the
+increment open for a reason that is about *framing*, not about the machines, which makes the rule
+above the practical takeaway from all three. What the image does settle is the station type — a
+seated machine with upper-arm pads and **a single stack driving both arms**, so its load is a
+total and must not be read like the MTS Latzug's per-side figures.
 
 ### The pushdown moved from the V-bar to the rope — 2026-12-11
 
