@@ -4011,3 +4011,14 @@ weight and the energy density agree. The 2026-12-14 lunch row is logged `guessed
 protein / 449 kcal on a prepared weight of 220 g that is RECONSTRUCTED from the cup's fat and
 carbohydrate columns, not read off a label; protein is the column that fits worst and is the one
 that matters. A photo of the pack's back would close it.
+
+## [2026-12-14] journal | Eye: outcome reported, corneal abrasion healing on its own
+Pages touched: [[2026-12-14]]. He reported the outcome of the morning's eye-doctor visit: slight
+corneal injury, NO drops, NO patch, expected to heal unaided, no follow-up mentioned. That closes
+the gap flagged this morning - the treatment plan is explicitly nothing, which is a finding
+rather than missing information. Nothing scheduled to check it, by design; a superficial abrasion
+closes in ~24-72 h, so persisting pain, photophobia or blurring past that is the point where it
+stops matching what he was told. STILL UNREPORTED and deliberately not assumed: the SOURCE of the
+foreign body. If it came from something he does (grinding, drilling, cellar work, the bike) the
+exposure repeats and eye protection is the only lever; wind-blown needs nothing. No vault page
+created - this is a transient injury, not an [[areas/Fitness and health]] fact.
