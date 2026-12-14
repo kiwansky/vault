@@ -4021,7 +4021,7 @@ closes in ~24-72 h, so persisting pain, photophobia or blurring past that is the
 stops matching what he was told. STILL UNREPORTED and deliberately not assumed: the SOURCE of the
 foreign body. If it came from something he does (grinding, drilling, cellar work, the bike) the
 exposure repeats and eye protection is the only lever; wind-blown needs nothing. No vault page
-created - this is a transient injury, not an [[areas/Fitness and health]] fact.
+created - this is a transient injury, not an `areas/Fitness and health` fact.
 
 ## [2026-12-14] journal | Eye foreign body: source was cycling on 2026-12-12
 Pages touched: [[2026-12-12]], [[2026-12-14]]. The open source question is answered: something
@@ -4063,8 +4063,8 @@ then collect Gudrun. Yuvomi holds two of these as events (stored UTC, CET = +1):
 15:15-15:45 CET and event 34 16:30-16:45 CET at Victor-Gollancz-Str. 1. THE 45-MINUTE GAP is the
 tight part and tighter than it looks, because the same bike does both legs. CONNECTION THE BOARD
 MAKES AND THE PLAN DOES NOT: task 47 `Bei Cargo Bike wegen Wandanker nachfragen` is due
-2026-12-15 and he will be at CARGOESBIKE that afternoon - the live question on [[Cargo bike wall
-anchor]] is whether any supplier can set a CUSTOM, KEYED-ALIKE anchor in motion after Bauhaus
+2026-12-15 and he will be at CARGOESBIKE that afternoon - the live question on [[Cargo bike wall anchor]] is whether any supplier
+can set a CUSTOM, KEYED-ALIKE anchor in motion after Bauhaus
 never called back, and a cargo-bike dealer is a plausible route to it. No Yuvomi tasks were
 created for the morning block: he states a plan, he creates his own tasks (as on 2026-12-12).
 
