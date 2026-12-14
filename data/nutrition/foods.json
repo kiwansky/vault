@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -441,6 +441,32 @@
       "fiber_g": 5.8,
       "source": "USDA FoodData Central SR Legacy 172684 'Bread, rye', per 100 g, retrieved 2026-12-12 (salt derived from 603 mg sodium x 2.5). Used as a PROXY for the German Mischbrot/Graubrot class.",
       "note": "This is what 'eine Scheibe normales Brot' is resolved to when he does not say which bread. The class matters less than the slice weight, which varies by nearly a factor of two between a small sliced loaf and a hand-cut piece of a farmhouse loaf - ask the slice size before the bread type if only one question is available. A wholemeal loaf would carry more fibre and protein, so this entry understates those two for a Vollkornbrot."
+    },
+    "garlic baguette": {
+      "name": "Garlic / herb-butter baguette, part-baked frozen (German supermarket class, generic)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "knoblauchbaguette",
+        "knoblauch baguette",
+        "knoblauchbrot",
+        "kraeuterbaguette",
+        "kraeuterbutterbaguette"
+      ],
+      "typical_serving": "a whole baguette is 160-180 g (175 g is the dominant pack). One PIECE depends entirely on how it was cut: manufacturers declare a serving of 44-48 g (a quarter), while a baguette cut into 8-10 at the table gives 18-22 g. Band per piece: 20-45 g.",
+      "energy_kcal": 309,
+      "fat_g": 13.0,
+      "saturated_fat_g": 8.3,
+      "carbs_g": 40.0,
+      "sugar_g": 2.4,
+      "protein_g": 7.2,
+      "salt_g": 1.04,
+      "fiber_g": null,
+      "source": "MEDIAN of ten German retail labels for part-baked frozen garlic/herb-butter baguettes, read from Open Food Facts (category garlic-bread, country Germany) on 2026-12-14: Chef Select/Grafschafter 4056489455127, Meggle 4034900032416, K-Classic 4260671781479, Farmland 4034900036810, Lidl 4056489462095, GOOD Choice 4061459593594, Genusswelt/Netto 4316268665025 and 4316268670128, Good Choice 4099200093635, K-Classic 4260671780410. Spread across the class: 302-332 kcal, 6.4-8.6 g protein, 12-14 g fat, 7.3-9.9 g saturated, 37-44 g carbs, 0.69-1.40 g salt. fatsecret's and myfoodfact's 'Jeden Tag Knoblauchbaguette' (305 kcal, 6.8 g protein, 0.95 g salt, checked the same day) sits inside that band and is not counted twice.",
+      "note": "A CLASS PROXY, not a product: use it only until the actual pack is named, then replace the row's figures with that label. It is reference-class and therefore caps any meal row at 'estimated' at best. THE REAL ERROR IS NOT THE PER-100-G FIGURE, IT IS THE PIECE WEIGHT - the class is tight to about +-8 %, while 'a piece' spans 20-45 g and multiplies the whole row; ask how many pieces the baguette was cut into before asking the brand. VEGETARIAN but NOT VEGAN as a class: the filling is butter (Meggle, Farmland, K-Classic all declare Butterzubereitung), which is also why saturated fat is 8 g per 100 g - about two thirds of the total fat. SALT ~1 g per 100 g, so a 150 g portion is ~1.6 g against WHO's <5 g/day. Fibre left null because six of the ten labels do not declare it; the four that do spread 0-3.3 g, so averaging them would invent a figure. Rennet is not an issue (butter, not cheese), but a baguette topped with cheese is a different product and needs its own clearance."
     },
     "egg": {
       "name": "Egg, whole chicken, raw",
