@@ -618,6 +618,32 @@
       "source": "Class figure for German ready-made Vanillesauce / Vanillesosse (milk-based, sugared), assembled 2026-12-14 from the typical retail declarations in that category, which cluster at 100-130 kcal, 2.5-4 g fat, 16-20 g carbs of which 14-17 g sugar, and 3-3.5 g protein per 100 ml.",
       "note": "WEAKEST ENTRY IN THIS FILE AND IT SHOULD BE REPLACED WHEN A PACK IS NAMED - it is a category average rather than one producer's declaration, and the category itself splits: a chilled dairy Vanillesosse and a Vanillesauce made up from powder with milk land close, but a creme-anglaise style sauce with egg yolk runs 150-180 kcal. Treat as +-25 %. Milk-based, so vegetarian but not vegan; a plant version would be lower in protein. Exists mainly so that a dessert 'with vanilla sauce' stops being logged as the pastry alone, which understates it by ~100-170 kcal."
     },
+    "cream sauce": {
+      "name": "Cream sauce / Rahmsauce, canteen-style as served (generic)",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "rahmsauce",
+        "rahmsosse",
+        "sahnesauce",
+        "graeddsas",
+        "cream gravy"
+      ],
+      "typical_serving": "a ladle over a plate is 60-100 ml; 70 ml is the midpoint used for a restaurant portion.",
+      "energy_kcal": 75,
+      "fat_g": 4.5,
+      "saturated_fat_g": 2.9,
+      "carbs_g": 6.5,
+      "sugar_g": 2.0,
+      "protein_g": 1.2,
+      "salt_g": 1.2,
+      "fiber_g": null,
+      "source": "Class figure for a cream sauce AS SERVED, assembled 2026-12-14 from the prepared-state declarations of the German catering mixes this kind of sauce is actually made from: Knorr Professional Rahm Sauce (61 kcal, 3.9 g fat, 0.9 g protein, 1.1 g salt per 100 ml prepared, unileverfoodsolutions.de), Knorr Feinschmecker Rahmsauce zu Braten (67 kcal, 3.7 g fat, 1.2 g protein, 1.3 g salt per 100 ml prepared, knorr.com and REWE 8263770) and Knorr Rahmsosse (62 kcal per 100 g, pantry24, EAN 4000400118035). The entry sits ABOVE that 61-67 band at 75 kcal deliberately - see the note.",
+      "note": "DELIBERATELY SET ABOVE THE MIX DECLARATIONS, because the band it has to cover is wide and asymmetric: a powder-based catering sauce is 61-67 kcal/100 ml, while a sauce finished with real cream runs 110-150. 75 kcal is a midpoint weighted toward the catering end, which is what a large restaurant kitchen actually serves. Treat as +-40 %, the loosest entry in this file after `vanilla sauce`. ALWAYS A REFERENCE-CLASS CLASS FIGURE, never a product: name the brand or the restaurant and this should be replaced. PROTEIN IS NEGLIGIBLE (~1 g/100 ml), so this entry barely moves a protein log - it exists for the energy, saturated fat and SALT columns, and salt is the one that matters: at 1.2 g/100 ml a normal ladle carries ~0.8 g, i.e. a sixth of WHO's daily guideline from a sauce nobody counts. Milk-based, so vegetarian but not vegan; the catering mixes also carry wheat, so not gluten-free."
+    },
     "egg": {
       "name": "Egg, whole chicken, raw",
       "basis": "100 g",

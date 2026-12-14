@@ -4067,3 +4067,30 @@ MAKES AND THE PLAN DOES NOT: task 47 `Bei Cargo Bike wegen Wandanker nachfragen`
 anchor]] is whether any supplier can set a CUSTOM, KEYED-ALIKE anchor in motion after Bauhaus
 never called back, and a cargo-bike dealer is a plausible route to it. No Yuvomi tasks were
 created for the morning block: he states a plan, he creates his own tasks (as on 2026-12-12).
+
+## [2026-12-14] journal | Rahmsauce added to the Ikea row; vegan status lost
+Pages touched: [[2026-12-14]]. He confirmed the Rahmsauce was on the plate, so the dinner row -
+which had excluded it deliberately, because he had named three components and a menu description
+is not a report - now carries 70 ml of it: 850 -> 903 kcal, 22.6 -> 23.4 g protein, salt 2.67 ->
+3.51 g. THE SAUCE BARELY TOUCHES PROTEIN; the column it moves is salt. `data/nutrition/foods.json`
+gained `cream sauce`, a +-40 % class figure built from the PREPARED-state declarations of the
+German catering mixes a restaurant kitchen works from (Knorr Professional 61 kcal, Feinschmecker
+67 kcal per 100 ml) but set at 75 kcal to cover a cream-finished sauce. The plate is VEGETARIAN
+BUT NO LONGER VEGAN as logged. Preiselbeeren stay excluded under the same rule the sauce was
+excluded under - he named the sauce, not the berries.
+
+## [2026-12-14] decision | Four tasks created in Yuvomi for 2026-12-15 on his instruction
+Created and assigned to Keven (`assigned_to: 1`), all due 2026-12-15, verified by reading the
+board back: 49 `Dressing für das vorbereitete Essen machen` (high), 50 `Küche aufräumen`
+(medium), 51 `Küche putzen` (medium), 52 `Gudrun nach der Inspektion abholen` (high). WHAT WAS
+DELIBERATELY NOT CREATED, and why, so a later pass does not "complete" the board: bringing Fabi
+to Dr. Jansing and taking Gudrun to CARGOESBIKE already exist as calendar events 37 and 34, and a
+task would duplicate an existing record; home office and the office socialising are not tasks.
+The PICK-UP is its own task because nothing covers it - event 34 ends 16:45 CET at the handover
+and collecting the bike is a separate later trip. The kitchen was split into two tasks on
+purpose, matching `data/chores/activities.json`, where 'Tidy the kitchen' and 'Clean the kitchen'
+are separate activities precisely because Yuvomi has carried them under near-identical titles.
+NOTE FOR THE TOOLING: `mcp__yuvomi__create_task` has NO assignee field - assigning requires
+`call_api_operation` with operation_key `post_tasks` and the body under `payload`, carrying
+`assigned_to`. Member ids come from GET /api/v1/family/members (Keven 1, Fabiola 2);
+/api/v1/household/members is a 404.
