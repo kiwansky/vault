@@ -4022,3 +4022,12 @@ stops matching what he was told. STILL UNREPORTED and deliberately not assumed: 
 foreign body. If it came from something he does (grinding, drilling, cellar work, the bike) the
 exposure repeats and eye protection is the only lever; wind-blown needs nothing. No vault page
 created - this is a transient injury, not an [[areas/Fitness and health]] fact.
+
+## [2026-12-14] journal | Eye foreign body: source was cycling on 2026-12-12
+Pages touched: [[2026-12-12]], [[2026-12-14]]. The open source question is answered: something
+blew into his eye while CYCLING on 2026-12-12, two days before the removal. A bullet was added to
+that day's entry marked as reported later; the 12-14 note carries the causal link. Corrects this
+morning's half-reading - wind-borne means no workshop-protection question, but cycling is still a
+REPEATING exposure, so glasses are the only lever. Not pushed as a recommendation. Also recorded:
+the ~24-72 h healing expectation runs from the removal on 12-14, not from the ride, since the
+abrasion is from the removal while the irritation predates it by two days.
