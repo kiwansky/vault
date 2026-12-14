@@ -4031,3 +4031,39 @@ morning's half-reading - wind-borne means no workshop-protection question, but c
 REPEATING exposure, so glasses are the only lever. Not pushed as a recommendation. Also recorded:
 the ~24-72 h healing expectation runs from the removal on 12-14, not from the ride, since the
 abrasion is from the removal while the irritation predates it by two days.
+
+## [2026-12-14] journal | Ikea trip, two restaurant rows, five new registry entries
+Pages touched: [[2026-12-14]]. Ikea with [[Fabiola Papke]] and [[Myriam Leyser]], 15:00 to just
+after 20:00; the EUR 300 kitchen-purchase voucher collected and cutlery trays bought; cooking done
+afterwards so tomorrow's food is prepared except the dressing. Two meal rows logged `guessed`:
+Plantbullar with fries and peas (22.6 g protein / 850 kcal) and apple strudel with vanilla sauce
+(7.9 g / 526 kcal). Five entries added to `data/nutrition/foods.json`: `ikea plant balls` (label,
+OFF 1204835920000 corroborated by fatsecret and fddb within 4 %), `french fries restaurant`,
+`green peas cooked`, `apple strudel` (USDA SR Legacy 170698 / 170017 / 175032) and `vanilla sauce`
+(category average, the file's weakest entry).
+
+TWO PICKING TRAPS RECORDED IN THE ENTRIES, both of which halve or double a row if taken wrong:
+Plantbullar (pea protein, 11.2 g/100 g) is NOT Groensaksbullar (chickpea/carrot, 5-8 g); and
+restaurant fries are deep-fried at 312 kcal/100 g, NOT the USDA oven-heated entry at 158-168.
+Rahmsosse and Preiselbeeren are standard on the Ikea dish and were DELIBERATELY EXCLUDED - he
+named three components and a menu description is not a report.
+
+Day closed at 100 g protein across six meals against a 133-166 g band; fluid 750 ml with nothing
+logged after 10:10, which reads as unreported rather than none. FREE SUGAR is the column the day
+actually fails: ~54 g in the dessert alone against a 57-78 g daily guideline. Nothing ticked in
+Yuvomi for the cooking - `Kochen` (43) was the 12-12 instance and is already done, so there was
+no record to close and none was invented. No chores duration either: he reported that he cooked,
+never how long.
+
+## [2026-12-15] query | Tomorrow's plan checked against board and calendar
+Not written to a day file - the brief is spoken, per the schema. His stated plan for 2026-12-15:
+morning home office, finish the food, tidy AND clean the kitchen; afternoon Fabi to Dr. Jansing
+with [[Gudrun]], Gudrun to the CARGOESBIKE inspection at the Hauptbahnhof, office socialising,
+then collect Gudrun. Yuvomi holds two of these as events (stored UTC, CET = +1): event 37
+15:15-15:45 CET and event 34 16:30-16:45 CET at Victor-Gollancz-Str. 1. THE 45-MINUTE GAP is the
+tight part and tighter than it looks, because the same bike does both legs. CONNECTION THE BOARD
+MAKES AND THE PLAN DOES NOT: task 47 `Bei Cargo Bike wegen Wandanker nachfragen` is due
+2026-12-15 and he will be at CARGOESBIKE that afternoon - the live question on [[Cargo bike wall
+anchor]] is whether any supplier can set a CUSTOM, KEYED-ALIKE anchor in motion after Bauhaus
+never called back, and a cargo-bike dealer is a plausible route to it. No Yuvomi tasks were
+created for the morning block: he states a plan, he creates his own tasks (as on 2026-12-12).
