@@ -468,6 +468,32 @@
       "source": "MEDIAN of ten German retail labels for part-baked frozen garlic/herb-butter baguettes, read from Open Food Facts (category garlic-bread, country Germany) on 2026-12-14: Chef Select/Grafschafter 4056489455127, Meggle 4034900032416, K-Classic 4260671781479, Farmland 4034900036810, Lidl 4056489462095, GOOD Choice 4061459593594, Genusswelt/Netto 4316268665025 and 4316268670128, Good Choice 4099200093635, K-Classic 4260671780410. Spread across the class: 302-332 kcal, 6.4-8.6 g protein, 12-14 g fat, 7.3-9.9 g saturated, 37-44 g carbs, 0.69-1.40 g salt. fatsecret's and myfoodfact's 'Jeden Tag Knoblauchbaguette' (305 kcal, 6.8 g protein, 0.95 g salt, checked the same day) sits inside that band and is not counted twice.",
       "note": "A CLASS PROXY, not a product: use it only until the actual pack is named, then replace the row's figures with that label. It is reference-class and therefore caps any meal row at 'estimated' at best. THE REAL ERROR IS NOT THE PER-100-G FIGURE, IT IS THE PIECE WEIGHT - the class is tight to about +-8 %, while 'a piece' spans 20-45 g and multiplies the whole row; ask how many pieces the baguette was cut into before asking the brand. VEGETARIAN but NOT VEGAN as a class: the filling is butter (Meggle, Farmland, K-Classic all declare Butterzubereitung), which is also why saturated fat is 8 g per 100 g - about two thirds of the total fat. SALT ~1 g per 100 g, so a 150 g portion is ~1.6 g against WHO's <5 g/day. Fibre left null because six of the ten labels do not declare it; the four that do spread 0-3.3 g, so averaging them would invent a figure. Rennet is not an issue (butter, not cheese), but a baguette topped with cheese is a different product and needs its own clearance."
     },
+    "nissin big soba chili": {
+      "name": "Nissin Cup Noodles Big Soba Wok Style Chili (115 g cup)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": true,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "big soba",
+        "big soba chili",
+        "soba chili",
+        "nissin soba chili",
+        "cup noodles soba chili"
+      ],
+      "typical_serving": "ONE CUP = 115 g as sold, which is ~220 g PREPARED. Pass 220, not 115 - see the note, this is the whole point of the entry.",
+      "energy_kcal": 204,
+      "fat_g": 7.8,
+      "saturated_fat_g": 3.6,
+      "carbs_g": 26.7,
+      "sugar_g": 5.3,
+      "protein_g": 5.3,
+      "salt_g": 1.2,
+      "fiber_g": null,
+      "source": "Manufacturer declaration, de.nissin-foods.eu product page 'Nissin Soba Cup Big CHILI', checked 2026-12-14; identical figures on the English Nissin page, REWE 7691702, brack.ch 1530288, ASDA 7386998 and Sainsbury's, so the table itself is not in doubt. Pack weight 115 g from REWE, ASDA, Sainsbury's and brack.ch. Open Food Facts 5997523315832 carries the same table and the en:vegan label; its 3 g/100 g fibre is contributor-entered and is NOT on any Nissin table, so fibre stays null here.",
+      "note": "PREPARED BASIS, AND THIS IS THE WHOLE REASON THE ENTRY EXISTS. Nissin heads the table 'Nährwerte pro 100g' with no qualifier, and every retailer copies it unqualified, so the obvious reading - 115 g x 2.04 = 235 kcal per cup - is the trap. TWO INDEPENDENT PROOFS that the figures are for the dish after brewing and draining, not as sold. (1) MANUFACTURER-INTERNAL: Nissin's Soba Cup Protein Chili is a 92 g cup (coop.ch 7469652) advertised on Nissin's own page as '18g Protein je Becher', while that page's table declares 8.2 g/100 g - 18 g at 8.2 % requires ~220 g of product, which a 92 g cup only reaches after water. The same holds for the Protein Yakitori Chicken (90 g cup, 18 g claimed, 8.6 g/100 g declared). (2) PHYSICAL: the ingredient list is noodles 73.2 %, seasoning sauce 20.7 %, cabbage and red bell pepper. 84 g of palm-oil-fried wheat noodle carries 330-400 kcal on its own, so a 115 g cup cannot total the 235 kcal the naive reading gives; even unfried dried noodles would exceed it. PREPARED WEIGHT IS ~220 g AND IT IS MINE, NOT THE LABEL'S - reconstructed from this cup's own composition, where two columns converge: fat 7.8 x 2.2 = 17.2 g against 84 g of noodle at ~18 % plus ~2 g of rapeseed oil in the sauce, and carbs 26.7 x 2.2 = 58.7 g against ~50-55 g of noodle carbohydrate plus the sauce's sugar. PROTEIN IS THE COLUMN THAT DOES NOT FIT AS WELL and it is the one that matters here: 5.3 x 2.2 = 11.7 g per cup implies ~13 g/100 g in the noodle, above the 9-10 g typical of fried instant noodles, so the true figure is more likely 10-12 g and 11.7 g may be up to ~1.5 g high. Read a cup as 11-12 g protein and 430-470 kcal. THE FIX IS ONE PHOTO of the pack's back: if it carries a second column per cup or the word 'zubereitet', the prepared weight stops being a reconstruction. DRAINED, not a soup - the brewing water is poured off before the sauce goes in, so a cup is NOT a hydration row; the water it does carry is food moisture. VEGAN: the V-label is on the pack and OFF 5997523315832 agrees; contains palm oil. SALT ~2.6 g per cup against WHO's <5 g/day."
+    },
     "egg": {
       "name": "Egg, whole chicken, raw",
       "basis": "100 g",

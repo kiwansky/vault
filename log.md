@@ -3995,3 +3995,19 @@ declared serving versus 18-22 g cut at the table. His "maybe a small baguette" r
 as one whole pack, bounding the total at 160-180 g: the 2026-12-14 snack row was amended 150 ->
 170 g (12.2 g protein / 525 kcal) and deliberately LEFT `guessed`, because a hedge is not an
 observation. Same failure mode as the 2026-12-10 pizza piece and the 2026-12-11 chips bag.
+
+## [2026-12-14] decision | Instant-noodle cups: Nissin's "pro 100 g" is the PREPARED dish
+`data/nutrition/foods.json` gained `nissin big soba chili` (115 g cup), the FIRST entry to carry
+`prepared_basis: true` - the flag the file's header warned about before any entry needed it.
+Nissin heads its table "Nährwerte pro 100g" unqualified and every retailer copies it, so the
+naive 115 x 2.04 = 235 kcal per cup is wrong by roughly half. Two independent proofs: (1)
+MANUFACTURER-INTERNAL - Nissin's Soba Cup Protein Chili is a 92 g cup (coop.ch 7469652)
+advertised on Nissin's own page as "18g Protein je Becher" against a declared 8.2 g/100 g, which
+requires ~220 g of product; same for the Protein Yakitori Chicken (90 g cup, 18 g claimed,
+8.6 g/100 g). (2) PHYSICAL - the cup is 73.2 % palm-oil-fried wheat noodle, and 84 g of that
+carries 330-400 kcal alone, so 235 kcal for the cup is impossible. GENERALISE THIS: treat every
+unqualified "pro 100 g" on an instant-noodle or add-water product as suspect until the pack
+weight and the energy density agree. The 2026-12-14 lunch row is logged `guessed` at 11.7 g
+protein / 449 kcal on a prepared weight of 220 g that is RECONSTRUCTED from the cup's fat and
+carbohydrate columns, not read off a label; protein is the column that fits worst and is the one
+that matters. A photo of the pack's back would close it.
