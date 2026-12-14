@@ -3971,3 +3971,10 @@ the page — it was his own entry.
 Both pivot discs carry an engraved **2** beside a detent hole. Consistent with the registry's
 "grip position 2", but NOT recorded as the same adjustment: that is exactly the adjacent-mechanism
 guess the 2026-12-14 Leg Curl correction warns against, so it is a question to him instead.
+
+## [2026-12-14] decision | Lateral Raise grip position confirmed
+He confirmed that the engraved `2` on the two pivot discs IS the registry's "grip position 2" —
+the adjacent-mechanism question raised rather than guessed after the Leg Curl correction earlier
+today. Recorded in the registry row and `plan.json`: the setting is therefore REPRODUCIBLE, which
+the bare "grip position 2" did not establish. Asking rather than inferring was the right call
+twice out of two.
