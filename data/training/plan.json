@@ -115,11 +115,11 @@
         "sets": 2,
         "reps": [
           12,
-          15
+          20
         ],
         "increment_kg": 5.0,
         "muscles": "side delts",
-        "note": "Increment MEASURED 2026-12-15, read off the stack by him: printed steps are 2.5 kg from 5 to 20 kg, then 5 kg from 25 kg upward. This file carried 1.25 kg until then - an assumption, never a measurement; two photo attempts (2026-12-05, 2026-12-14) failed because the stack sat in the background. His working load of 25 kg sits exactly at the boundary where the stack coarsens, so the next step is 25 -> 30 kg = +20 % on a 12-15 rep accessory, the same structural problem as the Shoulder Press (4 kg, +20 %) and the Leg Curl (20 -> 25 kg, +25 %, which failed on 2026-12-07). OPEN: whether this machine has add-on weights - never asked, because the stack was assumed fine at 1.25 kg. Reps remain the progression here regardless, and the slot is hold-and-consolidate at 25 kg (RPE 9 on 2026-12-11 and 2026-12-15)."
+        "note": "REP RANGE EXTENDED TO 12-20 on 2026-12-15 (was 12-15), because the machine's own granularity forces it. He confirmed the same day that this machine has NO add-on weights, and the stack's printed steps are 2.5 kg to 20 kg then 5 kg from 25 kg upward (read off the stack by him; this file previously carried an assumed 1.25 kg that no measurement ever supported). His working load of 25 kg sits exactly at the boundary where the stack coarsens, so the ONLY available step is 25 -> 30 kg = +20 % - the same structural problem as the Shoulder Press (4 kg, +20 %) and the Leg Curl (20 -> 25 kg, +25 %, which collapsed to 8 reps on 2026-12-07), and with no finer option existing it cannot be engineered away. The choice was therefore between taking +20 % and extending the range, and extending is the better trade on THIS lift specifically: a lateral raise at 15-20 reps is productive hypertrophy work (the plan's own volume logic counts sets, not loads), whereas a 20 % jump on a 12-15 rep accessory buys a session or two of broken-down sets. He was at 15/14 on 2026-12-15, i.e. one rep from closing the old range. PROCEDURE FROM HERE: climb both sets to 20 reps at 25 kg, then take the 5 kg and expect to fall back to roughly 12. That fall is the increment working as designed with a coarse tool, not a regression - same reading as the Shoulder Press's documented 5-rep fall-back. DO NOT read the extended range as a general change: it is a property of this machine's stack, and the other accessories keep 10-15 or 12-15."
       },
       {
         "slot": 5,
@@ -159,9 +159,10 @@
         "slot": 7,
         "pattern": "Core (anti-extension)",
         "role": "accessory",
-        "exercise": null,
+        "exercise": "Ab Crunch Machine",
         "exercise_retired": "Captain's Chair Leg Raise",
-        "pending": "SLOT PENDING as of 2026-12-15 - his decision, made mid-session after set 2: the Captain's Chair is replaced from the next A session. THE REPLACEMENT IS NOT NAMED YET and must NOT be guessed: he asked whether the slot could move to a machine that guides the form better, the recommendation given was the ab crunch machine (guided trunk plus a dialable stack, the pattern-appropriate choice here), with the cable crunch as the plan's original nomination and second option - but he did not state which he wants. Do not prescribe for this slot until he names it; an empty slot is better than a confident prescription for a movement nobody chose. NO LOADS CARRY ACROSS: whatever fills this slot ramps a NEW baseline. The Captain's Chair rows of 2026-12-11 and 2026-12-15 are a CLOSED SEGMENT - bodyweight knee raises on a back-supported station are not the same exercise as a loaded crunch, and the two must never share a series. NOTE ON WHY IT IS BEING REPLACED, because it is not a failed progression: the slot's whole difficulty is the form cue (pelvis must curl off the back pad, or it is hip-flexor work with the trunk braced and the anti-extension slot is functionally empty). He reported on 2026-12-15 that he is trying to lift the pelvis, and the reps fell from 15/12/8 to 12/7 - consistent with a harder, more correct movement rather than a decline. A machine that enforces the position removes the one failure mode this slot has. The ab machine IS legitimate for THIS slot, unlike in workout B, where it cannot substitute for the Pallof press because that slot is anti-rotation and the ab machine is anti-extension - the same pattern already trained here.",
+        "increment_kg": null,
+        "pending": "REPLACEMENT CHOSEN 2026-12-15 by him: the ab crunch machine (his word: 'Bauchpresse'). Supersedes the same-day pending state. CONFIRM AT THE MACHINE BEFORE THE FIRST ROW: 'Bauchpresse' is used in German gyms for both a seated crunch machine (chest/shoulder pad, trunk flexes over a fixed hip) and occasionally for an ab-coaster or leg-raise frame - the first is the one meant here and the one that fits the pattern. Check it is a SEATED TRUNK-FLEXION station with a weight stack, then fix the name and record the increment in equipment.settings; increment is null rather than inherited, per the per-machine rule. RAMP A NEW BASELINE: 8-10 reps per step at rising load, stop when the trunk stops doing the work (hips or arms taking over), one step back. The captain's chair rows (2026-12-11, 2026-12-15) are a CLOSED SEGMENT - a bodyweight knee raise and a loaded crunch are different exercises and must never share a series, and no rep count carries across. WHY THIS IS A LEGITIMATE CHOICE HERE AND NOT IN WORKOUT B: this slot IS anti-extension, so a crunch machine trains the pattern the slot exists for. Workout B's core slot is ANTI-ROTATION (Pallof press) and the ab machine cannot substitute there - it would train anti-extension three times a week and anti-rotation never, which is exactly the gap the core slots were added to close. Expect that question to recur. WHAT IT FIXES: the captain's chair's single failure mode was that a supported back lets the legs be raised from the hip alone, leaving the slot nominally filled and functionally empty, and the only guard was a verbal cue. A machine that holds the trunk path removes the failure mode instead of asking him to police it. WHAT IT COSTS: the free progression steps are gone - the captain's chair had reps, then straight legs, then load. A stack has load only, so this slot now progresses like every other accessory: reps to the top of the range, then one step.",
         "examples": [
           "cable crunch",
           "plank",
@@ -173,7 +174,7 @@
           10,
           15
         ],
-        "increment_kg": 2.5,
+        "increment_kg": null,
         "note": "Chosen 2026-12-11, filling the plan's last unassigned slot. CAPTAIN'S CHAIR (vertical knee raise station): forearms on the pads, back against the pad - NOT a free hang. Agreed as Hanging Leg Raise first and corrected the same minute when he sent a photo of the station; the two are different exercises and must not share a series. BODYWEIGHT: logged as BWxreps, so load is 0 and e1RM is meaningless - the rep count is the whole signal. Progression ladder, in order, because this lift has two free steps before load: hold 15 reps across ALL THREE sets with bent knees, then straighten the legs (expect a fall back to ~8-10), hold 15 again, and only then add a dumbbell between the feet (increment_kg applies from that point and not before). Adding load to a bent-knee raise skips the cheaper and more useful step. Cue, and it decides what this trains: the PELVIS MUST CURL OFF THE BACK PAD at the top. The back support makes it easy to lift the legs from the hip alone, which is hip-flexor work with the trunk braced and leaves the anti-extension slot functionally empty. Knee-raise variant is fine; log it as such."
       }
     ],
@@ -182,9 +183,10 @@
         "slot": 1,
         "pattern": "Hinge",
         "role": "compound",
-        "exercise": null,
+        "exercise": "Hip Thrust (machine)",
         "exercise_retired": "Pull Through (Cable)",
-        "pending": "SLOT PENDING since 2026-12-13 - the field was only corrected on 2026-12-15, and the gap published a wrong prescription in the meantime. The slot note below has said 'retired, pending re-baseline, do NOT prescribe from the pull-through rows' since 2026-12-13, but `exercise` still named the retired lift, and the code reads the field, not the note: dashboard.py therefore offered 'Pull Through (Cable) -> 32.5 kg x 5-8 (up from 31.25 kg)' in `next` and `overview` for a lift his own decision had removed, with B as the next session. Changing a slot note does NOT move a prescription - only the `exercise` field does. REPLACEMENT NOT NAMED: candidates recorded when the lift was chosen are the hip thrust and the Romanian deadlift; he has not picked one, so this stays null rather than guessed. Whatever fills it RAMPS A NEW BASELINE - the pull-through rows (2026-12-07, 2026-12-13) are a closed segment and their 31.25 kg must not carry across.",
+        "increment_kg": null,
+        "pending": "REPLACEMENT CHOSEN 2026-12-15 by him: the hip thrust machine, from the candidates recorded when the pull-through was selected (hip thrust, Romanian deadlift). Supersedes the 2026-12-13 pending state. TWO THINGS MUST BE SETTLED AT THE MACHINE BEFORE THE FIRST ROW, because neither can be guessed from here: (1) THE IDENTIFIER - 'hip thrust machine' names a class, not a station; a plate-loaded belt/pad thrust, a selectorised glute drive and a smith-rack thrust are different exercises with different load scales, and once a row is logged the name is the series key forever. Confirm what the gym actually has (make, loading type) and fix the name in this field before logging. (2) THE INCREMENT - deliberately null rather than inherited from the pull-through's 1.25 kg, which was a cable-tower property and has nothing to do with this machine. Record the measured step in equipment.settings at the first session, per the standing per-machine rule. RAMP A NEW BASELINE: 5 reps per step at rising load, stop when form degrades, one step back. The pull-through's 31.25 kg MUST NOT carry across - different movement, different loading, closed segment ending 2026-12-13. WHY A MACHINE THRUST IS THE RIGHT PICK HERE: the pull-through was retired because its limiter was the cable pulling him forward rather than his hips, i.e. position rather than force. A machine thrust restores a force limiter and supports real load, which is what the hinge slot needs. The slot's reps stay 3 x 5-8.",
         "examples": [
           "Romanian deadlift",
           "conventional deadlift",
@@ -195,9 +197,9 @@
           5,
           8
         ],
-        "increment_kg": 1.25,
+        "increment_kg": null,
         "muscles": "glutes, hamstrings, spinal erectors",
-        "note": "Chosen 2026-12-07. Cable pull-through: the load ceiling is the cable pulling him forward, not his strength - expect to outgrow it and re-baseline on a hip thrust or RDL. RETIRED 2026-12-13 (his call, mid-session): two AMRAPs gave 12 reps at RPE 8 at 26.25 kg and then at 31.25 kg, so +5 kg bought zero reps - the predicted ceiling, reached. The replacement movement is NOT YET CHOSEN, so this slot is pending re-baseline: do NOT prescribe a load from the pull-through rows, which are a closed segment ending 2026-12-13. The next session in this slot ramps a new baseline."
+        "note": "Chosen 2026-12-07 as the cable pull-through; REPLACED 2026-12-15 by the hip thrust machine - see `pending` for what must be settled at the machine. History of the slot: the pull-through's load ceiling was the cable pulling him forward, not his strength, and the selection note predicted he would outgrow it and re-baseline on a hip thrust or RDL. RETIRED 2026-12-13 (his call, mid-session): two AMRAPs gave 12 reps at RPE 8 at 26.25 kg and then at 31.25 kg, so +5 kg bought zero reps - the predicted ceiling, reached, on a session that formally PASSED double progression. Its rows (2026-12-07, 2026-12-13) are a closed segment: do NOT prescribe a load from them. The first hip thrust session ramps a new baseline."
       },
       {
         "slot": 2,

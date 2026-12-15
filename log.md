@@ -4282,3 +4282,61 @@ Next A session resumes from the 18.75 kg rope baseline on the usual tower.
 Three increments rose today and behaved three different ways — the same +5 kg on the same machine
 gave a 23-rep AMRAP (leg press) and a clean absorption (calf raise), while +2.5 kg produced
 failure (seated row). An increment table cannot predict that; only the AMRAP can.
+
+## 2026-12-15 — decisions: four slots settled, and the RPE instrument questioned
+
+His answers to the recap of the Workout A session above. Four decisions applied to
+[[Training plan]] and `data/training/plan.json`; one question left open deliberately.
+
+**decision — hinge slot: the hip thrust machine.** Replaces the cable pull-through retired
+2026-12-13, from the two candidates its selection note recorded. `exercise` set, `increment_kg`
+left **null** rather than inheriting the cable tower's 1.25 kg. Two things must be settled standing
+at it: the exact station (plate-loaded belt thrust, selectorised glute drive and smith-rack thrust
+are different exercises, and the name is the series key forever) and the measured step. Ramps a new
+baseline.
+
+**decision — A core slot: the ab crunch machine** ("Bauchpresse"). Legitimate here because the slot
+*is* anti-extension; the same machine stays forbidden in B's anti-rotation slot. Cost recorded on
+the page: the captain's chair's free progression steps (reps → straight legs → load) are gone, so
+the slot now progresses like any other accessory.
+
+**decision — leg press 100 kg** next A session, three sets of 5–8 with set 3 a true AMRAP, step
+again if it runs past 8. Sized from the 8/8/23 overshoot, explicitly not from the invalid ~141 kg
+e1RM.
+
+**decision — chest press holds at 47 kg.** The per-set drop to 44.5 kg stays on the page as the
+option if the third 8 does not arrive.
+
+**measurement + rule change — the lateral raise rep range is now 12–20.** He confirmed the Gym 80
+machine has **no add-on weights**, so with the stack coarsening to 5 kg steps exactly at his 25 kg
+working load, the only available step is **+20 %** on what was a 12–15 rep accessory — the same
+jump that collapsed the leg curl to 8 reps on 2026-12-07, and with no finer option it cannot be
+engineered away. Extending the range is the better trade on this lift: 15–20 reps on a lateral
+raise is productive work, a 20 % jump buys broken-down sets. Climb to 20 at 25 kg, then take the
+5 kg and expect ~12 back. Scoped to this machine's stack, not a general change.
+
+**open question, deliberately unapplied — should effort reporting stop being a scale?** He raised
+it: *"Ich kann es einfach noch so gar nicht einschätzen was noch drin ist. Vielleicht müssen wir da
+anders ran gehen?"* The data supports him and sharpens it: **he reports failure accurately and
+cannot estimate distance from it** — RPE 10 at 9 reps and 9.5–10 at 5 reps are coherent, while an
+RPE 8 called at 5 reps against an AMRAP of 12 is off by seven. Two different skills, conflated by
+one scale. A second fault is ours: the series holds 8.5, 8.75 and 9.75, the last a midpoint this
+assistant computed from a span he gave, and the progression rule tests `RPE < 9.0` against those
+invented decimals. Proposal written to the page in full (stop asking on working sets; keep the
+AMRAP as the measurement; ask the **stop reason** on the last set instead of a score; binary
+"two more reps?" where a reserve estimate is wanted; **drop the RPE condition from double
+progression**). Not applied — point 5 changes the plan's progression rule and needs his word, and
+the honest cost is stated beside it: RPE's drift over weeks was meant to be how the calibration
+gets measured.
+
+**defect fixed in `tools/dashboard.py`** (vault tooling, exempt from the code boundary). Setting two
+slots' `increment_kg` to null crashed the HTML renderer with
+`TypeError: unsupported format string passed to NoneType.__format__` — **and the Health page is
+rendered per request, so `/vault/health` was returning 500.** Two format sites guarded (the slot
+card and the plan table now print "step not yet measured" / "not measured"), plus the latent third:
+`prescribe()` did `top + slot["increment_kg"]`, which would have crashed the moment either new
+machine satisfied double progression. It now returns an honest hold — *"measure the machine's
+smallest step first"* — rather than inventing or inheriting a step. Verified by exercising the
+guard with a synthetic satisfied-progression slot, re-rendering the HTML, and re-running the live
+page's own code path (`vaultdash.health.page` → `DASH.render_fragment`). No restart needed: the
+server re-imports on mtime change, which the runbook documents and `vault_server.py:310` confirms.

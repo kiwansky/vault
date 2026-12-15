@@ -432,6 +432,61 @@ another modality. The programming below is unaffected — a low-to-middle starti
 either way — but the adherence risk is lower than a true beginner's, and his pulling capacity is
 probably ahead of his pressing by more than the baseline loads suggest.
 
+### Effort reporting may need to stop being a scale — his question, 2026-12-15
+
+**He raised it himself after the session:** *"Ich denke ich kann es einfach noch so gar nicht
+einschätzen was noch drin ist (Die RPE). Also generell. Vielleicht müssen wir da anders ran
+gehen?"* That is a sharper diagnosis than the three readings above, because it questions the
+instrument rather than his use of it.
+
+**The data says he is right, and says something more specific: he can recognise failure, he cannot
+estimate distance from it.** Those are two different skills, and RPE conflates them.
+
+| What he was asked to do | Evidence | Verdict |
+|---|---|---|
+| Report effort *at* failure | Row RPE 10 at 9 reps (2026-12-15); Shoulder Press 9.5–10 at 5 reps (2026-12-13) | **accurate and internally coherent** |
+| Estimate reps left *before* failure | Pull Through: RPE 8 called at 5 reps, AMRAP gave 12; Chest Press 2026-12-05: RPE ~8–9 call, actually went to failure | **wrong by up to 7 reps** |
+
+The row that settles it is today's seated row: 10/10 at RPE 9 then 9 at RPE 10 — effort up, reps
+down, fully consistent. He is not a bad reporter. He is being asked an unanswerable question on the
+working sets and an answerable one on the last.
+
+**A second problem is ours, not his: the scale has false precision.** The series contains 8.5, 8.75
+and 9.75 — the last one a midpoint this assistant computed from a span *he* gave ("9.5 to 10"),
+which is honest about the span and then stores a quarter-point as if it were read off an instrument.
+Nobody resolves perceived effort to quarters. The plan's progression rule then tests `RPE < 9.0`
+against exactly those invented decimals.
+
+#### The proposed redesign — NOT applied, because it changes the progression rule
+
+1. **Stop asking for a number on working sets.** If distance-from-failure cannot be estimated, a
+   figure there is noise that looks like data.
+2. **Keep the AMRAP as the measurement.** This already works and proved itself three times in one
+   session: the rep count alone said *too light* (leg press), *exactly right* (row) and *at its
+   ceiling* (chest press). The RPE added nothing those counts did not already carry.
+3. **On the last set, ask the stop reason instead of a score** — form broke / could not complete
+   another / chose to stop. He can answer that with certainty, and it is strictly more informative:
+   "stopped at form limit" versus "stopped at failure" is exactly the ambiguity that made the
+   2026-12-13 MTS Latzug rows unreadable, and no number would have resolved it.
+4. **Where a reserve estimate is genuinely wanted, ask a binary**: "two more reps — yes or no?" A
+   judgement about a small concrete number is answerable where an abstract 1–10 scale is not, and
+   proximity judgements are known to get accurate close to failure.
+5. **Drop the RPE condition from double progression** and let the AMRAP rep count carry it alone.
+   This is the part that needs his agreement: the current rule requires top-of-range *at ≤2 RIR*,
+   and if RIR is not measurable from his report then that condition has been decided by a figure
+   nobody can produce. The AMRAP measures the same thing directly.
+
+**What would be lost, stated honestly.** The plan keeps RPE partly because *its drift over weeks is
+how the calibration itself gets measured* — stop collecting it and that measurement ends. The
+counter-argument is that eleven sessions in, the drift has not been readable anyway: the figures
+arrive on some sets and not others, with invented decimals, against ranges he was not stopping at.
+A coarse three-way stop reason, collected on every final set, is a better series than a decimal
+scale collected unevenly.
+
+**Not a reason to change anything on its own:** he has been training 3×/week for three to four years
+in bouldering ([[Bouldering]]), where effort is judged by whether you fall off, not by a scale. The
+instrument is new to him, not the effort.
+
 **His own read, 2026-12-06:** he has to get better at judging effort and expects that to come with
 time — and, asked what else he is judging by feel, he named **muscular load in training**,
 reasoning that it is the same problem as the cardio pacing. That is the right inference and it
@@ -516,16 +571,16 @@ again since**: the hinge (pull-through retired 2026-12-13) and A's core (captain
 | Squat | Leg Press (Hammer Strength) | 6 | 10 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg pin steps + 2 × 2.5 kg add-ons |
-| Hinge | Pull Through (Cable) | — | cable at **knee height**; straight bar, normal grip; 1.25 kg stack steps |
+| Hinge | **Hip Thrust (machine)** *(chosen 2026-12-15, not yet seen)* | — | **Replaces the Pull Through (Cable), retired 2026-12-13.** Identify the station and measure its increment at the first session — `increment_kg` is deliberately `null`, not inherited from the cable tower. Retired predecessor, for reading the old rows: cable at **knee height**, straight bar, normal grip, 1.25 kg stack steps |
 | Vertical push | Shoulder Press (Hammer Strength) | 3 | **plate-loaded, no pin stack** — plates 2.5/5/10/15/20 kg, so smallest step is **5 kg**; logged load is plate weight only |
 | Vertical pull | MTS Latzug (Hammer Strength) | **9** | seat on a **ratcheted rack** — discrete notches, unlabelled, so countable from the stop; leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg plates + 2.5 kg add-on (stack sticker: `2.5 KG INCREMENT WEIGHT`); **stack max 60 kg per side**. Photo: `raw/assets/2026-12-07-mts-latzug-hammer-strength.jpg` |
 | Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg**; stack fully enclosed by a mesh guard, so add-ons are not visible from the side. Photo: `raw/assets/2026-12-07-leg-curl-standing-gym80.jpg` |
-| Lateral delt | Lateral Raise (Gym 80) | — | **grip position 2**, set on the two numbered pivot discs (engraved `2` beside a detent hole) — confirmed by him 2026-12-14 from the photo, so the setting is **reproducible**; **increment measured 2026-12-15, read off the stack by him: 2.5 kg steps from 5 to 20 kg, then 5 kg steps from 25 kg up** (the mirror had carried an assumed 1.25 kg). His 25 kg sits at the boundary, so the next step is +5 kg = **+20 %**; add-ons not checked. Seated machine with upper-arm pads, **one shared stack for both arms** ⇒ load is the total, not per side. Photo: `raw/assets/2026-12-05-lateral-raise.jpg` |
+| Lateral delt | Lateral Raise (Gym 80) | — | **grip position 2**, set on the two numbered pivot discs (engraved `2` beside a detent hole) — confirmed by him 2026-12-14 from the photo, so the setting is **reproducible**; **increment measured 2026-12-15, read off the stack by him: 2.5 kg steps from 5 to 20 kg, then 5 kg steps from 25 kg up, and NO add-on weights** (the mirror had carried an assumed 1.25 kg). His 25 kg sits at the boundary, so the only step is +5 kg = **+20 %** — hence the rep range was extended to **12–20** rather than taking the jump. Seated machine with upper-arm pads, **one shared stack for both arms** ⇒ load is the total, not per side. Photo: `raw/assets/2026-12-05-lateral-raise.jpg` |
 | Triceps | Cable Pushdown — **tower still not identified** | — | **rope** handle (since 2026-12-11); pulley at the **top** position; 1.25 kg stack steps. **A second, different tower was used on 2026-12-15** (usual one occupied) with different stack steps — those rows are a parallel segment, not a continuation |
 | Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
 | Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; 1.25 kg stack steps |
 | Calves | Calf Raise (Leg Press, Hammer Strength) | 14 | balls of feet on plate; same machine as Squat but **seat 14, not 6** |
-| Core (anti-extension) | **RETIRED 2026-12-15 — slot pending.** Was: Captain's Chair Leg Raise | — | **His decision 2026-12-15: replaced by a machine that guides the form.** Replacement not yet named (ab crunch machine recommended; cable crunch second). The retired station: **bodyweight** (logged `BW×reps`), vertical knee-raise frame, forearms on the pads, back against the pad; its rows of 2026-12-11 and 2026-12-15 are a **closed segment** and no load carries across |
+| Core (anti-extension) | **Ab Crunch Machine** *(chosen 2026-12-15, not yet seen)* | — | **Replaces the Captain's Chair Leg Raise, retired 2026-12-15.** His word was "Bauchpresse" — confirm it is a seated trunk-flexion station with a stack, then record the increment; `increment_kg` is `null`. Retired predecessor: bodyweight (`BW×reps`), vertical knee-raise frame, forearms on the pads, back against the pad; its rows (2026-12-11, 2026-12-15) are a **closed segment** |
 | Core (anti-rotation) | Pallof Press *(preferred)* / Suitcase Carry | — | Pallof: cable at chest height. Carry: single dumbbell, **metres per side**, not reps |
 
 Three measurement conventions in that table are load-bearing, because getting them wrong changes
@@ -1200,30 +1255,35 @@ plan for the lower half of published novice ranges.
 
 ## Open items
 
-- **Which movement replaces the cable pull-through in the hinge slot** — he decided 2026-12-13
-  that the machine changes next B session but did not name the replacement. Candidates recorded when
-  the lift was chosen: hip thrust and Romanian deadlift. Decide before the next B session, then ramp
-  a new baseline rather than carrying the 31.25 kg across. **The mirror only actually went pending on
-  2026-12-15**: until then `exercise` still named the retired lift and the dashboard was prescribing
-  32.5 kg for it — see *The mirror was still prescribing a retired lift*. **B is the next session.**
-- **Which machine fills the A core slot** — he decided 2026-12-15, mid-session, to replace the
-  captain's chair with something that guides the form, but did not name it. Ab crunch machine
-  recommended (guided trunk plus a dialable stack, and legitimate here because this slot is
-  anti-extension); cable crunch is the plan's original nomination. `plan.json` slot 7 is `null`.
-  Whatever fills it ramps a new baseline.
-- **How to size the next leg press load** — 2026-12-15 gave 8/8/**23** at 80 kg, so the load is far
-  too light and the e1RM the tool derived from it (~141 kg) is invalid above ~12 reps.
-  Recommendation on file: **100 kg**, three sets of 5–8 with set 3 a true AMRAP, and step again if
-  it still runs past 8. Not applied — his call.
-- **Does the chest press need a per-set load drop?** Three A sessions have produced 8/8 and never a
-  third 8, and 2026-12-15 put RPE 9 on set 1. The fatigue reading is retired; the options are hold,
-  accept 8/8/7, or drop set 3 to 44.5 kg. His call.
+- **Which movement replaces the cable pull-through in the hinge slot** — **DECIDED 2026-12-15: the
+  hip thrust machine**, from the two candidates recorded when the pull-through was chosen.
+  `plan.json` now names it, with `increment_kg: null`. **Two things must be settled at the machine
+  before the first row**: the exact station (a plate-loaded belt thrust, a selectorised glute drive
+  and a smith-rack thrust are different exercises, and the name is the series key forever), and the
+  measured increment. Ramps a new baseline; the 31.25 kg does not carry across. **B is next.**
+- **Which machine fills the A core slot** — **DECIDED 2026-12-15: the ab crunch machine**
+  ("Bauchpresse"). Confirm at the machine that it is a seated trunk-flexion station with a stack,
+  then record the increment. Legitimate here because this slot *is* anti-extension — the same
+  machine remains forbidden in workout B's anti-rotation slot. Ramps a new baseline. **Cost worth
+  knowing: the free progression steps are gone** — the captain's chair had reps → straight legs →
+  load, a stack has load only, so this slot now progresses like any other accessory.
+- **How to size the next leg press load** — **DECIDED 2026-12-15: 100 kg** (pin 100, add-ons off),
+  three sets of 5–8 with set 3 a true AMRAP, and step again if it still runs past 8. Rests on the
+  8/8/23 overshoot, not on the invalid ~141 kg e1RM.
+- **Does the chest press need a per-set load drop?** — **DECIDED 2026-12-15: hold 47 kg.** The
+  per-set drop to 44.5 kg stays available if the third 8 does not arrive in a session or two.
+- **Does the Gym 80 lateral raise have add-on weights?** — **ANSWERED 2026-12-15: no.** The only
+  step at his working load is +5 kg = +20 %, so **the slot's rep range was extended to 12–20**
+  rather than taking the jump; climb both sets to 20 at 25 kg, then take the 5 kg and expect a fall
+  back to ~12. That fall is the coarse tool working as designed, not a regression. The extension is
+  a property of this machine's stack and must not be read as a general change.
+- **Can he judge reps-in-reserve at all, and should the plan stop asking?** — raised by him
+  2026-12-15: *"Ich kann es einfach noch so gar nicht einschätzen was noch drin ist."* A redesign is
+  proposed but **not applied**, because it changes the progression rule: see *Effort reporting may
+  need to stop being a scale* below.
 - **Identify the usual pushdown tower** — the registry has said "tower not identified" since
   2026-12-05, and 2026-12-15 used a second tower with different stack steps. Three sessions, three
   implements. Until the usual one is identified, pushdown loads only compare within a session.
-- **Does the Gym 80 lateral raise have add-on weights?** Newly live: the measured stack coarsens to
-  5 kg steps exactly at his 25 kg working load, and the slot is one rep (15/14) from closing its
-  range. Without add-ons the only step is +20 % on a 12–15 rep accessory.
 - **Workout B baseline** — CLOSED 2026-12-07. All seven slots have a machine, a setting and a
   logged load; `baseline_captured: true`. See Status above.
 - **Equipment registry** — CLOSED 2026-12-07, all fourteen rows filled with the measured increment
