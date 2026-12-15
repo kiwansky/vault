@@ -2,7 +2,7 @@
 title: Hydration tracking
 type: concept
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [hydration, nutrition, tracking, self-report, evidence]
 confidence: high
 ---
@@ -53,7 +53,12 @@ subtracted. Logging cooking liquid as a drink would double-count it.
 ## The target band
 
 From `hydration_plan.json`: **2000–2500 ml/day from drinks**, plus **500 ml on a day that has a
-logged training session or cardio segment** (read from `data/training/`, never stored).
+logged training session or cardio segment** (never stored, always derived at read time). The two
+halves of that test come from different stores since the 2026-12-09 migration: the strength
+session from `data/training/sessions.csv` in the vault, the cardio segment from [[Yuvomi]]. So the
+allowance depends on a network call, and when Yuvomi is unreachable `nutrition.py` refuses the
+whole answer with exit 4 rather than quietly dropping the cardio half and computing a target that
+is 500 ml too low.
 
 The floor comes from EFSA's *Scientific Opinion on Dietary Reference Values for water* (EFSA
 Journal 2010;8(3):1459): adequate intake for an adult man is **2.5 L/day of total water including

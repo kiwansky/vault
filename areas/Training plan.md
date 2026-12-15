@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-15
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -944,8 +944,18 @@ the caveats the columns exist to preserve:
   average. A week with no bodyweight shows a gap in the band rather than carrying the last one
   forward.
 - **e1RM is not plotted where it is meaningless**: sets above 12 reps are excluded, and lifts
-  whose reps column holds metres (suitcase carry) are excluded entirely via `NO_E1RM` in
-  `dashboard.py`. That set must be extended whenever a slot adopts metres or seconds.
+  whose reps column holds metres (suitcase carry) are excluded entirely. That exclusion is now
+  declared as data in `plan.json`'s **`rep_units`** map, keyed by exercise — add a lift there and
+  every surface picks it up at once.
+
+  **It used to be a hardcoded name set in `dashboard.py`, and it guarded the chart and nothing
+  else** (found by audit, 2026-12-15). The suitcase carry's 20 kg × 30 m therefore came out as a
+  **"40.0 kg e1RM"** in `training.py report`, in `dashboard.py overview`'s per-exercise state and
+  in the progress table on `/vault/health` — three surfaces publishing Epley's formula applied to
+  metres. The rows themselves carried the warning all along, in prose no code reads. The lesson
+  worth keeping: **a unit is a property of the data, so it belongs in the plan, not in a display
+  filter** — and a guard that sits on one of four read paths is indistinguishable from no guard
+  at the other three. Bodyweight lifts need no entry, since a load of 0 already returns no e1RM.
 
 The bodyweight chart earned its keep immediately: it makes the 2026-12-11 reading of 84.4 kg
 visible as the outlier it is against a series whose day-to-day spread is 0.3–0.7 kg.

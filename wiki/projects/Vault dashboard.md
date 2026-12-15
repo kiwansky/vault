@@ -2,7 +2,7 @@
 title: Vault dashboard
 type: project
 created: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-15
 tags: [vault, dashboard, tooling, hermes]
 confidence: high
 ---
@@ -18,10 +18,27 @@ worth looking at. More sections are expected.
 | Address | Section | Reads |
 |---|---|---|
 | `/vault/` | Overview: one card per section, today's journal entry, page counts, inbox, recent activity | everything below, `inbox.md`, `log.md` |
-| `/vault/health` | The training dashboard described on [[Training plan]], unchanged in content | `data/training/`, `data/nutrition/` |
-| `/vault/journal` | Daily notes by month, newest first; `/vault/journal/YYYY-MM-DD` for one day | `journal/`, plus `data/` for the per-day chips |
+| `/vault/health` | The training dashboard described on [[Training plan]], unchanged in content | `data/training/`, `data/nutrition/foods.json`, and **[[Yuvomi]]** for bodyweight, cardio and protein |
+| `/vault/journal` | Daily notes by month, newest first; `/vault/journal/YYYY-MM-DD` for one day | `journal/`, plus the same two sources for the per-day chips |
 
 `/gym` still works and redirects to `/vault/health`.
+
+### The Health section has an off-vault dependency
+
+Since the 2026-12-09 migration, **three of the Health section's four series come from Yuvomi over
+the network**, not from the vault: bodyweight, cardio and protein. Only the strength sets are read
+from `data/training/sessions.csv`. That makes this the one section that can be *partly* unavailable,
+and the failure is silent by default — every Yuvomi-derived block is guarded by whether its data is
+non-empty, so an outage makes the blocks vanish rather than complain.
+
+**Fixed 2026-12-15 after an audit found the overview card fabricating a zero.** With Yuvomi
+unreachable the front page printed `Cardio this week 0/2 — easy, hard owed`: a count of a series it
+had failed to read, carrying a verdict, while protein and bodyweight dropped off the card without a
+word. `/vault/health` itself had carried the outage banner all along; `vaultdash/health.py` built
+the overview card and the journal chips from the collected data without ever looking at
+`yuvomi_error`. Now each affected figure reads `unknown` with the reason, the card carries a note,
+and every journal day chip-set says the Yuvomi series are unknown rather than leaving a gap that
+reads as "nothing logged". The terminal views in `dashboard.py` gained the same banner and exit 4.
 
 ## How it behaves
 
@@ -36,10 +53,11 @@ assistant's only recurring section is `## Evening`**, written on request rather 
 `## Morning brief` is retired but still classified as the assistant's, so the day files that have
 one keep rendering correctly. A day with no assistant section at all is normal and needs no
 handling — `vaultdash/journal.py` classifies by a dict lookup on the heading, so an absent
-heading is simply a miss. Each day also carries small chips for what was logged in
-`data/` that day (workout, cardio, protein, bodyweight), which come from the data files and not
-from the journal text. Search, the person filter and the two toggles need JavaScript; everything
-else, including the folding and the calendar links, works without it.
+heading is simply a miss. Each day also carries small chips for what was logged that day (workout,
+cardio, protein, bodyweight), which come from the data sources and not from the journal text — the
+workout chip from `data/training/sessions.csv`, the other three from [[Yuvomi]]. Search, the person
+filter and the two toggles need JavaScript; everything else, including the folding and the calendar
+links, works without it.
 
 ## Decisions (2026-12-06)
 
@@ -76,7 +94,8 @@ rules are written down in `AGENTS.md` under *Day file format*; the files stay pl
 - **What the evening scaffold contains.** It has the fixed sub-headings `On record`, `Prompts`
   and `Still open`, and each prompt is a task-list checkbox that is ticked when a later entry
   answers it. The dashboard shows "2 of 3 prompts open" on the folded scaffold. The 21:00 job's
-  prompt was changed to write this shape.
+  prompt was changed to write this shape; **that job was retired on 2026-12-08** and the scaffold
+  is now written on request, but the shape it established is unchanged and is what the view parses.
 - **Whether an entry was written up later.** Marked by a first line reading "Recounted on" and
   the date it was written, in italics and parentheses.
 
@@ -98,8 +117,9 @@ The other four are open. The 2026-12-04 job also sent two prompts by message tha
 into the file; those were not added. The recounted note on 2026-12-05 keeps its longer wording,
 which is still recognised.
 
-As of 2026-12-06, 14:30, no scaffold has been written by the job itself in the new shape; the
-first is due that evening.
+As of 2026-12-06, 14:30, no scaffold had been written by the job itself in the new shape. The job
+wrote its last ones over the following two days and was retired on 2026-12-08; scaffolds are
+written on request from then on.
 
 ## Sharing a hostname with the WebUI
 

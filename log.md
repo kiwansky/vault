@@ -4094,3 +4094,97 @@ NOTE FOR THE TOOLING: `mcp__yuvomi__create_task` has NO assignee field - assigni
 `call_api_operation` with operation_key `post_tasks` and the body under `payload`, carrying
 `assigned_to`. Member ids come from GET /api/v1/family/members (Keven 1, Fabiola 2);
 /api/v1/household/members is a 404.
+
+## [2026-12-15] lint | Full reconcile of the vault tooling, its data and the dashboard
+Keven asked for a consistency and correctness audit across the tools, the `data/` series and the
+served dashboard. `vault_lint.py` was clean (72 pages, one finding: [[Memex]] still
+`confidence: low`), and so were the series themselves: no duplicate `(date,exercise,set)` rows,
+contiguous set numbering, no hydration slot collisions or inverted time windows, every drink and
+activity resolvable in its registry, no alias collisions umlaut-folded, 34/34 foods carrying
+`source_class`, `source` and a checked date. The defects were all in DERIVED figures, in outage
+behaviour, and in documentation that had drifted from the code. Three were fixed.
+
+**1. e1RM was published for a lift measured in metres.** The suitcase carry logs 20 kg × 30 m per
+side, with the metres convention stated in every row's note — prose no code reads. The exclusion
+lived as a hardcoded `NO_E1RM = {"Suitcase Carry"}` in `dashboard.py` that guarded the e1RM CHART
+and nothing else, so `training.py report`, `dashboard.py overview` and the progress table on
+`/vault/health` each reported a **"40.0 kg e1RM"** — Epley's formula applied to a distance. Fixed
+by making the unit DATA: `plan.json` gained a `rep_units` map keyed by canonical exercise name
+(absent = repetitions; `Suitcase Carry: metres`), read by both tools, and `e1rm()` in each now
+takes the unit and returns None for anything that is not repetitions. All six call sites pass it.
+Keyed by exercise rather than by plan slot deliberately — the carry is a substitute and sits in no
+slot, so a slot-keyed field would have missed the exact row that was broken. The reps column now
+renders as `30 m`, and the report says "measured in METRES, not repetitions" instead of
+mislabelling a loaded lift as "bodyweight only". Pages updated: [[Training plan]].
+
+**2. A Yuvomi outage produced a fabricated zero on the dashboard's front page.** Bodyweight, cardio
+and protein have lived in Yuvomi since 2026-12-09; every section that renders them is guarded by
+whether its data is non-empty, so an outage made them VANISH rather than complain. Verified by
+pointing `YUVOMI_BASE` at a dead port: `nutrition.py`, `training.py` and `chores.py board` all
+refused correctly with exit 4, `/vault/health` carried its banner — but `dashboard.py next` and
+`overview` exited 0 with the sections silently gone, and the overview card at `/vault/` printed
+**`Cardio this week 0/2 — easy, hard owed`**, a count of a series it had failed to read, carrying a
+verdict and prescribing a session. `vaultdash/health.py` never looked at `yuvomi_error` at all.
+Fixed: a shared banner plus exit 4 on both terminal views, the cardio block in `next` now says
+UNKNOWN and explicitly refuses to call a session owed or not owed, `summary()` returns an explicit
+`unknown` per affected figure with a note, `day_facts()` marks each day's chips as incomplete
+instead of leaving a gap that reads as "nothing logged", and `cmd_html` exits 4 so a cron run
+cannot overwrite a good page with a gutted one in silence. Pages updated: [[Vault dashboard]],
+[[Hydration tracking]]. VERIFICATION NOTE, stated rather than glossed: the terminal down-path was
+exercised directly and the service was restarted and confirmed serving (`/vault/healthz` 200,
+`/vault/health` 303 to the gate); the RENDERED down-path of the overview card was not re-exercised,
+because the probe script's approval prompt timed out and routing around it is forbidden.
+
+**3. Documentation drift, corrected.** [[Vault dashboard]] described `/vault/health` as reading
+`data/training/` and `data/nutrition/` with **no mention of Yuvomi** — i.e. it omitted the one
+source that can fail; it also described the per-day chips as coming from the data files when three
+of the four come over the network, and still spoke of the 21:00 scaffold job retired on 2026-12-08.
+[[Hydration tracking]] said the +500 ml training-day allowance was "read from `data/training/`"
+when `is_training_day()` reads `sessions.csv` AND Yuvomi cardio. `updated:` bumped on all three
+pages touched.
+
+### Found and NOT acted on: the task list is not the whole task table
+`GET /api/v1/tasks` returns 15 rows. Probing ids directly reached 36, and `archived=true` accounts
+for 18 more — but **ids 8, 28 and 29 appear in neither list while answering fine individually**
+(`Tischreservierung bestätigen lassen`, `Küche aufräumen`, `Küche putzen`). This matters because
+the skill's licence for a flat "it is not in the system" rests on the premise that an unparameterised
+list endpoint returns the complete table. That premise does not hold here. Cause unknown; it is
+Yuvomi's own listing semantics, not this tooling. Until it is understood, an absence inferred from
+the list alone should be qualified. (Incidentally confirms the `activities.json` rationale: ids 13
+and 33 really are one job under two titles, visible only by direct fetch.)
+
+### Open gaps, his call
+- **Hydration and chore durations have no dashboard view at all** — both are tracked series with a
+  registry and, for hydration, a target band, yet neither appears in `dashboard.py` or `vaultdash/`.
+- **`chores.py board` resolves 0 of 9 open titles.** One is a genuine alias gap (`Müll runter
+  bringen` against the registry's `muell raus bringen`/`muell rausbringen`); the rest are new or
+  different jobs. The tool is honest about it — it names the unmapped titles and says the true
+  total is higher than the priced figure — so this is a data gap, not a defect.
+- **`agenda.py` still reads the Proton `.ics` feed with its last-good-copy fallback**, while the
+  schema declares Proton out of scope and never mentions the tool. Already recorded as an open item
+  on [[Email, calendar and tasks]].
+
+### PENDING, blocked on approval: three corrections to AGENTS.md
+`AGENTS.md` is a protected agent-instruction file and the approval prompt timed out, which is not
+consent, so **the schema is currently silent or wrong on three things the tooling already does.**
+The exact pending edits, so they can be applied verbatim later:
+
+1. In the `data/` directory map, `sessions.csv` is documented as
+   `date,exercise,set,weight_kg,reps,rpe,note` — **seven columns; the file has eight.** It should
+   read `date,workout,exercise,set,weight_kg,reps,rpe,note`, with `workout` noted as the session's
+   A/B rotation label.
+2. **`data/training/plan.json` is missing from the directory map entirely**, although it is
+   versioned, load-bearing and now carries the `rep_units` registry. The entry to add, after
+   `sessions.csv`: the machine-readable plan mirrored from [[Training plan]] — schedule,
+   progression rule, both workouts' slots with rep ranges and per-machine `increment_kg`, cardio
+   zones, the equipment registry, and `rep_units`, which records what the `reps` column MEANS per
+   exercise (absent = repetitions; suitcase carry = `metres`), with e1RM and rep progression
+   suppressed on every surface for a non-reps unit.
+3. Under *What stays in the vault, and is not duplication*, the bullet still claims the `data/`
+   training and nutrition series are "not to be migrated into [Yuvomi] without a separate
+   decision — the confidence semantics and the `amend` workflow would be lost." **That decision was
+   taken on 2026-12-09, seventy lines above in the same file**, and the confidence semantics
+   survived it as `[key: value]` note tags. The bullet should be narrowed to what actually stays:
+   strength sets (`sessions.csv`) and hydration, because Yuvomi's schemas cannot hold a per-set
+   exercise/weight/reps/RPE row or a per-drink hydration factor — with bodyweight, cardio and
+   protein named as having moved.

@@ -433,5 +433,21 @@
     },
     "increment_note": "Finest step anywhere in the gym is 1.25 kg, on the cable towers. It is NOT gym-wide: pin machines with add-ons do 2.5 kg, the Gym 80 leg curl 5 kg, and the plate-loaded shoulder press 5 kg with no finer step possible. Treat the increment as a per-machine property recorded in workouts[].increment_kg, not as a gym constant."
   },
+  "rep_units": {
+    "_comment": [
+      "What the `reps` column MEANS, per exercise, for the lifts where it is not repetitions.",
+      "Anything absent from this map is plain repetitions - that is the default and the common case.",
+      "This exists because a unit is a property of the DATA, not a presentational detail: e1RM,",
+      "rep-progression and the double-progression rule are all arithmetic on repetitions, and",
+      "applying them to metres or seconds produces a confident, wrong number (a 20 kg / 30 m carry",
+      "rendered as a 40 kg e1RM). The warning used to live only in each row's prose note, which no",
+      "code reads, plus a hardcoded name set in dashboard.py that guarded the chart and nothing else.",
+      "Keyed by canonical exercise name, matched through training.py's canon() like every other",
+      "name in this file. Covers exercises that are NOT in any slot: the carry was a substitute,",
+      "so a slot-keyed field would have missed the exact row that was broken.",
+      "Bodyweight is NOT a unit here - it is a load of 0, which e1rm() already refuses."
+    ],
+    "Suitcase Carry": "metres"
+  },
   "baseline_captured": true
 }
