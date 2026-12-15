@@ -117,8 +117,9 @@
           12,
           15
         ],
-        "increment_kg": 1.25,
-        "muscles": "side delts"
+        "increment_kg": 5.0,
+        "muscles": "side delts",
+        "note": "Increment MEASURED 2026-12-15, read off the stack by him: printed steps are 2.5 kg from 5 to 20 kg, then 5 kg from 25 kg upward. This file carried 1.25 kg until then - an assumption, never a measurement; two photo attempts (2026-12-05, 2026-12-14) failed because the stack sat in the background. His working load of 25 kg sits exactly at the boundary where the stack coarsens, so the next step is 25 -> 30 kg = +20 % on a 12-15 rep accessory, the same structural problem as the Shoulder Press (4 kg, +20 %) and the Leg Curl (20 -> 25 kg, +25 %, which failed on 2026-12-07). OPEN: whether this machine has add-on weights - never asked, because the stack was assumed fine at 1.25 kg. Reps remain the progression here regardless, and the slot is hold-and-consolidate at 25 kg (RPE 9 on 2026-12-11 and 2026-12-15)."
       },
       {
         "slot": 5,
@@ -158,7 +159,9 @@
         "slot": 7,
         "pattern": "Core (anti-extension)",
         "role": "accessory",
-        "exercise": "Captain's Chair Leg Raise",
+        "exercise": null,
+        "exercise_retired": "Captain's Chair Leg Raise",
+        "pending": "SLOT PENDING as of 2026-12-15 - his decision, made mid-session after set 2: the Captain's Chair is replaced from the next A session. THE REPLACEMENT IS NOT NAMED YET and must NOT be guessed: he asked whether the slot could move to a machine that guides the form better, the recommendation given was the ab crunch machine (guided trunk plus a dialable stack, the pattern-appropriate choice here), with the cable crunch as the plan's original nomination and second option - but he did not state which he wants. Do not prescribe for this slot until he names it; an empty slot is better than a confident prescription for a movement nobody chose. NO LOADS CARRY ACROSS: whatever fills this slot ramps a NEW baseline. The Captain's Chair rows of 2026-12-11 and 2026-12-15 are a CLOSED SEGMENT - bodyweight knee raises on a back-supported station are not the same exercise as a loaded crunch, and the two must never share a series. NOTE ON WHY IT IS BEING REPLACED, because it is not a failed progression: the slot's whole difficulty is the form cue (pelvis must curl off the back pad, or it is hip-flexor work with the trunk braced and the anti-extension slot is functionally empty). He reported on 2026-12-15 that he is trying to lift the pelvis, and the reps fell from 15/12/8 to 12/7 - consistent with a harder, more correct movement rather than a decline. A machine that enforces the position removes the one failure mode this slot has. The ab machine IS legitimate for THIS slot, unlike in workout B, where it cannot substitute for the Pallof press because that slot is anti-rotation and the ab machine is anti-extension - the same pattern already trained here.",
         "examples": [
           "cable crunch",
           "plank",
@@ -179,7 +182,9 @@
         "slot": 1,
         "pattern": "Hinge",
         "role": "compound",
-        "exercise": "Pull Through (Cable)",
+        "exercise": null,
+        "exercise_retired": "Pull Through (Cable)",
+        "pending": "SLOT PENDING since 2026-12-13 - the field was only corrected on 2026-12-15, and the gap published a wrong prescription in the meantime. The slot note below has said 'retired, pending re-baseline, do NOT prescribe from the pull-through rows' since 2026-12-13, but `exercise` still named the retired lift, and the code reads the field, not the note: dashboard.py therefore offered 'Pull Through (Cable) -> 32.5 kg x 5-8 (up from 31.25 kg)' in `next` and `overview` for a lift his own decision had removed, with B as the next session. Changing a slot note does NOT move a prescription - only the `exercise` field does. REPLACEMENT NOT NAMED: candidates recorded when the lift was chosen are the hip thrust and the Romanian deadlift; he has not picked one, so this stays null rather than guessed. Whatever fills it RAMPS A NEW BASELINE - the pull-through rows (2026-12-07, 2026-12-13) are a closed segment and their 31.25 kg must not carry across.",
         "examples": [
           "Romanian deadlift",
           "conventional deadlift",
@@ -419,7 +424,7 @@
       "Leg Press (Hammer Strength)": "seat 6; 10 kg pin steps + 2x2.5 kg add-ons",
       "Chest Press (Hammer Strength)": "seat 10, handles C; 7 kg pin steps + 2x2.5 kg add-ons",
       "Seated Row (Hammer Strength)": "seat 5, chest pad 7, neutral grip; 7 kg pin steps + 2x2.5 kg add-ons",
-      "Lateral Raise (Gym 80)": "grip position 2, set on the two numbered PIVOT DISCS (engraved 2 beside a detent hole) - confirmed by him 2026-12-14, so the setting is reproducible; increment NOT yet checked (the 2026-12-05 photo's stack numbers do not resolve); seated, upper-arm pads, ONE SHARED STACK for both arms, so the logged load is the TOTAL, not per side",
+      "Lateral Raise (Gym 80)": "grip position 2, set on the two numbered PIVOT DISCS (engraved 2 beside a detent hole) - confirmed by him 2026-12-14, so the setting is reproducible; INCREMENT MEASURED 2026-12-15 by him reading the stack: 2.5 kg steps from 5 to 20 kg, then 5 kg steps from 25 kg upward (this file previously carried an assumed 1.25 kg); his 25 kg sits at the boundary, so the next step is +5 kg = +20 %; add-ons not checked; seated, upper-arm pads, ONE SHARED STACK for both arms, so the logged load is the TOTAL, not per side",
       "Cable Pushdown": "ROPE handle (switched 2026-12-11 - only one V-bar in the gym, ropes are plentiful); pulley at the TOP position of the tower (his report 2026-12-11; supersedes the earlier 'just above forehead height', which was body-relative and so not reproducible), upper arms fixed; 1.25 kg stack steps. Rows up to 2026-12-05 used the V-bar and are not directly comparable: the rope gives away the rigid support and costs 1-2 reps at the same load.",
       "Calf Raise (Leg Press, Hammer Strength)": "seat 14 (NOT the squat setting of 6); balls of feet on plate",
       "Pull Through (Cable)": "cable at knee height, straight bar, normal grip; 1.25 kg stack steps",

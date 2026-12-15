@@ -4219,3 +4219,66 @@ Also completed in the same pass, both previously blocked:
   `Workout B · 21 sets` followed by `protein/bodyweight/cardio unknown — Yuvomi unreachable`. The
   fabricated `0/2 — easy, hard owed` is gone. Strength figures still render, correctly, from the
   vault CSV.
+
+## 2026-12-15 — session: Workout A coached live, 7 slots, 54 min
+
+Logged slot by slot through `training.py` (16 rows, `data/training/sessions.csv`) while he
+reported from the gym. Duration logged to `data/chores/durations.csv` as the **second**
+`Strength training` observation (54 min, `reported`, bounds are message timestamps, cardio and
+the sauna excluded). Full write-up: [[Training plan]], *Workout A, 2026-12-15*.
+
+**decision — the A core slot is retired.** His call, mid-session after set 2: the Captain's Chair
+Leg Raise is replaced from the next A session by a machine that guides the form. Reason, and it is
+not a failed progression: the slot's single failure mode is the form cue (the pelvis must curl off
+the back pad, or it is hip-flexor work with the trunk braced and the slot is functionally empty),
+and a back-supported bodyweight raise cannot enforce it. He reported actively trying to lift the
+pelvis and the reps fell 15/12/8 → 12/7/10, which is what a correctly performed version costs. The
+ab crunch machine was recommended — legitimate here because this slot *is* anti-extension, unlike
+in workout B where it cannot substitute for the Pallof press — with the cable crunch second. **He
+named neither**, so `plan.json` slot 7 is `null` with a pending note. Rows 2026-12-11 and
+2026-12-15 are a closed segment; the replacement ramps a new baseline.
+
+**defect found and fixed — the mirror was prescribing a retired lift.** Checking `dashboard.py`
+after editing slot 7 surfaced that workout B's hinge slot still carried
+`"exercise": "Pull Through (Cable)"` although its note had said *retired, pending re-baseline, do
+NOT prescribe from these rows* since 2026-12-13. The code reads the field, not the note, so `next`
+and `overview` were both publishing *"Pull Through (Cable) → 32.5 kg × 5–8 (up from 31.25 kg)"* —
+**with B as the next session.** Nothing was lifted on it. Same failure class as the 2026-12-11
+add-on increments, in a new location: a reasoned decision written only in prose leaves the mirror
+computing from the superseded figure. Retiring a lift means setting `exercise` to `null`.
+
+**measurement — the last open registry row is closed.** He read the Gym 80 lateral raise stack:
+**2.5 kg steps from 5 to 20 kg, then 5 kg from 25 kg upward.** `plan.json` had carried an assumed
+**1.25 kg** that no measurement ever supported. Material, not cosmetic: his 25 kg working load sits
+exactly at the boundary where the stack coarsens, so the next step is +20 % on a 12–15 rep
+accessory — the same shape as the shoulder press (+20 %) and the leg curl (+25 %, which collapsed
+to 8 reps on 2026-12-07). Opens a new question: whether that machine has add-on weights, now live
+because the slot is one rep (15/14) from closing its range.
+
+**finding — the leg press has never been tested.** 8/8/**23** at 80 kg, the largest overshoot in
+this series. Set 3 was stopped at the range top in every previous session, so the working load was
+never calibrated against failure and 5 kg has been added each time to a number that started too
+low. The tool's ~141 kg e1RM and its "PR" are invalid above ~12 reps and must not size the next
+load. Recommended and recorded as his call: **100 kg**, set 3 a true AMRAP, step again if it runs
+past 8.
+
+**finding — the chest press fatigue reading is retired.** 8/8/7 at 47 kg with **RPE 9 on set 1**,
+where 2026-12-11's near-failure came only on set 3 and rest had been flagged as the lever
+beforehand. Three A sessions have produced 8/8 and never the third 8, so 47 kg is at its three-set
+ceiling rather than the third set being mismanaged. Options put to him: hold, accept 8/8/7, or drop
+set 3 alone to 44.5 kg.
+
+**finding — first RPE 10 ever reported on a pull** (seated row, 9 reps at 42.5 kg). Cuts against
+the bouldering-derived reading that every pull undershoots and no push does; leaves the
+equipment-split hypothesis untouched, since a pin machine judged accurately is what it predicts.
+One row settles neither.
+
+**segment break — the pushdown ran on a second cable tower** (usual one occupied, different stack
+steps, rope and top pulley otherwise identical). 9/9 at 17.5 kg is not comparable to 10/7 at
+18.75 kg, and the flat no-drop-off shape cannot be read as improved endurance either. The
+registry's standing *"tower not identified"* gap is now blocking: three sessions, three implements.
+Next A session resumes from the 18.75 kg rope baseline on the usual tower.
+
+Three increments rose today and behaved three different ways — the same +5 kg on the same machine
+gave a 23-rep AMRAP (leg press) and a clean absorption (calf raise), while +2.5 kg produced
+failure (seated row). An increment table cannot predict that; only the AMRAP can.
