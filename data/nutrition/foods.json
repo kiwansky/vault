@@ -48,6 +48,312 @@
     "fiber_g": "g"
   },
   "foods": {
+    "juicy marbles thick-cut filet": {
+      "name": "Juicy Marbles Thick-Cut Filet",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "juicy marbles",
+        "juicy marbles filetsteak",
+        "filetsteak",
+        "thick-cut filet",
+        "veganes steak",
+        "steak ersatz"
+      ],
+      "typical_serving": "one filet = 113 g (pack 'JUICY MARBLES 2x FILETSTEAK', Nettogewicht 2 x 113 g): 176 kcal and 20.3 g protein per piece. The piece weight is a pack declaration divided by a declared count, not an estimate.",
+      "energy_kcal": 156,
+      "fat_g": 7.0,
+      "saturated_fat_g": 0.8,
+      "carbs_g": 2.4,
+      "sugar_g": 1.3,
+      "protein_g": 18.0,
+      "salt_g": 0.78,
+      "fiber_g": 5.9,
+      "source": "Juicy Marbles' own EU site, page 'Ingredients & Nutrition', section 'Thick-Cut Filet', per 100 g, read 2026-12-15. Corroborated column for column by Sainsbury's product page and by Open Food Facts EAN 3830074230365. The brand's wholesale page and the ES distributor give sugar 0,9 g where the EU consumer page gives 1,3 g; the consumer page is used and the 0,4 g spread touches nothing.",
+      "note": "Ingredients: water, soy protein concentrate (27 %), sunflower oil, natural flavours, red beet juice concentrate, thickeners (carrageenan, methylcellulose), vitamin B12. Vegan; the pack declares 'REICH AN B12 & EISEN' (1,25 µg B12, 4,8 mg iron per 100 g) and Nutri-Score A. SIBLING SKUs, DO NOT SUBSTITUTE: 'Whole-Cut Loin' carries identical figures but is a single ~400 g piece, so a report of 'a filet' means this 2 x 113 g pack and the form must be implied out loud; 'Baby Ribs' is 212 kcal / 21 g protein, 'Meaty Meat Pork-ish' 173 kcal / 21 g, 'Butcher-Minced Bangers' 245 kcal / 12.3 g. Sold unseasoned ('ungewürzt'), so oil, salt or marinade added in the pan is a separate component and is never inside this figure."
+    },
+    "patros pflanzlich natur": {
+      "name": "Patros Pflanzlich Natur (vegan feta alternative)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "patros pflanzlich",
+        "patros vegan",
+        "veganer feta",
+        "veganer feta ersatz",
+        "vegan feta",
+        "veganer hirtenkaese"
+      ],
+      "typical_serving": "150 g block; the Winter Grain Bowl calls for 200 g, i.e. 1 1/3 packs",
+      "energy_kcal": 232,
+      "fat_g": 20.0,
+      "saturated_fat_g": 17.0,
+      "carbs_g": 5.3,
+      "sugar_g": 0.9,
+      "protein_g": 5.3,
+      "salt_g": 2.6,
+      "fiber_g": null,
+      "source": "Open Food Facts EAN 4002468223454 ('patros pflanzlich natur', 150 g), label transcription per 100 g, read 2026-12-15. Its ingredient list is corroborated by Hochland's own patros.de FAQ, which states the product is made on a basis of Mandelmehl and Kokosnussöl and names Carrageen and Natriumascorbat - the same four markers. Fibre is not declared, so it stays null and any row containing this entry carries no fibre total.",
+      "note": "Ingredients: Wasser, 19 % Kokosnussöl, 9 % Mandelmehl teilentölt, Speisesalz, Geliermittel Carrageen, Säuerungsmittel Milchsäure, Säureregulator Calciumlactat, Antioxidationsmittel Natriumascorbat, natürliches Aroma. The protein cell (5.3) equals the carbohydrate cell, which is the duplicated-cell tell for a faulty crowd entry - but this record is internally coherent and was kept for that reason: 19 % coconut oil implies ~16.5 g saturated out of the 20 g total fat it declares, and 9 % partially defatted almond flour supports roughly 4-5 g protein. Re-read the pack when one is in the fridge and amend if it differs. NOT Patros Natur, the dairy original (279 kcal, 15 g protein) - a different food with three times the protein, so a report of 'Patros' alone must be resolved before use. Some 2026 listings show a plant formulation with Mandelmark and Ackerbohnenprotein instead; if the pack names fava bean protein, this is the wrong run."
+    },
+    "buckwheat raw": {
+      "name": "Buckwheat groats, raw (dry)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "buchweizen",
+        "buckwheat",
+        "buchweizen roh",
+        "buckwheat groats"
+      ],
+      "typical_serving": "60 g DRY per person; 120 g dry is a 2-serving recipe",
+      "energy_kcal": 350,
+      "fat_g": 2.6,
+      "saturated_fat_g": 0.6,
+      "carbs_g": 69.0,
+      "sugar_g": 0.8,
+      "protein_g": 12.0,
+      "salt_g": 0.01,
+      "fiber_g": 5.7,
+      "source": "Median of 37 German-market 'Buchweizen' retail labels from Open Food Facts (category buckwheat, country Germany), read 2026-12-15; class spread 329-390 kcal, 9.1-17 g protein, 3.7-11 g fibre, so this is a class figure and not one pack. Cross-checked against USDA FoodData Central SR Legacy 'Buckwheat' (fdc 170286): 343 kcal, 13.2 g protein, 3.4 g fat, 71.5 g carbohydrate - inside ~10 % on every column except fibre, where USDA's 10 g describes the whole grain and the labels' ~5.7 g the hulled groats actually sold here. The label class is used because that is the food in his kitchen, and USDA's row declares no sugar at all.",
+      "note": "THE AMOUNT MUST BE THE DRY WEIGHT. Buckwheat roughly triples in weight when cooked - the same factor-of-three trap as the rice entry. German recipes state dry grams, so a recipe component list is safe; a portion he describes as 'a bowl of buckwheat' is not. Roasted groats (kasha) are a separate preparation and run slightly lower in carbohydrate."
+    },
+    "lambs lettuce raw": {
+      "name": "Lamb's lettuce / corn salad (Feldsalat), raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "feldsalat",
+        "lambs lettuce",
+        "mache",
+        "corn salad",
+        "nuesslisalat",
+        "ackersalat"
+      ],
+      "typical_serving": "a 150 g bag is a bowl base for two",
+      "energy_kcal": 25,
+      "fat_g": 0.5,
+      "saturated_fat_g": 0.1,
+      "carbs_g": 1.4,
+      "sugar_g": 0.6,
+      "protein_g": 2.1,
+      "salt_g": 0.03,
+      "fiber_g": 2.0,
+      "source": "Median of 42 Open Food Facts entries in category corn-salads (mâche / Feldsalat / canónigos retail bags), read 2026-12-15. Class spread 14-31 kcal, 1.1-2.5 g protein, 1.5-3 g fibre - tight on every column, which is what makes the median usable. A CLASS PROXY: replace with the actual bag's declaration if one is ever to hand.",
+      "note": "Washed ready-to-eat leaves, raw. Contributes almost nothing to energy and only ~2 g protein per 100 g, so its whole plausible range moves a bowl row by under 1 g of protein; the leaf weight, not the composition, is the only term worth questioning."
+    },
+    "apple raw": {
+      "name": "Apple, raw, with skin",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "apfel",
+        "apple"
+      ],
+      "typical_serving": "one medium apple ~165 g edible (~180 g whole)",
+      "energy_kcal": 57,
+      "fat_g": 0.15,
+      "saturated_fat_g": 0.024,
+      "carbs_g": 13.6,
+      "sugar_g": 10.0,
+      "protein_g": 0.28,
+      "salt_g": 0.005,
+      "fiber_g": 2.4,
+      "source": "USDA FoodData Central, SR Legacy 'Apples, raw, golden delicious, with skin' (fdc 168202), per 100 g, retrieved 2026-12-15. Salt derived from sodium 2 mg. Saturated fat is absent from that row and is carried over from SR Legacy 'Apples, raw, without skin' (fdc 171689, 0.021 g) scaled by the two rows' total fat (0.15 / 0.13) - a declared derivation, like salt-from-sodium, rather than a null that would void the whole day's saturated-fat column.",
+      "note": "Cultivar spread is real but small in every column that matters here: USDA's Fuji, Gala, Honeycrisp and Granny Smith Foundation samples run 10.6-13.3 g sugar and 0.10-0.27 g protein. With skin, since that is how it goes into a bowl."
+    },
+    "pomegranate arils raw": {
+      "name": "Pomegranate arils, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "granatapfel",
+        "granatapfelkerne",
+        "pomegranate",
+        "pomegranate seeds"
+      ],
+      "typical_serving": "half a fruit ~80 g of arils (a ~300 g fruit yields ~150 g edible)",
+      "energy_kcal": 83,
+      "fat_g": 1.17,
+      "saturated_fat_g": 0.12,
+      "carbs_g": 18.7,
+      "sugar_g": 13.7,
+      "protein_g": 1.67,
+      "salt_g": 0.0075,
+      "fiber_g": 4.0,
+      "source": "USDA FoodData Central, SR Legacy 'Pomegranates, raw' (fdc 169134), per 100 g, retrieved 2026-12-15. Salt derived from sodium 3 mg. The row is the edible arils, not the whole fruit with peel.",
+      "note": "The aril yield of a whole fruit is the soft term, not the composition: a fruit runs 250-400 g whole and yields roughly half its weight in arils, so 'half a pomegranate' is 60-100 g and that band carries the whole uncertainty of this component. Pomegranate JUICE (fdc 167787) is a different food at 54 kcal and 0.15 g protein."
+    },
+    "carrot raw": {
+      "name": "Carrot, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "karotte",
+        "karotten",
+        "moehre",
+        "moehren",
+        "carrot",
+        "carrots"
+      ],
+      "typical_serving": "one medium carrot ~70 g peeled, one large ~100 g",
+      "energy_kcal": 41,
+      "fat_g": 0.24,
+      "saturated_fat_g": 0.032,
+      "carbs_g": 9.58,
+      "sugar_g": 4.74,
+      "protein_g": 0.93,
+      "salt_g": 0.17,
+      "fiber_g": 2.8,
+      "source": "USDA FoodData Central, SR Legacy 'Carrots, raw' (fdc 170393), per 100 g, retrieved 2026-12-15. Salt derived from sodium 69 mg - unusually high for a vegetable and real, so it is worth keeping rather than rounding away.",
+      "note": "Raw basis. Roasting drives off water and concentrates every column per 100 g of finished vegetable, so weigh raw and use this entry rather than weighing the roasted result. 'Carrots, baby, raw' (fdc 168568) is a lower-energy row and a different food."
+    },
+    "beetroot raw": {
+      "name": "Beetroot, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "rote bete",
+        "rote beete",
+        "beetroot",
+        "beets",
+        "randen"
+      ],
+      "typical_serving": "one medium bulb ~150 g trimmed and peeled",
+      "energy_kcal": 43,
+      "fat_g": 0.17,
+      "saturated_fat_g": 0.027,
+      "carbs_g": 9.56,
+      "sugar_g": 6.76,
+      "protein_g": 1.61,
+      "salt_g": 0.195,
+      "fiber_g": 2.8,
+      "source": "USDA FoodData Central, SR Legacy 'Beets, raw' (fdc 169145), per 100 g, retrieved 2026-12-15. Salt derived from sodium 78 mg. The Foundation sample (fdc 2685576) gives 1.69 g protein and 3.12 g fibre, within a few per cent.",
+      "note": "RAW, not the vacuum-packed pre-cooked Rote Bete sold in every German supermarket: 'Beets, canned, drained solids' (fdc 169966) is 31 kcal with 0.91 g protein, and pre-cooked vacuum packs sit between the two. Ask which one went in when the bulb weight matters; for a bowl component the difference is under 15 kcal per portion."
+    },
+    "agave syrup": {
+      "name": "Agave syrup (Agavendicksaft)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "agavendicksaft",
+        "agave syrup",
+        "agave nectar"
+      ],
+      "typical_serving": "1 EL ~21 g, 1 TL ~7 g (density ~1.4 g/ml, so ml x 1.4 = g)",
+      "energy_kcal": 310,
+      "fat_g": 0.45,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 76.4,
+      "sugar_g": 68.0,
+      "protein_g": 0.09,
+      "salt_g": 0.01,
+      "fiber_g": 0.2,
+      "source": "USDA FoodData Central, SR Legacy 'Sweetener, syrup, agave' (fdc 170277), per 100 g, retrieved 2026-12-15. Salt derived from sodium 4 mg.",
+      "note": "RECIPES STATE IT IN ML AND THIS ENTRY IS PER 100 g. Agave syrup is denser than water (~1.4 g/ml), so passing the millilitre figure straight through understates it by about 40 %. Essentially pure sugar: it moves the sugar and energy columns only, and the sugar it contributes is free sugar in the WHO sense."
+    },
+    "hazelnuts raw": {
+      "name": "Hazelnuts, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "haselnuesse",
+        "haselnuss",
+        "hazelnuts",
+        "hazelnut"
+      ],
+      "typical_serving": "a handful ~25 g; 50 g is the caramelised topping of a 2-serving bowl",
+      "energy_kcal": 628,
+      "fat_g": 60.8,
+      "saturated_fat_g": 4.46,
+      "carbs_g": 16.7,
+      "sugar_g": 4.34,
+      "protein_g": 15.0,
+      "salt_g": 0.0,
+      "fiber_g": 9.7,
+      "source": "USDA FoodData Central, SR Legacy 'Nuts, hazelnuts or filberts' (fdc 170581), per 100 g, retrieved 2026-12-15. Sodium 0 mg, hence salt 0. The Foundation sample (fdc 2515375) gives 13.5 g protein and 53.5 g fat, ~10 % lower - inside the reference class's own spread.",
+      "note": "Raw kernels. Roasting or caramelising adds whatever goes into the pan but changes the nut itself only by water loss (a few per cent); the syrup used to caramelise them is a separate component. Blanched kernels (fdc 170582) are near-identical. A dense component: 50 g carries ~314 kcal, so it is usually the second-largest energy term in a salad bowl after the oil."
+    },
+    "ginger root raw": {
+      "name": "Ginger root, raw",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "ingwer",
+        "ginger",
+        "frischer ingwer",
+        "ginger root"
+      ],
+      "typical_serving": "a thumb-sized piece ~20-25 g",
+      "energy_kcal": 80,
+      "fat_g": 0.75,
+      "saturated_fat_g": 0.203,
+      "carbs_g": 17.8,
+      "sugar_g": 1.7,
+      "protein_g": 1.82,
+      "salt_g": 0.0325,
+      "fiber_g": 2.0,
+      "source": "USDA FoodData Central, SR Legacy 'Ginger root, raw' (fdc 169231), per 100 g, retrieved 2026-12-15. Salt derived from sodium 13 mg.",
+      "note": "ALSO USED AS THE STAND-IN FOR FRESH TURMERIC, which has no entry in USDA's SR Legacy or Foundation sets (only 'Spices, turmeric, ground', a dried powder at ~312 kcal that must NOT be used for a fresh rhizome). Both are fresh rhizomes of similar water content, and culinary doses are 10-25 g, so the substitution moves no column by more than a few kcal - but it is a proxy and any recipe using it that way must say so in its own note."
+    },
+    "cider vinegar": {
+      "name": "Cider vinegar (Apfelessig)",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "apfelessig",
+        "cider vinegar",
+        "apple cider vinegar",
+        "essig"
+      ],
+      "typical_serving": "1 EL ~15 ml",
+      "energy_kcal": 21,
+      "fat_g": 0.0,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 0.93,
+      "sugar_g": 0.4,
+      "protein_g": 0.0,
+      "salt_g": 0.0125,
+      "fiber_g": 0.0,
+      "source": "USDA FoodData Central, SR Legacy 'Vinegar, cider' (fdc 173469), per 100 g, treated as per 100 ml (density ~1.0), retrieved 2026-12-15. Salt derived from sodium 5 mg.",
+      "note": "Negligible in every column at culinary doses; entered so a dressing's component list is complete rather than silently short. Balsamic vinegar (fdc 172241) is a different food at 88 kcal and 15 g sugar and must not be substituted - nor must the sweetened 'Lemon Balsam' style condiments some recipes call for."
+    },
     "vly barista": {
       "name": "vly Barista",
       "basis": "100 ml",
@@ -1337,6 +1643,78 @@
       "Each recipe mirrors a Yuvomi recipe where one exists; Yuvomi owns the household-facing",
       "record (ingredients, servings, meal types) and this holds only the nutrient arithmetic."
     ],
+    "winter grain bowl": {
+      "name": "Vegane Winter-Grain-Bowl mit Ingwer-Kurkuma-Dressing",
+      "yuvomi_recipe_id": 6,
+      "servings": 2,
+      "components": [
+        {
+          "food": "buckwheat raw",
+          "amount": 120
+        },
+        {
+          "food": "lambs lettuce raw",
+          "amount": 150
+        },
+        {
+          "food": "apple raw",
+          "amount": 165
+        },
+        {
+          "food": "pomegranate arils raw",
+          "amount": 80
+        },
+        {
+          "food": "patros pflanzlich natur",
+          "amount": 200
+        },
+        {
+          "food": "onion raw",
+          "amount": 110
+        },
+        {
+          "food": "carrot raw",
+          "amount": 200
+        },
+        {
+          "food": "beetroot raw",
+          "amount": 300
+        },
+        {
+          "food": "agave syrup",
+          "amount": 35
+        },
+        {
+          "food": "hazelnuts raw",
+          "amount": 50
+        },
+        {
+          "food": "ginger root raw",
+          "amount": 50
+        },
+        {
+          "food": "garlic raw",
+          "amount": 3
+        },
+        {
+          "food": "olive oil",
+          "amount": 64
+        },
+        {
+          "food": "cider vinegar",
+          "amount": 30
+        },
+        {
+          "food": "lime juice raw",
+          "amount": 15
+        },
+        {
+          "food": "table salt",
+          "amount": 2
+        }
+      ],
+      "note": "The source recipe (zuckerjagdwurst.com, 2 Portionen, read 2026-12-15) and Yuvomi recipe 6, as Keven actually cooks it. The original itself calls for '200 g veganer Feta', so Patros Pflanzlich is the recipe as written and not a substitution; Yuvomi's ingredient row says only 'Feta', which would be the wrong food by a factor of three on protein - resolve it to the vegan product, confirmed by him on 2026-12-15. UNIT CONVERSIONS, because the recipe states volumes and this registry is per 100 g: 70 ml olive oil = 64 g (density 0.916), 25 ml agave (20 ml + 1 TL) = 35 g (density ~1.4), 2 EL cider vinegar = 30 ml. PROXIES, each declared on its own entry: the 25 g of fresh turmeric is carried as ginger root (hence 50 g of ginger for 25 g ginger + 25 g turmeric - no composition table holds fresh turmeric), and the 1 EL of lemon (the source says 'Lemon Balsam', Yuvomi says Zitronensaft) as lime juice. PIECE WEIGHTS ARE ESTIMATES and are the softest inputs: 1 apple 165 g, half a pomegranate 80 g of arils, 1 onion 110 g, 2 large carrots 200 g, 2 beetroot 300 g, salt 2 g for the whole recipe. Together they are worth roughly a tenth of the energy, so a row from this recipe is `estimated` at best from its components and `guessed` once an eyeballed portion is involved. On 2026-12-15 he cooked a DOUBLE batch (4 portions, everything scaled x2 including the Patros), which divides identically: one portion is still x0.5 of this entry."
+    },
     "bananen porridge": {
       "name": "Bananen Porridge",
       "yuvomi_recipe_id": 5,
