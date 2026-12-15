@@ -4340,3 +4340,91 @@ smallest step first"* — rather than inventing or inheriting a step. Verified b
 guard with a synthetic satisfied-progression slot, re-rendering the HTML, and re-running the live
 page's own code path (`vaultdash.health.page` → `DASH.render_fragment`). No restart needed: the
 server re-imports on mtime change, which the runbook documents and `vault_server.py:310` confirms.
+
+## 2026-12-15 — decision: RPE is retired as the deciding input; the AMRAP and a stop reason replace it
+
+His instruction after the recap: *"Passe die Planregel entsprechend an."* The redesign proposed
+earlier the same evening is now applied across `plan.json`, `tools/dashboard.py`, `tools/training.py`
+and [[Training plan]].
+
+**The new rule.** Double progression still moves load when every set reaches the top of the rep
+range, but the `at <=2 RIR` condition is gone. The **last set of each exercise is a true AMRAP**,
+and its **stop reason** is what gives the rep count meaning:
+
+- `failure` — no further rep was possible; a real limit, so the count is a measurement
+- `form` — form broke down first; also a real limit, and the expected AMRAP stop on a compound
+- `choice` — stopped deliberately with reps left; **no limit found**, so the count is a FLOOR and
+  the next step is a guess that is probably too small
+
+**Why.** Eleven sessions separate two skills that one scale conflates. He reports effort AT failure
+accurately and coherently — RPE 10 at 9 reps, 9.5–10 at 5 reps, and on 2026-12-15 a seated row read
+10/10 @ RPE 9 then 9 @ RPE 10, effort up and reps down. He cannot estimate DISTANCE from failure: an
+RPE 8 called at 5 reps against an AMRAP that then gave 12 is out by seven. Working sets were being
+scored on an unanswerable question. A second fault was the assistant's: the series holds 8.5, 8.75
+and 9.75 — the last a midpoint computed from a span he gave — and the rule tested a 9.0 cut against
+those invented decimals. `choice` is what earns the change: it is the leg press's whole three-session
+history, where set 3 was stopped at the range top every time and 5 kg was added to an uncalibrated
+load until a real AMRAP returned 23 reps.
+
+**What is lost, recorded rather than glossed:** RPE's drift over weeks was meant to be how the
+calibration itself got measured, and that measurement ends here. It was never readable anyway —
+collected unevenly, with invented precision, against ranges he was not stopping at. RPE is still
+accepted and stored when he volunteers one; it simply no longer decides anything, and the historical
+column is untouched so pre-2026-12-15 rows stay readable under the rule they were decided by.
+
+**Tooling.** `sessions.csv` gained a `stop_reason` column (final set only). `training.py log --stop`
+and `amend --stop` write it; `amend` refuses `--stop` without `--index` on a multi-set day, because
+writing it across a session would claim every working set was taken to a limit. The 91-row migration
+was verified field-by-field against the pre-write snapshot: zero mismatches, row count equal, new
+column empty throughout. `log` now prints a reminder when a batch carries no stop reason.
+
+**A live reporting bug surfaced while verifying the change.** `prescribe()` detected an overshoot
+with `mean reps >= top of range` and gated the message on `over_range and not all_at_top_range`.
+Today's leg press (**8/8/23** in a 5–8 range) satisfies that guard in the wrong direction — every
+set cleared the top — so the tool printed *"all sets hit 8 reps"* and the 23-rep AMRAP never
+appeared at all. Overshoot is now measured on the **maximum** rep count, and past three reps over
+the top the tool refuses a one-step figure, saying *"size the step from the AMRAP, not the table"*.
+A mean can equally be dragged over the top by one long set while the others fall short.
+
+**Verification, because a rule change can quietly become a policy change.** All fourteen slots were
+prescribed under the old and the new rule and compared: **zero action changes**. The three stop
+reasons plus the absent case were exercised synthetically, as were a clean 8/8/8, a +1 overshoot, a
++3 overshoot and the historical 8/12/14 ramp. All four read paths were re-run (`next`, `overview`,
+`html`, and the served page's own `vaultdash.health` → `render_fragment` path); "RIR" no longer
+appears in the rendered page.
+
+**Deliberately not done: backfilling stop reasons.** All 91 historical rows keep an empty column.
+Deriving one from an RPE (RPE 10 ⇒ `failure`) would be filling a column from a different column and
+would be indistinguishable from a reported value afterwards.
+
+### PENDING, NOT APPLIED — a protected write to `AGENTS.md` he has not approved
+
+The directory map still documents `sessions.csv` with its old eight columns, so the schema is silent
+on a column the tooling already writes. The approval prompt timed out, which is not consent; it was
+not retried and not routed around. The exact pending replacement for the `data/training/sessions.csv`
+block of the directory map:
+
+```
+data/training/sessions.csv     one row per SET:
+                               date,workout,exercise,set,weight_kg,reps,rpe,
+                               stop_reason,note
+                               `workout` is the session's A/B rotation label.
+                               `stop_reason` (added 2026-12-15) is set on the LAST
+                               set of an exercise only and is what the progression
+                               rule reads: failure | form | choice. `choice` means
+                               he stopped with reps left, so that rep count is a
+                               FLOOR, not a measurement of capacity — the leg press
+                               sat at an uncalibrated load for three sessions
+                               because every set 3 ended that way unmarked.
+                               `rpe` is still accepted and stored when he volunteers
+                               one, but NO LONGER DECIDES ANYTHING: he reports effort
+                               at failure accurately and cannot estimate distance
+                               from it (an RPE 8 called at 5 reps against an AMRAP of
+                               12). Empty on working sets by design, and on every row
+                               before 2026-12-15.
+```
+
+The schema's two other RPE mentions were checked and need no change: *Corrections go through
+`training.py amend`* still describes a live path (it now carries `--stop` as well), and the
+*per-set exercise/weight/reps/RPE row* in the Yuvomi single-source section is still an accurate
+description of why this series cannot move to Yuvomi.

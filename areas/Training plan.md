@@ -457,35 +457,67 @@ which is honest about the span and then stores a quarter-point as if it were rea
 Nobody resolves perceived effort to quarters. The plan's progression rule then tests `RPE < 9.0`
 against exactly those invented decimals.
 
-#### The proposed redesign — NOT applied, because it changes the progression rule
+#### The redesign — APPLIED 2026-12-15 on his instruction ("Passe die Planregel entsprechend an")
 
-1. **Stop asking for a number on working sets.** If distance-from-failure cannot be estimated, a
-   figure there is noise that looks like data.
-2. **Keep the AMRAP as the measurement.** This already works and proved itself three times in one
-   session: the rep count alone said *too light* (leg press), *exactly right* (row) and *at its
-   ceiling* (chest press). The RPE added nothing those counts did not already carry.
-3. **On the last set, ask the stop reason instead of a score** — form broke / could not complete
-   another / chose to stop. He can answer that with certainty, and it is strictly more informative:
-   "stopped at form limit" versus "stopped at failure" is exactly the ambiguity that made the
-   2026-12-13 MTS Latzug rows unreadable, and no number would have resolved it.
-4. **Where a reserve estimate is genuinely wanted, ask a binary**: "two more reps — yes or no?" A
-   judgement about a small concrete number is answerable where an abstract 1–10 scale is not, and
-   proximity judgements are known to get accurate close to failure.
-5. **Drop the RPE condition from double progression** and let the AMRAP rep count carry it alone.
-   This is the part that needs his agreement: the current rule requires top-of-range *at ≤2 RIR*,
-   and if RIR is not measurable from his report then that condition has been decided by a figure
-   nobody can produce. The AMRAP measures the same thing directly.
+1. **Working sets carry no effort number.** If distance-from-failure cannot be estimated, a figure
+   there is noise that looks like data.
+2. **The AMRAP is the measurement.** It already proved itself three times in one session: the rep
+   count alone said *too light* (leg press 8/8/23), *exactly right* (seated row 10/10/9) and *at its
+   ceiling* (chest press 8/8/7). The RPE added nothing those counts did not carry.
+3. **The last set reports a stop reason, not a score** — `failure` / `form` / `choice`. He can
+   answer that with certainty, and it is strictly more informative: "stopped at form limit" versus
+   "stopped at failure" is exactly the ambiguity that made the 2026-12-13 MTS Latzug rows
+   unreadable, and no number would have resolved it.
+4. **Where a reserve estimate is genuinely wanted, the question is a binary** — "two more reps, yes
+   or no?" — because a judgement about a small concrete number is answerable where an abstract 1–10
+   scale is not.
+5. **The RPE condition is out of double progression.** The rule no longer reads "at ≤2 RIR"; the
+   AMRAP rep count and its stop reason carry it.
 
-**What would be lost, stated honestly.** The plan keeps RPE partly because *its drift over weeks is
-how the calibration itself gets measured* — stop collecting it and that measurement ends. The
-counter-argument is that eleven sessions in, the drift has not been readable anyway: the figures
-arrive on some sets and not others, with invented decimals, against ranges he was not stopping at.
-A coarse three-way stop reason, collected on every final set, is a better series than a decimal
-scale collected unevenly.
+**`choice` is the value that earns the change.** It marks a final set that found no limit, which is
+not a detail — it is the leg press's entire three-session history. Set 3 was stopped at the range
+top every time, so 5 kg was added to an uncalibrated load three sessions running, and nothing in the
+data said so until a real AMRAP returned 23 reps. A bare rep count cannot distinguish "eight was all
+he had" from "eight was where he stopped counting"; the stop reason can, and it is the one question
+he can always answer.
+
+**What was lost, stated rather than glossed.** RPE was kept partly because *its drift over weeks was
+meant to be how the calibration itself gets measured*, and that measurement ends here. The
+counter-argument that won: eleven sessions in, the drift was never readable anyway — figures arrived
+on some sets and not others, with invented decimals, against ranges he was not stopping at. A coarse
+three-way stop reason collected on every final set is a better series than a decimal scale collected
+unevenly. **RPE is still accepted and still stored when he volunteers one**, and the historical
+column is untouched, because rows before this date were decided under the old rule and must stay
+readable. It simply no longer decides anything.
 
 **Not a reason to change anything on its own:** he has been training 3×/week for three to four years
 in bouldering ([[Bouldering]]), where effort is judged by whether you fall off, not by a scale. The
-instrument is new to him, not the effort.
+instrument was new to him, not the effort.
+
+#### What changed in the tooling, and one bug the change exposed
+
+`plan.json`'s `progression` block now carries `decided_by: "amrap_reps"`, the three `stop_reasons`
+with their meanings, and the full argument in its `_comment`. `sessions.csv` gained a
+**`stop_reason`** column — set on the final set of an exercise only, empty on working sets by
+design and on every row before this date. `training.py log --stop` and `amend --stop` write it;
+`amend` refuses a `--stop` without `--index` on a multi-set day, because writing it across a session
+would claim every working set was taken to a limit. Verified against a temp directory, and the
+91-row migration to the new column was checked field-by-field (zero mismatches).
+
+**Then the rule change surfaced a reporting bug that had been live all along.** `prescribe()`
+detected an overshoot with `mean reps >= top of range`, and guarded the message with
+`over_range and not all_at_top_range`. Today's leg press — **8/8/23 in a 5–8 range** — satisfies
+both halves of that guard in the wrong direction: every set cleared the top, so the tool reported
+*"all sets hit 8 reps"* and the 23-rep AMRAP, the loudest signal this series has ever produced,
+never appeared in the output at all. The overshoot is now measured on the **maximum** rep count,
+and past three reps over the top the tool refuses to print a one-step figure, saying instead
+*"size the step from the AMRAP, not the table"*. A mean can be dragged over the top by one long set
+while the others fall short — the same misreading mirrored — so the max is the right statistic for
+both.
+
+**The whole 14-slot prescription set was computed under the old and the new rule and compared: zero
+action changes.** That was the point of checking rather than asserting — a rule change that quietly
+made the plan more aggressive would be indistinguishable from one that did not.
 
 **His own read, 2026-12-06:** he has to get better at judging effort and expects that to come with
 time — and, asked what else he is judging by feel, he named **muscular load in training**,
@@ -892,13 +924,33 @@ Warm-up sets do not count. Sets taken more than ~4 reps from failure do not coun
 
 ## Progression: double progression
 
+**Revised 2026-12-15 — the effort condition is gone.** The rule used to read "all sets at the top
+of the range **at ≤2 RIR**"; it no longer mentions RIR, because he cannot produce that figure and
+the AMRAP measures the same thing directly. Reasoning and what it costs:
+*Effort reporting may need to stop being a scale*, above.
+
 **On every exercise:**
 
-1. Work within the prescribed rep range at **1–3 RIR**.
-2. When **all sets** reach the **top** of the range at ≤2 RIR → add load next session.
-3. Drop back to the **bottom** of the range at the new load. Climb again.
+1. Work within the prescribed rep range. The **last set is a true AMRAP** — taken to failure or to
+   form breakdown, not stopped at the top of the range.
+2. **Report how that last set ended**, which is the input the rule actually reads:
 
-Increments: **+2.5 kg** upper body, **+5 kg** lower body (or the smallest available plate jump).
+   | Stop reason | Meaning | What it does to the decision |
+   |---|---|---|
+   | `failure` | no further rep was possible | a real limit — the rep count is a measurement |
+   | `form` | form broke down first | also a real limit, and the expected AMRAP stop on a compound |
+   | `choice` | stopped deliberately with reps left | **no limit found** — the count is a floor, so the next step is a guess and probably too small |
+
+3. When **all sets** reach the **top** of the range → add load next session.
+4. Drop back to the **bottom** of the range at the new load. Climb again.
+
+Increments: **+2.5 kg** upper body, **+5 kg** lower body — **or the smallest step the machine
+actually has**, which is a per-machine measurement, not a plan constant (see the registry).
+
+**A fixed increment is the wrong instrument when the AMRAP blew past the range.** Three or more reps
+over the top means the step is sized from the overshoot, not from the table — `dashboard.py` now
+refuses to print a one-step figure in that case and says so. Adding one step there answers "the
+range is closed" when the question was "how far off is this load".
 
 Why not linear progression: a fixed per-session increment against a decaying adaptation rate
 **must** fail, and it teaches that progress means "the bar moved today" — false, and a leading
@@ -912,15 +964,23 @@ it slowly.
 ## Effort calibration — the known beginner trap
 
 Novices are measurably **bad at judging reps-in-reserve**, and the typical error is
-**underestimating effort**: stopping well short while believing the set was close to failure. So:
+**underestimating effort**: stopping well short while believing the set was close to failure.
+
+**As of 2026-12-15 the plan stops asking him to estimate it at all** — the AMRAP and a three-way
+stop reason replaced the RIR figure, because eleven sessions showed he reads failure accurately and
+cannot read distance from it. See *Effort reporting may need to stop being a scale*. What remains
+from this section is the part that was always about behaviour rather than about a number:
 
 - Take the **last set** of each main compound as an **AMRAP** — go until form degrades or bar speed
-  visibly drops. This teaches what "near failure" actually feels like.
+  visibly drops. This teaches what "near failure" actually feels like, and it is now also the one
+  measurement the progression rule runs on. **A last set stopped at the top of the range is not an
+  AMRAP**, and the `choice` stop reason exists to mark exactly that.
 - Taking **machine or isolation** sets to genuine failure is safe and instructive.
 - **Do not** take a barbell squat or bench to failure alone in a commercial gym.
-- Expect RIR estimates to be wrong for the first few months. That is normal and improves with
-  exposure. Keven's own expectation too (2026-12-06) — the measured evidence of how wrong, and
-  what to use instead meanwhile, is under *Effort calibration, measured 2026-12-05* above.
+- RIR estimates were expected to be wrong for the first few months and were — Keven's own
+  expectation too (2026-12-06), and his own conclusion on 2026-12-15 that he cannot judge it yet
+  is what retired the figure. The measured evidence of how wrong is under *Effort calibration,
+  measured 2026-12-05* above.
 
 ## Deloads: reactive, not scheduled
 
@@ -1104,12 +1164,25 @@ workouts, so the working loads of the session that is *not* next are still visib
 prints the same thing as `CURRENT WORKING LOADS`. Added 2026-12-05 after the dashboard showed only
 the increment step, which did not answer "what am I lifting right now?".
 
-`next` applies the double-progression rule per exercise and says *why*:
+`next` applies the double-progression rule per exercise and says *why* (**revised 2026-12-15 — the
+RPE branch is gone**):
 
-- all sets at the top of the range at ≤2 RIR → **add load**, drop back to the bottom
-- at the top of the range but RPE ≥9 → **hold and consolidate**
-- otherwise → **same load, add a rep**
+- all sets at the top of the range → **add load**, drop back to the bottom. The *why* names the
+  last set's stop reason, and says plainly when there wasn't one
+- the AMRAP went **≥3 reps past the top** → **add load, but refuse to print a one-step figure**:
+  *"size the step from the AMRAP, not the table"*
+- otherwise → **same load, add a rep**, plus a warning if the last set was stopped by choice
+  (the count is then a floor, not a limit)
+- the machine's increment is not yet measured → **hold and measure it first**, never a guessed or
+  inherited step
 - never logged → **ramp to a working load** (no invented starting number)
+
+> **The old second branch read "at the top of the range but RPE ≥9 → hold and consolidate", and it
+> is retired, not merely reworded.** RPE no longer gates anything. Both of this page's earlier
+> entries about that branch — the `<= 8.0` versus `< 9.0` cut found on 2026-12-11, and the
+> quarter-point values it was tested against — are now history rather than live behaviour.
+> Worth keeping for reading old rows: any *recommendation* for a top-of-range set logged at RPE 8.5
+> or 8.75 before 2026-12-11 was one session too conservative, and no wrong load was ever lifted.
 
 > **The code disagreed with the second rule until 2026-12-11.** `prescribe()` tested
 > `max(rpe) <= 8.0`, so it held the load from RPE 8.5 upward while this page and `plan.json`
@@ -1212,12 +1285,19 @@ Logged through `python3 -I /workspace/tools/training.py` — Keven messages his 
 the assistant appends them. See [[Fitness and health]] for the full capture design.
 
 ```
-training.py log --workout A --exercise "Chest Press (Hammer Strength)" --sets "47x8,47x8@8"
+training.py log --workout A --exercise "Chest Press (Hammer Strength)" --sets "47x8,47x8"
+training.py log --workout A --exercise "Chest Press (Hammer Strength)" --sets "47x7" --force --stop failure
 training.py cardio --modality Treadmill --segments "5@12:00,20@7:30/165,5@12:00/135"
 training.py weight 80.7
-training.py amend --exercise "Lateral Raise (Gym 80)" --rpe 8        # late-arriving numbers
+training.py amend --exercise "Lateral Raise (Gym 80)" --index 2 --stop form   # late-arriving fields
 training.py amend --series cardio --modality Treadmill --index 2 --avg-hr 167
 ```
+
+**`--stop` goes on the final set and is what the progression rule reads** (since 2026-12-15 —
+see *Progression* above). It takes `failure`, `form` or `choice`, applies to the last set of the
+batch, and `log` prints a reminder when a batch carries none. `amend --stop` needs `--index`
+whenever the day has more than one set, because writing a stop reason across a whole session would
+claim every working set was taken to a limit.
 
 **Cardio is one row per segment, not per session** (Yuvomi `/health/activities` since
 2026-12-09; previously `data/training/cardio.csv`). A single mean
@@ -1277,10 +1357,19 @@ plan for the lower half of published novice ranges.
   rather than taking the jump; climb both sets to 20 at 25 kg, then take the 5 kg and expect a fall
   back to ~12. That fall is the coarse tool working as designed, not a regression. The extension is
   a property of this machine's stack and must not be read as a general change.
-- **Can he judge reps-in-reserve at all, and should the plan stop asking?** — raised by him
-  2026-12-15: *"Ich kann es einfach noch so gar nicht einschätzen was noch drin ist."* A redesign is
-  proposed but **not applied**, because it changes the progression rule: see *Effort reporting may
-  need to stop being a scale* below.
+- **Can he judge reps-in-reserve at all, and should the plan stop asking?** — **DECIDED 2026-12-15
+  and APPLIED: yes, it stops asking.** He raised it (*"Ich kann es einfach noch so gar nicht
+  einschätzen was noch drin ist"*), the data agreed, and he instructed the rule change the same
+  evening. RPE is out of double progression; the last set's AMRAP and a three-way stop reason
+  (`failure` / `form` / `choice`) decide. RPE is still accepted and stored, just never tested.
+  **What to watch, since this replaced the plan's own calibration measurement:** whether the stop
+  reasons arrive consistently, and whether `choice` on a final set becomes rare as the AMRAP habit
+  settles. If stop reasons go uncollected the way RPE did, the rule has no input at all — that is
+  the new failure mode and it is quieter than the old one.
+- **Backfilling stop reasons for 2026-12-15 and earlier** — deliberately NOT done. The column is
+  empty on all 91 historical rows, and deriving one from an RPE (RPE 10 ⇒ `failure`) would be
+  filling a column from a different column and would look identical to a reported value afterwards.
+  He can supply any he actually remembers; otherwise the series simply starts here.
 - **Identify the usual pushdown tower** — the registry has said "tower not identified" since
   2026-12-05, and 2026-12-15 used a second tower with different stack steps. Three sessions, three
   implements. Until the usual one is identified, pushdown loads only compare within a session.

@@ -39,12 +39,42 @@
   },
   "progression": {
     "scheme": "double",
-    "target_rir": [
-      1,
-      3
-    ],
-    "rule": "When every set reaches the top of the rep range at <=2 RIR, add load and drop back to the bottom of the range.",
-    "reassess_after_weeks": 10
+    "decided_by": "amrap_reps",
+    "rule": "When every set reaches the top of the rep range, add load and drop back to the bottom of the range. The LAST set of each exercise is a true AMRAP, and its stop_reason is what gives the rep count meaning.",
+    "effort_reporting": "stop_reason",
+    "stop_reasons": {
+      "failure": "could not complete another rep - a real limit was found",
+      "form": "form broke down first - also a real limit, and the expected AMRAP stop criterion on a compound ('go until form degrades')",
+      "choice": "stopped deliberately with reps still available - NO limit was found, so the rep count is a floor on capacity, not a measurement of it"
+    },
+    "target_rir": [1, 3],
+    "reassess_after_weeks": 10,
+    "_comment": [
+      "RPE WAS RETIRED AS THE DECIDING INPUT ON 2026-12-15, at his request and on the series' own",
+      "evidence. The rule used to read '... at <=2 RIR', and `prescribe()` tested `max(rpe) < 9.0`.",
+      "Both are gone: the rep count of a stopped-at-a-limit AMRAP decides, and nothing else does.",
+      "WHY. Eleven sessions separate two different skills that one scale conflates. He reports",
+      "effort AT failure accurately and coherently (RPE 10 at 9 reps, 9.5-10 at 5 reps; and on",
+      "2026-12-15 a seated row read 10/10 @ RPE 9 then 9 @ RPE 10 - effort up, reps down). He",
+      "cannot estimate DISTANCE from failure: an RPE 8 called at 5 reps against an AMRAP that",
+      "then gave 12 is off by seven reps. Working sets were therefore being scored on an",
+      "unanswerable question, and the figures carried false precision on top - the series holds",
+      "8.5, 8.75 and 9.75, the last a midpoint the assistant computed from a span he gave, and",
+      "the old rule tested a 9.0 cut against exactly those invented decimals.",
+      "WHAT REPLACES IT. The AMRAP already measured what the RPE was supposed to: on 2026-12-15",
+      "the rep count alone said too light (leg press 8/8/23), exactly right (seated row 10/10/9)",
+      "and at its ceiling (chest press 8/8/7), and the RPE added nothing those counts did not",
+      "carry. `stop_reason` supplies the one thing a bare count cannot: whether the set ended at",
+      "a limit at all. 'choice' is the load-bearing value - the leg press sat at 80 kg for three",
+      "sessions precisely because every set 3 was stopped at the range top by choice, so no limit",
+      "was ever found and a 5 kg step was added to an uncalibrated number each time.",
+      "RPE IS STILL ACCEPTED AND STILL STORED when he volunteers one, and the historical column",
+      "is untouched - rows before this date were decided under the old rule and must stay",
+      "readable. It simply no longer decides anything.",
+      "target_rir is kept for the plan's prose only (the band the sets are meant to live in); it",
+      "is not tested by any code. Full argument, including what is lost: [[Training plan]],",
+      "'Effort reporting may need to stop being a scale'."
+    ]
   },
   "workouts": {
     "A": [
