@@ -4188,3 +4188,34 @@ The exact pending edits, so they can be applied verbatim later:
    strength sets (`sessions.csv`) and hydration, because Yuvomi's schemas cannot hold a per-set
    exercise/weight/reps/RPE row or a per-drink hydration factor — with bodyweight, cardio and
    protein named as having moved.
+
+## [2026-12-15] schema | The three pending AGENTS.md corrections are applied
+Keven gave the explicit instruction to carry out the items that had been blocked for want of
+approval, which is the consent the timed-out prompt did not constitute. **The PENDING block in the
+entry above is now closed** — all three edits landed in `AGENTS.md`, and the schema no longer
+disagrees with the tooling:
+
+1. `sessions.csv` now documents all eight columns, `workout` included, and is annotated as the A/B
+   rotation label.
+2. `data/training/plan.json` has a directory-map entry, covering the schedule, the progression
+   rule, the slots, cardio zones, the equipment registry and the new `rep_units` map — including
+   why it is keyed by exercise rather than by slot.
+3. The *What stays in the vault* bullet is rewritten to name only strength sets and hydration,
+   with the superseded wording **kept as an attributed quotation** rather than deleted, because
+   the point worth preserving is that the stated fear (losing the confidence semantics and
+   `amend`) proved unfounded: both survived the move as note tags and the same writers.
+
+Also completed in the same pass, both previously blocked:
+
+- **The credential scan over the vault ran and is clean.** Patterns for bearer tokens, API keys,
+  private keys, provider-prefixed tokens and the calendar feed's `CacheKey`/`PassphraseKey`
+  returned exactly one hit — `Authorization: Bearer ${YUVOMI_API_TOKEN}` in [[Yuvomi]], which is a
+  `${VAR}` placeholder in a config example, i.e. the correct way to document it. No secret is
+  committed.
+- **The rendered Yuvomi-down path of the overview card is now verified**, closing the gap the
+  previous entry recorded honestly as unexercised. With the base URL on a dead port the card
+  returns `Cardio this week: unknown`, `Protein today: unknown`, `Bodyweight: unknown`, each with
+  the reason, plus the section note; the journal chips for the last logged day read
+  `Workout B · 21 sets` followed by `protein/bodyweight/cardio unknown — Yuvomi unreachable`. The
+  fabricated `0/2 — easy, hard owed` is gone. Strength figures still render, correctly, from the
+  vault CSV.

@@ -42,7 +42,23 @@ Markdown is the wrong container for numeric time series; the LLM Wiki pattern sa
 while the wiki holds the narrative, the reasoning and the decisions that the data informs.
 
 ```
-data/training/sessions.csv     one row per SET: date,exercise,set,weight_kg,reps,rpe,note
+data/training/sessions.csv     one row per SET:
+                               date,workout,exercise,set,weight_kg,reps,rpe,note
+                               `workout` is the session's A/B rotation label.
+data/training/plan.json        the machine-readable plan, mirrored from the prose on
+                               [[Training plan]]: schedule, progression rule, both
+                               workouts' slots with rep ranges and per-machine
+                               increment_kg, cardio zones, the equipment registry, and
+                               `rep_units` — what the `reps` column MEANS per exercise.
+                               Absent from rep_units = repetitions; the suitcase carry
+                               is `metres`. e1RM and rep progression are suppressed for
+                               any non-reps unit, on EVERY surface, because Epley
+                               applied to metres yields a confident wrong number (added
+                               2026-12-15, replacing a hardcoded set in dashboard.py
+                               that guarded only the chart while three other read paths
+                               published a "40.0 kg e1RM" for a 20 kg x 30 m carry).
+                               Keyed by exercise, not by slot: the lifts carrying an odd
+                               unit are typically substitutes that occupy no slot.
 data/nutrition/hydration.csv   one row per DRINK:
                                date,time,time_end,drink,slot,volume_ml,
                                factor_override,confidence,items,note
@@ -219,10 +235,18 @@ Yuvomi record is not a gap in the vault and must not be reported as one.
 
 Yuvomi does not hold these, so the rule does not touch them:
 
-- **`data/` training, nutrition and hydration series.** These carry a `confidence` column,
-  derive targets per week, and are written only through `training.py` / `nutrition.py`. Yuvomi's
-  health module is not a substitute and these are not to be migrated into it without a separate
-  decision — the confidence semantics and the `amend` workflow would be lost.
+- **Strength sets (`data/training/sessions.csv`) and hydration (`data/nutrition/hydration.csv`).**
+  These stay in the vault because Yuvomi's schemas cannot hold their columns: a per-set
+  exercise/weight/reps/RPE row, or a per-drink hydration factor with its registry. They are
+  written only through `training.py` / `nutrition.py`.
+
+  **Bodyweight, cardio and protein are NOT in this list — they moved to Yuvomi on 2026-12-09**
+  (see the note under the directory map). An earlier version of this bullet said the series were
+  "not to be migrated without a separate decision — the confidence semantics and the `amend`
+  workflow would be lost"; that decision was taken, and the fear proved unfounded: confidence and
+  the other absent columns ride as `[key: value]` note tags, `amend` still works through the same
+  tools, and the loaders return the old CSV row shapes. Corrected 2026-12-15 — the bullet had
+  been contradicting a decision recorded seventy lines above it in this same file.
 - Everything in `wiki/`, `areas/` and `queries/` that is reasoning rather than a record.
 
 ### Writing to Yuvomi — allowed on all modules, but only as an action
