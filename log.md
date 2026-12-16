@@ -4597,3 +4597,47 @@ approves, are exactly:
 
 Until that lands, the schema is silent on a loop the agent is already running; this entry is the
 record.
+
+## 2026-12-16 — capture: dinner, and two new registry entries (Bürger mini Maultaschen, instant broth)
+
+Reported at 18:45 as 14 vegan Bürger mini Maultaschen in vegetable broth. Logged at **32.1 g
+protein / 404 kcal, `estimated`**, labelled `dinner` (the row was first written as `lunch` and
+amended through `nutrition.py amend --meal-label` — it is an evening meal).
+
+**The piece weight is not published, and that is the whole story of this row.** The maker's retail
+page, the Profiküche foodservice range and Open Food Facts all declare no serving size and no
+count per pack, so a reported piece count has nothing to resolve against. Rather than assume one,
+he was asked what fraction of the 250 g pack the 14 pieces were and answered *about three
+quarters* with the pack in front of him — so ~187 g, ~13.4 g per piece. The question was worth one
+round trip: at 10 to 18 g per piece the row would have spanned 24 to 43 g of protein, and the
+Maultaschen carry 99 % of it. Read it now as 28–36 g, i.e. two thirds to a whole pack.
+
+**Two registry entries were added to `data/nutrition/foods.json`:**
+
+- `buerger vegane mini maultaschen` — **label** class, buerger.de's own table read today
+  (212 kcal, 17 g protein, 1.2 g salt per 100 g), confirmed column for column by OFF EAN
+  4075600112466. Protein is high for a Maultasche because the dough is fortified with 7 %
+  Weizenprotein and 5 % Erbsenprotein; the plain Bürger line runs about half that, so the entry
+  must not be reused across the range. Costed on its **as-sold** weight: simmering adds water,
+  not nutrients. Vegan with the V-label on the pack.
+- `vegetable broth instant prepared` — **reference** class, the median of eight German brands'
+  own *prepared* per-100-ml declarations read today (3 kcal, 0.83 g salt; the category spans
+  2–7 kcal and 0.6–1.1 g salt). Energy and protein are irrelevant at this scale; **salt is the
+  only column that matters**, which is why the entry carries an explicit amount convention: the
+  figures are per 100 ml *at the recommended dose*, so a weaker brew is logged as its
+  dose-equivalent volume.
+
+He made 1500 ml at 50 % of the recommended powder, and said so when the first reading took the
+1500 ml for his portion — it was the pot. So the broth went in as 200 ml dose-equivalent for a
+~400 ml bowl. **That bowl volume is the one assumption left in the row** and the only amend
+candidate: 300–500 ml spans 1.25–2.08 g of salt and moves nothing else.
+
+Salt 3.91 g in this one meal against WHO's 5 g/day, and the Maultaschen carry more of it (2.25 g)
+than the half-strength broth (1.66 g). Fibre is null for the whole row although the Maultaschen
+declare 2.5 g/100 g, because the broth class declares none. No hydration row: soup is not in the
+beverage registry, the same treatment as the 2026-12-09 miso soup.
+
+**Two rows in today's log were written by a parallel session this afternoon** — the Barebells
+milkshake (16:44) and the Dr. Oetker pudding (17:40), with their journal bullets. They were read
+back from Yuvomi before this row was reported on, not assumed. The day closes **in target** at
+162 g against a 132–165 g band (1.96 g/kg), across six occasions.

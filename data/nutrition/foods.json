@@ -1002,6 +1002,57 @@
       "source": "USDA FoodData Central SR Legacy 'Oil, canola' (fdc 171030), per 100 g, retrieved 2026-12-12. Pure fat, so the figures are essentially definitional and vary only in the fatty-acid split.",
       "note": "Used for the frying fat of fried eggs and pan dishes when he names the fat. Butter is a DIFFERENT entry and would carry ~717 kcal, 51 g saturated fat and a little salt - do not substitute one for the other, the saturated-fat column changes by a factor of seven."
     },
+    "buerger vegane mini maultaschen": {
+      "name": "Bürger Vegane Mini-Maultaschen (250 g pack)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "mini maultaschen",
+        "vegane mini maultaschen",
+        "buerger mini maultaschen",
+        "burger vegane mini maultaschen"
+      ],
+      "typical_serving": "250 g chilled pack. NO PIECE WEIGHT IS DECLARED ANYWHERE - neither the pack page nor Open Food Facts carries a serving size, so a count of pieces must be resolved against the pack fraction he can see. On 2026-12-16 he read 14 pieces as about three quarters of the pack, i.e. ~187 g and ~13.4 g per piece.",
+      "energy_kcal": 212,
+      "fat_g": 5.2,
+      "saturated_fat_g": 2.6,
+      "carbs_g": 23.0,
+      "sugar_g": 1.8,
+      "protein_g": 17.0,
+      "salt_g": 1.2,
+      "fiber_g": 2.5,
+      "source": "Manufacturer declaration, buerger.de product page 'Vegane Mini-Maultaschen 250 g Packung', nutrition table read off the live page 2026-12-16 (892 kJ / 212 kcal, fat 5.2 g, saturated 2.6 g, carbs 23 g, sugar 1.8 g, fibre 2.5 g, protein 17 g, salt 1.2 g per 100 g). Independently confirmed column for column by Open Food Facts barcode 4075600112466 (the 250 g pack), which also carries the European Vegetarian Union Vegan label.",
+      "note": "VEGAN, and the V-label is on the pack - unusually for this series nothing needs clearing. The 17 g protein/100 g is high for a Maultasche because the dough is protein-fortified: 7 % Weizenprotein and 5 % Erbsenprotein on top of the durum semolina; plain Bürger Maultaschen run about half that, so do NOT reuse this entry for any other product in the line. AS-SOLD BASIS, not prepared: the table is for the chilled product, and the maker's own instructions are 6 min in a pan or 7 min simmered in broth. Simmering adds water weight but no nutrients, so a portion is costed by its AS-SOLD weight - costing a drained simmered weight against this table would overstate the row. CONTAINS CELERY (Gewürzextrakte) and wheat; may contain traces of soy. THE PIECE WEIGHT IS THE WEAK TERM AND IT IS NOT PUBLISHED: searched the maker's retail page, the Profiküche foodservice range and OFF on 2026-12-16 and none states a count or a gram weight per piece, so resolve a reported piece count against the 250 g pack he is holding rather than against a remembered piece weight."
+    },
+    "vegetable broth instant prepared": {
+      "name": "Vegetable broth, instant powder, prepared at the recommended dose (German class median)",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": true,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "gemuesebruehe",
+        "gemuesebruehe instant",
+        "vegetable broth",
+        "vegetable stock",
+        "bruehe"
+      ],
+      "typical_serving": "A dose of roughly 15-20 g of powder per litre of water, per the makers' own instructions. AMOUNT CONVENTION, read this before using the entry: the figures are per 100 ml AT THE RECOMMENDED DOSE, so a broth mixed weaker or stronger is logged by passing the DOSE-EQUIVALENT volume, not the volume drunk - 400 ml made at half strength is passed as 200.",
+      "energy_kcal": 3.0,
+      "fat_g": 0.08,
+      "saturated_fat_g": 0.05,
+      "carbs_g": 0.7,
+      "sugar_g": 0.15,
+      "protein_g": 0.1,
+      "salt_g": 0.83,
+      "fiber_g": null,
+      "source": "CLASS MEDIAN of eight German instant vegetable-broth products' own PREPARED (per 100 ml) declarations, all read 2026-12-16: Maggi Gemüse Brühe Glas (3 kcal, 0.77 g salt), Maggi Professional Bio Klare Gemüsebrühe (2 kcal, 1.1 g), Maggi Professional Plus Klare Gemüsesuppe (5 kcal, 0.80 g), Grubauer's Gemüsebrühe (3 kcal, 0.79 g), Grubauer's Suppe (3 kcal, 1.1 g), Erntesegen Gemüsebrühe (3 kcal, 0.91-0.93 g), Natur Compagnie Gemüsebrühe klar (5 kcal, 0.6 g), bleibwacker Bio klassisch (7 kcal, 0.83 g).",
+      "note": "A CLASS FIGURE, not a product: he has not named a brand, and the spread across the category is 2-7 kcal and 0.6-1.1 g salt per 100 ml at full dose. ENERGY AND PROTEIN ARE IRRELEVANT HERE - a 400 ml bowl carries ~12 kcal and ~0.4 g of protein, inside the rounding of any meal it is part of. SALT IS THE ONLY COLUMN THAT MATTERS and it is worth +-25 %: at the class median a 400 ml bowl at full dose is 3.3 g, two thirds of the WHO daily guideline, which is why the dose has to be carried rather than assumed. Fibre stays null: most of the eight declare none. Vegan as a class, but a few products carry milk or egg traces; a named brand should get its own entry."
+    },
     "barebells milkshake vanilla": {
       "name": "Barebells Milkshake Vanilla",
       "basis": "100 ml",
