@@ -4509,3 +4509,91 @@ records what he ate — the flag belongs beside it, not instead of it.
 
 Day so far: 76 g of 132–165 g across three occasions, two of them flagged thin (breakfast 11.5 g,
 this bar 18.0 g).
+
+## 2026-12-16 — capture: Barebells Milkshake Vanilla after grocery shopping
+
+Reported at 16:43. Logged as meal row `snack 2` (Yuvomi `/health/nutrition/entries`) and a fluid
+row (`data/nutrition/hydration.csv`): **24.1 g protein / 191 kcal, `tracked`**, 330 ml at 16:40,
+`measured`.
+
+Third row for this product (2026-12-07, 2026-12-12, today) and every judgement is carried over
+unchanged rather than re-derived: sealed 330 ml bottle, so the volume is a package declaration;
+`tracked` because both the figure and the amount come from the label. The meal label is `snack 2`
+because the KoRo bar already held `snack` today — the tool refuses a duplicate label by design.
+
+**The hydration factor is still the open question and is still left at the registry default 1.0**,
+exactly as on 2026-12-07 and 2026-12-12. The `shake` entry's factor is justified by his usual
+shakes being pea-protein based; Barebells is real dairy, and milk carries a measured 1.50 from
+Maughan 2016. Forking this row would split one product's series across two factors for no new
+evidence, so the question stays logged against the registry entry, not against the row.
+
+Day so far: 100 g of 132–165 g; fluid 1080 ml of 2000–2500 ml, with a ~9 h gap between 07:28 and
+16:40.
+
+## 2026-12-16 — capture: Dr. Oetker High Protein Pudding Grieß
+
+Reported at 17:40. Logged as meal row `snack 3`: **30.0 g protein / 324 kcal, `tracked`** — a
+sealed 400 g tub, so the amount is a package declaration.
+
+**The product had to be asked for, and that is the finding worth keeping.** The vault's food
+registry holds two High-Protein Grieß puddings — the Dr. Oetker 400 g tub at 7.5 g/100 g (30 g per
+tub) and the EDEKA / GUT&GÜNSTIG 200 g cup logged on 2026-12-08 (14 g per cup). The Yuvomi pantry
+line is named `High Protein Grießpudding` with unit `pcs` and names neither brand nor size, so the
+stock record cannot settle which one he ate. The two differ by 16 g, about a tenth of his daily
+band, so a guess was not acceptable. He confirmed the Dr. Oetker tub.
+
+Day so far: 130 g of 132–165 g — 3 g short of the band, with the day not over.
+
+## [2026-12-16] decision | Consumption adjusts the Yuvomi pantry, as a standing instruction
+
+**His instruction, verbatim in effect:** when he uses something up, check the stock in Yuvomi and
+adjust it. Applied for the first time the same message: `High Protein Grießpudding` 3 → 2 pcs
+(`PATCH /api/v1/pantry/17`, `{"quantity": 2}`).
+
+This is a **second routine write loop**, alongside the task-completion loop of 2026-12-07, and it
+sits inside the existing rule rather than widening it: the trigger is a standing instruction from
+him, the direction is still vault-downstream, and nothing walks the vault to reconcile Yuvomi.
+
+What the first application established, and what the rule therefore has to say:
+
+- **The module is Pantry (`/api/v1/pantry`), not Inventory.** `/api/v1/inventory/*` is durable
+  goods — service logs, odometers, tracked dates. Food stock is Pantry, and the two are separate
+  trees with separate location and category registries.
+- **A pantry line does not identify a product.** `High Protein Grießpudding`, `pcs`, no brand, no
+  size — while the food registry holds two products of that name 16 g apart. So the pantry may be
+  decremented on the generic name, but a nutrition row may **not** be derived from it: ask which
+  product. Decrementing and deriving are different acts with different evidence requirements.
+- **Decrement in the line's own unit.** Most lines are `pcs`, but `Ingwer` is tracked in grams, so
+  a consumption there is a gram amount, not minus one.
+- **An absent item is not created.** If what he consumed has no pantry line, do nothing there and
+  say so — writing a line in order to decrement it puts a stock record in the system of record
+  that the household never entered.
+- **Zero is set, not deleted, and is reported.** Deleting removes the product line and its history;
+  a zero line is the thing a shopping list is built from. Whether it then goes on the shopping list
+  is his call, offered rather than performed.
+
+**Where the rule now lives, and the one place it does not.** `second-brain`'s SKILL.md gained the
+consumption loop beside the completion loop, and `references/household-planner-api.md` gained the
+verified Pantry calls. **`AGENTS.md` was NOT written**: the protected-file approval prompt timed
+out without an answer, and silence is not consent. The pending edits, to be applied when he
+approves, are exactly:
+
+1. Under *Writing to Yuvomi*, the bullet `- **Write when he asks** …` ends `…or the task-completion
+   loop below.` → `…or the two routine loops below.`
+2. A new subsection between *The task-completion loop* and *When Yuvomi is unreachable*:
+
+   > ### The pantry-consumption loop (Keven's instruction, 2026-12-16)
+   >
+   > The second place writing happens routinely. **When he reports consuming something, check the
+   > Yuvomi pantry and adjust the stock.** Same trigger class as a completion — a standing
+   > instruction from him, never a background reconciliation — and the vault stays downstream.
+   >
+   > - The module is **Pantry** (`/api/v1/pantry`), not Inventory; the latter is durable goods.
+   > - Decrement in the line's **own unit**: `pcs` for most, grams for a line tracked in grams.
+   > - **An absent item is not created** — say so instead.
+   > - **Zero is set, not deleted**, and is reported; the shopping list is offered, not written.
+   > - **A pantry line names a thing, not a product.** It may be decremented on the generic name,
+   >   but a nutrition row may not be derived from it — ask which product first.
+
+Until that lands, the schema is silent on a loop the agent is already running; this entry is the
+record.
