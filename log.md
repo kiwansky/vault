@@ -4473,3 +4473,23 @@ halves read as 50 g of flesh each — a whole medium banana is 100–130 g peele
 row since, rather than forking the series on an unverified number; it is ~100 ml wide. The clock
 time is the report time. The vly is nutrients on the meal row and fluid here — one intake, two
 measurements.
+
+## 2026-12-16 — capture: morning shake, 45 g of powder by accident
+
+Reported at 07:28. Logged as a meal row (Yuvomi `/health/nutrition/entries`) and a fluid row
+(`data/nutrition/hydration.csv`): **46.0 g protein / 408 kcal, `tracked`**, 500 ml water
+equivalent.
+
+**The 45 g is the whole point of the row and it is his observation, not an inherited scoop.** Every
+earlier shake row carried the standard 30 g scoop he confirmed on 2026-12-14; today he over-poured
+by accident and said so, which makes the amount a report. At 1.5 scoops the row is +12 g protein
+and +122 kcal above a 30 g shake — large enough that inheriting the scoop would have mis-stated
+the day by nearly a tenth of the protein band.
+
+`tracked` is honest here: both components are label declarations (Rocka Pro Protein Vanilla 80 g
+protein/100 g; vly Barista) and both amounts are his. The 500 ml base matches 2026-12-14; the
+12-11, 12-13 and 12-15 shakes used 600 ml. Standing assumption, unchanged: vly **Barista**, not
+vly High Protein. The fluid row is `estimated` rather than measured — a carton measure, not a jug
+reading — and counts 1:1 on the conservative unmeasured plant-drink factor.
+
+Day so far: 58 g of 132–165 g, breakfast flagged thin at 11.5 g.
