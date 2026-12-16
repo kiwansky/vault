@@ -4493,3 +4493,19 @@ vly High Protein. The fluid row is `estimated` rather than measured — a carton
 reading — and counts 1:1 on the conservative unmeasured plant-drink factor.
 
 Day so far: 58 g of 132–165 g, breakfast flagged thin at 11.5 g.
+
+## 2026-12-16 — capture: KoRo Crispy Protein Bar Salted Caramel
+
+Reported at 07:50. Logged as a snack row: **18.0 g protein / 222 kcal, `tracked`** — a sealed 60 g
+bar, so the amount is a package declaration and 18 g is exact arithmetic on the label rather than
+a portion estimate. No hydration row; a bar is food.
+
+**Third bar from this line and the third time the same vegetarian problem applies.** The
+korodrogerie.de page for this product (PBAR_002, EAN 4255582819953) lists Kollagenhydrolysat in
+the ingredients, and KoRo's own spec sheets for the sibling Crispy bars footnote that ingredient
+as *nicht vegetarisch*. Collagen is a slaughter by-product, so the bar is not vegetarian; the
+earlier rows of 2026-12-07 (Vanilla Cookie Dough) and 2026-12-11 carry the same finding. The row
+records what he ate — the flag belongs beside it, not instead of it.
+
+Day so far: 76 g of 132–165 g across three occasions, two of them flagged thin (breakfast 11.5 g,
+this bar 18.0 g).
