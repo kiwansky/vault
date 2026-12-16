@@ -4432,3 +4432,44 @@ data/training/sessions.csv     one row per SET:
                                12). Empty on working sets by design, and on every row
                                before 2026-12-15.
 ```
+
+## 2026-12-16 — capture: weigh-in, breakfast, and the porridge recipe amended at source
+
+Morning report: 82 kg, banana porridge "with the recipe adjusted a bit", the second half of the
+banana, and a coffee with vly Barista. Day file `journal/2026-12-16.md` created with his entry.
+
+**Bodyweight 82 kg** (Yuvomi `/health/vitals`). Within the series' own spread (80.7–84.4 kg since
+2026-12-05), −0.7 kg on yesterday; 2026-W51 average now 82.6 kg, which is the figure today's
+protein band is derived from (132–165 g at 1.6–2.0 g/kg).
+
+**The recipe change was verified at the source before anything was computed.** He said he had
+already updated it in Yuvomi, and a read of recipe 5 confirms it: `updated_at`
+2026-12-16T05:23:54Z, `Rosinen 12,5 g`, oats, vly and the half banana unchanged. So
+`data/nutrition/foods.json` → `recipes["bananen porridge"]` was **amended in place** from 25 g to
+12.5 g of raisins rather than forked into a second entry: the change is permanent and swaps no
+ingredient class, which is what separates it from the LikeMeat and the Patros cases that did earn
+their own registry entries. Rows before today keep the 25 g figure and were left as written — the
+difference is 0.4 g protein and 37 kcal, inside their stated error.
+
+**Breakfast logged at 11.5 g protein / 387 kcal, `estimated`** — the registry derivation, not an
+estimate made in conversation: 50 g ja! Zarte Haferflocken 6.8 g, 12.5 g raisins 0.4 g, 125 ml vly
+Barista 2.5 g, 100 g banana 1.0 g, 40 ml vly Barista in the coffee 0.8 g. Confidence is capped at
+`estimated` by the recipe's two reference-class foods; nothing was weighed.
+
+Two components are reported rather than inherited, and that is the whole difference from the
+identically-worded 2026-12-14 and 2026-12-15 rows:
+
+- **The second half of the banana is new.** The recipe's half goes in the pot and until today the
+  other half was never logged, so this row carries 100 g of banana flesh where 12-07..12-15 carried
+  50 g (+0.5 g protein, +45 kcal).
+- **He named the vly in the coffee again**, so the ~40 ml splash is his report, not the habit
+  (contrast 2026-12-11, where he did not name it and the row deliberately omitted it).
+
+Amend candidates, all mine: the 40 ml splash (20–60 ml spans 0.4–1.2 g protein) and both banana
+halves read as 50 g of flesh each — a whole medium banana is 100–130 g peeled.
+
+**Coffee 250 ml, `guessed`** (`data/nutrition/hydration.csv`). The mug-size question opened
+2026-12-07 is still open, so the row carries the same standing ~250 ml assumption as every coffee
+row since, rather than forking the series on an unverified number; it is ~100 ml wide. The clock
+time is the report time. The vly is nutrients on the meal row and fluid here — one intake, two
+measurements.

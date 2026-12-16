@@ -1726,7 +1726,7 @@
         },
         {
           "food": "raisins",
-          "amount": 25
+          "amount": 12.5
         },
         {
           "food": "vly barista",
@@ -1737,7 +1737,7 @@
           "amount": 50
         }
       ],
-      "note": "As saved in Yuvomi on 2026-12-10 (recipe 5, 1 serving, breakfast). The banana is 'half a banana' taken as 50 g of flesh, which is the recipe's softest input. Contains two reference-class foods, so a row built from this recipe cannot be better than `estimated` however exactly the oats and the vly are measured."
+      "note": "Mirrors Yuvomi recipe 5 (1 serving, breakfast). RAISINS HALVED 25 g -> 12.5 g on 2026-12-16: he changed the recipe himself and had already updated Yuvomi, which was read back before this edit (recipe 5 updated_at 2026-12-16T05:23:54Z, 'Rosinen 12,5 g'; oats, vly and the half banana unchanged). This is an amendment of the parent recipe, not a fork, because the change is permanent and swaps no ingredient class. Rows before 2026-12-16 used 25 g and stay as written - the difference is 0.4 g protein and 37 kcal, inside their stated error. The banana is 'half a banana' taken as 50 g of flesh, which is the recipe's softest input. Contains two reference-class foods, so a row built from this recipe cannot be better than `estimated` however exactly the oats and the vly are measured."
     },
     "vegane fajitas mit like chicken": {
       "name": "Vegane Fajitas mit Like Chicken (EDEKA Protein Wraps)",
