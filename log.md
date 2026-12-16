@@ -4641,3 +4641,51 @@ beverage registry, the same treatment as the 2026-12-09 miso soup.
 milkshake (16:44) and the Dr. Oetker pudding (17:40), with their journal bullets. They were read
 back from Yuvomi before this row was reported on, not assumed. The day closes **in target** at
 162 g against a 132–165 g band (1.96 g/kg), across six occasions.
+
+## 2026-12-16 — capture: late bread with Billie Green salami, and a DNS outage on this VM
+
+Reported at 19:05: two slices of bread with a little margarine and 8 slices of Billie Green salami
+each. Logged at **24.1 g protein / 440 kcal, `estimated`**, labelled `snack` with `--force` (the
+dinner slot holds the Maultaschen and three snack rows already exist today).
+
+**The salami resolves exactly and carries the row.** 16 slices at the declared 3.2 g per slice
+(OFF, matching EAN 4099498000025) = 51.2 g and 16.4 g of protein, two thirds of the total — his
+count meets a label, the same basis as the 2026-12-12 and 2026-12-13 breakfasts.
+
+**He said the salami is not in the pantry, so nothing was deducted.** Flagged and left alone: the
+pantry *does* carry an item `Salami`, 2 pcs, Fleisch & Fisch (item 3). If that is this product the
+count is now wrong; if it is a different salami the near-duplicate is worth knowing about. Either
+way it is his record and his call. Separately, `Mini-Maultaschen` already stands at 0 pcs in the
+fridge, consistent with tonight's pack.
+
+Assumptions left in the row, both mine: the bread read as **Mischbrot at 45 g a slice** (as on
+12-12, 12-13 and 12-15 — but the pantry holds both a `Brot` and a `Dinkel Toast`, and a spelt
+toast slice at ~30 g would take ~1.3 g protein and ~55 kcal off), and **10 g of margarine** for
+the two slices, "etwas" being his word. A `margarine` registry entry was added today as a class
+figure at the 70 % fat grade; the category spans 59-79 % fat, but any plausible amount contributes
+under 0.1 g of protein, so it moves energy and saturated fat only.
+
+Day closes at **186 g, above the band** (2.25 g/kg against 1.6-2.0) across seven occasions.
+
+### The write was blocked for several minutes: `*.iwansky.dev` stopped resolving on this VM
+
+Worth recording because the symptom pointed at the wrong layer. `yuvomi_health.py` failed with
+`Name or service not known`, which reads as Yuvomi being down — it was not.
+
+- `192.168.10.15` (the lab resolver) was up, answered ping, and resolved `yuvomi.iwansky.dev` to
+  `192.168.10.17` correctly when queried directly.
+- `systemd-resolved` on this VM had failed over to `192.168.10.1` (the Fritz!Box), which forwards
+  to public DNS and so returns **NXDOMAIN** for the internal-only names. The public zone answers
+  NODATA for `iwansky.dev` itself, which is consistent and not a fault.
+- **NXDOMAIN is a successful answer, so resolved never rotated back.** `flush-caches` and
+  `reset-server-features` both left `Current DNS Server: 192.168.10.1` in place. Only
+  `systemctl restart systemd-resolved` restored it; the name resolved immediately afterwards.
+
+Nothing in the lab's configuration was touched — the restart is runtime state on this VM, not a
+config change, and the resolver list itself (`192.168.10.15 192.168.10.1 fd9c:bcf1:429a::15`) is
+Ansible-provisioned and was left exactly as it is. **The standing lesson for the tooling:** a
+`Name or service not known` from a Yuvomi tool is a DNS failure on *this host* until proven
+otherwise, and the check that separates it from a real outage is one direct query against
+`192.168.10.15`. Worth noting that the fallback ordering makes this recur: as long as the
+Fritz!Box is second in the list, any blip on `.15` parks resolution on a server that answers
+authoritatively-wrong for the lab's own names.

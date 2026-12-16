@@ -1002,6 +1002,29 @@
       "source": "USDA FoodData Central SR Legacy 'Oil, canola' (fdc 171030), per 100 g, retrieved 2026-12-12. Pure fat, so the figures are essentially definitional and vary only in the fatty-acid split.",
       "note": "Used for the frying fat of fried eggs and pan dishes when he names the fat. Butter is a DIFFERENT entry and would carry ~717 kcal, 51 g saturated fat and a little salt - do not substitute one for the other, the saturated-fat column changes by a factor of seven."
     },
+    "margarine": {
+      "name": "Margarine, table/spreadable (German class median, ~70 % fat)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "margarine spread",
+        "streichfett"
+      ],
+      "typical_serving": "A thin spread on a slice of bread is ~5 g, generous ~10 g. At 5 g a slice the protein contribution is 0.03 g, i.e. nil.",
+      "energy_kcal": 630,
+      "fat_g": 70.0,
+      "saturated_fat_g": 20.0,
+      "carbs_g": 0.5,
+      "sugar_g": 0.5,
+      "protein_g": 0.5,
+      "salt_g": 0.5,
+      "fiber_g": null,
+      "source": "CLASS FIGURE set at the 70 % fat grade, the German table-margarine standard: Deli Reform Original (70 % fat, 630 kcal, 18 g saturated), Rama 70 % variants (630-634 kcal, 21-28 g saturated, 0.3-0.42 g salt), checked 2026-12-16 against the makers' declarations and Open Food Facts records (Rama EANs 8719200255043, 7615200109403, 8712100375408).",
+      "note": "A CLASS FIGURE AND A WIDE ONE: German spreads run 59-79 % fat, i.e. 530-713 kcal and 17-45 g saturated fat per 100 g, so a named product deserves its own entry. The 70 % grade is the midpoint and the most commonly declared. IT DOES NOT MATTER FOR PROTEIN - any plausible amount on bread contributes under 0.1 g, so a row's protein figure is insensitive to both the grade and the amount; energy and saturated fat are the only columns it moves, and at ~5-10 g per slice even those stay small. VEGAN as a class, but some spreads contain buttermilk or whey - check a named product. Butter is a DIFFERENT entry (~717 kcal, 51 g saturated); do not substitute. Fibre stays null: spreads do not declare it."
+    },
     "buerger vegane mini maultaschen": {
       "name": "Bürger Vegane Mini-Maultaschen (250 g pack)",
       "basis": "100 g",
