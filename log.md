@@ -4397,12 +4397,21 @@ appears in the rendered page.
 Deriving one from an RPE (RPE 10 ⇒ `failure`) would be filling a column from a different column and
 would be indistinguishable from a reported value afterwards.
 
-### PENDING, NOT APPLIED — a protected write to `AGENTS.md` he has not approved
+### The `AGENTS.md` write — APPROVED AND APPLIED later the same evening
 
-The directory map still documents `sessions.csv` with its old eight columns, so the schema is silent
-on a column the tooling already writes. The approval prompt timed out, which is not consent; it was
-not retried and not routed around. The exact pending replacement for the `data/training/sessions.csv`
-block of the directory map:
+He approved it on a second ask ("Passe die agents.MD jetzt an") and the directory map now documents
+all nine columns, with the text quoted below. Verified mechanically rather than by eye: the writer's
+`SESSION_FIELDS`, the live CSV header and the column list parsed back out of the schema are all
+three identical.
+
+One addition beyond the quoted text, because it became true after the entry was written: the
+*Corrections go through `training.py amend`* bullet now names a stop reason alongside an RPE as a
+late-arriving field, and records that `amend --stop` refuses to run without `--index` on a
+multi-set day. The *per-set exercise/weight/reps/RPE row* phrasing in the Yuvomi single-source
+section was checked and left alone — it is still an accurate description of why this series cannot
+move to Yuvomi.
+
+The text that was pending, now in place:
 
 ```
 data/training/sessions.csv     one row per SET:
@@ -4423,8 +4432,3 @@ data/training/sessions.csv     one row per SET:
                                12). Empty on working sets by design, and on every row
                                before 2026-12-15.
 ```
-
-The schema's two other RPE mentions were checked and need no change: *Corrections go through
-`training.py amend`* still describes a live path (it now carries `--stop` as well), and the
-*per-set exercise/weight/reps/RPE row* in the Yuvomi single-source section is still an accurate
-description of why this series cannot move to Yuvomi.

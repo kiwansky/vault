@@ -43,8 +43,22 @@ while the wiki holds the narrative, the reasoning and the decisions that the dat
 
 ```
 data/training/sessions.csv     one row per SET:
-                               date,workout,exercise,set,weight_kg,reps,rpe,note
+                               date,workout,exercise,set,weight_kg,reps,rpe,
+                               stop_reason,note
                                `workout` is the session's A/B rotation label.
+                               `stop_reason` (added 2026-12-15) is set on the LAST
+                               set of an exercise only and is what the progression
+                               rule reads: failure | form | choice. `choice` means
+                               he stopped with reps left, so that rep count is a
+                               FLOOR, not a measurement of capacity — the leg press
+                               sat at an uncalibrated load for three sessions
+                               because every set 3 ended that way unmarked.
+                               `rpe` is still accepted and stored when he volunteers
+                               one, but NO LONGER DECIDES ANYTHING: he reports effort
+                               at failure accurately and cannot estimate distance
+                               from it (an RPE 8 called at 5 reps against an AMRAP of
+                               12). Empty on working sets by design, and on every row
+                               before 2026-12-15.
 data/training/plan.json        the machine-readable plan, mirrored from the prose on
                                [[Training plan]]: schedule, progression rule, both
                                workouts' slots with rep ranges and per-machine
@@ -119,10 +133,12 @@ Rules for `data/`:
 - **Derive a target, never store it.** Protein targets are computed per week from g/kg against
   that week's bodyweight average, so a moving bodyweight cannot leave a stale goal behind. No
   bodyweight for a week means no target shown — not a guessed one.
-- **Corrections go through `training.py amend`**, not through an editor. Numbers arrive late — an
-  RPE recalled after the fact, a heart rate read off the watch — and amend re-applies the same
-  validation, prints a before/after diff, and rewrites the file atomically. Hand-editing a row to
-  "just add the RPE" bypasses every check the writer exists to enforce.
+- **Corrections go through `training.py amend`**, not through an editor. Numbers arrive late — a
+  stop reason or an RPE recalled after the fact, a heart rate read off the watch — and amend
+  re-applies the same validation, prints a before/after diff, and rewrites the file atomically.
+  Hand-editing a row to "just add the RPE" bypasses every check the writer exists to enforce.
+  `amend --stop` additionally refuses to run without `--index` on a day with several sets, because
+  a stop reason written across a whole session would claim every working set was taken to a limit.
 - **Segment the series when a single average would hide the answer.** Cardio is one row per
   segment, not per session, because a mean heart rate over 30 minutes cannot distinguish an easy
   run from 20 minutes near max with a walk either side. Derived values (distance from duration
