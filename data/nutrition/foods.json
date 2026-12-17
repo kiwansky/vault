@@ -1600,7 +1600,33 @@
       "salt_g": 1.96,
       "fiber_g": 0.0,
       "source": "Fddb generic 'Käserei, Gouda, 45% Fett i.Tr.', per 100 g, checked 2026-12-13: 364 kcal, 21.9 g protein, 30.8 g fat, 0 g carbohydrate, 1.96 g salt. Fddb publishes no saturated-fat figure; 21.4 g is 0.695 x total fat, the ratio converging across Open Food Facts Gouda labels (codes 4061462314568 and 4311501063507 at 0.692-0.695, 20362843 at 0.695, 8710912042907 at 0.70, 20011581 at 0.717).",
-      "note": "DISTINCT FROM THE 'old amsterdam' ENTRY, which is a matured Gouda at 26 g protein and 33 g fat - do not substitute one for the other, the difference is a fifth of the protein. Vegetarian status recorded false as the CONSERVATIVE DEFAULT rather than as a finding: Dutch and German Gouda is commonly made with microbial rennet and is then suitable, but it must be checked per product and is unverifiable for restaurant food."
+      "note": "DISTINCT FROM THE 'old amsterdam' ENTRY, which is a matured Gouda at 26 g protein and 33 g fat - do not substitute one for the other, the difference is a fifth of the protein. Vegetarian status recorded false as the CONSERVATIVE DEFAULT rather than as a finding: Dutch and German Gouda is commonly made with microbial rennet and is then suitable, but it must be checked per product and is unverifiable for restaurant food. WHEN THE PACK IS AN EDEKA HERZSTUECKE SLICED GOUDA, USE 'edeka herzstuecke gouda holland' INSTEAD - that entry is label class, carries a declared 29 g slice weight and is cleared vegetarian."
+    },
+    "edeka herzstuecke gouda holland": {
+      "name": "EDEKA Herzstücke Gouda Holland g.g.A., 48 % Fett i.Tr., in Scheiben (175 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "edeka herzstuecke gouda",
+        "edeka gouda",
+        "herzstuecke gouda",
+        "gouda holland",
+        "gouda scheibe edeka"
+      ],
+      "typical_serving": "One slice = 29 g, DECLARED on the pack ('175 g: 6 Scheiben à ca. 29 g') - so a reported slice count resolves exactly, no estimate needed. Six slices per pack.",
+      "energy_kcal": 365,
+      "fat_g": 30.4,
+      "saturated_fat_g": 21.0,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 22.8,
+      "salt_g": 1.89,
+      "fiber_g": 0.0,
+      "source": "Manufacturer declaration read off the pack back in his photo of 2026-12-17 (EDEKA Zentrale Stiftung & Co. KG, EAN 4311501055113, 175 g, best before 16.02.2027, dairy mark NL Z0814 EU): per 100 g 1512 kJ / 365 kcal, 30.4 g fat of which 21.0 g saturated, 0 g carbohydrate of which 0 g sugar, 22.8 g protein, 1.89 g salt; per 29 g slice 106 kcal, 8.8 g fat, 6.1 g saturated, 6.6 g protein, 0.55 g salt. Ingredients: Milch, Speisesalz, Säuerungskulturen, Labaustauschstoff, Farbstoff Annatto Norbixin (rind only), Konservierungsstoff Natamycin (rind only, rind not to be eaten).",
+      "note": "VEGETARIAN AS A FINDING, NOT A DEFAULT: the ingredient list names 'Labaustauschstoff' (rennet substitute) and the pack carries the V-Label VEGETARIAN mark - so for this product the conservative default on the generic 'gouda' entry is overridden by the label itself. THIS IS THE 48 % FETT I.TR. SKU (EAN 4311501055113). Do not substitute the 51 % Herzstücke SKU (EAN 4311501041413), which Open Food Facts gives at 382 kcal / 24.1 g protein / 31.3 g fat - a different product in the same packaging design, and the online lookup for 'EDEKA Herzstücke Gouda' returns it first. The 2026-12-17 research hit exactly that trap and the pack photo corrected it. Fibre stored as 0.0 rather than null: the label declares no fibre because German labelling does not require it, but a rindless hard cheese genuinely contains none, so this is a composition fact and not a part-sum. Figures are per the pack as eaten WITHOUT the rind, which the label excludes from consumption."
     },
     "emmentaler": {
       "name": "Emmentaler, 45 % fat i.Tr. (generic)",
