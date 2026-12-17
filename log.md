@@ -4777,3 +4777,52 @@ Files: `areas/Training plan.md` (new session section, registry rows, granularity
 items), `data/training/plan.json` (hinge slot exercise + increment, three cable increments, four
 equipment settings entries), `data/training/sessions.csv` (18 rows), `data/chores/durations.csv`
 (1 row), Yuvomi `/health/activities` (5 cardio segments), `raw/assets/` (3 photos).
+
+## 2026-12-17 — recap decisions: leg curl range, hip thrust limiter, rotary torso machine
+
+**decision** — **The standing leg curl's rep range is extended to 10–20 at 20 kg per leg**, his
+agreement at the recap, and applied to `plan.json`. The slot closed its old range at 15/15/16 with
+the AMRAP at a form limit, so the rule prescribed a step — but the machine has no add-ons and the
+only one available is 20 → 25 kg, +25 %, the jump that collapsed to 8 reps on 2026-12-07. Same
+constraint and same answer as the lateral raise on 2026-12-15. Climb all three sets to 20, then
+take the 5 kg and expect a fall to ~10–12. A property of this machine's stack, not a general
+change. The dashboard now prescribes "aim for 17" instead of a +25 % step.
+
+**resolved, and it changes a reading rather than confirming one** — **The hip thrust AMRAP ended
+because the lower back took over**, he reported at the recap when asked what gave way at rep 12.
+The row's own note had flagged this as the one answer that would change its interpretation, so the
+caveat is now confirmed instead of hypothetical. 12 reps therefore measures **position control
+under fatigue, not glute capacity**, and the rep-to-load extrapolation does not hold on it. The
+row stands — a lumbar takeover at the end of a long AMRAP is the expected form stop on a hip
+thrust, and 12 against a 5–8 target still says the load is light.
+
+**open** — **Is the hip thrust slot position-limited the way the pull-through was?** The 90 kg
+prescription becomes a **test with a prediction written before the load is lifted**: ~12 reps again
+means the limiter is position (the pull-through's exact signature — two AMRAPs at 26.25 and
+31.25 kg both returning 12), while 6–8 with the position holding means it is force and the baseline
+was simply low. Two setup faults are the likelier cause and are applied first, being cheaper than
+any load change: feet too close to the hips (shins must be vertical **at lockout**, so the feet sit
+further forward than feels natural) and chasing height at the top, which produces lumbar
+hyperextension rather than hip extension — the lockout is a neutral pelvis with ribs down. The
+AMRAP stop criterion is tightened: **end at the first compensated rep**, not after several, because
+a count containing three compensated reps measures neither capacity nor position.
+
+**open** — **He asked whether a seated rotary torso machine would suit the Pallof slot.** It does
+not, and it is the sharper version of the ab-crunch error because it looks like a direct fit: it
+loads the obliques and it is guided, but it **produces** rotation under load where the slot exists
+to **resist** it, so adopting it would leave anti-rotation trained nowhere in the plan. A second
+argument — that the lumbar spine has little available rotation, most trunk rotation being thoracic,
+so a pelvis-fixed rotation machine concentrates load where least of it is designed to happen — is
+recorded as a **caveat, not a finding**: this page has not researched it, and it would be
+researched properly before he adopted the machine. It would be an addition at most, never a
+replacement for this slot.
+
+**The Pallof decision order is: test the cue first.** One session with it deliberately applied says
+whether the shoulder dominance survives, and that experiment has not been run — the cue arrived
+between sets 2 and 3 of 2026-12-17 and whether he used it on set 3 is unreported. If it survives,
+the fallback is the **suitcase carry**, already listed as this slot's substitute, genuinely
+anti-rotation, and structurally immune to the failure mode because the arms only hold a dumbbell
+and cannot press. Price: metres per side, a separate series sharing no loads with the Pallof press.
+
+Files: `areas/Training plan.md`, `data/training/plan.json` (leg curl reps 10–20),
+`data/training/sessions.csv` (hip thrust set 3 note amended through `training.py amend`).

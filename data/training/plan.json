@@ -279,11 +279,11 @@
         "sets": 3,
         "reps": [
           10,
-          15
+          20
         ],
         "increment_kg": 5.0,
         "muscles": "hamstrings",
-        "note": "Chosen 2026-12-07. STANDING machine, so unilateral by design: logged load and reps are PER LEG. Pin step appears to be 5 kg; add-ons not checked."
+        "note": "Chosen 2026-12-07. STANDING machine, so unilateral by design: logged load and reps are PER LEG. REP RANGE EXTENDED TO 10-20 on 2026-12-17 (was 10-15), on his agreement, because the machine's own granularity forces it. He checked the station that day: there are NO add-on weights - a question open since 2026-12-07, asked three times, and unanswerable from the 2026-12-14 photo because the stack sits behind a mesh guard. The pin step is 5 kg, so the ONLY available step at his working load is 20 -> 25 kg = +25 % on an accessory, and that exact jump was taken on 2026-12-07 and collapsed to 8 reps. The session that forced the decision: 15/15/16 at 20 kg per leg with the AMRAP stopped at a form limit one rep past the old range top, i.e. the range was closed and the load genuinely spent, so the rule prescribed a step that does not exist in a usable size. SAME SHAPE AND SAME ANSWER AS THE LATERAL RAISE (2026-12-15, extended to 12-20 under an identical constraint), and the arguments carry across intact: a hamstring accessory at 15-20 reps is productive hypertrophy work, the plan's volume logic counts sets rather than loads, and a 25 % jump buys a session or two of broken-down sets. PROCEDURE FROM HERE: climb all three sets to 20 reps at 20 kg per leg, then take the 5 kg and expect a fall back to roughly 10-12. That fall is the coarse tool working as designed, not a regression. DO NOT read the extended range as a general change - like the Lateral Raise's, it is a property of this machine's stack."
       },
       {
         "slot": 5,

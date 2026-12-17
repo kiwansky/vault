@@ -40,7 +40,7 @@ Workout B's baseline, as logged:
 | Hinge | Pull Through (Cable), knee height | 26.25 kg | 5 / 8 / 12 | **retired after 2026-12-13 — re-baseline, see below** |
 | Vertical push | Shoulder Press (Hammer Strength), seat 3 | 20 kg *(plate weight)* | 5 / 5 / 4 | hold 20 kg until 3 × 8 |
 | Vertical pull | MTS Latzug (Hammer Strength), **seat 9** | 30 kg **per side** | 5 / 10 / 10 | hold 30 kg until 3 × 10 |
-| Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | hold 20 kg until 3 × 15 |
+| Hamstrings | Leg Curl, Standing (Gym 80), pad 5 | 20 kg **per leg** | 8 @ 25, then 10 / 12 @ 20 | hold 20 kg until 3 × **20** — range extended 2026-12-17 |
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
@@ -97,11 +97,35 @@ after 25 ramp reps a further climb costs more than it measures.
 AMRAP rather than from the table. **90 kg next B session** (three stack steps, +20 %), three sets
 of 5–8 with set 3 again a true AMRAP, and step again if it runs past 8.
 
-One caveat that would change the reading, and it is worth one question: **the stop was `form`, not
-`failure`.** On a hip thrust the usual form limit is reaching lockout through lumbar extension
-rather than hip extension. If that is what ended the set, 12 measures his ability to hold position
-under fatigue, and a heavier load may break position *earlier* rather than later — in which case
-90 kg finds the ceiling faster than expected, which is still informative.
+**The caveat was real: asked at the recap, he answered that the lower back took over** — the
+lockout was being reached through lumbar extension rather than hip extension. So 12 reps measures
+**position control under fatigue, not glute capacity**, and the usual rep-to-load extrapolation
+does not hold on this row.
+
+That does not invalidate it. A lumbar takeover at the end of a long AMRAP is the *expected* form
+stop on a hip thrust, and 12 reps against a 5–8 target still says the load is light. **What it
+changes is that 90 kg becomes a test with a named prediction rather than a plain step**, and the
+two outcomes are diagnostic:
+
+- **90 kg returns roughly 12 reps again** → the load rise bought nothing and the limiter is
+  **position, not force**. That is the exact signature that retired the cable pull-through on
+  2026-12-13 (two AMRAPs at 26.25 and 31.25 kg, both 12 reps at RPE 8), and this slot would be
+  position-limited in a different way.
+- **90 kg returns 6–8 with the position holding** → the limiter is force and the baseline is
+  simply catching up.
+
+One session cannot separate them, which is why the prediction is written down before the load is
+lifted rather than after.
+
+**Two setup faults are the likelier cause and are cheaper than any load change**, so they get
+applied first: feet too close to the hips turn the movement into a quad-and-back push — the shins
+should be vertical *at lockout*, which puts the feet further forward than feels natural — and
+chasing extra height at the top produces lumbar hyperextension rather than more hip extension.
+The lockout is a **neutral pelvis with the ribs down**, not a maximum arch.
+
+**The stop criterion for the next AMRAP is tightened accordingly: end the set at the *first* rep
+whose lockout comes from the back**, not after several. A count that includes three compensated
+reps measures neither capacity nor position.
 
 #### The shoulder press stopped being a ceiling
 
@@ -215,12 +239,30 @@ movement. Double progression formally prescribes 13.125 kg per side; applying it
 load whose reps may not belong to the muscle the slot exists for.
 
 **His second question — whether a guided machine would suit this slot better — has a flat answer:
-no machine in the gym trains anti-rotation.** A rotary torso machine trains loaded spinal
-*rotation*, the opposite movement; the ab crunch machine is anti-extension and has been
+no machine in the gym trains anti-rotation.** The ab crunch machine is anti-extension and has been
 explicitly forbidden here since 2026-12-07, because adopting it would train anti-extension three
-times a week and anti-rotation never. The plan's own fallbacks — suitcase carry, side plank — are
-free-standing too, so none of them removes the execution question. The answer is the cue and, if
-it persists, a different anti-rotation implement, not a machine.
+times a week and anti-rotation never.
+
+**He then named a specific machine he had seen: a seated station that rotates left and right.**
+That is a rotary torso machine, and it is the sharper version of the same error, because it looks
+like a direct fit — it loads the obliques, and it is guided. **It trains the obliques in the
+opposite role**: it *produces* rotation under load where this slot exists to *resist* it, so
+adopting it leaves anti-rotation trained nowhere in the plan, which is the gap the core slots were
+created to close.
+
+A second argument against it is worth recording as a caveat rather than a finding, because this
+page has not researched it: the lumbar spine has little available rotation and most trunk rotation
+comes from the thoracic spine, so a machine that fixes the pelvis and loads rotation concentrates
+it where least of it is designed to happen. That is the usual reason the machine is contested. **If
+he wants to adopt it anyway, this gets researched properly first rather than asserted** — and it
+would be an addition, never a replacement for the Pallof slot.
+
+**The real fallback, if the shoulder problem survives the cue, is the suitcase carry** — already
+listed as this slot's substitute, genuinely anti-rotation, and structurally immune to the failure
+mode: the arms cannot press because they only hold a dumbbell. Price: the reps column holds
+**metres per side** and it is a separate series that shares no loads with the Pallof press. The
+side plank (seconds) is the third option. Both are free-standing, so neither removes the execution
+question the way a machine would — which is exactly the trade, and it is his to make.
 
 #### He wants to leave the MTS latzug, and the reason is availability
 
@@ -1573,17 +1615,22 @@ plan for the lower half of published novice ranges.
 
 ## Open items
 
-- **Does the standing leg curl's closed range become a +25 % jump or a wider rep range?** — OPEN,
-  **his decision**, and it is live now rather than hypothetical: 2026-12-17 gave 15/15/16 at a form
-  limit, so the range is closed and the load calibrated, while the machine has **no add-ons** and
-  the only step is 20 → 25 kg. Recommended: extend to **10–20 at 20 kg**, exactly as the lateral
-  raise was handled on 2026-12-15 under an identical constraint.
+- **Does the standing leg curl's closed range become a +25 % jump or a wider rep range?** —
+  **DECIDED 2026-12-17 and APPLIED: the rep range is extended to 10–20 at 20 kg per leg**, his
+  agreement, exactly as the lateral raise was handled on 2026-12-15 under an identical constraint
+  (no add-ons, a single oversized step). Climb all three sets to 20, then take the 5 kg and expect
+  a fall back to ~10–12 — the coarse tool working as designed, not a regression. A property of
+  this machine's stack, not a general change.
 - **Does the Pallof press train the trunk or the arms?** — OPEN, and it blocks the slot's
   progression call. He reported feeling it **largely in the shoulders** (2026-12-17); the cue was
   given between sets 2 and 3 and whether he applied it on set 3 is unreported, as is set 3's stop
-  reason. Three sessions of identical 15s may therefore measure the arm-driven version. **A guided
-  machine is not the answer** — no machine in the gym trains anti-rotation, and the ab crunch
-  machine remains forbidden here. Resolve by asking where he feels the next session's sets.
+  reason. Three sessions of identical 15s may therefore measure the arm-driven version. **Test the
+  cue before changing anything** — one session with it deliberately applied says whether the
+  shoulder dominance survives it, and that is the cheap experiment nobody has run yet. If it
+  survives, the fallback is the **suitcase carry** (metres per side, separate series), where the
+  arms physically cannot press. **No machine is an option here:** the rotary torso station he saw
+  trains loaded rotation, the opposite role, and the ab crunch machine is anti-extension and
+  forbidden in this slot since 2026-12-07.
 - **Move the vertical pull off the MTS latzug?** — **DECIDED 2026-12-17 by him: yes, from the next
   B session.** The gym has one MTS and four fixed stations, and it was occupied at its rotation
   point in two of three B sessions; a machine he can only sometimes get is a worse standard than
@@ -1592,10 +1639,17 @@ plan for the lower half of published novice ranges.
   **Ramps a new baseline**: 30 kg per side does not carry across, and rows to 2026-12-17 are a
   closed segment. Settle the make and the grip before the first row.
 - **How to size the next hip thrust load** — **DECIDED 2026-12-17: 90 kg** (three stack steps,
-  +20 %), three sets of 5–8, set 3 a true AMRAP, step again if it runs past 8. Rests on the 12-rep
-  overshoot at 75 kg. **Worth one question first:** the stop was `form`, not `failure` — if lockout
-  was being reached through lumbar extension, 12 measures position under fatigue rather than
-  capacity, and a heavier load may break position earlier.
+  +20 %), three sets of 5–8, set 3 a true AMRAP. **But it is a test, not a plain step**: he
+  confirmed at the recap that the lower back took over at rep 12, so that count measures position
+  under fatigue rather than capacity. 90 kg returning ~12 again means the limiter is **position**
+  (the pull-through's signature); 6–8 with the position holding means it is force. Setup fixes
+  first — shins vertical *at lockout*, neutral pelvis with ribs down at the top — and the AMRAP
+  ends at the **first** compensated rep.
+- **Is the hip thrust slot position-limited like the pull-through was?** — OPEN, and the next B
+  session answers it. Opened 2026-12-17 on his report that the lumbar spine took over; the
+  prediction that separates the two readings is written above and must not be re-argued from the
+  same rows. If it proves position-limited, the slot needs a different implement rather than a
+  bigger stack — the hinge pattern has already been re-based once for exactly this.
 - **Which movement replaces the cable pull-through in the hinge slot** — **CLOSED 2026-12-17.**
   Decided 2026-12-15 as the hip thrust machine; the station is now identified and used: a **Gym 80
   "Booty Optimizer"**, **selectorised, 5 kg steps, 5–105 kg** — not plate-loaded as first reported.
