@@ -4870,3 +4870,76 @@ directly verified here - only inferred from bodyweight trend plus strength progr
 close that is his call and is NOT recorded as a gap in the plan.
 Files: `queries/Expected results if the current training continues.md` (new), `index.md`,
 `areas/Training plan.md`, `areas/Fitness and health.md`. No data or tooling changed.
+
+## [2026-12-17] decision | Protein tracking continues with no end date
+His call, reversing the time-box that this vault had been carrying since 2026-12-05 and that would
+have expired on 2026-12-19/26: "Ich wuerde das tracking einfach wie gehabt fortsetzen ohne
+Enddatum. Das kostet mich nicht all zu viel, und es hilft mir bei der Ernaehrung."
+WHAT CHANGED AND WHY THE PREMISE DIED, so nobody re-imposes the window: the original rule read
+"time-boxed by intent - two to three weeks should answer the question", and its reasoning was that
+a long series of guessed numbers mostly measures his estimating error. That reasoning assumed the
+series existed to ANSWER A BOUNDED QUESTION (roughly: does he land near 130 g or near 80 g). He
+states a different purpose - it steers his eating day to day - and that purpose does not expire.
+A soft-provenance series is also an argument for improving row provenance, not for stopping
+collection. The surviving half of the old caveat is kept in place on the page: read the weekly
+average, and `guessed` rows stay labelled so a soft series cannot read as precise.
+Revised IN PLACE on `areas/Fitness and health.md` rather than appended under the superseded rule,
+per the schema's rule on changed standing decisions. No cron prompt encoded the time-box (checked),
+and memory did not carry it, so those two legs needed no change.
+Files: `areas/Fitness and health.md`.
+
+## [2026-12-17] decision | Waist, resting HR and monthly progress photos are now tracked
+His request, following the two questions he asked about optimising the plan after three months and
+what else is worth measuring. All three close a gap NAMED THE SAME DAY on
+[[Expected results if the current training continues]]: bodyweight alone cannot separate muscle
+from fat, so that page's own 2-4 kg six-month claim had no way of being checked. The open question
+is now closed on that page, and its bodyweight falsifier upgraded from inferred to measurable.
+WAIST, weekly - the other half of the bodyweight reading. Weight up with the waist flat is the
+intended outcome; both rising means the surplus outran what can be built.
+RESTING HR, weekly - the cheapest objective evidence that training is working, and the only new
+metric with a comparison point ALREADY ON FILE: 78 bpm from [[Leistungsdiagnostik KIT IfSS 2025]]
+(2025-09-09). Also tracks post-cessation recovery and bridges to a lab retest no earlier than
+2027-05-15. Read off the watch and reported in chat - no pipeline, which is exactly the honest
+alternative [[Local wearable data capture]] already recommended, and that project stays parked.
+PHOTOS, MONTHLY - frequency derived, not preferred: at ~0.25-0.5 kg of muscle per month a week's
+change is smaller than the difference between two camera angles, so weekly photos would repeat the
+error of reading a slope off thirteen daily bodyweight readings. The protocol IS the measurement
+(morning before eating, same place and light and distance, front/side/back, relaxed not braced,
+compared across months). This reverses the 2026-12-04 exclusion of photo tracking, which was taken
+to keep the habit cheap.
+NOT ADOPTED, each for a stated reason: wearable energy expenditure (>30 % error across brands) and
+sleep stages (~60-75 % agreement with polysomnography) - both already rejected per metric on
+[[Local wearable data capture]]; and soreness, which the plan has never treated as a progress
+signal.
+Files: `areas/Fitness and health.md` (new section + reversal + new open question),
+`areas/Training plan.md` (What to watch),
+`queries/Expected results if the current training continues.md` (open question closed), `AGENTS.md`.
+
+## [2026-12-17] tooling | training.py gains `waist` and `rhr`; a self-test caught a contradicting trend
+Both series live in Yuvomi `/health/vitals` under a free-text `type`. PREMISE VERIFIED BEFORE
+BUILDING rather than assumed: the POST body schema was read off the live OpenAPI document and
+`type` is a plain string with maxLength 50 and no enum, so neither series needed a Yuvomi schema
+change. `visibility` was checked too - the server defaults to "private", which is what all 13
+bodyweight rows already carry, so a body measurement is not published to the household; the writer
+deliberately does not send the field.
+NO `confidence` COLUMN, deliberately and unlike protein: each row is one instrument reading, the
+same choice bodyweight already makes. What varies is HOW it was taken, so that rides as a note tag
+-`[site: navel|narrowest]` and `[source: watch|manual]`. A waist at the navel and at the narrowest
+point differ by centimetres; a watch's overnight minimum is not a hand-counted pulse.
+DEFECT FOUND BY THE TOOL'S OWN TEST, before a single real row existed: the first version warned
+that a series mixed `site` values AND PRINTED THE TREND UNDERNEATH ANYWAY. That is the worse of
+the two failures, because a reader takes the number over the caveat beside it. Now a mixed series
+gets NO direction at all, on both surfaces (the logging command and `report`). A trend also needs
+4 readings - these are weekly, so charts.py's 5-observations-over-6-days gate does not transfer.
+TESTED AGAINST THROWAWAY TYPES (`_t_waist`, `_t_rhr`), never the real series: range refusal,
+duplicate refusal, baseline message, the 4-reading gate, the outlier flag, the mixed-tag
+suppression, amend of both value and tag with read-back from the store, and --dry-run writing
+nothing. All 16 test rows deleted afterwards and the store verified back to 13 weight rows.
+OUTAGE BEHAVIOUR verified on EVERY surface by pointing YUVOMI_BASE at a dead port, not just one:
+`waist`, `rhr`, `report` and `amend` all exit 4 and say the series are UNKNOWN. The shared message
+said "Weight/cardio live in Yuvomi" and was now incomplete, so it names all four series and states
+that strength sets are a local CSV and unaffected.
+Regression-checked: `report`, `amend --series weight --dry-run`, and dashboard `next`/`overview`/
+`html` all still exit 0. No existing row shape changed, so no renderer could meet a value it was
+not written for.
+Files: `/workspace/tools/training.py`, `/workspace/tools/yuvomi_health.py` (not a git repo).

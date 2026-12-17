@@ -269,9 +269,16 @@ Three things that shape how this is read:
   arithmetic but omission — bread, sides, milk in coffee. Listing meals lets the gaps be spotted
   and queried. The conversion itself carries roughly ±10–15 %, which is irrelevant to the
   question being asked.
-- **Time-boxed by intent.** Two to three weeks should answer the question; after that he will
-  know his typical days well enough to steer without logging. Revisit rather than letting it run
-  indefinitely — a long series of guessed numbers mostly measures his estimating error.
+- **Open-ended, by his decision of 2026-12-17.** This used to read *"time-boxed by intent — two
+  to three weeks should answer the question"*, and that window would have expired 2026-12-19/26.
+  He ended it the other way: **the logging continues with no end date**, because *"das kostet
+  mich nicht all zu viel, und es hilft mir bei der Ernährung."* The original reasoning was that a
+  long series of guessed numbers mostly measures his estimating error — which is a reason to
+  improve the rows' provenance, not to stop collecting them, and it was never his stated purpose
+  anyway. **The tracking's job is now steering intake day to day, not answering a bounded
+  question**, and that job does not expire. What the original caveat still buys: the weekly
+  average is the number to read, and `guessed` rows stay labelled so a soft series cannot read as
+  a precise one.
 
 Distribution matters too: ~30–40 g per eating occasion across 3–4 occasions beats the same total
 concentrated at dinner, and a thin breakfast is the common vegetarian pattern. The tool flags
@@ -345,6 +352,68 @@ Two gates stop the colours from lying:
   the day undoes it. That asymmetry is why the model distinguishes floors from ceilings instead
   of running one generic range check.
 
+### Body composition: waist, resting HR and progress photos — started 2026-12-17
+
+Added because of a gap named on
+[[Expected results if the current training continues]]: **bodyweight alone cannot separate muscle
+from fat**, so the six-month expectation written there had no way of ever being checked. These
+three close that, cheaply and without a new device.
+
+```
+python3 -I /workspace/tools/training.py waist 94          # cm, --site navel|narrowest
+python3 -I /workspace/tools/training.py rhr 62            # bpm, --source watch|manual
+python3 -I /workspace/tools/training.py amend --series waist --value 93.5
+```
+
+Both live in [[Yuvomi]] `/health/vitals` under a free-text `type`, so neither needed a schema
+change (the field takes any string up to 50 characters — checked against the live API spec, not
+assumed). Rows are `private`, which is the server's default and what every bodyweight row already
+carries; a body measurement is not published to the household.
+
+| | Cadence | Why it earns its place |
+|---|---|---|
+| **Waist** | weekly | The other half of the bodyweight number. Weight up + waist flat is the outcome the plan wants; both rising means the surplus is too big. |
+| **Resting HR** | weekly | The cheapest objective evidence that training is working, and it has a **comparison point already on file: 78 bpm** ([[Leistungsdiagnostik KIT IfSS 2025]], 2025-09-09). Also tracks the post-cessation recovery, and bridges to the earliest sensible lab retest (2027-05-15). |
+| **Progress photos** | **monthly** | The only record that shows *where* shape changed. Reasoning below. |
+
+**Neither series carries a `confidence` column**, unlike protein, and that is deliberate: each is
+a single instrument reading, which is the same choice bodyweight already makes. What genuinely
+varies is *how* the reading was taken, so that rides as a note tag — `[site: …]` for the waist,
+`[source: …]` for resting HR. A waist at the navel and at the narrowest point differ by
+centimetres; a watch's overnight minimum is not a hand-counted morning pulse.
+
+**A series that mixes those values gets no trend printed at all, on any surface.** This was a
+defect found by the tooling's own test before any real row existed: the first version warned about
+mixed sites *and printed the trend underneath anyway*, which is the worse failure, because a
+reader takes the number over the caveat every time. A direction also needs **four readings** —
+these are weekly, so `charts.py`'s five-observations-over-six-days gate does not transfer.
+
+#### Progress photos: monthly, and the protocol is the measurement
+
+Keven decided to take them (2026-12-17), reversing the 2026-12-04 exclusion that kept the habit
+cheap. **Monthly**, and the frequency follows from the expected rate rather than from preference:
+at ~0.25–0.5 kg of muscle per month (the lower half of the novice band, per
+[[Resistance training evidence for beginners]]), a week's change is smaller than the difference
+between two camera angles. Weekly photos would be the same error as reading a slope off thirteen
+daily bodyweight readings — noise sampled often enough to look like signal.
+
+**What makes them a measurement rather than a snapshot is that the conditions are fixed**, and
+this is where a photo series normally fails:
+
+- **Morning, before eating or drinking** — the same state as the weigh-in, so the three series
+  describe one moment.
+- **Same place, same light, same distance, phone at chest height.** Changing the lighting changes
+  the apparent definition far more than a month of training does.
+- **Three shots: front, side, back**, relaxed, not braced. A flexed photo measures the flex.
+- **Compare across months, never across weeks**, and alongside the waist number rather than
+  instead of it.
+
+**Where the files live is still open — his decision, see Open questions.** The vault already holds
+equipment photos in `raw/assets/`, but those are one-off reference shots; a monthly body series is
+recurring and permanent, and `raw/` is immutable by rule while git history cannot be pruned after
+a push. That is a storage question, not a privacy one — the repo is private and the schema allows
+sensitive content.
+
 ### Hydration tracking — started 2026-12-07
 
 He asked for fluid intake tracked across the day, coffee and shakes included, converted into a
@@ -368,6 +437,13 @@ beverage target with the food contribution already subtracted.
 
 ## Open questions
 
+- **Where do the monthly progress photos get stored?** Opened 2026-12-17 when he decided to take
+  them. `raw/assets/` is the established home for equipment photos, but those are one-off
+  reference shots while this is a recurring body series: `raw/` is immutable by rule, and git
+  history cannot be pruned once pushed, so the decision is effectively permanent. The alternative
+  is a directory on this VM outside the repo, referenced from the vault but not committed. **Not
+  a privacy question** — the repo is private and the schema allows sensitive content — but a
+  storage one, and his to make before the first set of photos is taken.
 - Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the
   2026-12-04 journal prompt about the cessation willingly, so asking is evidently not unwelcome —
   but whether he wants the dated milestones surfaced is still unconfirmed.)

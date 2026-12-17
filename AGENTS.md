@@ -116,6 +116,20 @@ If Yuvomi is unreachable, those series are UNKNOWN — report that, never a stal
 number. Strength sets and hydration stay in the CSVs above because Yuvomi's schemas cannot
 hold their fields.
 
+**Waist circumference and resting heart rate were added 2026-12-17**, both in
+`/health/vitals` under a free-text `type` (`waist`, cm; `resting_hr`, bpm — the field takes any
+string up to 50 chars, verified against the live spec, so neither needed a schema change).
+Written by `training.py waist` and `training.py rhr`, amended through
+`training.py amend --series waist|rhr`. **Neither carries a `confidence` column**, deliberately
+and unlike protein: each is one instrument reading, which is the same choice bodyweight already
+makes. What does vary is *how* the reading was taken, and that rides as a note tag — `[site: …]`
+for the waist (navel vs. narrowest differ by centimetres) and `[source: …]` for resting HR (a
+watch's overnight minimum is not a hand-counted pulse). **A series holding more than one value
+for that tag gets no trend printed at all**, on every surface, because readings taken differently
+are separate segments. A direction also needs **4 readings** (these are weekly measurements, so
+`charts.py`'s 5-observations-over-6-days gate does not transfer). Why they exist: bodyweight alone
+cannot separate muscle from fat, and the two together can.
+
 Rules for `data/`:
 
 - **Only this agent writes these files**, always through

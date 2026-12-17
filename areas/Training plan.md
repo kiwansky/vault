@@ -1602,7 +1602,19 @@ What to watch, in order of usefulness:
 3. **Bodyweight as a weekly average.** Never react to a single weigh-in: daily swings of 1–2 kg are
    water and food. Expect extra noise for a few months (post-cessation change, and creatine water
    retention if started).
-4. **Estimated 1RM trend** per lift — computed automatically, but treat as indicative above ~12 reps.
+4. **Waist, weekly** (`training.py waist`, added 2026-12-17) — read *together* with bodyweight,
+   never alone. Weight rising with the waist flat is the outcome this plan is for; both rising
+   means the surplus has outrun what can be built. Bodyweight on its own cannot make that
+   distinction, which is why the six-month expectation on
+   [[Expected results if the current training continues]] was previously unverifiable.
+5. **Resting HR, weekly** (`training.py rhr`) — the cheapest objective evidence that the training
+   is working, against the **78 bpm** on file from [[Leistungsdiagnostik KIT IfSS 2025]].
+   Also tracks post-cessation recovery, and bridges to a lab retest no earlier than 2027-05-15.
+6. **Estimated 1RM trend** per lift — computed automatically, but treat as indicative above ~12 reps.
+
+Both new series refuse to print a direction under four readings, and refuse entirely when the
+`[site: …]` / `[source: …]` tag is mixed — readings taken differently are separate segments, not
+one trend. Details and the measurement protocol: [[Fitness and health]].
 
 **Not progress signals:** soreness (DOMS does not track muscle damage, and hypertrophy occurs
 without it), and how heavy a session *felt*.

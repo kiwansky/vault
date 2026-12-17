@@ -150,7 +150,9 @@ Written now so the claims are falsifiable rather than re-derived later:
 ## What would falsify this page
 
 - Bodyweight settling well above +0.4 kg/week while the strength rows flatten → the gain is
-  substantially fat and the prediction's framing was wrong.
+  substantially fat and the prediction's framing was wrong. **As of 2026-12-17 this is directly
+  measurable rather than inferred**: the waist series moving with the weight confirms it, the
+  waist staying flat refutes it.
 - Rep gains continuing at constant load on the *calibrated* slots (shoulder press, latzug, seated
   row) past ~12 weeks at the lower-half rate → the mid-thirties discount was too conservative.
 - Adherence holding at 3×/week with protein in band and *no* measurable change by 12 weeks → a
@@ -158,9 +160,14 @@ Written now so the claims are falsifiable rather than re-derived later:
 
 ## Open questions
 
-- **No body-composition measurement exists**, so "2–4 kg of muscle" can never be directly verified
-  here — only inferred from bodyweight trend plus strength progression. Whether that is worth
-  closing (and how) is his call; it is not currently a gap in the plan.
+- ~~**No body-composition measurement exists**, so "2–4 kg of muscle" can never be directly
+  verified here~~ — **CLOSED 2026-12-17, the same day.** Raising it produced the fix: **weekly
+  waist circumference** and **monthly progress photos** were added, which together with the
+  bodyweight series separate muscle from fat well enough to check this page's claim. Weight rising
+  with the waist flat is the predicted outcome; both rising falsifies it. **Weekly resting HR**
+  was added alongside, against the 78 bpm on file from
+  [[Leistungsdiagnostik KIT IfSS 2025]]. Protocol and tooling: [[Fitness and health]].
+  The 6-month checkpoint below is therefore now verifiable rather than merely inferable.
 - Does the protein shortfall reflect intake or reporting? 41 of 59 meals are soft, so the weekly
   averages may understate. A week of `tracked` or `weighed` rows would separate the two.
 - Session length is still only observable from logs, never estimated — the 2026-12-17 session ran
