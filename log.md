@@ -4689,3 +4689,91 @@ otherwise, and the check that separates it from a real outage is one direct quer
 `192.168.10.15`. Worth noting that the fallback ordering makes this recur: as long as the
 Fritz!Box is second in the list, any blip on `.15` parks resolution on a server that answers
 authoritatively-wrong for the lab's own names.
+
+## 2026-12-17 — session: Workout B, third full B session
+
+**session** — Workout B logged live, all seven slots plus the week's easy cardio. 1 h 30 min
+lifting (chores.py, `reported`), the longest on file; the overhead was a new machine identified
+and ramped from zero, two stacks re-measured mid-session, and two machines occupied at their
+rotation point. He pulled the three cable-tower slots to the front, his choice.
+
+Results: Hip Thrust Machine ramp 25/40/55/70 then 5/8/**12** @ 75 kg (`form`); Shoulder Press
+8/8/**7** @ 20 kg (`failure`); MTS Latzug 10/10/**12** @ 30 kg per side (`failure`); Leg Curl
+15/15/**16** @ 20 kg per leg (`form`); Cable Curl 15/**14** @ 16.25 kg (`failure`); Face Pull
+15/**21** @ 12.5 kg (`failure`); Pallof Press 15/15/15 @ 12.5 kg per side. Cardio: 25 min
+treadmill, five 5-min segments, mean HR 116, every segment under the 129 ceiling — W51 at 1 of 2.
+
+**First full rotation under the AMRAP rule adopted 2026-12-15, and it worked.** Six of seven final
+sets carried a stop reason and five were real limits; the rep counts alone read *too light*
+(face pull, hip thrust), *exactly spent* (leg curl, shoulder press) and *closed and slightly light*
+(latzug). No RPE was asked for or needed. The open item's stated failure mode — stop reasons going
+uncollected the way RPE did — did not materialise on its first full test.
+
+**decision** — **The hinge slot is filled and measured.** The hip thrust machine is a **Gym 80
+"Booty Optimizer"**, **selectorised with 5 kg steps over 5–105 kg** — he reported it as
+plate-loaded and a stack photo corrected that within the minute. `increment_kg` 5.0 from
+measurement, not inherited. The make arrived after the rows were logged, so the series key stays
+`Hip Thrust Machine (Booty Optimizer)`. Baseline 75 kg, but **the ramp found no limit** — every
+step was stopped at the prescribed five reps by choice — so 75 kg is a floor, and set 3's 12 reps
+at a form limit is the slot's only measurement. Next B **90 kg**, sized from the AMRAP.
+
+**decision** — **The vertical pull moves off the MTS latzug from the next B session**, his call,
+on availability: the gym has one MTS and four fixed stations, and it was occupied at its rotation
+point in two of three B sessions. Same argument as the 2026-12-11 pushdown switch — a machine he
+can only sometimes get forks the series repeatedly. Its own advantage, independent stacks exposing
+asymmetry, has never been used because he reports one aggregate figure per set. Ramps a new
+baseline; 30 kg per side does not carry across and rows to 2026-12-17 are a closed segment.
+
+**correction** — **The cable towers' increment was wrong in the registry and in `plan.json`, and
+had never been measured.** Recorded as 1.25 kg since 2026-12-05; actually **2.5 kg pin steps off a
+1.25 kg first plate, plus two 0.625 kg add-ons**, so the smallest real step is **0.625 kg**. Found
+only because a prescribed 12.5 kg landed between pins. It survived six weeks because every load
+ever logged on these slots sits on the pin grid, so a finer assumed step produced reachable
+numbers every time. Two general lessons recorded on the page: a stack photo answers the *pin*
+steps and says nothing about *add-ons*, which hang on the selector rod out of frame — ask for both,
+or a "measured" increment is half an assumption; and an increment is confirmed only once a load
+*between* two pins has actually been set. Corrected for the curl, face pull and Pallof slots; the
+pushdown tower is still unidentified and keeps its assumed figure.
+
+**resolved** — **The Gym 80 standing leg curl has no add-on weights.** Open since 2026-12-07,
+asked three times, unanswerable from the 2026-12-14 photo (mesh guard); he checked the machine.
+Consequence: the slot closed its range at 15/15/16 and the only available step is 20 → 25 kg
+(+25 %), the jump that collapsed to 8 reps on 2026-12-07. Recommended, **not applied, his
+decision**: extend the range to 10–20 at 20 kg, exactly as the lateral raise was handled on
+2026-12-15 under an identical constraint.
+
+**resolved** — **The 2026-12-13 MTS Latzug contradiction is settled by evidence, not
+reinterpretation.** That session logged 10 reps at RPE 9 and then 8 reps at RPE 8 — a shorter set
+reported as easier — and the page left both readings standing. Today, same load and identical sets
+1–2, the final set went to **12 at genuine failure**. So 2026-12-13's 8 was a form stop with real
+capacity left; the load was never the obstacle. The 32.5 kg per side, proposed and withdrawn twice
+before, is now earned on a found limit. Understated if anything: this slot ran last of seven, on
+biceps already worked by the curl.
+
+**open** — **Does the Pallof press train the trunk or the arms?** He reported feeling it largely
+in the shoulders, which is the signature of the arms pressing rather than the trunk resisting
+rotation — the same failure mode that retired the captain's chair on 2026-12-15, in a different
+movement. A four-point cue was given between sets 2 and 3; whether it was applied on set 3 is
+unreported, as is set 3's stop reason. The progression call is **deferred** rather than taken:
+three sessions of identical 15s may measure the arm-driven version. His follow-up question —
+whether a guided machine would suit the slot better — has a flat answer: **no machine in this gym
+trains anti-rotation**; a rotary torso machine trains loaded rotation, the opposite movement, and
+the ab crunch machine is anti-extension and forbidden here since 2026-12-07.
+
+**correction** — **A duplicate JSON key in `plan.json` was silently discarding a plan edit.** The
+hinge slot carried two `increment_kg` keys, left from the 2026-12-15 edit that inserted its
+`pending` block. JSON takes the last one, so setting the first to 5.0 parsed cleanly, showed the
+intended change in the diff, and read back as `null` — the tool would have kept prescribing
+*"hold and measure the increment first"* for a machine just measured. Caught by parsing the file
+rather than reading the diff, which is the only check that distinguishes the two.
+
+**Two reporting corrections worth keeping.** A latzug set reported at 20 kg against a slot standing
+at 30 since 2026-12-07 was **queried rather than logged** — he confirmed a typo, and written as
+given the row would have read as a deliberate deload forever. And the cardio arrived as
+"5 / 10 / 15 / 20 / 25 min", which is a **cumulative treadmill clock, not five durations**:
+25 minutes total, not 75, read as cumulative and flagged in the same turn.
+
+Files: `areas/Training plan.md` (new session section, registry rows, granularity table, open
+items), `data/training/plan.json` (hinge slot exercise + increment, three cable increments, four
+equipment settings entries), `data/training/sessions.csv` (18 rows), `data/chores/durations.csv`
+(1 row), Yuvomi `/health/activities` (5 cardio segments), `raw/assets/` (3 photos).

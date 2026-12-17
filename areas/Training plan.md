@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-15
+updated: 2026-12-17
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -44,6 +44,239 @@ Workout B's baseline, as logged:
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
+
+### Workout B, 2026-12-17 — the third full B session, and the first under the AMRAP rule
+
+Logged live, slot by slot. All seven slots done, plus the week's easy cardio. **1 h 30 min lifting**
+— the longest session on file, and the reason is scope rather than pace: a new machine identified
+from photographs and ramped from zero, two stacks re-measured mid-session, and two machines
+occupied at their rotation point. He opened by pulling the three cable-tower slots to the front,
+his choice rather than a forced reordering.
+
+| Lift | This session | Against 2026-12-13 | Next B |
+|---|---|---|---|
+| Hip Thrust Machine | ramp 25/40/55/70, then 5 / 8 / **12** @ 75 kg, stop `form` | — (new machine) | **90 kg — staged, see below** |
+| Shoulder Press | 8 / 8 / **7** @ 20 kg, stop `failure` | 6 / 6 / 5 @ RPE 9.75 | hold 20 kg — one rep to close |
+| MTS Latzug | 10 / 10 / **12** @ 30 kg per side, stop `failure` | 10 / 10 / 8 @ form limit | **32.5 kg** per side |
+| Leg Curl, standing | 15 / 15 / **16** @ 20 kg per leg, stop `form` | 13 / 12 / 12 | **no step exists — his call, below** |
+| Cable Curl | 15 / **14** @ 16.25 kg, stop `failure` | 12 / 12 | hold 16.25 kg |
+| Face Pull | 15 / **21** @ 12.5 kg, stop `failure` | 13 / 15 @ 11.25 kg | **15 kg — sized from the AMRAP** |
+| Pallof Press | 15 / 15 / 15 @ 12.5 kg per side | 15 / 15 / 15 @ 11.25 kg | **deferred — see the shoulder question** |
+
+**Six of seven final sets carried a stop reason, and five of those were real limits.** That is the
+first session in which the rule adopted on 2026-12-15 actually ran on a full rotation, and it did
+the job it was adopted for: the same stop reason read *too light* (face pull 21, hip thrust 12),
+*exactly spent* (leg curl 16, shoulder press 7) and *closed and slightly light* (latzug 12) from
+rep counts alone. No RPE was asked for and none was needed. The open item's stated failure
+mode — that stop reasons would go uncollected the way RPE did — did not materialise on its first
+full test.
+
+#### The hinge slot has a machine, and the baseline is a floor rather than a measurement
+
+The hip thrust replaced the retired cable pull-through. **It is a Gym 80 station branded
+"Booty Optimizer"** — he named the make after the rows were logged, so the series key stays
+`Hip Thrust Machine (Booty Optimizer)`; renaming it would fork the history for a cosmetic gain.
+
+Two facts were settled at the machine before the first row, as the slot's pending note required:
+
+- **It is selectorised, not plate-loaded.** He reported it as plate-loaded when naming the
+  station and a stack photo corrected that within the minute — the shrouded column reads as a
+  plate post head-on. **5 kg steps, 5 to 105 kg**, so `increment_kg` is 5.0 and the slot has
+  roughly three jumps of headroom before the machine runs out.
+- Setup, now in the registry: pad at the lower edge of the shoulder blades, belt over the hips,
+  feet far enough forward for vertical shins at lockout.
+
+**The ramp found nothing, and that is worth stating plainly rather than glossing.** Every step —
+25, 40, 55, 70 and then 75 — was stopped at the prescribed five reps by choice, so no step tested
+form or capacity. The ramp is **inconclusive, not complete**, and 75 kg entered the series as a
+held position rather than a found limit. The fifth step was then logged as working set 1, because
+after 25 ramp reps a further climb costs more than it measures.
+
+**Set 3 is the only row in the slot that measures anything: 12 reps at a form limit, against a
+5–8 range.** A four-rep overshoot, so the plan's own rule applies and the step is sized from the
+AMRAP rather than from the table. **90 kg next B session** (three stack steps, +20 %), three sets
+of 5–8 with set 3 again a true AMRAP, and step again if it runs past 8.
+
+One caveat that would change the reading, and it is worth one question: **the stop was `form`, not
+`failure`.** On a hip thrust the usual form limit is reaching lockout through lumbar extension
+rather than hip extension. If that is what ended the set, 12 measures his ability to hold position
+under fatigue, and a heavier load may break position *earlier* rather than later — in which case
+90 kg finds the ceiling faster than expected, which is still informative.
+
+#### The shoulder press stopped being a ceiling
+
+**8/8/7 at failure, against 6/6/5 at RPE 9.75 on 2026-12-13.** Every set up two reps at an
+unchanged load, the largest session-over-session gain this slot has produced — and it ran **sixth
+of seven** rather than second, because the machine was occupied at its rotation point. The
+comparison therefore runs against these rows, not in their favour.
+
+This is the slot the plan has flagged since 2026-12-07 as the clearest case of *push finishes near
+failure*: RPE 9, then 9.75, now a failure stop at 7. **The pattern holds and the ceiling moved** —
+the same limit now arrives three reps later. The load holds at 20 kg with one rep to close, which
+is the right outcome: the machine's only step is 4 kg (+20 %, plate-loaded with 2 kg plates), and
+deferring it by one session makes the jump land on a fully calibrated load.
+
+#### The latzug's 32.5 kg is finally earned, and it settles the 2026-12-13 ambiguity
+
+**10/10/12 at failure.** The 32.5 kg per side has been proposed twice and withdrawn twice — on
+2026-12-07 it came from a ramp with a maxed final set and no effort data, and on 2026-12-13 it was
+explicitly superseded when the AMRAP gave 8 at a form limit. This is the first AMRAP this lift has
+ever taken to failure, so the step rests on a found limit.
+
+**It also resolves the contradiction this page has been carrying since 2026-12-13.** That session
+logged set 2 (10 reps) at RPE 9 and set 3 (8 reps, form limit) at RPE 8 — a shorter set reported
+as easier than the longer one before it, left standing as either a mis-reported figure or a
+technical stop with reserve remaining. Today, same load and identical sets 1–2, the final set went
+to 12 at genuine failure. **The second reading wins:** 2026-12-13's 8 was a form stop with real
+capacity left, and the load was never the obstacle.
+
+The result is understated by the ordering, which is the stronger version of the claim: this slot
+ran **last of seven**, after the cable curl had been pulled to the front of the session, so twelve
+reps to failure came on pre-fatigued biceps where 2026-12-13's eight came on fresh ones.
+
+#### The leg curl earned a progression that does not exist
+
+**15/15/16 at a form limit** — the AMRAP one rep past the top of the 10–15 range, which is the
+cleanest possible result: a real limit found immediately above the range, so 20 kg per leg is
+exactly spent rather than merely closed.
+
+**And he checked the machine: there are no add-on weights.** That question has been open since
+2026-12-07 and was asked three times; the 2026-12-14 photo could not settle it because the stack
+sits behind a mesh guard. So the only available step is **20 → 25 kg, +25 %** on a 10–15 rep
+accessory — and that exact jump was taken on 2026-12-07 and collapsed to 8 reps.
+
+The slot has therefore earned a step it cannot take, which is a property of the equipment rather
+than of him. **This is structurally identical to the lateral raise on 2026-12-15** (no add-ons,
++20 % the only step), where the answer was to extend the rep range rather than take the jump, and
+the arguments carry across intact: a hamstring accessory at 15–20 reps is productive work, the
+volume logic counts sets rather than loads, and a 25 % jump buys a session or two of broken-down
+sets. Recommended, **not applied — his decision**: extend to **10–20 at 20 kg**, climb both
+working sets toward 20, then take the 25 kg and expect a fall to ~10–12.
+
+#### Three cable slots exposed a registry figure that was never measured
+
+The session's most consequential finding is not a lift. **12.5 kg was prescribed for the face pull
+and does not exist as a pin position**, which sent him to photograph the stack.
+
+- The tower steps **2.5 kg off a 1.25 kg first plate** (1.25 / 3.75 / 6.25 / 8.75 / 11.25 /
+  13.75 …), not the **1.25 kg** `plan.json` and the registry had carried since 2026-12-05.
+- **Plus two 0.625 kg add-ons**, which he reported a minute later — so the smallest real step is
+  **0.625 kg**, the usable grid is pin +0 / +0.625 / +1.25, and the prescribed 12.5 kg existed
+  after all, as pin 11.25 plus both add-ons.
+
+**The wrong figure survived six weeks because nothing it produced ever looked wrong.** Every cable
+load ever logged — 11.25, 16.25, 18.75, 26.25, 31.25 — sits on the 2.5 kg pin grid, and a finer
+grid contains all of them, so an assumed 1.25 kg step produced reachable numbers on every
+occasion until one prescription happened to land between pins. Same class of failure as the
+lateral raise's assumed increment, found the same way: by a load that could not be set.
+
+**And the photo was only half an answer.** A stack photograph shows the pin plates and says
+nothing about add-ons, which hang on the selector rod and sat out of frame — so the measured
+2.5 kg was still four times the real step until he mentioned them. The general rule, now recorded
+in the registry: **ask for the printed plates and the add-ons as two separate questions**, or a
+"measured" increment remains half an assumption. Corrected for the cable curl, face pull and
+Pallof press; the second pushdown tower (2026-12-15) is untouched and still unidentified.
+
+#### The face pull was far too light, and the overshoot says why the slot's history is unreadable
+
+**15 then 21 at 12.5 kg**, both stopped at failure — a six-rep overshoot on a 12–15 range. Next
+B session **15 kg** (pin 13.75 + both add-ons), sized from the AMRAP rather than the table.
+
+**Set 2 exceeding set 1 is the diagnostic shape, and it retires every "15" this slot has ever
+logged.** A second set beating the first by six reps at the same load means set 1 did not stop at
+a limit — it stopped at the top of the range by choice. So 2026-12-13's 15 and today's set 1 are
+both **floors**, not measurements, and the rise from 11.25 to 12.5 kg proves nothing about the
+increment: it bought reps because the load was already far below limiting. Same blind spot as the
+leg press's three sessions of set 3 at 8.
+
+One caveat bounds the prescription: this slot is **deliberately light**, because the limiter is
+meant to be control — load beyond what he can control turns it into a rhomboid swing. A 21-rep
+AMRAP says the load is too light for the rear delts *and* warns that a large jump risks changing
+the exercise.
+
+#### The Pallof press raised a question the plan cannot answer with a machine
+
+**15/15/15 at 12.5 kg per side**, the load rise absorbed with no fall-back. On most slots that
+reads as too light; here it does not automatically, because the limiter is position rather than
+force, and a set can stop at 15 with the position still clean.
+
+**He reported feeling the exercise largely in the shoulders**, and asked whether that is correct.
+Some anterior delt is unavoidable — the arms hold the handle out against the cable — but *mostly*
+shoulders is the signature of the **arms pressing** rather than the trunk resisting rotation,
+which leaves the anti-rotation slot nominally filled and functionally empty. That is the same
+failure mode that retired the captain's chair from workout A on 2026-12-15, in a different
+movement. A four-point cue was given between sets 2 and 3: elbows locked, press out and **hold**
+2–3 s, hands at sternum height, ribs down and glutes squeezed.
+
+**Two unknowns therefore sit on this slot and the progression call is deferred until they close.**
+The stop reason for set 3 was never reported, and whether the cue was applied on set 3 is
+unreported — so three sessions of identical 15s may measure the arm-driven version of the
+movement. Double progression formally prescribes 13.125 kg per side; applying it now would step a
+load whose reps may not belong to the muscle the slot exists for.
+
+**His second question — whether a guided machine would suit this slot better — has a flat answer:
+no machine in the gym trains anti-rotation.** A rotary torso machine trains loaded spinal
+*rotation*, the opposite movement; the ab crunch machine is anti-extension and has been
+explicitly forbidden here since 2026-12-07, because adopting it would train anti-extension three
+times a week and anti-rotation never. The plan's own fallbacks — suitcase carry, side plank — are
+free-standing too, so none of them removes the execution question. The answer is the cue and, if
+it persists, a different anti-rotation implement, not a machine.
+
+#### He wants to leave the MTS latzug, and the reason is availability
+
+He asked mid-session whether a normal lat pulldown makes more sense, **because the gym has one MTS
+and four fixed stations** — and this machine has now been occupied at its rotation point in two of
+three B sessions.
+
+**That argument is already settled policy in this plan**, from the pushdown's V-bar-to-rope switch
+on 2026-12-11: a machine he can only sometimes get is a worse standard than one that is always
+free, because an ad-hoc substitution every second session forks the series repeatedly with nothing
+on the row saying which was used. One deliberate discontinuity beats a recurring undocumented one.
+
+**The MTS's advantage is also going unused.** It was chosen on 2026-12-07 specifically because
+independent stacks expose left/right asymmetry — and he has reported a single aggregate figure on
+every set of every session, so the asymmetry has never once been observed. The justification no
+longer transfers, in the same way the captain's chair's grip argument lapsed.
+
+**His call: switch at the next B session, not today** — correct, since set 3 closed the range and
+a change mid-rotation would have cost the measurement. The switch ramps a **new baseline**: one
+stack instead of two and a fixed bar instead of independent handles, so the 30 kg per side does
+not carry across and the rows up to 2026-12-17 are a closed segment. Settle the make and the grip
+before the first row.
+
+#### Cardio: the week's easy session, and LT1 evidence for the second time
+
+25 min treadmill straight after the lifting, five 5-min segments, 5.5 → 6.5 → 5.0 km/h, HR
+110 / 115 / 122 / 120 / 111, duration-weighted mean **116 bpm**. Every segment under the 129
+ceiling. **Second consecutive easy session that was actually easy**, after 2026-12-11's 115 bpm.
+
+Placement is compliant: the reworded rule forbids a hard run *before* leg work, not an easy run
+after it.
+
+**Segments 3 and 4 ran at 6.5 km/h — above his measured LT1 pace of 6.3 — at HR 122 and 120, well
+below the LT1 heart rate of 130.** The same observation as 2026-12-11, now twice. The
+2025-09-09 test predates his cessation by 14 months and reads as a floor; two sessions are not a
+retest, but both point the same way.
+
+W51 stands at **1 of 2**; the hard session is still owed and belongs on a day without leg work.
+
+#### Two reporting corrections worth keeping
+
+- **A figure that breaks a slot's pattern is queried, not logged.** He reported the latzug's set 1
+  as 20 kg where the slot has stood at 30 since 2026-12-07; asked, he confirmed a typo. Written as
+  given, the row would have read as a deliberate deload forever.
+- **Five cumulative clock readings are not five durations.** The cardio arrived as
+  "5 / 10 / 15 / 20 / 25 min", which is a treadmill clock, not segment lengths — 25 minutes total,
+  not 75. Read as cumulative and flagged in the same turn.
+
+#### A defect found in the mirror while recording the new machine
+
+The hinge slot carried **two `increment_kg` keys**, left over from the 2026-12-15 edit that
+inserted the `pending` block. JSON does not error on a duplicate key — the last one wins — so
+setting the first to 5.0 parsed cleanly, showed the intended change in the diff, and read back as
+`null`. The prescription would have stayed *"hold and measure the increment first"* on a machine
+that had just been measured. Both keys now carry 5.0, and the effective value was verified by
+parsing the file rather than by reading the diff.
 
 ### Workout A, 2026-12-15 — the third full A session
 
@@ -594,26 +827,29 @@ Rules:
 4. **If a machine is occupied or you switch gyms, note it** — the substituted load is not
    comparable and the trend should be read with that break in mind.
 
-**Complete as of 2026-12-07** — workout B filled the remaining seven rows. **Two slots went pending
-again since**: the hinge (pull-through retired 2026-12-13) and A's core (captain's chair retired
-2026-12-15). Both are deliberate retirements awaiting his choice of replacement, not gaps.
+**Complete as of 2026-12-07** — workout B filled the remaining seven rows. Two slots went pending
+again afterwards, both deliberate retirements rather than gaps: **the hinge is filled again as of
+2026-12-17** (hip thrust machine, identified and measured at the first session), and **A's core
+is still pending** — the ab crunch machine is chosen but has not yet been seen. A third change is
+queued: the **vertical pull moves off the MTS latzug** at the next B session, his decision of
+2026-12-17 on availability grounds.
 
 | Pattern | Machine / implement | Seat | Pin / other settings |
 |---|---|---|---|
 | Squat | Leg Press (Hammer Strength) | 6 | 10 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal push | Chest Press (Hammer Strength) | 10 | handles C; 7 kg pin steps + 2 × 2.5 kg add-ons |
 | Horizontal pull | Seated Row (Hammer Strength) | 5 | chest pad 7; neutral grip; 7 kg pin steps + 2 × 2.5 kg add-ons |
-| Hinge | **Hip Thrust (machine)** *(chosen 2026-12-15, not yet seen)* | — | **Replaces the Pull Through (Cable), retired 2026-12-13.** Identify the station and measure its increment at the first session — `increment_kg` is deliberately `null`, not inherited from the cable tower. Retired predecessor, for reading the old rows: cable at **knee height**, straight bar, normal grip, 1.25 kg stack steps |
+| Hinge | **Hip Thrust Machine (Booty Optimizer)** — made by **Gym 80** | — | **Replaces the Pull Through (Cable), retired 2026-12-13; first used 2026-12-17.** **Selectorised stack, NOT plate-loaded** (he reported it as plate-loaded and the stack photo corrected that the same minute): printed plates **5 → 105 kg in 5 kg steps**, so the increment is **5 kg**. Belt over the hips, feet driving a diamond-plate footplate. Setup: pad at the **lower edge of the shoulder blades**, belt on the hips not the abdomen, feet far enough forward for **vertical shins at lockout**. Load is the stack figure; the belt-and-lever ratio is unknown, so these numbers compare to nothing outside this station — in particular **not** to a barbell hip thrust. The make was reported after the first rows, so the **series key keeps the name above** rather than being renamed. Still open: whether the back pad or footplate carry numbered positions. Photos: `raw/assets/2026-12-17-hip-thrust-machine-station.jpg`, `raw/assets/2026-12-17-hip-thrust-machine-stack.jpg`. Retired predecessor, for reading the old rows: cable at **knee height**, straight bar, normal grip |
 | Vertical push | Shoulder Press (Hammer Strength) | 3 | **plate-loaded, no pin stack** — plates 2.5/5/10/15/20 kg, so smallest step is **5 kg**; logged load is plate weight only |
 | Vertical pull | MTS Latzug (Hammer Strength) | **9** | seat on a **ratcheted rack** — discrete notches, unlabelled, so countable from the stop; leg pad stepless (**no scale — needs a reference mark**); grip not adjustable; **separate stack per side, load logged per side**; 5 kg plates + 2.5 kg add-on (stack sticker: `2.5 KG INCREMENT WEIGHT`); **stack max 60 kg per side**. Photo: `raw/assets/2026-12-07-mts-latzug-hammer-strength.jpg` |
-| Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg**; stack fully enclosed by a mesh guard, so add-ons are not visible from the side. Photo: `raw/assets/2026-12-07-leg-curl-standing-gym80.jpg` |
+| Hamstrings | Leg Curl, Standing (Gym 80) | — | leg pad 5; **standing ⇒ unilateral**, load and reps logged **per leg**; **NO add-on weights — he checked the machine 2026-12-17**, closing a question open since 2026-12-07 that two asks and one photo could not settle (the stack sits behind a mesh guard). The only step is therefore **20 → 25 kg = +25 %** on a 10–15 rep accessory, which is the jump that collapsed to 8 reps on 2026-12-07. Photo: `raw/assets/2026-12-07-leg-curl-standing-gym80.jpg` |
 | Lateral delt | Lateral Raise (Gym 80) | — | **grip position 2**, set on the two numbered pivot discs (engraved `2` beside a detent hole) — confirmed by him 2026-12-14 from the photo, so the setting is **reproducible**; **increment measured 2026-12-15, read off the stack by him: 2.5 kg steps from 5 to 20 kg, then 5 kg steps from 25 kg up, and NO add-on weights** (the mirror had carried an assumed 1.25 kg). His 25 kg sits at the boundary, so the only step is +5 kg = **+20 %** — hence the rep range was extended to **12–20** rather than taking the jump. Seated machine with upper-arm pads, **one shared stack for both arms** ⇒ load is the total, not per side. Photo: `raw/assets/2026-12-05-lateral-raise.jpg` |
 | Triceps | Cable Pushdown — **tower still not identified** | — | **rope** handle (since 2026-12-11); pulley at the **top** position; 1.25 kg stack steps. **A second, different tower was used on 2026-12-15** (usual one occupied) with different stack steps — those rows are a parallel segment, not a continuation |
-| Biceps | Cable Curl | — | **rope** handle, low pulley; 1.25 kg stack steps |
-| Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; 1.25 kg stack steps |
+| Biceps | Cable Curl | — | **rope** handle, low pulley; **stack measured 2026-12-17 from his photo: 2.5 kg pin steps off a 1.25 kg first plate** (1.25 / 3.75 / 6.25 / 8.75 / 11.25 / 13.75 … / 48.75), **plus two 0.625 kg add-ons** he reported the same minute — so the **smallest real step is 0.625 kg** and the usable grid is pin +0 / +0.625 / +1.25. The registry had carried an assumed **1.25 kg** since 2026-12-05. Photo: `raw/assets/2026-12-17-cable-tower-stack-cable-curl.jpg` (pin plates only; the add-ons are out of frame). Measured on **this** tower — the gym has at least two different ones |
+| Rear delt | Face Pull (Cable) | — | rope handle, pulley at face height; **same tower type as the Cable Curl** — 2.5 kg pin steps off a 1.25 kg first plate plus two 0.625 kg add-ons, so the smallest real step is **0.625 kg** (corrected 2026-12-17 from an assumed 1.25 kg). Evidenced on this slot directly: he ran it at **12.5 kg**, reachable only as pin 11.25 plus both add-ons. Only the Cable Curl's stack was photographed; this row rests on the loads actually lifted here |
 | Calves | Calf Raise (Leg Press, Hammer Strength) | 14 | balls of feet on plate; same machine as Squat but **seat 14, not 6** |
 | Core (anti-extension) | **Ab Crunch Machine** *(chosen 2026-12-15, not yet seen)* | — | **Replaces the Captain's Chair Leg Raise, retired 2026-12-15.** His word was "Bauchpresse" — confirm it is a seated trunk-flexion station with a stack, then record the increment; `increment_kg` is `null`. Retired predecessor: bodyweight (`BW×reps`), vertical knee-raise frame, forearms on the pads, back against the pad; its rows (2026-12-11, 2026-12-15) are a **closed segment** |
-| Core (anti-rotation) | Pallof Press *(preferred)* / Suitcase Carry | — | Pallof: cable at chest height. Carry: single dumbbell, **metres per side**, not reps |
+| Core (anti-rotation) | Pallof Press *(preferred)* / Suitcase Carry | — | Pallof: cable at **chest height**, load and reps **per side**; same tower grid as the Cable Curl — 2.5 kg pin steps plus two 0.625 kg add-ons ⇒ **0.625 kg smallest step** (corrected 2026-12-17; he ran it at 12.5 kg per side, reachable only as pin 11.25 + both add-ons). **Stop criterion is POSITION, not effort.** Carry: single dumbbell, **metres per side**, not reps |
 
 Three measurement conventions in that table are load-bearing, because getting them wrong changes
 the numbers by a factor rather than a rounding:
@@ -696,11 +932,13 @@ Granularity across the gym, now measured on nine machines:
 
 | Equipment type | Smallest step |
 |---|---|
-| Cable towers (pull-through, pushdown, curl, face pull) | **1.25 kg** — but **not every tower in the gym**: a second pushdown tower used 2026-12-15 steps differently (2026-12-15) |
+| Cable tower — curl / face pull / Pallof | **0.625 kg** *(measured 2026-12-17)* — 2.5 kg pin steps off a 1.25 kg first plate, **plus two 0.625 kg add-ons**. The previously recorded **1.25 kg was never measured**; see below |
+| Cable tower — pushdown (usual one) | **1.25 kg, still assumed** — this tower has never been identified, let alone measured. A second, different pushdown tower was used 2026-12-15 |
+| Hip thrust (Gym 80 "Booty Optimizer", pin) | **5 kg**, range 5–105 kg *(measured 2026-12-17)* |
 | Lateral raise (Gym 80, pin) | 2.5 kg to 20 kg, then **5 kg from 25 kg up** *(measured 2026-12-15)* |
 | MTS Latzug (pin + add-ons) | 2.5 kg |
 | Chest press, seated row (pin + add-ons) | 2.5 kg |
-| Leg curl (Gym 80, pin) | 5 kg *(add-ons not checked)* |
+| Leg curl (Gym 80, pin) | **5 kg — no add-ons exist** *(checked at the machine 2026-12-17)*, so +25 % is the only step |
 | Shoulder press (plate-loaded) | **5 kg — no finer step possible** |
 | Leg press (pin + add-ons) | 2.5 kg |
 
@@ -1335,12 +1573,34 @@ plan for the lower half of published novice ranges.
 
 ## Open items
 
-- **Which movement replaces the cable pull-through in the hinge slot** — **DECIDED 2026-12-15: the
-  hip thrust machine**, from the two candidates recorded when the pull-through was chosen.
-  `plan.json` now names it, with `increment_kg: null`. **Two things must be settled at the machine
-  before the first row**: the exact station (a plate-loaded belt thrust, a selectorised glute drive
-  and a smith-rack thrust are different exercises, and the name is the series key forever), and the
-  measured increment. Ramps a new baseline; the 31.25 kg does not carry across. **B is next.**
+- **Does the standing leg curl's closed range become a +25 % jump or a wider rep range?** — OPEN,
+  **his decision**, and it is live now rather than hypothetical: 2026-12-17 gave 15/15/16 at a form
+  limit, so the range is closed and the load calibrated, while the machine has **no add-ons** and
+  the only step is 20 → 25 kg. Recommended: extend to **10–20 at 20 kg**, exactly as the lateral
+  raise was handled on 2026-12-15 under an identical constraint.
+- **Does the Pallof press train the trunk or the arms?** — OPEN, and it blocks the slot's
+  progression call. He reported feeling it **largely in the shoulders** (2026-12-17); the cue was
+  given between sets 2 and 3 and whether he applied it on set 3 is unreported, as is set 3's stop
+  reason. Three sessions of identical 15s may therefore measure the arm-driven version. **A guided
+  machine is not the answer** — no machine in the gym trains anti-rotation, and the ab crunch
+  machine remains forbidden here. Resolve by asking where he feels the next session's sets.
+- **Move the vertical pull off the MTS latzug?** — **DECIDED 2026-12-17 by him: yes, from the next
+  B session.** The gym has one MTS and four fixed stations, and it was occupied at its rotation
+  point in two of three B sessions; a machine he can only sometimes get is a worse standard than
+  one always free (same argument as the 2026-12-11 pushdown switch). Its own advantage — independent
+  stacks exposing asymmetry — has never been used, since he reports one aggregate figure per set.
+  **Ramps a new baseline**: 30 kg per side does not carry across, and rows to 2026-12-17 are a
+  closed segment. Settle the make and the grip before the first row.
+- **How to size the next hip thrust load** — **DECIDED 2026-12-17: 90 kg** (three stack steps,
+  +20 %), three sets of 5–8, set 3 a true AMRAP, step again if it runs past 8. Rests on the 12-rep
+  overshoot at 75 kg. **Worth one question first:** the stop was `form`, not `failure` — if lockout
+  was being reached through lumbar extension, 12 measures position under fatigue rather than
+  capacity, and a heavier load may break position earlier.
+- **Which movement replaces the cable pull-through in the hinge slot** — **CLOSED 2026-12-17.**
+  Decided 2026-12-15 as the hip thrust machine; the station is now identified and used: a **Gym 80
+  "Booty Optimizer"**, **selectorised, 5 kg steps, 5–105 kg** — not plate-loaded as first reported.
+  `increment_kg` is 5.0 from measurement. Baseline 75 kg, but see the caveat above: the ramp found
+  no limit, so that figure is a floor.
 - **Which machine fills the A core slot** — **DECIDED 2026-12-15: the ab crunch machine**
   ("Bauchpresse"). Confirm at the machine that it is a seated trunk-flexion station with a stack,
   then record the increment. Legitimate here because this slot *is* anti-extension — the same
@@ -1385,10 +1645,19 @@ plan for the lower half of published novice ranges.
   Find a reference mark next session, or the seat-9 row is only half a setting. **Narrowed
   2026-12-14 by photo**: the *seat* runs on a ratcheted rack, so its notches are countable and
   seat 9 is reproducible; the leg pad is genuinely stepless, which is the half that stays open.
-- **Leg Curl (Gym 80) add-on weights not checked** — the pin step looks like 5 kg, which is coarse
-  for a 10–15 rep accessory. Check for add-ons at the next B session. **The 2026-12-14 photo did
-  not settle it**: the stack sits behind a mesh guard and neither the plates nor the selector pin
-  are visible from the side. A frontal shot through the pin opening is what would answer it.
+- **Leg Curl (Gym 80) add-on weights** — **ANSWERED 2026-12-17: there are none.** Open since
+  2026-12-07, asked three times, and the 2026-12-14 photo could not settle it because the stack
+  sits behind a mesh guard — in the end he simply checked the machine. The only step is therefore
+  20 → 25 kg = **+25 %** on a 10–15 rep accessory, which is the jump that collapsed to 8 reps on
+  2026-12-07. What to do about it is the separate open item at the top of this list.
+- **The cable towers' increment was never measured, and the recorded 1.25 kg was wrong** —
+  corrected 2026-12-17 for the curl, face pull and Pallof slots: **2.5 kg pin steps off a 1.25 kg
+  first plate, plus two 0.625 kg add-ons**, so the smallest real step is **0.625 kg**. Found only
+  because a prescribed 12.5 kg landed between pins; every load ever logged on these slots sits on
+  the pin grid, so the wrong figure produced reachable numbers for six weeks. **Two lessons, both
+  general:** a stack photo answers the *pin* steps and says nothing about *add-ons*, which hang on
+  the selector rod and sit out of frame — ask for both, or a "measured" increment is still half an
+  assumption; and an increment is only confirmed when a load *between* two pins has been set.
 - **Does the effort-calibration split by equipment hold, and which explanation is right?** Cables
   underestimated, plate and pin machines accurate (2026-12-07, seven data points). Keven's own
   account — uncertainty about *execution* on cables, not misread effort — predicts the error

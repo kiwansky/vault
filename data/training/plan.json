@@ -191,7 +191,6 @@
         "role": "accessory",
         "exercise": "Ab Crunch Machine",
         "exercise_retired": "Captain's Chair Leg Raise",
-        "increment_kg": null,
         "pending": "REPLACEMENT CHOSEN 2026-12-15 by him: the ab crunch machine (his word: 'Bauchpresse'). Supersedes the same-day pending state. CONFIRM AT THE MACHINE BEFORE THE FIRST ROW: 'Bauchpresse' is used in German gyms for both a seated crunch machine (chest/shoulder pad, trunk flexes over a fixed hip) and occasionally for an ab-coaster or leg-raise frame - the first is the one meant here and the one that fits the pattern. Check it is a SEATED TRUNK-FLEXION station with a weight stack, then fix the name and record the increment in equipment.settings; increment is null rather than inherited, per the per-machine rule. RAMP A NEW BASELINE: 8-10 reps per step at rising load, stop when the trunk stops doing the work (hips or arms taking over), one step back. The captain's chair rows (2026-12-11, 2026-12-15) are a CLOSED SEGMENT - a bodyweight knee raise and a loaded crunch are different exercises and must never share a series, and no rep count carries across. WHY THIS IS A LEGITIMATE CHOICE HERE AND NOT IN WORKOUT B: this slot IS anti-extension, so a crunch machine trains the pattern the slot exists for. Workout B's core slot is ANTI-ROTATION (Pallof press) and the ab machine cannot substitute there - it would train anti-extension three times a week and anti-rotation never, which is exactly the gap the core slots were added to close. Expect that question to recur. WHAT IT FIXES: the captain's chair's single failure mode was that a supported back lets the legs be raised from the hip alone, leaving the slot nominally filled and functionally empty, and the only guard was a verbal cue. A machine that holds the trunk path removes the failure mode instead of asking him to police it. WHAT IT COSTS: the free progression steps are gone - the captain's chair had reps, then straight legs, then load. A stack has load only, so this slot now progresses like every other accessory: reps to the top of the range, then one step.",
         "examples": [
           "cable crunch",
@@ -213,9 +212,8 @@
         "slot": 1,
         "pattern": "Hinge",
         "role": "compound",
-        "exercise": "Hip Thrust (machine)",
+        "exercise": "Hip Thrust Machine (Booty Optimizer)",
         "exercise_retired": "Pull Through (Cable)",
-        "increment_kg": null,
         "pending": "REPLACEMENT CHOSEN 2026-12-15 by him: the hip thrust machine, from the candidates recorded when the pull-through was selected (hip thrust, Romanian deadlift). Supersedes the 2026-12-13 pending state. TWO THINGS MUST BE SETTLED AT THE MACHINE BEFORE THE FIRST ROW, because neither can be guessed from here: (1) THE IDENTIFIER - 'hip thrust machine' names a class, not a station; a plate-loaded belt/pad thrust, a selectorised glute drive and a smith-rack thrust are different exercises with different load scales, and once a row is logged the name is the series key forever. Confirm what the gym actually has (make, loading type) and fix the name in this field before logging. (2) THE INCREMENT - deliberately null rather than inherited from the pull-through's 1.25 kg, which was a cable-tower property and has nothing to do with this machine. Record the measured step in equipment.settings at the first session, per the standing per-machine rule. RAMP A NEW BASELINE: 5 reps per step at rising load, stop when form degrades, one step back. The pull-through's 31.25 kg MUST NOT carry across - different movement, different loading, closed segment ending 2026-12-13. WHY A MACHINE THRUST IS THE RIGHT PICK HERE: the pull-through was retired because its limiter was the cable pulling him forward rather than his hips, i.e. position rather than force. A machine thrust restores a force limiter and supports real load, which is what the hinge slot needs. The slot's reps stay 3 x 5-8.",
         "examples": [
           "Romanian deadlift",
@@ -227,7 +225,7 @@
           5,
           8
         ],
-        "increment_kg": null,
+        "increment_kg": 5.0,
         "muscles": "glutes, hamstrings, spinal erectors",
         "note": "Chosen 2026-12-07 as the cable pull-through; REPLACED 2026-12-15 by the hip thrust machine - see `pending` for what must be settled at the machine. History of the slot: the pull-through's load ceiling was the cable pulling him forward, not his strength, and the selection note predicted he would outgrow it and re-baseline on a hip thrust or RDL. RETIRED 2026-12-13 (his call, mid-session): two AMRAPs gave 12 reps at RPE 8 at 26.25 kg and then at 31.25 kg, so +5 kg bought zero reps - the predicted ceiling, reached, on a session that formally PASSED double progression. Its rows (2026-12-07, 2026-12-13) are a closed segment: do NOT prescribe a load from them. The first hip thrust session ramps a new baseline."
       },
@@ -302,9 +300,9 @@
           10,
           15
         ],
-        "increment_kg": 1.25,
+        "increment_kg": 0.625,
         "muscles": "biceps",
-        "note": "Chosen 2026-12-07. Rope handle at the low pulley."
+        "note": "Chosen 2026-12-07. Rope handle at the low pulley. INCREMENT MEASURED 2026-12-17 from his photo of this tower's stack: the printed plates read 1.25 / 3.75 / 6.25 / 8.75 / 11.25 / 13.75 / 16.25 / 18.75 / 21.25 ... i.e. a 1.25 kg first plate and 2.5 kg PIN steps thereafter, NOT the 1.25 kg step this file and the registry had carried since 2026-12-05. PLUS TWO ADD-ON WEIGHTS OF 0.625 kg EACH (he reported them the same minute, after the photo), so the SMALLEST REAL STEP IS 0.625 kg and the usable grid is pin +0 / +0.625 / +1.25. That makes every quarter-step between pin positions reachable: 11.25 / 11.875 / 12.5 / 13.75 ... - so the 12.5 kg prescribed for the Face Pull that triggered this check does exist after all, as pin 11.25 plus both add-ons. The old 1.25 kg figure was an assumption no measurement ever supported; it was never falsified earlier because every cable load ever logged (11.25, 16.25, 18.75, 26.25, 31.25) sits on the pin grid anyway. SCOPE: measured on THIS tower only. The gym has at least two different cable towers (a second pushdown tower with different steps, 2026-12-15), so the other cable slots keep their recorded figure until each is read off its own stack. LESSON: a stack photo answers the PIN steps and says nothing about add-ons, which hang on the selector rod and are usually out of frame - ask for both, or a measured increment is still half an assumption."
       },
       {
         "slot": 6,
@@ -320,9 +318,9 @@
           12,
           15
         ],
-        "increment_kg": 1.25,
+        "increment_kg": 0.625,
         "muscles": "rear delts, upper back",
-        "note": "Chosen 2026-12-07. Rope handle, pulley at face height. Deliberately light - load beyond what can be controlled turns this into a rhomboid swing."
+        "note": "Chosen 2026-12-07. Rope handle, pulley at face height. Deliberately light - load beyond what can be controlled turns this into a rhomboid swing. INCREMENT CORRECTED 2026-12-17 from 1.25 to 0.625: this tower's stack steps 2.5 kg off a 1.25 kg first plate and carries two 0.625 kg add-ons, so the usable grid is pin +0 / +0.625 / +1.25. Evidenced directly rather than assumed - he performed this slot at 12.5 kg, which is only reachable as pin 11.25 plus both add-ons. See equipment.settings for the plate list and the photo."
       },
       {
         "slot": 7,
@@ -340,8 +338,8 @@
           10,
           15
         ],
-        "increment_kg": 1.25,
-        "note": "Pallof press is the slot's intended exercise and took it over on 2026-12-13, when the cable tower was finally free; baseline 11.25 kg PER SIDE for 15 reps, pulley at CHEST HEIGHT, load and reps logged per side. The ab machine is NOT an acceptable substitute: it is anti-extension, which workout A already covers, and anti-rotation appears nowhere else in the plan. SUITCASE CARRY IS A SEPARATE SERIES, not this lift's history - it was a 2026-12-07 substitute when the tower was occupied, it is a loaded carry rather than an anti-rotation press, and for carries the reps column holds METRES per side. Never carry loads or reps between the two. STOP CRITERION ON THIS LIFT IS POSITION, NOT EFFORT: torso rotating toward the tower, hips bracing away, shoulder pulling forward. RPE is a poor limiter here because the movement can feel easy while the position has already failed, and e1RM is meaningless because the limiter is position rather than force."
+        "increment_kg": 0.625,
+        "note": "INCREMENT CORRECTED 2026-12-17 from 1.25 to 0.625, same tower and same evidence as the Face Pull: 2.5 kg pin steps off a 1.25 kg first plate plus two 0.625 kg add-ons, and he ran this slot at 12.5 kg per side, which is only reachable as pin 11.25 plus both add-ons. Pallof press is the slot's intended exercise and took it over on 2026-12-13, when the cable tower was finally free; baseline 11.25 kg PER SIDE for 15 reps, pulley at CHEST HEIGHT, load and reps logged per side. The ab machine is NOT an acceptable substitute: it is anti-extension, which workout A already covers, and anti-rotation appears nowhere else in the plan. SUITCASE CARRY IS A SEPARATE SERIES, not this lift's history - it was a 2026-12-07 substitute when the tower was occupied, it is a loaded carry rather than an anti-rotation press, and for carries the reps column holds METRES per side. Never carry loads or reps between the two. STOP CRITERION ON THIS LIFT IS POSITION, NOT EFFORT: torso rotating toward the tower, hips bracing away, shoulder pulling forward. RPE is a poor limiter here because the movement can feel easy while the position has already failed, and e1RM is meaningless because the limiter is position rather than force."
       }
     ]
   },
@@ -460,11 +458,12 @@
       "Cable Pushdown": "ROPE handle (switched 2026-12-11 - only one V-bar in the gym, ropes are plentiful); pulley at the TOP position of the tower (his report 2026-12-11; supersedes the earlier 'just above forehead height', which was body-relative and so not reproducible), upper arms fixed; 1.25 kg stack steps. Rows up to 2026-12-05 used the V-bar and are not directly comparable: the rope gives away the rigid support and costs 1-2 reps at the same load.",
       "Calf Raise (Leg Press, Hammer Strength)": "seat 14 (NOT the squat setting of 6); balls of feet on plate",
       "Pull Through (Cable)": "cable at knee height, straight bar, normal grip; 1.25 kg stack steps",
-      "Pallof Press (Cable)": "pulley at CHEST HEIGHT; cable tower, 1.25 kg stack steps; load and reps logged PER SIDE, so one set is both sides. Stop criterion is POSITION, not effort - torso rotating toward the tower, hips bracing away, shoulder pulling forward. Baseline 11.25 kg per side set 2026-12-13 with the position verified by him.",
+      "Pallof Press (Cable)": "pulley at CHEST HEIGHT; cable tower, 2.5 kg pin steps off a 1.25 kg first plate plus two 0.625 kg add-ons, so the smallest real step is 0.625 kg (corrected 2026-12-17 from an assumed 1.25 kg; he ran the slot at 12.5 kg per side, reachable only as pin 11.25 plus both add-ons); load and reps logged PER SIDE, so one set is both sides. Stop criterion is POSITION, not effort - torso rotating toward the tower, hips bracing away, shoulder pulling forward. Baseline 11.25 kg per side set 2026-12-13 with the position verified by him.",
       "Shoulder Press (Hammer Strength)": "seat 3; PLATE-LOADED (no pin stack), plates 2/2.5/5/10/15/20 kg -> smallest symmetric step 4 kg total (2 kg per side; the 2 kg plates were spotted by him 2026-12-13, correcting the 5 kg recorded from an incomplete inventory on 2026-12-07); logged load is plate weight only, sled tare unknown; LOGGED LOAD IS THE SUM OF BOTH SIDES (he confirmed 2026-12-13: 20 kg logged = 10 kg per side) - this machine is NOT per-side, unlike MTS Latzug and the standing Leg Curl",
       "Leg Curl, Standing (Gym 80)": "leg pad 5; standing = unilateral, load and reps logged PER LEG",
-      "Cable Curl": "rope handle, low pulley; 1.25 kg stack steps",
-      "Face Pull (Cable)": "rope handle, pulley at face height; 1.25 kg stack steps",
+      "Cable Curl": "rope handle, low pulley; STACK MEASURED 2026-12-17 from his photo: plates printed 1.25 / 3.75 / 6.25 / 8.75 / 11.25 / 13.75 / 16.25 / 18.75 / 21.25 / 23.75 / 26.25 / 28.75 / 31.25 / 33.75 / 36.25 / 38.75 / 41.25 / 43.75 / 46.25 / 48.75, i.e. 2.5 kg PIN steps off a 1.25 kg first plate - the earlier '1.25 kg stack steps' was an assumption and is wrong. PLUS 2 ADD-ONS OF 0.625 kg EACH (his report, same minute), so the smallest real step is 0.625 kg and the usable grid is pin +0 / +0.625 / +1.25 - e.g. 12.5 kg = pin 11.25 + both add-ons. Photo: raw/assets/2026-12-17-cable-tower-stack-cable-curl.jpg (shows the pin plates only; the add-ons are not in frame). Measured on THIS tower only; the gym has at least two different cable towers.",
+      "Face Pull (Cable)": "rope handle, pulley at face height; SAME TOWER TYPE AS THE CABLE CURL - 2.5 kg pin steps off a 1.25 kg first plate, plus two 0.625 kg add-ons, so the smallest real step is 0.625 kg (corrected 2026-12-17 from an assumed 1.25 kg). Evidenced on this slot directly: he ran it at 12.5 kg, reachable only as pin 11.25 plus both add-ons. Only the Cable Curl's stack was photographed; this entry rests on the loads actually lifted here, not on a second photo.",
+      "Hip Thrust Machine (Booty Optimizer)": "MANUFACTURER: Gym 80 (he identified it 2026-12-17, after the first rows were logged) - so 'Booty Optimizer' is the model/decal name, not the make. THE SERIES KEY IS NOT RENAMED: the name was fixed at the first row and renaming would fork the history for a cosmetic gain; the make is recorded here instead. SELECTORISED weight stack, NOT plate-loaded: printed plates 5 / 10 / 15 ... 105 kg, i.e. 5 kg steps over a 5-105 kg range, read off his photo 2026-12-17 (raw/assets/2026-12-17-hip-thrust-machine-stack.jpg). He reported it as plate-loaded when naming the station and the stack photo corrected that the same minute - the shrouded column reads as a plate post from the front. Frame branding: 'Optimize your Booty' / a 'Booty Optimizer' logo; a belt passes over the hips and the feet drive against a diamond-plate footplate. Station photo: raw/assets/2026-12-17-hip-thrust-machine-station.jpg. STILL UNRECORDED: whether the back pad or the footplate have numbered positions. Setup used at the baseline: pad at the lower edge of the shoulder blades, belt over the hips (not the abdomen), feet shoulder-width and far enough forward that the shins are vertical at lockout, chin tucked, ribs down, brief hold at the top. The logged load is the stack figure; the belt-and-lever ratio is unknown, so these numbers are internally comparable and comparable to nothing else - in particular NOT to a barbell hip thrust.",
       "Suitcase Carry": "single dumbbell, one side at a time; distance logged in the reps column as METRES per side",
       "MTS Latzug (Hammer Strength)": "SEAT 9 (corrected 2026-12-13: the 2026-12-07 rows and this registry said seat 12, which he confirmed was a mis-record rather than a setting he has since changed - so all rows from 2026-12-07 on are ONE comparable segment); seat runs on a RATCHETED rack - discrete unlabelled notches, countable from the stop, so seat 9 IS reproducible (photographed 2026-12-14); leg pad stepless (no scale - needs a reference mark) and that is the half still open; grip not adjustable; separate stack per side, load logged PER SIDE; 5 kg plates + 2.5 kg add-on, stack sticker reads '2.5 KG INCREMENT WEIGHT'; stack max 60 kg PER SIDE"
     },
