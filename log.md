@@ -4826,3 +4826,47 @@ and cannot press. Price: metres per side, a separate series sharing no loads wit
 
 Files: `areas/Training plan.md`, `data/training/plan.json` (leg curl reps 10–20),
 `data/training/sessions.csv` (hip thrust set 3 note amended through `training.py amend`).
+
+## [2026-12-17] query | If the training continues as it is, what results are to be expected?
+Answer: roughly 2-4 kg of muscle over six months IF adherence reaches 3x/week - and the current
+data cannot carry an extrapolation at all. Filed as
+[[Expected results if the current training continues]], linked from [[index]], [[Training plan]]
+and [[Fitness and health]].
+Data basis stated rather than assumed: 6 sessions in 13 days (2026-12-05 -> 2026-12-17), 114 sets,
+13 bodyweight readings, 13 protein days. The plan's own gate - no progress claims for the first
+3-4 weeks, because genuine adaptation and improving effort calibration look identical in the data -
+is NOT satisfied yet, so the page is an expectation with its reasoning attached, not a measurement.
+Separated real adaptation from calibration catching up, which is the substance of the answer:
+more reps at an unchanged load with the final set at a real limit is the honest signal, and three
+slots show it (shoulder press 5/5/4 -> 8/8/7 at 20 kg, latzug 5/10/10 -> 10/10/12 at 30 kg per
+side, leg curl -> 15/15/16 at 20 kg per leg). The shoulder press result is UNDERSTATED by the
+ordering: it ran sixth of seven on 2026-12-17 where 2026-12-13 had it second. Against that, the
+coming large jumps on leg press (100 kg), hip thrust (90 kg) and face pull (15 kg) are loads that
+had never been tested against a limit - they will look like rapid progress and mean almost nothing
+about him. Restated that e1RM must not be quoted here (141 kg on the leg press is Epley applied to
+a 23-rep set).
+Expected rate from [[Resistance training evidence for beginners]]: ~0.5-1 kg muscle/month decaying,
+lower half of the novice range for his mid-thirties, qualified by [[Bouldering]] - this is a change
+of modality, so visible change should arrive first in legs, shoulders and chest.
+THE THREE DECIDING VARIABLES, all currently below target: adherence 2.0 sessions/week (W49 1,
+W50 3, W51 2 with the week still open) - the dominant lever, and a sustained 2x/week lands at
+roughly two thirds of the band; protein at the band floor (W50 131 g/day against 132-164, W51
+140 against 132-165) with 41 of 59 meals guessed or estimated, so the real figure is probably
+lower rather than higher; and bodyweight, which is still noise.
+CORRECTION WORTH KEEPING, checked in code rather than asserted: the report's `trend ~+0.77 kg/week`
+must not be extrapolated. Mean day-to-day swing is 0.81 kg (max 2.40). An OLS fit over all 13 daily
+readings gives +0.86 kg/week; over the last 7 days alone, -1.90 kg/week. Those annualise to +20 kg
+and -50 kg over six months, which is the proof that neither is a trend. What the data supports:
+first-five-days mean 81.3 kg, last-five mean 82.3 kg. At two weeks, glycogen, water and the
+2026-11-14 cessation are likelier than tissue. Flagged that this becomes the KEY figure in 4-6
+weeks: a settled rate above ~+0.3-0.4 kg/week means the surplus is outrunning muscle accrual and
+the remainder is fat.
+The page's purpose is the prediction itself: dated checkpoints (2027-01-30 at 8 weeks, the 8-12
+week template reassessment to 2027-02-27, 2027-06-05 at six months) and an explicit list of what
+would falsify it, so a later session checks the expectation against the series instead of
+re-deriving it. Same device as the hip thrust limiter prediction on [[Training plan]].
+Open: no body-composition measurement exists in this vault, so "2-4 kg of muscle" can never be
+directly verified here - only inferred from bodyweight trend plus strength progression. Whether to
+close that is his call and is NOT recorded as a gap in the plan.
+Files: `queries/Expected results if the current training continues.md` (new), `index.md`,
+`areas/Training plan.md`, `areas/Fitness and health.md`. No data or tooling changed.

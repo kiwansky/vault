@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-11
+updated: 2026-12-17
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -110,6 +110,12 @@ Evidence behind it: [[Resistance training evidence for beginners]] and
 [[Vegetarian nutrition for muscle gain]]. The headline from that research is worth repeating:
 programme choice is a *second-order* variable for a novice — adherence, progressive overload and
 protein intake dominate.
+
+**What to expect from it, written down before the data can say:**
+[[Expected results if the current training continues]] — asked 2026-12-17, answered as ~2–4 kg of
+muscle over six months conditional on adherence reaching 3×/week, with dated checkpoints and the
+observations that would falsify it. The page exists so a later session checks the expectation
+against the series rather than re-estimating it.
 
 **Form coaching: declined.** He initially agreed it was a gap, then decided against it
 (2026-12-04) — no trainer search wanted. The evidence case is recorded in [[Training plan]];

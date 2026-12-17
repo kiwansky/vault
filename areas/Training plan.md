@@ -21,6 +21,11 @@ and the reasoning is in
 [[Protein target applies every day, not only on training days]]. Only fluid and energy rise on a
 training day.
 
+**What this plan is expected to produce, recorded before the data can say:**
+[[Expected results if the current training continues]] (2026-12-17) — ~2–4 kg of muscle over six
+months conditional on adherence reaching 3×/week, with dated checkpoints, the slots whose coming
+load jumps are calibration rather than strength, and the observations that would falsify it.
+
 `confidence: high` as of 2026-12-07 — the template is sound and grounded, **and the baseline is
 now complete**: both halves of the rotation have been run and every one of the fourteen slots has
 a named machine, a recorded setting and a logged working load. What remains uncertain is no longer

@@ -140,3 +140,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Protein target applies every day, not only on training days]] — 2026-12-13; the
   1.6–2.0 g/kg figure is daily by construction of the evidence, cycling it is untested, and the
   MPS time course is contested past 24 h. Confirms the tracker's per-day band needs no change.
+- [[Expected results if the current training continues]] — 2026-12-17; ~2–4 kg of muscle over six
+  months if adherence reaches 3×/week. Records the expectation **before** the data, with dated
+  checkpoints and falsifiers; adherence (2.0/week) and protein (band floor) dominate, and the
+  bodyweight trend is still noise rather than signal.
