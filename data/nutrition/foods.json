@@ -546,7 +546,33 @@
       "salt_g": 1.19,
       "fiber_g": 7,
       "source": "korodrogerie.de product page 'Crispy Protein Bar Salted Caramel Style | 60 g' (product no. PBAR_002, EAN 4255582819953), nutrition table per 100 g, read off the live page 2026-12-11. The 60 g bar is a sealed single unit, so 18 g protein per bar is exact arithmetic on a declaration, not a portion estimate.",
-      "note": "NOT VEGETARIAN. The ingredient list on that page contains 'Kollagenhydrolysat³' and the page carries 'Enthält Kollagenhydrolysat' as a product bullet; collagen is an animal slaughter by-product from hide and bone. KoRo's own specification sheets for the sibling Crispy bars (PROTEIN_061 Dark Chocolate, PROTEIN_062 Peanut, PROTEIN_063 Vanilla Cookie Dough) spell the same footnote out as '³nicht vegetarisch', and the REWE listing for Chocolate Caramel Style does too, so the marker's meaning is KoRo's own wording, not an inference about collagen in general. VERIFIED here: the ingredient is in this product. INFERRED here: the footnote text itself is not rendered on this page, it is taken from the line's other spec sheets. Second KoRo bar of this kind in the series - see the 2026-12-07 snack row (Crispy Protein Bar Vanilla Cookie Dough Style), same issue. DO NOT trust aggregator claims here: a comparison site stated on 2026-11-24 that KoRo's Crispy line is 'kollagenfrei' per the category description; the product page disproves it for this bar. Read the product page, not a round-up. Of the 34 g carbs per 100 g, 28 g are polyols (Maltit, Sorbit) - EU labelling counts them as carbohydrate, and the declared 370 kcal already prices them at their lower energy value, so no correction is needed. Maltitol is laxative in quantity (KoRo says so). Dairy and soy protein carry the 30 g; collagen sits 6th in the list."
+      "note": "NOT VEGETARIAN. The ingredient list on that page contains 'Kollagenhydrolysat³' and the page carries 'Enthält Kollagenhydrolysat' as a product bullet; collagen is an animal slaughter by-product from hide and bone. KoRo's own specification sheets for the sibling Crispy bars (PROTEIN_061 Dark Chocolate, PROTEIN_062 Peanut, PROTEIN_063 Vanilla Cookie Dough) spell the same footnote out as '³nicht vegetarisch', and the REWE listing for Chocolate Caramel Style does too, so the marker's meaning is KoRo's own wording, not an inference about collagen in general. VERIFIED here: the ingredient is in this product. INFERRED here: the footnote text itself is not rendered on this page, it is taken from the line's other spec sheets. Second KoRo bar of this kind in the series - see the 2026-12-07 snack row (Crispy Protein Bar Vanilla Cookie Dough Style), same issue. DO NOT trust aggregator claims here: a comparison site stated on 2026-11-24 that KoRo's Crispy line is 'kollagenfrei' per the category description; the product page disproves it for this bar. Read the product page, not a round-up. Of the 34 g carbs per 100 g, 28 g are polyols (Maltit, Sorbit) - EU labelling counts them as carbohydrate, and the declared 370 kcal already prices them at their lower energy value, so no correction is needed. Maltitol is laxative in quantity (KoRo says so). Dairy and soy protein carry the 30 g; collagen sits 6th in the list. CONTRAST THE 'koro vegan protein bar chocolate brownie' ENTRY, added 2026-12-17: that is a DIFFERENT KoRo bar line (Veganer Proteinriegel, PROTEIN_035), vegan and collagen-free, which shows the problem is this Crispy line rather than the brand. Check which line a KoRo bar belongs to before reusing either entry - the two share a brand and a shelf."
+    },
+    "koro vegan protein bar chocolate brownie": {
+      "name": "KoRo Veganer Proteinriegel Schokolade Brownie (55 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "koro vegan protein bar brownie",
+        "koro proteinriegel brownie",
+        "veganer proteinriegel schokolade brownie",
+        "koro brownie riegel",
+        "koro vegan brownie"
+      ],
+      "typical_serving": "55 g bar, sealed single unit - one bar = 13.2 g protein, which KoRo states on the pack as well as implying it per 100 g.",
+      "energy_kcal": 369,
+      "fat_g": 17.0,
+      "saturated_fat_g": 8.7,
+      "carbs_g": 37.0,
+      "sugar_g": 0.7,
+      "protein_g": 24.0,
+      "salt_g": 0.58,
+      "fiber_g": 13.0,
+      "source": "Manufacturer declaration, korodrogerie.de/veganer-proteinriegel-schokolade-brownie-55-g (product no. PROTEIN_035, EAN 4260654789119, 55 g, processed in Croatia), nutrition table per 100 g read off the live page 2026-12-17: 1434 kJ / 369 kcal, 17 g fat of which 8.7 g saturated, 37 g carbohydrate of which 0.7 g sugar and 33 g polyols, 13 g fibre, 24 g protein, 0.58 g salt. The page's own front-of-pack claim '13,2 g pro Riegel' is exactly 24 g/100 g x 55 g, so the per-bar and per-100 g figures are internally consistent. Ingredients: 24 % chocolate coating with maltitol (cocoa mass, maltitol, cocoa butter, lecithins, natural vanilla flavouring), vegan protein blend (SOY protein, pea protein, rice protein), humectant glycerol, compound coating with maltitol and oligofructose, cocoa mass, rice flour. Declared '100 % vegan'; traces of MILK (lactose) and NUTS.",
+      "note": "VEGAN AND COLLAGEN-FREE, AND THAT IS THE POINT OF THIS ENTRY: it is a DIFFERENT KoRo line from the Crispy Protein Bars (see 'koro crispy protein bar salted caramel'), which carry Kollagenhydrolysat and are not vegetarian. He ate three of those - 2026-12-07 Vanilla Cookie Dough, 2026-12-11, 2026-12-16 Salted Caramel - so the line, not the brand, was the problem, and this bar is suitable. The two lines share a brand and a shelf: resolve which line before reusing either entry. POLYOLS: 33 of the 37 g carbohydrate are maltitol. EU labelling counts polyols inside the declared carbohydrate AND prices them at their lower energy value inside the declared 369 kcal, so no correction is needed - recomputing energy from the macros would introduce an error that is not there. KoRo prints the laxative warning itself ('kann bei uebermaessigem Verzehr abfuehrend wirken'). Sugar is genuinely low at 0.7 g/100 g because the sweetness is maltitol. FIBRE 13 g/100 g is high for a bar - 7.2 g in one, roughly a quarter of a daily intake. FLAVOUR MATTERS IN THIS LINE: the same bar ships as Schoko Brownie, Coconut Style and Haselnuss, which are separate SKUs with their own tables - do not substitute. A 'Limited Edition: Teddy' pack of this same flavour exists; its recipe was NOT checked on 2026-12-17, so confirm the table if he reports that one."
     },
     "rocka pro protein vanilla": {
       "name": "Rocka Nutrition Pro Protein Vanilla",
