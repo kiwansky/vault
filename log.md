@@ -4975,3 +4975,32 @@ month-to-month comparison - the entire point of the series - and even confirming
 his to do by eye until a read-scoped key lands in $HERMES_HOME/.env. No key goes in the vault.
 
 Files: `areas/Fitness and health.md`.
+
+## [2026-12-18] decision | Immich read access provisioned and verified; album is a convention, not a boundary
+
+Keven created an Immich API key the same day the storage question was answered. Held as
+`IMMICH_API_KEY` in `$HERMES_HOME/.env`, never in the vault. Album: `Body Progression`,
+id `9ae84ed3-bf8c-4a8c-ae94-ea96eadf21ab`.
+
+VERIFIED END TO END, not assumed: `POST /search/metadata` with `albumIds` (7 items), the same
+search by `originalFileName` (9 items), `GET /assets/:id/thumbnail?size=thumbnail` (6.7 KB),
+`?size=preview` (161 KB) and `GET /assets/:id/original` (1.3 MB) all answer 200 - and the fetched
+preview was looked at and identified as the correct frame (front, relaxed). A 200 on a metadata
+call would not have proven the pixels were reachable, which is why the image was actually opened.
+
+THE KEY'S REACH IS THE WHOLE LIBRARY, NOT THE ALBUM. Immich permissions are user-scoped and none
+of them restricts to an album, so a bare `/search/metadata` returns his entire account - the probe
+saw two assets from that day that are not in the album. The album is therefore a CONVENTION this
+agent follows, not a boundary the server enforces: ALWAYS pass `albumIds`, never a bare search.
+A shared link (`x-immich-share-key`) is the only mechanism that would enforce it; it was offered
+as the alternative and not taken. Stated here so a later session does not read the album id as a
+security property.
+
+FINDING, LEFT AS FOUND: the 2026-12-18 set is in the album SEVEN of EIGHT -
+`IMG_20261218_082341003.jpg` (08:23:42, fifth by timestamp = front braced) is in the library but
+not in the album. It synced; it was not added. Adding it is a write on his record, so it is an
+open question rather than a fix. The transferable point: "it synced" and "it is in the album" are
+different facts, and only the second is what a comparison reads - so a set's count is checked
+against the ALBUM, never the library.
+
+Files: `areas/Fitness and health.md`.

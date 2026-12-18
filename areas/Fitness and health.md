@@ -419,17 +419,33 @@ series committed to the repo would have been irreversible and would land on ever
 The vault therefore records, per set: the date, the protocol actually used, and the **original
 filenames**, which Immich searches on. Nothing else — no image bytes, no thumbnails.
 
-**This agent cannot currently see the photos.** Immich is reachable from the Hermes VM
-(`https://immich.iwansky.dev`, v3.4.2, verified 2026-12-18) but every data endpoint is
-authenticated and no API key exists for it. Consequence to state rather than discover: the
-month-to-month comparison, which is the entire point of the series, is **his to make by eye**
-until a read key is provisioned — and so is confirming that a set actually synced. A key in
-`$HERMES_HOME/.env` would change that; it is not in the vault and never will be.
+**This agent can read the photos** — Keven provisioned an API key the same day, held as
+`IMMICH_API_KEY` in `$HERMES_HOME/.env` and never in the vault. The album is **Body Progression**
+(`9ae84ed3-bf8c-4a8c-ae94-ea96eadf21ab`). Verified end to end on 2026-12-18, not assumed: asset
+search by album and by filename, `thumbnail`, `preview` and `original` all answer 200, and a
+fetched preview was identified as the correct frame. So the month-to-month comparison is
+mechanisable rather than his to do by eye.
+
+**The key's reach is the whole library, not the album, and that is a property of Immich rather
+than a misconfiguration.** Permissions are user-scoped; none of them restricts to an album, so a
+bare `/search/metadata` returns everything in his account — the probe saw two assets from that day
+that are not in the album. The album is therefore a *convention* this agent follows, not a
+boundary the server enforces: **always query with `albumIds` set**, never a bare search. The only
+mechanism that would enforce it is a shared link (`x-immich-share-key`), which was the alternative
+offered and not taken. Worth knowing before anything is automated against this key.
 
 #### The first set — 2026-12-18 (baseline)
 
 Taken 08:23–08:24, bathroom, bodyweight **81.2 kg** the same morning. Files
 `IMG_20261218_082300190.jpg` … `IMG_20261218_082405444.jpg` (eight, in timestamp order).
+
+**Seven of the eight are in the album; `IMG_20261218_082341003.jpg` (08:23:42) is not.** It is in
+the library, so it synced — it was simply not added. By timestamp order that is the **fifth
+shot, front braced**, which is the braced angle with the most to say. Left as found rather than
+fixed: adding an asset to an album is a write, and the album is his record. The general point for
+every later set is that **"it synced" and "it is in the album" are different facts**, and only the
+second one is what a comparison reads — so each set gets its count checked against the album, not
+against the library.
 
 **The executed protocol is wider than the one written above and the wider one is now the
 standard**: **four angles — front, both sides, back — in two states, relaxed and braced**, rather
@@ -463,10 +479,9 @@ beverage target with the food contribution already subtracted.
 
 ## Open questions
 
-- **Should this agent get an Immich read key?** Opened 2026-12-18 with the storage answer. Without
-  one it cannot see the progress photos at all, so it can neither compare a month against the last
-  nor confirm a set synced — both fall to him. A read-scoped key in `$HERMES_HOME/.env` closes it;
-  the cost is one more credential on this VM.
+- **Is the eighth shot of a set meant to be in the album, and should this agent add it?** The
+  2026-12-18 set is in the album seven of eight. Adding one is a one-call write, but the album is
+  his record and nothing says the omission was accidental.
 - Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the
   2026-12-04 journal prompt about the cessation willingly, so asking is evidently not unwelcome —
   but whether he wants the dated milestones surfaced is still unconfirmed.)
