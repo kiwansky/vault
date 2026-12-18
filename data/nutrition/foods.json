@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -623,6 +623,31 @@
       "fiber_g": 4.8,
       "source": "Manufacturer declaration, funny-frisch.de/produkte/intense-chips/intense-chips-perky-pepper.html, per-100-g view, checked 2026-12-11. Ingredients: potatoes, sunflower/rapeseed oil, paprika powder, salt, sugar, WHEY PRODUCT (milk), onion powder, yeast extract, garlic powder, citric acid, jalapeno and chilli powder, natural flavouring. Labelled gluten-free and vegetarian by the maker.",
       "note": "VEGETARIAN BUT NOT VEGAN - contains a whey product (milk), unlike most plain crisps. Worth knowing because the vault's other crisp-like snacks are vegan. The maker's 30 g 'portion' is a labelling reference, not a bag: the standard bag is 110 g, so a whole bag is ~3.7 reference portions. Always resolve the BAG SIZE before computing - it multiplies the entire row, exactly like the pizza piece weight on 2026-12-10."
+    },
+    "ruegenwalder veganer hauchgenuss kraeuter salami": {
+      "name": "Rügenwalder Mühle Veganer Hauchgenuss Mediterrane Kräuter - Typ Salami (70 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "hauchgenuss kraeuter salami",
+        "hauchgenuss kraeuter",
+        "ruegenwalder kraeuter salami",
+        "vegane kraeuter salami"
+      ],
+      "typical_serving": "One slice = 7 g. The 70 g pack holds 10 slices, counted by Keven off the pack on 2026-12-18; Fddb's three user entries for this product give 6, 6.2 and 7 g per slice, so his count is what settles which applies - six slices are 42 g, not 36.",
+      "energy_kcal": 233,
+      "fat_g": 8.0,
+      "saturated_fat_g": 0.6,
+      "carbs_g": 9.5,
+      "sugar_g": 2.3,
+      "protein_g": 29.0,
+      "salt_g": 2.8,
+      "fiber_g": 3.5,
+      "source": "Pack back photographed by Keven on 2026-12-18 (70 g, EAN 4000405003251, best before 20.01.27, Rügenwalder Mühle, Bad Zwischenahn): per 100 g 979 kJ / 233 kcal, 8.0 g fat of which 0.6 g saturated (plus 5.1 g monounsaturated and 2.3 g polyunsaturated), 9.5 g carbohydrate of which 2.3 g sugar, 3.5 g fibre, 29 g protein, 2.8 g salt. Confirmed column for column against Open Food Facts for the same EAN on 2026-12-18, which rounds salt to 2.75 g. Ingredients: Wasser, Weizenprotein (34 %), Rapsöl, Aroma, Stärke, Sonnenblumenprotein, färbende Lebensmittel (Konzentrate aus Rettich und Karotte), Jodsalz, Weizenmehl, Citrusfasern, Haferhalmfasern, Gewürze, Dextrose, Kräuter, geräuchertes Salz; kann Spuren von Ei und Soja enthalten.",
+      "note": "DO NOT SUBSTITUTE 'ruegenwalder veganer hauchgenuss klassisch', the Typ-Hähnchen slice sold in the same pack format: that one is 81 kcal and 7 g protein per 100 g against 233 kcal and 29 g here, so using it for this product understates a six-slice portion by about 9 g of protein. The two sit on the same shelf under one product-line name and only the flavour strip separates them. VEGAN, with V-Label International on the pack, so no rennet or collagen question arises. The 29 g protein per 100 g is high for the category because the base is 34 % Weizenprotein - which also means it is emphatically not gluten-free. SALT 2.8 g per 100 g: six slices carry 1.2 g, a quarter of WHO's 5 g/day, and salt is the column worth watching whenever this lands on bread that also has cheese on it."
     },
     "ruegenwalder veganer hauchgenuss klassisch": {
       "name": "Rügenwalder Mühle Veganer Hauchgenuss Klassisch - Typ Hähnchen",
@@ -1554,6 +1579,30 @@
       "fiber_g": 0.0,
       "source": "Converging German 30 % Schlagsahne labels via Open Food Facts, checked 2026-12-13 (codes 20039547, 4311501490426, 4335619327542, 4061462357626, 4061458032452): 30 g fat, 2.3-2.5 g protein, 3.2 g carbohydrate entirely lactose, 19.7-22 g saturated fat, ~0.1 g salt. Saturated fat 20.7 g is code 4311501490426, the midpoint of that 19.7-22 spread. Energy 290 kcal is the Atwater sum of those macros and agrees with Fddb's 288 kcal for 30 % Schlagsahne.",
       "note": "Fddb's 'Hofgut, Schlagsahne, 30% Fett' entry was REJECTED rather than averaged in: it declares 3.2 g fibre and 0 g sugar against 3.2 g carbohydrate, which is impossible for cream and identifies the row as a transcription error (the carbohydrate figure duplicated into the fibre cell) rather than a reformulation. Cream has no fibre, and its whole carbohydrate is lactose - milk sugar, NOT free sugar, so it is outside what WHO's free-sugar guideline addresses. Cooking cream (Kochsahne, 15 % fat) is a different food at roughly half the fat and energy: do not substitute this row for it."
+    },
+    "miree meerrettich": {
+      "name": "miree mit frischem Meerrettich (Frischkäsezubereitung, Doppelrahmstufe, 150 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": null,
+      "vegan": false,
+      "aliases": [
+        "miree",
+        "miree frischkaese",
+        "frischkaese meerrettich"
+      ],
+      "typical_serving": "No spread weight is declared anywhere on the product or its listings. A normal layer on a slice of bread is read as 15 g here, a thin scrape ~10 g and a thick one ~25 g; the term is small whichever applies, since 15 g carries 36 kcal and 0.8 g protein. It is the SATURATED FAT the amount actually moves: 15 g carries 2.4 g.",
+      "energy_kcal": 241,
+      "fat_g": 22.5,
+      "saturated_fat_g": 15.7,
+      "carbs_g": 3.5,
+      "sugar_g": 3.2,
+      "protein_g": 5.5,
+      "salt_g": 1.15,
+      "fiber_g": null,
+      "source": "Manufacturer declaration, miree.de product page 'miree mit frischem Meerrettich', read 2026-12-18: per 100 g 997 kJ / 241 kcal, 22.5 g fat of which 15.7 g saturated, 3.5 g carbohydrate of which 3.2 g sugar, 5.5 g protein, 1.15 g salt. Fibre is not declared and stays null rather than 0. Ingredients: Frischkäse, Meerrettichzubereitung (frischer Meerrettich 8 % im Endprodukt, pflanzliche Öle, Branntweinessig, Citronensäure, Guarkernmehl), Salz, Verdickungsmittel Guarkernmehl und Johannisbrotkernmehl, Stickstoff zum Aufschlagen. The brand belongs to Savencia Fromage & Dairy Deutschland; Open Food Facts carries other miree variants but not this one, so there is no second table to cross-check against.",
+      "note": "VEGETARIAN IS UNRESOLVED and therefore null, not true: the ingredient list names no coagulant at all, German Frischkäse is normally acid- and culture-set and would be suitable, and flaschenpost's listing badges the product VEGETARISCH - but none of that is the pack's own declaration and the tub has not been photographed. Settle it from the pack before any page asserts it. NOT the same product as the household's 'Kräuter Frischkäse' or 'Natur Frischkäse' pantry lines, which are different articles with their own figures. SATURATED FAT is the column that matters here: 15.7 g per 100 g means a four-slice breakfast at 15 g a slice carries 9.4 g, around half a day's reference intake, while contributing about 3 g of protein - this is a flavour component, not a protein one."
     },
     "mozzarella": {
       "name": "Mozzarella, 45 % fat i.Tr. (generic)",
