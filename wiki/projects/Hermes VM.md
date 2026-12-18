@@ -2,7 +2,7 @@
 title: Hermes VM
 type: project
 created: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [home-lab, hermes, agent, proxmox-backup, pet, capacity]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -50,6 +50,31 @@ days**, so three failed nights in a row still leave the last three good images.
 The job is created and converged with `pvesh` over SSH as root on pve, not via the API token.
 
 Reviewed with Keven 2026-12-04: three days' retention is accepted for now.
+
+### Since 2026-12-18 the image leaves pve encrypted, and that changes this VM's recovery
+
+`vzdump` cannot encrypt to a file storage, so the nightly job was restructured (`661ab0f`,
+`00203f6`): it now writes the image to **pve's own disk** and calls a hook
+(`proxmox/files/vzdump-ship.sh`) that brings it to the NAS. VM 120's mode is `enc`, so **only
+`<name>.age` reaches the share**. A failed copy or encryption makes the backup *fail*, with PVE's
+alert — the right call, since a silent fallback to plaintext would defeat it.
+
+What this means concretely for restoring this machine:
+
+- The `qmrestore` recipe above **no longer works directly against the NAS copy.** An encrypted image
+  must first be brought back onto pve's disk with `proxmox/image-fetch.sh`, which needs the age
+  identity — and that identity lives only in Proton Pass ([[Home lab backup encryption]]).
+- **pve keeps two plaintext days on its own disk.** Those are the only copies restorable without the
+  identity, and they are on the same host whose failure would be the reason to restore.
+- `tests/hermes-image-drill.sh` restores the encrypted image as a VM **with no network card**, which
+  is the correct precaution: a second live copy of this agent would otherwise come up with the same
+  credentials and start acting.
+
+So the image is better protected at rest and marginally harder to recover, and the recovery now has
+a dependency that is neither in the lab nor on the NAS. The mitigating fact is unchanged and worth
+restating: **the vault at `/workspace/brain` pushes to a private GitHub repo**, so the knowledge this
+agent accumulates does not depend on the image at all — only its configuration, auth and session
+history do.
 
 One review finding: the converge step runs `pvesh set` with the full option block including
 `--enabled 1` under `changed_when: false`. That is intentional for GUI drift, but it means an
@@ -172,4 +197,4 @@ started, and an absence check on this VM cannot be run *by* this VM.
 ## See also
 
 [[Home lab]] · [[Vault dashboard]] · [[ntfy]] · [[Home lab decisions]] ·
-[[Home lab open questions]] · [[About Keven]]
+[[Home lab backup encryption]] · [[Home lab open questions]] · [[About Keven]]

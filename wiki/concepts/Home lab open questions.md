@@ -2,15 +2,15 @@
 title: Home lab open questions
 type: concept
 created: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [home-lab, risks, open-questions, backlog]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
 ---
 
 Risk register and backlog for the [[Home lab]], from a full read of the repository at commit
-`9557d89` (2026-12-04), **re-verified at `7464bed` (2026-12-11)**. Ordered by consequence, not
-effort.
+`9557d89` (2026-12-04), **re-verified at `7464bed` (2026-12-11) and at `00203f6` (2026-12-18)**.
+Ordered by consequence, not effort.
 
 Two items were already discussed with Keven and are **accepted**, recorded here so they are not
 re-raised as news: `keep-daily=3` on the [[Hermes VM]] image, and the NAS being the single backup
@@ -23,6 +23,9 @@ discovery.
 **1. The NAS is a single point of failure for every restore path.**
 media's app data, orga's backups and the Proxmox VM images all land on the one UGREEN DXP4800.
 One NAS failure removes every recovery option simultaneously. *Status: accepted, offsite planned.*
+**Now has a sibling of equal consequence — see finding 25:** since 2026-12-18 the archives on that
+NAS are encrypted to a single age identity held only in Proton Pass, so losing the *account* also
+removes every recovery option, without anything failing visibly.
 
 **2. `app-settings.json` absence silently reopens public registration.**
 [[Deck Lotus]]'s sign-up state lives in one unversioned JSON file that the lab definition never
@@ -128,16 +131,16 @@ and the phone are proven for all of them, each sender's own path only for orga.
 senders from needing credentials, so this is the deliberate price, not a slip. It means an alert's
 *existence* is trustworthy and its *contents* are not.
 
-**23. The Jellyfin Webhook plugin's config is in no backup, and its loss is silent.** Keven wired
-Jellyfin to `lab-media` on 2026-12-11 through the Webhook plugin. `backup.sh` records as verified
-that *"Jellyfin's own backup does NOT include plugin data (verified: 0 plugin files in the archive,
-no plugin toggle in its manifest)"* — and the script compensates for exactly **one** plugin, by
-name (`Jellyfin.Plugin.JellyfinEnhanced.xml` plus that plugin's data dir). So a media rebuild
-restores everything else and comes back with Jellyfin notifications simply absent, including the
-failed-sign-in alert. *Cheapest fix: widen `svc_jellyfin_enhanced()` to the whole
-`plugins/configurations` directory, which is small XML/JSON either way.* The plugin's exact
-filename is inferred from standard Jellyfin layout, not read off the node; the backup exclusion is
-the verified half.
+**23. ~~The Jellyfin Webhook plugin's config is in no backup, and its loss is silent.~~ CLOSED
+2026-12-18** (`df6ee9c`, PR #6) — **with exactly the fix recorded here.** The finding said
+`backup.sh` compensated for one plugin by name and named the cheapest fix as widening it to the
+whole `plugins/configurations` directory. That is what the commit does: the step is now
+`jellyfin-plugins` and archives that entire folder (every plugin's XML, still excluding the plugin
+binaries and the Enhanced cdn-cache), while `restore.sh` replaces the folder and falls back to the
+last `jellyfin-enhanced` archive until the first new one exists. Raised 2026-12-11, closed within a
+week. *The inferred half of the original finding — the exact `Jellyfin.Plugin.Webhook.xml`
+filename — is now confirmed by the repo's own test fixture, which creates and restores that
+file by name.*
 
 **24. Every per-app notification is unmanaged state with no test.** The `lab-media` and
 `lab-family` senders live in each application's own UI, so no playbook creates them, no scenario
@@ -145,15 +148,80 @@ script covers them, and a fresh app comes up silent. Same category as the [[NetB
 (finding 8) — acceptable, but it should be a known category rather than a surprise. See [[ntfy]]
 for the per-sender survival table.
 
+## Added 2026-12-18, from the secrets and encryption rollout
+
+See [[Home lab secret management]] and [[Home lab backup encryption]] for the schemes themselves.
+
+**25. Proton Pass is now the keystone of every recovery path, and the stated mitigation does not
+exist yet.** This is the highest-consequence item on the page alongside finding 1. The single age
+identity that opens every encrypted archive is *"in Proton Pass, and nowhere else"* (the repo's own
+words, `backup-recipients.txt` and README 6), and the nine secrets a rebuild must not lose come from
+the same account. Three compounding details:
+
+- orga's `stack` archive holds the second copy of [[Yuvomi]]'s database key, so losing Proton Pass
+  leaves that key's only copy on the orga node itself, inside archives nothing can decrypt.
+- The [[Hermes VM]] is then restorable only from the **two plaintext days on pve's own disk**.
+- The viewer token expires after at most a year; `pass-check.yml` warns 30 days ahead, but an
+  expired token stops every build rather than degrading.
+
+The README names the fix — a second identity generated with `age-keygen`, kept offline on paper or
+disconnected media, its public key added as a second line to `backup-recipients.txt` (post-quantum,
+since age refuses to mix kinds), after which every later archive opens with either. **As of
+`00203f6` no second identity is in the recipients file.** *Status: stated plainly in the repo, so
+the trade-off is known rather than overlooked — but unlike findings 1 and 20 it has a cheap,
+specific, documented remedy that simply has not been done. Worth raising with Keven directly.*
+
+**26. The archives written before the switch stay plaintext on the NAS until retention clears
+them.** Each folder's old plaintext is pruned only as encrypted nights accumulate (14 days for
+media's `stack`, "within three backup days" for the hermes image, and `jellyfin-enhanced` keeps its
+newest two indefinitely because nothing writes there any more — the repo says to delete that folder
+by hand once `jellyfin-plugins` has a few nights). So for a window after each release the share
+still holds readable copies of exactly what was just protected. Self-resolving, but it means
+"everything on the NAS is encrypted" is true of new nights, not yet of the share.
+
+**27. A broken recipients file stops the night's backup for every `enc` folder.** The `recipients`
+step runs on every run and fails the whole run if the file is missing, malformed, holds a secret
+key, or age rejects it — and for an `enc` folder nothing is written at all, where a `plain` folder
+would still have produced an archive. This is the correct trade (a silent plaintext fallback would
+defeat the purpose) and it does alert, but it converts one tracked file into a single point of
+failure for all backups. The lab mitigates it partly by lint: the scenario tests run the
+repository's own recipients file against the nodes' age version, so a key the nodes cannot use
+fails in CI rather than at 03:30.
+
+**28. The release tag step is documented but not performed.** README step 3 says *"Put the tag
+`vX.Y.Z` on `main`"*, and the remote carries **zero tags** across 103 commits and 30 merged PRs
+(`git ls-remote --tags origin`, 2026-12-18). Nothing breaks, because `preflight.yml` compares the
+**commit** against `origin/main` rather than a tag — so this costs the ability to say "the lab runs
+v1.4.0" and nothing else. Same class as finding 11: the docs describe an intent the practice has
+dropped. *Cheapest resolution is to stop claiming it in the README, not to start tagging.*
+
+**29. Restore drills now have real side effects on the household, and one is handled.**
+`tests/orga-rebuild-drill.sh` builds a second live copy of the family planner, which would push
+reminders to `lab-family` and sync calendars; the drill drops the VM's container egress with an
+nftables rule installed before Docker and surviving a reboot. Recorded as a *good* finding rather
+than a risk — but it generalises: a restored [[Yuvomi]] or media stack is indistinguishable from the
+real one to every external service it talks to, so any future drill needs the same treatment.
+`tests/hermes-image-drill.sh` does the equivalent by restoring without a network card. **The
+residual is the drills nobody has run yet** — see the questions below.
+
 ## Questions for Keven
 
 - ~~Is the ntfy app on the phone actually subscribed to `lab-alerts`?~~ **Answered 2026-12-11:**
   yes, tested by Keven, the alert arrived (finding 21). Follow-up worth one check some day: the
   media node's and pve's senders use different mechanisms and have not each been fired once.
 - ~~Should [[Yuvomi]] reminders and the [[Media VM]]'s *arr apps be pointed at `lab-family` /
-  `lab-media`?~~ **Done 2026-12-11**, all of it, in each app's own UI. Two follow-ups it raises:
-  whether the chatty *arr events are off (finding 24's useful half), and the Jellyfin plugin
-  backup gap (finding 23).
+  `lab-media`?~~ **Done 2026-12-11**, all of it, in each app's own UI. One follow-up still live:
+  whether the chatty *arr events are off (finding 24's useful half). The Jellyfin plugin backup gap
+  it also raised was **fixed on 2026-12-18** (finding 23).
+- **Is a second, offline age identity worth making?** Finding 25, and the only item on this page
+  with a documented fix that has not been applied. It is one `age-keygen` run, one line in
+  `backup-recipients.txt` and a release; without it the Proton Pass item is a single point of
+  failure for every restore in the lab.
+- **Has the full `orga-rebuild-drill` been run against the real store yet?** The commit bodies say
+  the per-archive identity drills passed and that `yuvomi-key-drill.sh` was tried with a stand-in
+  store, noting *"the run with the real key is the operator's"*. So the mechanism is proven and the
+  end-to-end rehearsal with the live identity may still be outstanding — worth one answer, because
+  it is the difference between encrypted backups and *restorable* encrypted backups.
 - Should Hermes be given a `lab-*` topic to push to? See [[Hermes VM]] — it would be the agent's
   first push channel, and it is currently neither configured nor tested.
 - Mirror the deleted `media/README.md` NFS diagnosis into the vault?
@@ -164,5 +232,6 @@ for the per-sender survival table.
 
 ## See also
 
-[[Home lab]] · [[Home lab decisions]] · [[Media VM]] · [[Deck Lotus]] · [[Yuvomi]] · [[ntfy]] ·
+[[Home lab]] · [[Home lab decisions]] · [[Home lab secret management]] ·
+[[Home lab backup encryption]] · [[Media VM]] · [[Deck Lotus]] · [[Yuvomi]] · [[ntfy]] ·
 [[DNS VM]] · [[NetBird VM]] · [[Hermes VM]] · [[Home lab repository]]

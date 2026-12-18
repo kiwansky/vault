@@ -2,7 +2,7 @@
 title: ntfy
 type: project
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [home-lab, orga, notifications, ntfy, self-hosting, monitoring]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -79,6 +79,24 @@ Only the first two come from the lab definition. The rest are the operator's to 
 SABnzbd deliberately cannot: it resolves names through the gluetun container, which knows no lab
 names.
 
+**A fifth topic arrived on 2026-12-18 and pve's whole notification config was reworked**
+(`40be74f`, PR #5). Play 5 of `proxmox/setup.yml` now **converges** that config instead of only
+creating it — the webhooks are compared field by field and re-set when they drift:
+
+| Topic | Sender | Priority |
+|---|---|---|
+| `lab-alerts` | webhook `ntfy`, matcher `ntfy-alerts` — severities warning, error and **unknown** | high |
+| `lab-updates` | webhook `ntfy-updates`, matcher `ntfy-quiet` — severities info and notice: backup successes and package updates | low |
+
+Three details worth keeping. **Root's mail arrives as severity `unknown`** — smartd and cron among
+it — so routing `unknown` to `lab-alerts` is what stops a dying disk reporting to a mailbox nobody
+opens. `default-matcher` was put **back** to root's mailbox, and the retired `backup-failures` and
+hand-made `package-updates` matchers removed, so the config is now fully described by the
+repository rather than part-converged and part-archaeology. And a **daily storage fill check**
+(`storage-fill-check.timer`) posts to `lab-alerts` at 85 % or when a storage goes inactive — the
+first proactive check in the lab rather than a failure report, and directly relevant to the
+[[Hermes VM]]'s growing nightly images on a single NAS.
+
 **Keeping `lab-alerts` separate from `lab-media` is what makes the scheme work.** The
 infrastructure channel stays rare enough that a message there means something, while the
 application channel can be as chatty as the apps are. The two would be worth nothing merged — the
@@ -108,10 +126,19 @@ reaches:
 | Sonarr, Radarr, Prowlarr, Bazarr | each app's own database | **In the backup, but only via a hand restore** through each app's UI — [[Home lab open questions]] 3 |
 | Seerr | `settings.json`, copied by `backup.sh` beside the database | yes, `restore.sh` brings it back |
 | [[Yuvomi]] | its SQLCipher database | yes, via the app's own dump |
-| **Jellyfin (Webhook plugin)** | a plugin config XML under `data/plugins/configurations` | **almost certainly not — see below** |
+| **Jellyfin (Webhook plugin)** | a plugin config XML under `data/plugins/configurations` | **yes, since 2026-12-18** — see below |
 
-**The Jellyfin webhook is the gap, and the repository proves it rather than my guessing it.**
-`backup.sh`'s `svc_jellyfin_enhanced()` carries this verified note: *"Jellyfin's own backup does
+**~~The Jellyfin webhook is the gap~~ — CLOSED 2026-12-18 (`df6ee9c`).** `backup.sh`'s step is now
+`jellyfin-plugins` and archives the **whole** `plugins/configurations` folder, so the Webhook
+plugin's config is in the nightly archive and `restore.sh` puts it back. The finding and its
+recommended fix are recorded at [[Home lab open questions]] 23; the paragraph below is kept as the
+original analysis, because it is what identified the gap.
+
+*The inference flagged in the caveat below turned out right: the repo's own test fixture creates and
+restores `Jellyfin.Plugin.Webhook.xml` by name in that directory.*
+
+**The analysis, as recorded on 2026-12-11.** The repository proved the gap rather than my guessing
+it: `backup.sh`'s `svc_jellyfin_enhanced()` carried this verified note: *"Jellyfin's own backup does
 NOT include plugin data (verified: 0 plugin files in the archive, no plugin toggle in its
 manifest)"*. The script works around that for exactly **one** plugin, by name — it packs
 `Jellyfin.Plugin.JellyfinEnhanced.xml` and that plugin's data directory and nothing else. So a
@@ -200,4 +227,5 @@ orga.
 ## See also
 
 [[Home lab]] · [[Yuvomi]] · [[Deck Lotus]] · [[Media VM]] · [[DNS VM]] · [[Hermes VM]] ·
-[[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]]
+[[Home lab decisions]] · [[Home lab backup encryption]] · [[Home lab open questions]] ·
+[[Home lab repository]]

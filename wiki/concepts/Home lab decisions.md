@@ -2,7 +2,7 @@
 title: Home lab decisions
 type: concept
 created: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [home-lab, decisions, architecture, post-mortem]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -191,6 +191,68 @@ The reasoning attached to `autopulse` is the transferable part: upstream's `late
 also records what it checked rather than only what it changed — that Immich v3.4.2's upstream
 compose leaves the pg14 and Valkey digests untouched, and that gluetun was already current.
 
+## Secrets move to a password manager, one per release (2026-12-11 → 12-18)
+
+> `feat(secrets): Proton Pass plumbing, no secret migrated yet (#7)`
+
+Nine secrets moved from interactive prompts into Proton Pass across nine releases. The shape of the
+migration is the decision, more than the destination:
+
+- **The mechanism shipped first, migrating nothing.** `#7` wired the whole resolver with
+  `secret_refs` empty, so every secret was still prompted exactly as before. A reader of that commit
+  can verify the plumbing without a single credential having moved.
+- **Each secret was adopted in place.** The item was filled with the value already on the live node,
+  so the release that switched it *changed no file on the node* — stated in commit body after commit
+  body. The build confirms rather than converges, which makes each rung a no-op that either passes
+  or stops.
+- **The easy one went first on purpose:** the Jellyfin API key, described in its own commit as "the
+  harmless one". The key whose loss is final — [[Yuvomi]]'s database key — went last, ninth.
+- **The build compares and never rewrites.** A value already on a machine is never replaced from the
+  store; a mismatch stops the play with nothing changed.
+
+The genuinely instructive part is `24820c9`, which noticed that its own error message was dangerous.
+The resolver told the operator to *"delete the `KEY=` line on the node to take the value from Proton
+Pass"* — advice that destroys data for a password that encrypts rather than authenticates, since the
+store's value would land under a data directory a different value created. The fix introduces
+`secret_state_bound`, naming those keys and inverting the message: **the node is right, correct the
+item.** A distinction between kinds of credential, drawn in code rather than trusted to memory.
+
+Detail in [[Home lab secret management]]. The cost is recorded as [[Home lab open questions]] 25:
+the lab traded "a human must remember nine secrets" for "one account must survive".
+
+## Encrypt the backups, one archive per release, with a drill at each rung (2026-12-11 → 12-18)
+
+> `feat(backup): age plumbing in both backup and restore scripts; no folder switched (#17)`
+
+The NAS held `.env` files, database dumps and whole VM images in the clear. Every archive is now
+encrypted with age to public keys only — and the rollout is the part worth preserving.
+
+Each archive went `plain` → `dual` (the same bytes written twice, encrypted and not) → `enc`
+(encrypted only, the plaintext built on the node's own disk and never shipped), **one folder per
+release, with the restore drill required to pass while the folder sat in `dual`.** `dual` is what
+makes the drill meaningful: the plaintext is still beside the ciphertext, from the same run, so the
+identity drill can prove byte-for-byte equality rather than merely that *something* decrypts. The
+commit bodies record the result per folder — *"The identity drill passed for each of them in
+`dual`"* — which is the same instinct as the NFS arc above: say what was proven, not what was
+attempted.
+
+Three sub-decisions carry transferable reasoning:
+
+- **Nodes encrypt; nodes never hold an identity.** No `age-keygen` is installed on a node, and the
+  recipients file is refused if it contains a secret key *even inside a comment*. Decryption happens
+  on the control machine, which streams archives node → age → node during a restore.
+- **Upstream's age, not Debian's.** `age-keygen` 1.4 makes post-quantum keys by default and Debian
+  13 ships 1.2.1, which cannot read them — this was *tried in a Debian 13 container* rather than
+  assumed, and the nodes now get a checksum-pinned `/usr/local/bin/age` 1.4.0. A dependency decision
+  taken because the default key format forced it.
+- **Pruning counts nights, not files**, since in `dual` one night is two files and the old
+  `MIN_KEEP 2` would have retained a single night. The kind of off-by-one that only shows up as
+  "why is there one backup?" six weeks later.
+
+The accepted cost is stated in the repo rather than discovered: the single identity lives in Proton
+Pass and nowhere else, so **the archives are only as recoverable as that account**
+([[Home lab open questions]] 25). Detail in [[Home lab backup encryption]].
+
 ## Toolchain churn, resolved by simplifying (2026-11-04)
 
 Four commits in one day: `Declare the control-machine toolchain in a flake; drop the .pyenv hack`
@@ -204,4 +266,5 @@ single control machine, and removed. The final commit in the whole history is in
 ## See also
 
 [[Home lab]] · [[Media VM]] · [[Hermes VM]] · [[NetBird VM]] · [[Deck Lotus]] · [[Yuvomi]] ·
-[[ntfy]] · [[Home lab open questions]] · [[Home lab repository]]
+[[ntfy]] · [[Home lab secret management]] · [[Home lab backup encryption]] ·
+[[Home lab open questions]] · [[Home lab repository]]

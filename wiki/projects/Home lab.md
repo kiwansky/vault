@@ -2,7 +2,7 @@
 title: Home lab
 type: project
 created: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [home-lab, proxmox, ansible, debian, infrastructure, self-hosting]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -136,14 +136,26 @@ hash rather than by trust.
 
 ## Secrets
 
-**The repository contains no secrets** — verified on clone: `proxmox-token.yml` absent,
-`.gitignore` globs `.env*` deliberately (editors leave `.env.save`/`.env.bak` holding the same
-values), and a credential scan of the clone found nothing.
+**The repository contains no secrets** — verified on clone and re-verified at every refresh:
+`proxmox-token.yml` absent, `.gitignore` globs `.env*` deliberately (editors leave
+`.env.save`/`.env.bak` holding the same values), and credential scans of tree and full history have
+found nothing ([[Home lab repository]]).
 
-Secrets live on the machines that need them: `/etc/cifs-nas.cred` (NAS password, root 0600),
+Secrets live on the machines that need them: `/etc/cifs-nas.cred` (NAS login, root 0600),
 `/srv/media-stack/.env`, `/srv/orga-stack/.env`, `/etc/media-backup.env`,
-`/var/lib/netbird/`, and for this VM `~/.hermes/.env` + `auth.json` inside the image. No Ansible
-Vault; secrets are prompted interactively or restored from backup.
+`/var/lib/netbird/`, and for this VM `~/.hermes/.env` + `auth.json` inside the image. There is still
+no Ansible Vault.
+
+**What changed over 2026-12-11 → 12-18: nine of them now come from Proton Pass**, read by the
+control machine with `pass-cli` and never prompted again — the Jellyfin and IONOS API keys, the
+autopulse password, the VPN login, the NAS login (for both nodes *and* pve's backup storage), the
+autopulse and Immich database passwords, and [[Yuvomi]]'s database key. A build compares rather than
+overwrites: a value already on a machine is never rewritten, and a mismatch stops the play. Full
+mechanism, the nine rungs and the state-bound-key distinction in
+[[Home lab secret management]].
+
+The remaining secrets are still prompted or generated on the node, because a rebuild can simply make
+them again.
 
 ## Backups, and where the risk sits
 
@@ -171,8 +183,23 @@ freshness check. Worth knowing before assuming one pattern covers a node.
 copy is future work. Worth revisiting, because a single NAS failure removes every restore path at
 once ([[Home lab open questions]]).
 
+**Since 2026-12-18 everything on the NAS is encrypted** with age, to public keys only, rolled out
+one archive per release through `plain` → `dual` → `enc` with a restore drill passing at each
+middle step. All fourteen media archives, orga's `decklotus`/`stack`/`traefik`, and the
+[[Hermes VM]]'s nightly image are `enc`; orga's `yuvomi` archive stays plaintext because the app
+encrypts its own database. The scheme, the key handling and the five drills are in
+[[Home lab backup encryption]].
+
+This changes the shape of the risk rather than only reducing it. A reader of the share can no longer
+read the lab's secrets — but **the single age identity lives only in Proton Pass**, so the account
+is now as load-bearing as the NAS, and the mitigation the README names (a second identity kept
+offline) does not exist yet. The 2026-12-04 judgement that "a single NAS failure removes every
+restore path" now has a sibling: a single Proton Pass loss removes every restore path too
+([[Home lab open questions]] 25).
+
 ## See also
 
 [[Hermes VM]] · [[Media VM]] · [[Deck Lotus]], [[Yuvomi]] and [[ntfy]] (orga VM) · [[DNS VM]] ·
 [[NetBird VM]] · [[Home lab decisions]] · [[Home lab open questions]] ·
+[[Home lab secret management]] · [[Home lab backup encryption]] ·
 [[Home lab repository]] · [[Dotfiles]] (the control machines) · [[About Keven]]

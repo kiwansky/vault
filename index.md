@@ -61,6 +61,10 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Home lab decisions]] — why the lab is built as it is, from 73 commits of git history;
   includes the NFS→SMB war story.
 - [[Home lab open questions]] — risk register and backlog for the home lab, ranked.
+- [[Home lab secret management]] — how nine of the lab's secrets moved to Proton Pass, one per
+  release; compare-never-write, and the state-bound-key distinction.
+- [[Home lab backup encryption]] — every backup archive encrypted with age, rolled out one archive
+  per release with a restore drill at each rung; the single identity is the risk.
 - [[LLM Wiki]] — pattern where an LLM maintains a persistent wiki between you and raw sources,
   instead of query-time RAG. The design of this vault.
 - [[Memex]] — Vannevar Bush's 1945 associative personal knowledge store; ancestor of the above.

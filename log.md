@@ -5017,3 +5017,73 @@ because "it synced" and "it is in the album" are different facts and only the se
 comparison reads.
 
 Files: `areas/Fitness and health.md`.
+
+## [2026-12-18] ingest | Home lab repository refreshed: 7464bed -> 00203f6
+Pulled `/workspace/homelab` on request (`git pull --ff-only`, fast-forward, read-only clone
+unchanged). **26 new commits, PRs #5-#30** — the repository roughly doubled: 87 files / 8,548 lines
+/ 77 commits at `7464bed`, now **114 files / 16,451 lines / 103 commits**. Two deliberate sequences
+plus two smaller changes.
+
+**Secret scan at `00203f6`: clean, tree and full history** — and this was the one worth running. 575
+added lines match the credential keyword pattern because the diff *is* a secrets feature; every
+match is a key name, a `pass://` reference, a `${VAR}`, a grep pattern, README prose, a doc
+placeholder (`pst_...::...`) or a test sentinel (`sample-not-a-key`, `from-a-new-build`). No
+credential value. `backup-recipients.txt` is tracked on purpose and holds a *public* key; the
+Proton Pass Share/Item IDs in `secret_refs` are addresses, not credentials.
+
+**The two sequences, each now its own concept page:**
+
+- **[[Home lab secret management]]** (#7-#16) — nine secrets moved from interactive prompts to
+  Proton Pass, one per release. The control machine reads with `pass-cli`; nodes never get the tool
+  or the token. A build **compares and never rewrites**: missing -> written, equal -> `changed=0`,
+  different -> stop with nothing changed. Each secret was *adopted in place*, so the switching
+  release changed no file on a live node. The instructive commit is `24820c9`, which noticed its own
+  error message was dangerous — "delete the `KEY=` line to take the value from Proton Pass" destroys
+  data for a key that *decrypts* rather than authenticates, so `secret_state_bound` now inverts the
+  message to "the node is right, correct the item" for the three such keys.
+- **[[Home lab backup encryption]]** (#17-#30) — every archive now encrypted with age to public keys
+  only, rolled out `plain` -> `dual` -> `enc` one archive per release, **with a restore drill
+  required to pass while the folder sat in `dual`**. All 14 media archives, orga's
+  decklotus/stack/traefik and the hermes VM image are `enc`; orga's `yuvomi` stays plaintext because
+  the app encrypts its own database. Five new drills, 1,734 lines of secret scenarios alone.
+
+**A recorded finding closed — with exactly the fix this vault recommended.**
+[[Home lab open questions]] 23 (the Jellyfin Webhook plugin's config in no backup) named the fix as
+widening the backup to the whole `plugins/configurations` directory; `df6ee9c` does exactly that as
+a new `jellyfin-plugins` step. Raised 2026-12-11, closed within a week. The inferred half of that
+finding — the exact `Jellyfin.Plugin.Webhook.xml` filename — is confirmed by the repo's own test
+fixture. First time a review finding from these pages has been independently fixed upstream.
+
+**New findings 25-29.** 25 is the highest-consequence item on the page alongside the single-NAS
+finding: **Proton Pass is now the keystone of every recovery path.** The single age identity is "in
+Proton Pass, and nowhere else" (the repo's words), the nine must-not-lose secrets come from the same
+account, and orga's `stack` archive — which holds the second copy of Yuvomi's database key — is
+itself encrypted to that identity. The README names the remedy (a second identity kept offline, one
+`age-keygen` run plus one line in `backup-recipients.txt`) and **it has not been done**. Also: 26
+plaintext archives linger until retention clears them; 27 a broken recipients file stops the night's
+backup for every `enc` folder; 28 the release-tag step is documented but **zero tags exist on the
+remote** across 103 commits (harmless — the deploy guard compares the commit, not a tag — so it
+costs traceability only); 29 restore drills now have real household side effects, and the orga
+rebuild drill handles its own by dropping the throwaway VM's container egress with nftables before
+Docker is installed, so a restored family planner cannot push reminders or sync calendars.
+
+**Bearing on this agent:** the [[Hermes VM]]'s nightly image is now `enc`, so the documented
+`qmrestore` straight off the NAS no longer works — an encrypted image must first come back to pve's
+disk via `image-fetch.sh`, which needs the identity. Only the **two plaintext days on pve's own
+disk** are restorable without Proton Pass. The vault's own git remote remains the reason this
+agent's knowledge does not depend on the image.
+
+**Deployed on the repo's testimony, not a probe.** Every rung's commit body states its drill passed
+and that live nodes already held the store's values. None of it is checkable from this VM — the
+archives, the hook and the identity live on pve, the nodes and the control machine, and this clone
+has no SSH key to any of them. Recorded as attested-in-git, explicitly weaker than the live ntfy
+health probe of 2026-12-11.
+
+Pages touched: [[Home lab secret management]] (new), [[Home lab backup encryption]] (new),
+[[Home lab repository]] (new SHA, counts, changes-since table, secret-scan note, the tag drift),
+[[Home lab]] (secrets section rewritten, encryption added to backups, the NAS finding's new
+sibling), [[Home lab decisions]] (two new decisions), [[Home lab open questions]] (23 closed, 25-29
+added, finding 1 cross-referenced, two new questions for Keven), [[Hermes VM]] (image encryption and
+what it does to recovery), [[Media VM]] (jellyfin-plugins, all 14 archives enc, checklist shortened),
+[[Yuvomi]] (the database key's move, the compare-only handling), [[ntfy]] (PVE config converged,
+`lab-updates`, storage fill check, finding 23 struck through), `index.md`.

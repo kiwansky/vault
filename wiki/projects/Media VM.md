@@ -2,7 +2,7 @@
 title: Media VM
 type: project
 created: 2026-12-04
-updated: 2026-12-11
+updated: 2026-12-18
 tags: [home-lab, media, docker, jellyfin, immich, traefik, smb]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -94,10 +94,28 @@ configs with no in-app restore, the Immich database dump, and a trigger for Jell
 Jellyfin, Sonarr, Radarr and Prowlarr write their own archives to the NAS.
 
 `restore.sh` is **narrow by design** — it covers only the services with no in-app restore. The
-rest of recovery is a human checklist: Jellyfin's DB, the *arr backups, the Enhanced plugin, the
-Jellyfin API key into `/etc/media-backup.env`, `vpn.conf`, and confirming Immich's in-app Database
-Dump stays off. Consequence worth knowing: **a rebuild that stops after `configure.yml` looks
-successful while Jellyfin and the *arr apps sit on empty databases.**
+rest of recovery is a human checklist: Jellyfin's DB, the *arr backups, `vpn.conf`, and confirming
+Immich's in-app Database Dump stays off. Consequence worth knowing: **a rebuild that stops after
+`configure.yml` looks successful while Jellyfin and the *arr apps sit on empty databases.**
+
+Two items left that checklist over 2026-12-11 → 12-18: the **Jellyfin API key** now arrives from
+Proton Pass into `/etc/media-backup.env` automatically ([[Home lab secret management]]), and **every
+Jellyfin plugin's settings are backed up** rather than only the Enhanced plugin's (`df6ee9c`) — the
+new `jellyfin-plugins` step archives the whole `plugins/configurations` folder, excluding the plugin
+binaries and the Enhanced cdn-cache, and `restore.sh` falls back to the last `jellyfin-enhanced`
+archive until a new one exists. That closes [[Home lab open questions]] 23 with the fix this vault
+recommended, and it means a rebuilt node comes back with its Jellyfin notifications intact.
+
+### All fourteen archives are encrypted (2026-12-18)
+
+Every archive this node ships is `enc` — `stack`, `vpn`, `seerr`, `jellyfin`, `jellyfin-plugins`,
+`postgres`, `immich`, `traefik`, `autopulse`, and the five *arr/SABnzbd zips. The plaintext is built
+on the node's own disk and never reaches the share, and the applications' own backups now write
+locally rather than straight to the NAS so the script can ship them by mode. Two operational details:
+`backup.sh` **fails when an application stopped** (checked by file times on the node, since setting
+a file's time on the share has no effect), and `restore.sh` places the newest backup where each
+application's own restore page expects it. Restoring any of it needs the age identity from the
+control machine — see [[Home lab backup encryption]].
 
 ## Monitoring
 
@@ -120,7 +138,9 @@ Sonarr/Radarr/Prowlarr (*Settings → Connect*), Bazarr (Apprise `ntfys://`), Se
 agent) and Jellyfin (Webhook plugin) to `lab-media` on 2026-12-11. That is deliberately not
 `lab-alerts`: application chatter must not bury an infrastructure failure. **None of it is
 Ansible-managed** — it lives in each app's own database or config, so it is unmanaged state with no
-test, and the Jellyfin half is in no backup at all ([[Home lab open questions]] 23–24).
+test ([[Home lab open questions]] 24). The Jellyfin half **was** in no backup at all; since
+2026-12-18 the `jellyfin-plugins` step covers it, so of the senders on this node only the *arr and
+Seerr ones still depend on the hand restore of their own databases.
 
 ## Fragilities
 
@@ -159,4 +179,5 @@ Worth mirroring into this vault before it is forgotten ([[Home lab open question
 
 ## See also
 
-[[Home lab]] · [[Home lab decisions]] · [[Home lab open questions]] · [[Home lab repository]]
+[[Home lab]] · [[Home lab decisions]] · [[Home lab secret management]] ·
+[[Home lab backup encryption]] · [[Home lab open questions]] · [[Home lab repository]]
