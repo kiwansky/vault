@@ -4943,3 +4943,35 @@ Regression-checked: `report`, `amend --series weight --dry-run`, and dashboard `
 `html` all still exit 0. No existing row shape changed, so no renderer could meet a value it was
 not written for.
 Files: `/workspace/tools/training.py`, `/workspace/tools/yuvomi_health.py` (not a git repo).
+
+## [2026-12-18] decision | Progress photos live in Immich, not in the vault repo
+
+Keven's answer to the storage question opened 2026-12-17 when he decided to take monthly progress
+photos. His phone already syncs its camera roll to Immich on the media VM, so the photo series
+needs no new habit, no new directory and no per-month decision.
+
+THE RULE: the vault records the date, the protocol actually used, and the ORIGINAL FILENAMES
+(Immich searches on those). No image bytes, no thumbnails, no copies. Same split the vault already
+runs with Yuvomi - the external system owns the artefact, the vault owns the reasoning about it.
+
+WHY NOT raw/assets/: `raw/` is immutable by rule and git history cannot be pruned after a push, so
+committing a recurring, permanent body series would have been irreversible and would land on every
+clone (phones, laptops). This was never a privacy question - the repo is private and the schema
+allows sensitive content - it was a permanence question, and Immich removes it entirely.
+
+FIRST SET LOGGED 2026-12-18, 08:23-08:24 (EXIF checked, not assumed - all eight within 65 s),
+bodyweight 81.2 kg the same morning. Files IMG_20261218_082300190.jpg .. IMG_20261218_082405444.jpg.
+
+THE EXECUTED PROTOCOL IS WIDER THAN THE WRITTEN ONE AND THE WIDER ONE IS NOW THE STANDARD: four
+angles (front, both sides, back) in two states (relaxed and braced), i.e. eight shots, against the
+three relaxed shots specified 2026-12-17. Braced shots do not measure body composition - a flexed
+photo measures the flex - but they are reproducible, so they are kept as a SECOND, SEPARATE
+series. Compare relaxed to relaxed and braced to braced, never across the two.
+
+NEW OPEN QUESTION, stated rather than left to be discovered: this agent CANNOT SEE the photos.
+Immich answers from the Hermes VM (https://immich.iwansky.dev, v3.4.2, /api/server/version
+verified 2026-12-18) but every data endpoint is authenticated and no API key exists. So the
+month-to-month comparison - the entire point of the series - and even confirming a set synced are
+his to do by eye until a read-scoped key lands in $HERMES_HOME/.env. No key goes in the vault.
+
+Files: `areas/Fitness and health.md`.

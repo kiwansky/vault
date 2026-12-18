@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -408,11 +408,37 @@ this is where a photo series normally fails:
 - **Compare across months, never across weeks**, and alongside the waist number rather than
   instead of it.
 
-**Where the files live is still open — his decision, see Open questions.** The vault already holds
-equipment photos in `raw/assets/`, but those are one-off reference shots; a monthly body series is
-recurring and permanent, and `raw/` is immutable by rule while git history cannot be pruned after
-a push. That is a storage question, not a privacy one — the repo is private and the schema allows
-sensitive content.
+**The files live in Immich on the [[Media VM]], and the vault holds no copy** (Keven, 2026-12-18, closing the
+question opened the day before). His phone syncs the camera roll there automatically, so the
+series needs no new habit and no new storage decision each month. This is the same split the
+vault already runs with [[Yuvomi]]: the external system owns the artefact, the vault owns the
+reasoning about it. It also settles what the storage question was really about — `raw/` is
+immutable by rule and git history cannot be pruned after a push, so a recurring, permanent body
+series committed to the repo would have been irreversible and would land on every clone.
+
+The vault therefore records, per set: the date, the protocol actually used, and the **original
+filenames**, which Immich searches on. Nothing else — no image bytes, no thumbnails.
+
+**This agent cannot currently see the photos.** Immich is reachable from the Hermes VM
+(`https://immich.iwansky.dev`, v3.4.2, verified 2026-12-18) but every data endpoint is
+authenticated and no API key exists for it. Consequence to state rather than discover: the
+month-to-month comparison, which is the entire point of the series, is **his to make by eye**
+until a read key is provisioned — and so is confirming that a set actually synced. A key in
+`$HERMES_HOME/.env` would change that; it is not in the vault and never will be.
+
+#### The first set — 2026-12-18 (baseline)
+
+Taken 08:23–08:24, bathroom, bodyweight **81.2 kg** the same morning. Files
+`IMG_20261218_082300190.jpg` … `IMG_20261218_082405444.jpg` (eight, in timestamp order).
+
+**The executed protocol is wider than the one written above and the wider one is now the
+standard**: **four angles — front, both sides, back — in two states, relaxed and braced**, rather
+than three relaxed shots. Braced photos are not a measurement of body composition (a flexed photo
+measures the flex), but they are reproducible and they show where shape changed, so they are worth
+keeping as a second, separate series. **Compare relaxed against relaxed and braced against
+braced, never across the two**, and read both alongside the waist number.
+
+Next set due **2027-01-18**, same place, same light, morning before eating or drinking.
 
 ### Hydration tracking — started 2026-12-07
 
@@ -437,20 +463,18 @@ beverage target with the food contribution already subtracted.
 
 ## Open questions
 
-- **Where do the monthly progress photos get stored?** Opened 2026-12-17 when he decided to take
-  them. `raw/assets/` is the established home for equipment photos, but those are one-off
-  reference shots while this is a recurring body series: `raw/` is immutable by rule, and git
-  history cannot be pruned once pushed, so the decision is effectively permanent. The alternative
-  is a directory on this VM outside the repo, referenced from the vault but not committed. **Not
-  a privacy question** — the repo is private and the schema allows sensitive content — but a
-  storage one, and his to make before the first set of photos is taken.
+- **Should this agent get an Immich read key?** Opened 2026-12-18 with the storage answer. Without
+  one it cannot see the progress photos at all, so it can neither compare a month against the last
+  nor confirm a set synced — both fall to him. A read-scoped key in `$HERMES_HOME/.env` closes it;
+  the cost is one more credential on this VM.
 - Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the
   2026-12-04 journal prompt about the cessation willingly, so asking is evidently not unwelcome —
   but whether he wants the dated milestones surfaced is still unconfirmed.)
 
 Answered since, kept here only as a record of what closed: whether gym progress should be tracked
-in the vault at all (yes — tracking built 2026-12-04) and whether a baseline was worth recording
-(yes — protocol in [[Training plan]], half captured 2026-12-05).
+in the vault at all (yes — tracking built 2026-12-04), whether a baseline was worth recording
+(yes — protocol in [[Training plan]], half captured 2026-12-05), and where the monthly progress
+photos are stored (Immich, not the repo — 2026-12-18).
 
 ## See also
 
