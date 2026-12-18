@@ -5004,3 +5004,16 @@ different facts, and only the second is what a comparison reads - so a set's cou
 against the ALBUM, never the library.
 
 Files: `areas/Fitness and health.md`.
+
+## [2026-12-18] note | First photo set complete in the album: 8 of 8
+
+Keven added `IMG_20261218_082341003.jpg` (front braced) to `Body Progression` after it was
+reported missing. Verified by reading the album back, not from his report: `assetCount` 8 and all
+eight ids returned by `POST /search/metadata` with `albumIds`. The baseline set is complete and
+the open question raised a few hours earlier is closed.
+
+The rule it produced stays: a set's count is checked against the ALBUM, never the library,
+because "it synced" and "it is in the album" are different facts and only the second is what a
+comparison reads.
+
+Files: `areas/Fitness and health.md`.

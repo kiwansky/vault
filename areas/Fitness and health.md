@@ -439,13 +439,12 @@ offered and not taken. Worth knowing before anything is automated against this k
 Taken 08:23–08:24, bathroom, bodyweight **81.2 kg** the same morning. Files
 `IMG_20261218_082300190.jpg` … `IMG_20261218_082405444.jpg` (eight, in timestamp order).
 
-**Seven of the eight are in the album; `IMG_20261218_082341003.jpg` (08:23:42) is not.** It is in
-the library, so it synced — it was simply not added. By timestamp order that is the **fifth
-shot, front braced**, which is the braced angle with the most to say. Left as found rather than
-fixed: adding an asset to an album is a write, and the album is his record. The general point for
-every later set is that **"it synced" and "it is in the album" are different facts**, and only the
-second one is what a comparison reads — so each set gets its count checked against the album, not
-against the library.
+**All eight are in the album** (confirmed by a read on 2026-12-18 after he added the last one;
+`assetCount` 8). Seven were there initially — `IMG_20261218_082341003.jpg` (08:23:42, fifth by
+timestamp, front braced) had synced to the library but was never added to the album, and he added
+it once told. The transferable point stands regardless: **"it synced" and "it is in the album" are
+different facts**, and only the second is what a comparison reads — so each set's count is checked
+against the album, never the library.
 
 **The executed protocol is wider than the one written above and the wider one is now the
 standard**: **four angles — front, both sides, back — in two states, relaxed and braced**, rather
@@ -479,9 +478,6 @@ beverage target with the food contribution already subtracted.
 
 ## Open questions
 
-- **Is the eighth shot of a set meant to be in the album, and should this agent add it?** The
-  2026-12-18 set is in the album seven of eight. Adding one is a one-call write, but the album is
-  his record and nothing says the omission was accidental.
 - Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the
   2026-12-04 journal prompt about the cessation willingly, so asking is evidently not unwelcome —
   but whether he wants the dated milestones surfaced is still unconfirmed.)
