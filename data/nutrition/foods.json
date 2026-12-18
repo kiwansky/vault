@@ -1807,6 +1807,32 @@
       "fiber_g": 0.0,
       "source": "Manufacturer label figures as transcribed by Fddb 'Coca-Cola, Original Taste', read 2026-12-13: 42 kcal (176 kJ), 0 g protein, 0 g fat, 10.6 g carbohydrate of which 10.6 g sugar, 0 g fibre, 0 g salt, plus 8 mg caffeine and 91 % water. Corroborated at 42 kcal / 10.6 g by myfoodfact.de (17 Oct 2026, stated as from the pack) and at 42 kcal / 10.5 g by wikifit, so the sugar figure spreads only 10.5-10.6 g.",
       "note": "ALL OF ITS CARBOHYDRATE IS FREE SUGAR - the figure WHO's <10 % of energy guideline actually addresses, unlike the lactose in cream or the sugar in fruit. On a 2500 kcal day the whole guideline is ~62 g, which a single 0.4 l glass spends two thirds of. ZERO AND LIGHT VARIANTS ARE A DIFFERENT PRODUCT at near-zero energy and sugar, and must never be substituted for this row: always settle which one before logging. Counts 1:1 for hydration (registry key `softdrink`, measured by Maughan 2016), so a cola is both a nutrition row and a fluid row and neither is a double count."
+    },
+    "yfood vegan vanilla": {
+      "name": "yfood This Is Food Vegan Vanilla (500 ml bottle)",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "yfood",
+        "yfood vanilla",
+        "yfood vegan",
+        "yfood trinkmahlzeit",
+        "this is food vegan vanilla"
+      ],
+      "typical_serving": "500 ml sealed bottle = 500 kcal, 28 g protein, 28 g fat, 29 g carbs, 13 g fibre, 1.3 g salt. A sealed single unit, so the volume is a package declaration and never an estimate.",
+      "energy_kcal": 100,
+      "fat_g": 5.6,
+      "saturated_fat_g": 0.46,
+      "carbs_g": 5.8,
+      "sugar_g": 0.3,
+      "protein_g": 5.6,
+      "salt_g": 0.26,
+      "fiber_g": 2.6,
+      "source": "Manufacturer declaration as transcribed by Open Food Facts, barcode 4260556632490 ('This is Food Vegan Vanilla 500 ml'), read 2026-12-18 via the v2 API: per 100 ml 418 kJ / 100 kcal, fat 5.6 g of which 0.46 g saturated, carbohydrate 5.8 g of which 0.3 g sugar, fibre 2.6 g, protein 5.6 g, salt 0.2555 g. Corroborated by yfood's own product page (yfood.com/products/drink-vegan-vanilla), which states per 500 ml bottle 28 g protein, 28 g fat, 29 g carbohydrate and 13 g fibre - exactly 5.6 / 5.6 / 5.8 / 2.6 per 100 ml - and by the Amazon.de listing title 'mit 28 g Protein'.",
+      "note": "Soy-protein based, declared vegan on the pack. BEWARE A SECOND SET OF FIGURES: retailer olial.de lists 100 kcal, 4.8 g fat, 8.1 g carbs, 5.3 g protein and 0.21 g salt per 100 ml for the same name - a different (likely older) formulation. The three sources above agree with each other, so they are what this entry uses; if a bottle's front badge says anything other than 28 g protein, read the bottle instead of reusing this row. Flavours across the yfood line differ - these figures are Vegan Vanilla only. HYDRATION: logged under the registry's 'shake' factor of 1.0, same conservative plant-base reasoning as his pea-protein shakes, even though 500 kcal in 500 ml is exactly the energy density that dairy's measured 1.50 is attributed to."
     }
   },
   "recipes": {
