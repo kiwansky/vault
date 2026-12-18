@@ -5087,3 +5087,17 @@ added, finding 1 cross-referenced, two new questions for Keven), [[Hermes VM]] (
 what it does to recovery), [[Media VM]] (jellyfin-plugins, all 14 archives enc, checklist shortened),
 [[Yuvomi]] (the database key's move, the compare-only handling), [[ntfy]] (PVE config converged,
 `lab-updates`, storage fill check, finding 23 struck through), `index.md`.
+
+## [2026-12-18] query | Self-hosted YouTube frontends for the home lab
+Filed [[Self-hosted YouTube frontends for the home lab]]; linked from index.md and [[Media VM]].
+Keven asked for the options and their trade-offs so he can decide; nothing is decided. Findings:
+Invidious + its now-mandatory `invidious-companion` is the only maintained live frontend (dated
+SHA tags on quay, so pinnable), at the cost of a documented hourly restart and a companion that
+ships as rolling master. Piped is ruled out — Piped-Backend's last commit is 2026-05-29 and the
+NewPipeExtractor fix PR #895 has been open since October. ViewTube has had no release since
+2024-08-27; Hyperpipe is archived. The archiver class (Pinchflat-NGX, Tube Archivist, TubeSync)
+fits the existing Jellyfin stack better and survives extraction breaking, because the files remain.
+Measured the gate rather than assuming it: an anonymous watch-page request from the hermes VM over
+the household's residential line returned playabilityStatus OK with direct googlevideo URLs, so the
+IP is not blacklisted today — one request, not proof of a loaded instance. Three open questions
+carried on the page, the first being which of the three wants is actually his.

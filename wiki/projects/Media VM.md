@@ -180,4 +180,6 @@ Worth mirroring into this vault before it is forgotten ([[Home lab open question
 ## See also
 
 [[Home lab]] · [[Home lab decisions]] · [[Home lab secret management]] ·
-[[Home lab backup encryption]] · [[Home lab open questions]] · [[Home lab repository]]
+[[Home lab backup encryption]] · [[Home lab open questions]] · [[Home lab repository]] ·
+[[Self-hosted YouTube frontends for the home lab]] — candidate additions to this node, assessed
+2026-12-18, nothing decided.
