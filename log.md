@@ -5455,3 +5455,43 @@ it corroborates rather than corrects.
 **inherited 30 g scoop** — he named the product and the 600 ml base but no powder amount — so it is
 `estimated` rather than `tracked`. Day closes at **172 g, 2.10 g/kg**: above the 1.6–2.0 band but
 inside its CI.
+
+## [2026-12-20] decision | Material Design 3 is the vault dashboard's design system
+
+Keven asked for a UX and design pass on the dashboard **following Material Design as the
+guideline**. M3 (Material You) now governs it, dark scheme only, replacing the ad-hoc styling
+rather than sitting beside it. Full account on [[Vault dashboard]]; the parts worth having here:
+
+**The duplication is gone, which is the structural half.** `vaultdash/static/app.css` and
+`dashboard.py` both defined `body`, `.card`, `.stat` and the table rules, under a comment asking
+whoever edited one to keep the other in step. The stylesheet is now `tokens.css` (every M3
+token), `base.css` (the components both surfaces share) and `shell.css` (app bar, navigation,
+overview, journal); `assets.py` serves the three concatenated as `/static/app.css`, and
+`dashboard.py` reads the first two off disk for its inlined and standalone output. One definition
+of a colour, and no instruction to remember. `charts.py` lost its own palette too.
+
+**Two token decisions.** M3 has no success or warning role, and this dashboard uses colour as a
+*verdict* where that is load-bearing (the four nutrient states, the progression prescription, the
+owed/met banners), so those are `--md-ext-*` with M3's own container/on-container structure — what
+the spec prescribes for custom colours. And no icon font: the CSP has no `font-src` and the
+service takes no dependencies, so icons are Material Symbols paths, inline SVG or `data:` URLs
+used as CSS masks.
+
+**The changes that were UX rather than paint**: a navigation bar at the bottom of a compact
+window (the destinations are navigation items, *not* tabs — the Health page has its own tab row);
+the overview's fixed 128px label column replaced by stacked list items, which is what was wrapping
+"Strength this week" onto two lines beside its own value; sentence case throughout, since the M3
+typescale has no all-caps style; 40dp calendar cells and navigation items, 48dp tabs and
+expanders; M3 switches in place of 13px checkboxes; meaning carried by surface rather than by a
+coloured left stripe; a skip link, one focus-ring treatment and `prefers-reduced-motion`.
+
+**Verified, not assumed:** all three pages at 1280 and 390px, the standalone file from
+`dashboard.py html`, the CSS-only tabs **with JavaScript disabled**, the charts (the risk there
+was whether `var()` resolves in SVG presentation attributes — it does), the journal filters, and
+23 colour pairs against WCAG, all passing AA with the lowest at 5.41:1. **The auth gate table on
+the project page was re-run and is unchanged.** Not verified: anything on his actual phone, only
+a 390px viewport.
+
+**Found in passing, not fixed:** `mdlite.py` renders no Markdown tables, so the training tables
+inside the 2026-12-07 journal entry show as raw pipes. Filed as an open question on the project
+page.

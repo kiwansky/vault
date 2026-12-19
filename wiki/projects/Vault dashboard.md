@@ -2,7 +2,7 @@
 title: Vault dashboard
 type: project
 created: 2026-12-06
-updated: 2026-12-15
+updated: 2026-12-20
 tags: [vault, dashboard, tooling, hermes]
 confidence: high
 ---
@@ -238,6 +238,79 @@ enforced *in the application*, failing closed, rather than as a proxy middleware
 this true by construction instead of by vigilance. A missing Traefik middleware cannot expose this
 service, because Traefik was never what was protecting it.
 
+## Material Design 3 as the design system — 2026-12-20
+
+Keven asked for a UX and design pass with **Material Design as the guideline**. The result is M3
+(Material You), dark scheme only, and it replaced the dashboard's ad-hoc styling rather than
+sitting beside it.
+
+### The structural half: one definition of a colour, enforced by the build
+
+The stylesheet is now three layers under `vaultdash/static/`:
+
+| File | Holds | Read by |
+|---|---|---|
+| `tokens.css` | every M3 system token: colour roles, typescale, shape, elevation, state-layer opacities, motion, the icon data URLs | both |
+| `base.css` | the components the shell and the Health page share: body, headings, cards, metric tiles, tables, chips, banners | both |
+| `shell.css` | app bar, navigation, overview, journal | the web shell only |
+
+`assets.py` serves `/static/app.css` as the three concatenated, hashed together, and `dashboard.py`
+reads the first two off disk for its inlined and standalone output. **That removes a duplication
+the old code carried as a comment** — `app.css` and `dashboard.py` both defined `body`, `.card`,
+`.stat` and the table rules, under instructions to "keep the two in step". There is now one
+definition of a colour and no instruction to remember. `charts.py` lost its own palette too.
+
+Two decisions inside the tokens are worth keeping:
+
+- **Extended roles for success and warning.** M3 defines no positive or cautionary role, and this
+  dashboard uses colour as a *verdict* in several places where that is load-bearing — the four
+  nutrient states, the progression prescription, the owed/met banners. They are `--md-ext-*` with
+  M3's own container/on-container structure, which is what the spec prescribes for custom colours.
+- **No icon font and no webfont.** The CSP has no `font-src`, and the service takes no
+  dependencies. Icons are Material Symbols paths: inline SVG for navigation, and `data:` URLs used
+  as CSS masks (so they take `currentColor`) for the search, check and chevron glyphs. Roboto is
+  requested by name and falls back to the platform face where it is absent.
+
+### The UX half, and why each change was made rather than painted
+
+- **A navigation bar at the bottom on compact windows.** Three destinations, M3's pattern, and
+  where a thumb is — the dashboard is read on his phone. The destinations are *navigation items*
+  and deliberately **not tabs**: the Health page has its own tab row, and two stacked tab bars make
+  "which level does this switch?" unanswerable.
+- **The overview cards' fixed 128px label column is gone.** It wrapped every long label onto two
+  lines while the value hung beside it ("Strength this week"). Facts are now M3 list items — label,
+  figure, supporting line, stacked.
+- **Sentence case throughout.** The M3 typescale has no all-caps style, and the small uppercase
+  labels both shouted and caused that wrapping.
+- **Targets and density.** Calendar cells 40dp, navigation items 40dp, tabs and expanders 48dp;
+  the two journal toggles became M3 switches instead of 13px checkboxes, and the search field an
+  M3 search bar. Metric grids use `auto-fit`, so a short row stretches instead of leaving a hole.
+- **Meaning carried by surface, not by a stripe.** A day with an entry of his is a filled card and
+  one without is outlined; a compound lift is filled, an accessory outlined, an unassigned slot
+  dashed. The coloured left borders are gone. The data chips became *outlined* for the same
+  reason: four filled green chips outweighed the entry they sat above.
+- **Accessibility.** A skip link, one focus-ring treatment, `prefers-reduced-motion`, and the
+  selected states never rest on colour alone (the filter chip grows a checkmark, the open tab
+  gets M3's 3dp indicator as well as the colour change).
+
+### What was checked, and what was not
+
+Checked on a throwaway instance with a test credential, then on the live service:
+
+- All three pages at 1280px and at 390px; the navigation bar's active indicator was wrong on the
+  first pass (it filled the whole item) and was fixed.
+- `dashboard.py html` still writes a self-contained file, carrying the same tokens.
+- **The CSS-only tabs still switch with JavaScript disabled**, and the charts render — `var()`
+  resolves in SVG presentation attributes, which was the risk in moving `charts.py` to tokens.
+- The journal filters: a selected person chip, a switched-on toggle, and the live count.
+- **The auth gate table above was re-run and is unchanged** — every path still 303s to `/login`,
+  `/healthz` is still the only open one.
+- 23 foreground/background pairs computed against WCAG: all pass AA, the lowest at 5.41:1.
+
+Not checked: **nothing was looked at on his actual phone**, only at a 390px viewport. And the
+scheme is **dark only**, as before — a light scheme would mean a second set of surfaces, charts
+and verdict colours to test rather than a free switch, so it was left out deliberately.
+
 ## Open questions
 
 - Should `hermes.iwansky.dev/vault` be retired now that the DNS name is deployed, or kept as a
@@ -245,6 +318,11 @@ service, because Traefik was never what was protecting it.
   indirection and `Vary: *` to come out of the application, since both exist only to survive the
   WebUI's service worker on that shared origin.
 - Which section comes next?
+- Is a light scheme wanted? The tokens now make it a contained change — one more block of colour
+  roles — but every surface, chart and verdict colour would need checking in it.
+- **`mdlite.py` does not render Markdown tables**, which showed up in the redesign pass: the
+  training tables inside the 2026-12-07 journal entry display as raw pipe characters. A rendering
+  gap, not a design one, and unrelated to this change.
 
 ## See also
 
