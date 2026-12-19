@@ -5219,3 +5219,35 @@ when he drank. Worth naming before a later session reads it as an afternoon with
 distribution statistics on this day describe the reporting.
 
 Day stands at 80 g against 131–164 g, and 750 ml against 2000–2500 ml.
+
+## [2026-12-19] journal | Kitchen tidied and cleaned; cooking moved to tomorrow
+
+Created `journal/2026-12-19.md` — the day had no file yet. Two tasks ticked in Yuvomi on his word:
+`Küche aufräumen` (61) and `Küche putzen` (62), completion ids 49 and 50, both 15:47 UTC. **Two
+tasks rather than one** because the chore registry and the board both treat tidying and cleaning the
+kitchen as separate jobs, and `data/chores/activities.json` exists precisely so those two are not
+merged by their near-identical titles.
+
+**No duration row was written.** He reported both as done with no times, and `Tidy the kitchen` and
+`Clean the kitchen` still stand at **zero observations**, so the planner cannot price a Saturday
+from them. An invented figure would be worse than the gap; one rough number from him would be the
+first data point for each.
+
+**Nothing in Yuvomi recorded cooking today, so nothing was re-dated.** The board holds no open
+`Kochen` task (the last are 43 on 12-12 and 55 on 12-17, both done) and the meal plan's entries stop
+at 2026-12-18 — the weeks of 12-21 onward are empty. So the postponement he reported is a statement
+about his plans, not a record that moved. No task or meal-plan entry was created for tomorrow: the
+dish is unknown, and creating one would put a record in the system of record the household never
+entered.
+
+**Pizza is a plan, not an intake** — Fabi's suggestion is recorded in his entry and nothing was
+logged. It becomes a nutrition row only once he reports eating it, and then the operator's own
+current menu is the record to resolve it against, not an aggregator's copy.
+
+**Id space probed, not just listed:** 54 ids answer the archived listing and the 13 gaps (18–27,
+65–67) are genuinely absent on a direct `GET /tasks/<id>`, so "no cooking task exists" rests on the
+whole id space rather than on a filtered view.
+
+**The completion dedup state file does not exist** — no pass has ever run, and absent is not empty.
+Ids 49–50 reached the journal by hand today; a future pass resumes after 50 and must not bulk-import
+41–48 into days already written.
