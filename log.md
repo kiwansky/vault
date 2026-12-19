@@ -5251,3 +5251,36 @@ whole id space rather than on a filtered view.
 **The completion dedup state file does not exist** — no pass has ever run, and absent is not empty.
 Ids 49–50 reached the journal by hand today; a future pass resumes after 50 and must not bulk-import
 41–48 into days already written.
+
+## [2026-12-19] note | The week's meals planned in Yuvomi on his instruction
+
+He named the dishes, so the plan written off as "nothing to re-date" an hour earlier was carried
+forward instead. Three meal-plan entries, all `lunch`, all cooked by him, every one read back by
+`GET`:
+
+| id | date | title | recipe |
+|---|---|---|---|
+| 12 | 2026-12-20 | Veganes Cordon Bleu mit Spätzle in Champignon-Rahmsauce | — |
+| 13 | 2026-12-22 | Indisches Butter Chicken | 8 |
+| 14 | 2026-12-23 | Indisches Butter Chicken | 8 |
+
+Plus two `Kochen` tasks: **65** due 12-20 and **66** due 12-21, the latter carrying
+*"Butter Chicken (Rezept 8) vorkochen — wird ab Dienstag mittags gegessen"* in its description.
+That field was re-read on the record rather than trusted from the creation response, since a
+description is exactly the kind of field this API has silently dropped before.
+
+**Three questions were put to him instead of inferred, because each one decides a record.** The
+span of "ab Dienstag" (he chose two days, matching the 12-17/12-18 cook); the meal type (`lunch`,
+as every earlier entry — the postponed cook is an *evening* job but the eating is midday); and
+whether Monday's precooking earns its own task. Recipe 8's four servings are consistent with two
+lunches but do not fix the span on their own, which is why guessing it would have been a record the
+household never entered.
+
+**The Cordon Bleu entry deliberately carries no `recipe_id`** — Yuvomi holds seven recipes and none
+is a Cordon Bleu, so the entry is title-only. `data/nutrition/foods.json` has no entry for it or for
+Spätzle in a cream sauce either, so tomorrow's lunch will need a registry entry or a stated portion
+before it can be a row.
+
+**Pizza was written nowhere.** Fabi's suggestion is a plan, not an intake. If he eats it, the
+operator's own current menu is the record to resolve it against — not an aggregator's copy, which
+goes stale by years and omits whole dishes.
