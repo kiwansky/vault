@@ -5188,3 +5188,15 @@ line's own wording: the line names a thing rather than a product, and the Dr. Oe
 today's nutrition row rests on came from his explicit confirmation on 2026-12-16, not from the
 record. The next tub is a fresh batch, so that identity chain is broken and the brand is an open
 question again when it is restocked.
+
+## [2026-12-19] fix | The pending hydration-note amend landed
+
+He authorised it, so the 11:33 coffee's hydration note no longer says that no vly was assumed: it
+now records his 11:40 confirmation, points at the `coffee` meal row carrying the nutrients, and
+states that the component was his and the 40 ml pour is still mine. The two rows of that one intake
+agree again.
+
+**No figure moved, and the note says so explicitly** — the vly is inside the 250 ml rather than on
+top of it, so volume, factor and the `guessed` confidence all stand as first written. `amend`
+printed an unchanged before/after diff for exactly that reason; `git diff --numstat` shows 1/1 on
+`hydration.csv` and the file still holds 46 rows.
