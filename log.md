@@ -5284,3 +5284,41 @@ before it can be a row.
 **Pizza was written nowhere.** Fabi's suggestion is a plan, not an intake. If he eats it, the
 operator's own current menu is the record to resolve it against — not an aggregator's copy, which
 goes stale by years and omits whole dishes.
+
+## [2026-12-19] note | Cordon Bleu written up as recipe 9, brand-free on his instruction
+
+He asked for a recipe with ingredients and instructions, scaled to 2 portions, naming the products
+he intends to use. **Mid-research he said to leave the brands out** so the recipe works with
+whatever vegan Cordon Bleu and chilled Spätzle are on the shelf — so the product lookup was dropped
+from the recipe and the ingredients read generically.
+
+Recipe **9**, 2 servings, `meal_types: [lunch, dinner]`, 10 ingredients, method in `notes` (7 steps,
+1753 of 5000 characters). **Yuvomi's recipe schema has no instructions field** — `title`, `notes`,
+`recipe_url`, `meal_types`, `image_data`, `servings`, `ingredients` and nothing else — so steps go
+in `notes`, which is the only place they can live. Every existing recipe carries `notes: null` and
+links a source URL instead, so this is the first recipe in the household's store with its method
+written out.
+
+The Cordon Bleu ingredient is filed under **Fleisch & Fisch**, following the household's own habit:
+this morning established that their generic `Salami` and `Geflügelaufschnitt` pantry lines under
+that category *are* vegan products.
+
+**Plan reshaped in the same turn:** entry 12 moved 12-20 `lunch` → `dinner` and linked to recipe 9,
+and a new entry **15** added for 12-21 `lunch`, noted as leftovers. That note is an inference with a
+record behind it — no second `Kochen` task exists for the dish, so Monday lunch is not a cook.
+
+**Two assumptions left in the recipe, both flagged to him** because he said he would correct it
+later. The *2 Stück (ca. 200 g)*: the 200 g pack size is confirmed by a retailer listing and the
+barcode record, but **no manufacturer page states the piece count**, and the barcode record's
+`serving_size` is exactly `100 g`, which is the labelling reference portion rather than a piece — so
+"2 pieces" is a plausible division, not a reading. And the sauce quantities are a household
+proportion, not something he gave.
+
+**The portion arithmetic does not close.** Two servings cover one meal for two people, while the
+plan has two occasions and one cook. Either Sunday runs at double, or an occasion feeds one. Not
+scaled, because he did not say.
+
+**Worth noting for tomorrow:** `foods.json` has no entry for either product, and a registry entry
+*needs* the brand the recipe deliberately drops, since composition is per SKU. The two artefacts
+pull in opposite directions by design — the recipe is about repeatability, the registry about
+identity.
