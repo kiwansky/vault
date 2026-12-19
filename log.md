@@ -5322,3 +5322,26 @@ scaled, because he did not say.
 *needs* the brand the recipe deliberately drops, since composition is per SKU. The two artefacts
 pull in opposite directions by design — the recipe is about repeatability, the registry about
 identity.
+
+## [2026-12-19] decision | Batch size lives on the meal entry, the recipe keeps its own serving unit
+
+He cooks the Cordon Bleu **once at 4 portions for both occasions**, and asked explicitly that the
+**recipe itself stay written for 2**. That resolves the open portion arithmetic from the note above,
+and it settles a general question worth keeping:
+
+**A recipe's `servings` is its unit of measure; the batch size is a property of the day it is
+cooked.** So the multiplier goes on the meal-plan entries — entry 12 now reads *"Einmal 4 Portionen
+gekocht, also doppeltes Rezept — die Hälfte davon ist Montag Mittag"*, entry 15 *"Reste vom
+Sonntagabend — aus dem 4-Portionen-Ansatz (doppeltes Rezept)"* — and **recipe 9 was not touched**
+(verified: `updated_at` still 16:01:12, `servings` 2, 10 ingredients). Scaling the recipe to 4 would
+have destroyed the unit that every later cook and every nutrition row is expressed in, and it would
+have made the planner's own portion count disagree with the next time he cooks it for two.
+
+This matches how `data/nutrition/foods.json` already treats recipes: entries are per recipe with a
+serving count, and a portion is a multiplier applied at read time. The Winter-Grain-Bowl is the
+precedent — a 2-serving recipe cooked as a double batch on 2026-12-15, where each portion is x0.5.
+
+**Consequence recorded now so Sunday is arithmetic rather than a fresh derivation:** the pot is
+**x2 of recipe 9**, one portion is **x0.5** of it, and Monday's row carries Sunday's figures over
+unchanged because it is the same batch. The portions logged then audit the stated yield of 4 as they
+accumulate.
