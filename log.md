@@ -5200,3 +5200,22 @@ agree again.
 top of it, so volume, factor and the `guessed` confidence all stand as first written. `amend`
 printed an unchanged before/after diff for exactly that reason; `git diff --numstat` shows 1/1 on
 `hydration.csv` and the file still holds 46 rows.
+
+## [2026-12-19] journal | Third coffee, and the five-hour gap is an artefact
+
+Reported at 16:40 as *Nochmal einen Kaffee mit Vly Barista* — both halves logged in one turn this
+time: the nutrients as a `coffee 2` meal row (0.8 g protein, 18 kcal, `estimated`) and the 250 ml on
+the hydration series. **He named the vly himself**, so unlike the 11:33 coffee the component was on
+the row from the start rather than being corrected onto it afterwards. The amount is still mine —
+40 ml is the registry's splash figure, 20–60 ml spans 0.4–1.2 g protein — which is what caps the row
+at `estimated` despite vly Barista being label-class.
+
+Labelled `coffee 2` because `coffee` already holds the 11:33 one. A separate occasion gets its own
+label rather than forcing the duplicate guard, so the two stay distinguishable in the day view.
+
+**The hydration report now prints "longest gap between drinks: ~5 h", and that is not an
+observation.** Both clocks are report times he never gave, so the gap measures when he messaged, not
+when he drank. Worth naming before a later session reads it as an afternoon without fluid: the
+distribution statistics on this day describe the reporting.
+
+Day stands at 80 g against 131–164 g, and 750 ml against 2000–2500 ml.
