@@ -5159,3 +5159,32 @@ nothing about this one, so it is deliberately absent rather than inherited from 
 he gave, so the day's distribution statistics inherit that assumption.
 
 Day stands at 78 g against a 131–164 g band, 500 ml of 2000–2500 ml. Day is not over.
+
+## [2026-12-19] correction | The second coffee did contain vly, and it needed its own row
+
+He confirmed at 11:40 that the 11:33 coffee had vly in it after all. The row had been logged
+without it on the standing rule that a habitual component he does not mention is absent — correct
+procedure, and the correction is what the rule is designed to make cheap.
+
+**It became its own `coffee` meal row rather than an addition to breakfast**, which is new in this
+series: every earlier vly-in-coffee (12-17, 12-18, today's breakfast, and the porridge rows before
+them) rode on the meal row of the meal it accompanied, but this coffee accompanied nothing. Folding
+it into the breakfast row would have recorded a component of a meal already finished and misdated
+the intake by 19 minutes. 0.8 g protein, 18 kcal.
+
+**Logged `estimated`, not `tracked`, although vly Barista is label-class:** he confirmed the
+*component*, not the *pour*. The 40 ml is the registry's splash figure and therefore mine — 20–60 ml
+spans 0.4–1.2 g protein — and an inherited amount costs a confidence class.
+
+**Still pending:** the matching hydration row's note still says no vly was assumed. The amend was
+composed but the approval prompt timed out, so it was not written and was not routed around. Two
+rows of one intake therefore disagree about whether the component existed until that lands.
+
+## [2026-12-19] note | Grießpudding on the shopping list
+
+Pantry batch 17 hit zero with today's tub, so on his word the item went to the **Haushalt** list
+(item 24, `Milchprodukte`, quantity 1), read back by GET. Deliberately generic, matching the pantry
+line's own wording: the line names a thing rather than a product, and the Dr. Oetker identity that
+today's nutrition row rests on came from his explicit confirmation on 2026-12-16, not from the
+record. The next tub is a fresh batch, so that identity chain is broken and the brand is an open
+question again when it is restocked.
