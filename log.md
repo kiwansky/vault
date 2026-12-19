@@ -5122,3 +5122,40 @@ logged with 35 g of salami from the start.
 **Caveat kept on the entry:** 5.83 g sits just *below* all three Fddb readings, so thickness
 probably varies within a pack. The arithmetic is to be re-run when the next pack empties rather
 than treating 5.83 g as exact.
+
+## [2026-12-19] correction | The generic 'Salami' pantry line IS his vegan cold cut
+
+Keven corrected a standing assumption at 11:33: the 70 g Hauchgenuss pack he emptied today **came
+off the pantry**. On 2026-12-16 he had said his vegan cold cuts are not in there, which is why the
+2026-12-16 and 2026-12-19 breakfast rows both recorded *no pantry decrement* and why the
+`Salami` line was flagged to him as a possible near-duplicate instead.
+
+**The rule that follows is broader than the one row:** the generic `Salami` (batch 3) and
+`Geflügelaufschnitt` (batch 4) lines sit under **Fleisch & Fisch**, which is how they were filed,
+not what they are — he is vegetarian and those lines are his Rügenwalder vegan cold cuts. A future
+report of either therefore *does* call for a decrement, and the meat category must not be read as
+evidence against it.
+
+Applied: batch 3 decremented **2 → 1**, read back by GET; the 2026-12-19 breakfast note's
+`NO PANTRY DECREMENT` paragraph replaced in place with the correction and the standing rule. The
+2026-12-16 rows are left as written — they record what was known then.
+
+## [2026-12-19] journal | Breakfast, two coffees and the last Grießpudding
+
+Logged to Yuvomi today, all on his report: bodyweight 81.2 kg; breakfast 48.2 g protein / 884 kcal
+(`guessed` — the hummus is his own recipe and its quantities are **still** not supplied, open since
+2026-12-12); a `snack` of the Dr. Oetker 400 g High Protein Grießpudding at 30 g `tracked`; and two
+coffees at 250 ml each on the hydration series.
+
+**The pudding's identity is carried, not restated.** He named only "High Protein Griespudding", and
+it is read as the Dr. Oetker tub he confirmed on 2026-12-16 because it comes off the same pantry
+line (batch 17) whose quantity has only gone **down** since — 3 → 2 → 1 → 0 with this row. No
+replenishment broke the chain. Set to **zero rather than deleted**: a zero line is what a shopping
+list is built from. If it was in fact the EDEKA 200 g cup, the row is 14 g rather than 30 g.
+
+**The second coffee carries no plant drink.** He named the vly in the breakfast coffee and said
+nothing about this one, so it is deliberately absent rather than inherited from the habit — a
+~40 ml splash would be 0.8 g protein and 18 kcal. Its clock (11:33) is the report time, not an hour
+he gave, so the day's distribution statistics inherit that assumption.
+
+Day stands at 78 g against a 131–164 g band, 500 ml of 2000–2500 ml. Day is not over.
