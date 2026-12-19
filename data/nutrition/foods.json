@@ -637,7 +637,7 @@
         "ruegenwalder kraeuter salami",
         "vegane kraeuter salami"
       ],
-      "typical_serving": "One slice = 7 g. The 70 g pack holds 10 slices, counted by Keven off the pack on 2026-12-18; Fddb's three user entries for this product give 6, 6.2 and 7 g per slice, so his count is what settles which applies - six slices are 42 g, not 36.",
+      "typical_serving": "One slice = 5.83 g (70 g / 12 slices), so six slices are 35 g. MEASURED BY EMPTYING THE PACK on 2026-12-19: he ate 6 slices on 2026-12-18 and 6 more on 2026-12-19, which finished that same 70 g pack, so it held 12 slices. That supersedes his own count of 10 slices off the pack on 2026-12-18, which had picked 7 g a slice - the audit rests on the declared net weight plus two portion counts of his, the count rested on counting stacked thin slices. The 2026-12-18 breakfast row was amended down 42 g -> 35 g accordingly. CAVEAT: 5.83 g sits just BELOW Fddb's three user entries for this product (6, 6.2 and 7 g per slice), so thickness probably varies within a pack - re-run the same arithmetic when the next pack empties rather than treating 5.83 g as exact.",
       "energy_kcal": 233,
       "fat_g": 8.0,
       "saturated_fat_g": 0.6,

@@ -5101,3 +5101,24 @@ Measured the gate rather than assuming it: an anonymous watch-page request from 
 the household's residential line returned playabilityStatus OK with direct googlevideo URLs, so the
 IP is not blacklisted today — one request, not proof of a loaded instance. Three open questions
 carried on the page, the first being which of the three wants is actually his.
+
+## [2026-12-19] correction | The Hauchgenuss Kräuter slice weight was measured by emptying the pack
+
+Keven reported six more slices of the Rügenwalder *Veganer Hauchgenuss Mediterrane Kräuter* at
+breakfast and added that the pack was now empty. With the six slices of 2026-12-18 that is **12
+slices out of a declared 70 g**, so one slice is **5.83 g**, not the 7 g the registry carried.
+
+The 7 g came from his own count of *10 slices in the pack* on 2026-12-18, which at the time settled
+which of Fddb's three contributor readings (6, 6.2, 7 g) applied. The consumption audit supersedes
+it: it rests on the pack's declared net weight plus two portion counts of his, where the count
+rested on counting stacked thin slices. The 12-18 reasoning is left standing in that row's note —
+it records what was known that day.
+
+Consequences, all applied today: `data/nutrition/foods.json` → `typical_serving` rewritten with the
+audit and its caveat; the **2026-12-18 breakfast row amended 58.2 g → 56.1 g protein** (salami
+42 g → 35 g), which leaves that day at 153 g, still inside its 131–164 g band; today's breakfast
+logged with 35 g of salami from the start.
+
+**Caveat kept on the entry:** 5.83 g sits just *below* all three Fddb readings, so thickness
+probably varies within a pack. The arithmetic is to be re-run when the next pack empties rather
+than treating 5.83 g as exact.
