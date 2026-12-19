@@ -5408,3 +5408,50 @@ than a fourth note.
 Files: `data/training/sessions.csv` (+19 rows), `data/training/plan.json` (B3 retired, A7 increment
 measured, ab crunch registry entry), `areas/Training plan.md`, `raw/assets/2026-12-19-ab-crunch-machine.jpg`.
 Cardio written to Yuvomi as five segments.
+
+## [2026-12-19] note | Domino's dinner modelled; two registry entries, and a finding about vegan cheese
+
+He ordered a **Cheesy-O Pasta** and a **Las Vega (Classic)**, both finished, nothing alongside.
+Logged as one `dinner` row: 56.3 g protein, 1556 kcal, 8.55 g salt, `guessed`.
+
+**Domino's Germany publishes allergens only** — their own Pflichtinformationen page carries a
+per-dish PDF for every item and a nutrition table for none of the pizzas or pastas (only for
+bought-in packaged desserts). So both dishes were modelled from components and registered under the
+operator's name: `dominos las vega` and `dominos cheesyo pasta`, both `reference` class.
+
+**The row is permanently guessed and no amend is offered.** Nothing was weighed and he confirmed the
+boxes are already discarded, so unlike an open portion question this one can never be settled — the
+figures stand as final rather than as improvable.
+
+**His own wording settled the two terms that usually dominate a restaurant row.** *Las Vega* is the
+**vegan** pizza and `las-vega.pdf` lists gluten, wheat, barley and soy but **no milk**, so the vegan
+cheese is Domino's declaration rather than an inference — and *Las VegaS*, one letter away on the
+menu, is the dairy-and-salami sibling. And **"Classic" is the SIZE at Domino's Germany**, ~25 cm
+(Medium 28, Large 32), not a crust type, so the pizza's area was fixed by his report.
+
+**The finding worth carrying: vegan pizza cheese has almost no protein.** Median **0.5 g/100 g**
+across the German vegan-cheese category (range 0–3.2, n=9 after rejecting two internally
+inconsistent records — one at 82 kcal against 22.5 g of fat, one at 0.004 g salt), against ~19–25 g
+for mozzarella. On this pizza 90 g of cheese contributes 0.5 g of protein while the crust alone
+carries 17 g. A vegan cheese pizza is not the protein source a dairy one is, and that is the kind of
+thing that silently mis-reads a takeaway evening.
+
+**The one unresolved term is the vegan salami's own protein, and the class refused to resolve it:**
+OFF holds two German vegan salamis, at 5.7 and 36 g/100 g. Per the do-not-average rule that is not a
+class, so no median was taken; the entry uses 29 g/100 g, where the two label-class vegan salamis
+already in the registry sit (29 and 32). The whole Classic therefore spans **21–35 g** of protein
+and is stored at 31.6.
+
+**The pasta's `vegetarian` field is `null`, not `true`** — milk is declared, no coagulant is named
+anywhere, and pizzeria cheese is made both ways. Conservative default, labelled as a default. It is
+the one question here worth putting to the store, since it recurs.
+
+Cross-check kept in the entry's source field: Fddb's contributor entry for the dairy sibling gives
+204 kcal and 5.8 g protein/100 g against this model's 236 and 7.8 — same order, and unconfirmed, so
+it corroborates rather than corrects.
+
+**Also logged, and read back rather than assumed:** the Workout A session, 900 ml Holy Energy and
+900 ml of water were written by a parallel session this evening. The shake (36 g) carries an
+**inherited 30 g scoop** — he named the product and the 600 ml base but no powder amount — so it is
+`estimated` rather than `tracked`. Day closes at **172 g, 2.10 g/kg**: above the 1.6–2.0 band but
+inside its CI.

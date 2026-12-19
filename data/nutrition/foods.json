@@ -378,6 +378,56 @@
       "source": "Open Food Facts barcode 4280001939066 (vly Barista, 1 l), checked 2026-12-10. Protein agrees with the 2.0-2.1 g/100 ml used for every earlier row from REWE/Coop/fatsecret labels (2026-12-07). Pea protein 2.5 %, rapeseed oil, fermented rice; labelled vegan, Nutri-Score A.",
       "note": "The pea-protein Barista line, NOT vly High Protein (a separate product at a much higher figure). Check which carton is in the fridge before reusing this entry."
     },
+    "dominos cheesyo pasta": {
+      "name": "Domino's Cheesy-O Pasta (as served, whole portion)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": null,
+      "vegan": false,
+      "aliases": [
+        "cheesyo",
+        "cheesyo pasta",
+        "cheesy o pasta",
+        "dominos cheesyo",
+        "dominos pasta"
+      ],
+      "typical_serving": "One portion = ~380 g as served, MODELLED not weighed: 80 g dry penne (cooked ~190 g) + ~130 g cheese-cream sauce + ~60 g cheese. Domino's publishes no portion weight and no nutrition for its pasta, and the tray was already discarded when this was logged on 2026-12-19, so the weight can never be read. Pass 380 for a whole portion.",
+      "energy_kcal": 158,
+      "fat_g": 6.8,
+      "saturated_fat_g": 4.1,
+      "carbs_g": 17.1,
+      "sugar_g": 1.3,
+      "protein_g": 6.5,
+      "salt_g": 0.62,
+      "fiber_g": 0.8,
+      "source": "COMPONENT MODEL built 2026-12-19, not a published figure: Domino's Germany publishes allergens only (dominos.de/produkte/pflichtinformationen/, pasta.pdf) and no nutrition table for any pizza or pasta. Components priced from this registry's own entries - 'Penne, dry (durum wheat semolina, generic)', 'Cream sauce / Rahmsauce, canteen-style as served (generic)' and 'Gouda, 45 % fat i.Tr.' - at the weights in typical_serving. The dish name and the fact that it is a cheese pasta are Domino's own; every gram is mine.",
+      "note": "REFERENCE CLASS AND IT CANNOT IMPROVE: no weight was taken and the packaging is gone, so any row from this entry is permanently guessed - do not offer an amend. The dominant terms are the dry-pasta amount (60-100 g spans 22-27 g protein for the portion) and the cheese amount (40-80 g spans 20-29 g). VEGETARIAN STATUS UNRESOLVED and stored null: Domino's declares milk as an allergen for this pasta but names no coagulant anywhere, and pizzeria cheese is made both ways - this is the conservative-default case, not a finding. VEGAN false: it contains dairy. Sibling Domino's pastas (Bolo, Chickolo, Chicken, Döner, Orlando, Tomato, Veggio) are different dishes and must not use this entry."
+    },
+    "dominos las vega": {
+      "name": "Domino's Las Vega, Classic size (vegan, whole pizza)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "las vega",
+        "dominos las vega classic",
+        "las vega classic"
+      ],
+      "typical_serving": "One whole Classic pizza = ~405 g, MODELLED not weighed: ~200 g baked crust + ~70 g pizza sauce + ~90 g vegan pizza cheese + ~45 g vegan salami. 'Classic' is Domino's SIZE, ~25 cm diameter (~491 cm2), not a crust type - Medium is 28 cm and Large 32 cm, so a reported size resolves the area exactly even though the weight does not. Pass 405 for a whole Classic.",
+      "energy_kcal": 236,
+      "fat_g": 7.9,
+      "saturated_fat_g": 4.6,
+      "carbs_g": 32.2,
+      "sugar_g": 2.4,
+      "protein_g": 7.8,
+      "salt_g": 1.53,
+      "fiber_g": 2.5,
+      "source": "COMPONENT MODEL built 2026-12-19, not a published figure: Domino's Germany publishes allergens only and no nutrition for any pizza. Crust priced as a baked-wheat bread-class reference (280 kcal, 8.5 g protein/100 g); pizza sauce as the median of German pizza sauces on Open Food Facts (n=2, 36-65 kcal, 1.5-1.6 g protein); vegan pizza cheese as the median of the German vegan-cheese category on OFF (n=9 after rejecting 2 internally inconsistent rows: one at 82 kcal against 22.5 g fat, one at 0.004 g salt) = 284 kcal and 0.5 g protein/100 g; vegan salami energy and fat from the Ruegenwalder Hauchgenuss label class. Cross-check: Fddb's contributor entry for the dairy sibling 'Pizza Las Vegas, Classic' gives 204 kcal and 5.8 g protein/100 g against this model's 236 and 7.8 - same order, and that entry is unconfirmed, so it corroborates rather than corrects.",
+      "note": "VEGAN, AND THAT IS FROM DOMINO'S OWN DECLARATION: las-vega.pdf lists gluten/wheat/barley and soy but NO milk, so the cheese is a vegan Pizzaschmelz. 'Las Vega' is the vegan pizza; 'Las VegaS' is the dairy-and-salami sibling and a DIFFERENT dish - one letter apart on the menu, so check which he named. THE FINDING WORTH CARRYING: vegan pizza cheese has almost no protein (class median 0.5 g/100 g, range 0-3.2) against ~19-25 g for mozzarella, so a vegan cheese pizza is not the protein source a dairy one is - here the 90 g of cheese contributes 0.5 g while the crust alone carries 17 g. REFERENCE CLASS AND IT CANNOT IMPROVE: nothing was weighed and the box is gone, so any row is permanently guessed - do not offer an amend. The one unresolved term is the vegan salami's own protein: the OFF German vegan-salami class spans 5.7-36 g/100 g (two products only, so no usable median), which puts a whole Classic at 21-35 g of protein. The stored figure uses 29 g/100 g, the value the two label-class vegan salamis already in this registry sit at (29 and 32), so the pizza totals 31.6 g. SALT ~6.2 g in one whole pizza, above WHO's 5 g for a whole day."
+    },
     "dr oetker high protein pudding griess": {
       "name": "Dr. Oetker High Protein Pudding Grieß",
       "basis": "100 g",
