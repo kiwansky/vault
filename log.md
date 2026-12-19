@@ -5345,3 +5345,66 @@ precedent — a 2-serving recipe cooked as a double batch on 2026-12-15, where e
 **x2 of recipe 9**, one portion is **x0.5** of it, and Monday's row carries Sunday's figures over
 unchanged because it is the same batch. The portions logged then audit the stated yield of 4 as they
 accumulate.
+
+## 2026-12-19 — session: Workout A (fourth full A), and a retired machine still being prescribed
+
+**Workout A logged live, all seven slots, plus an extra easy cardio session.** First A session run
+under the AMRAP rule adopted 2026-12-15: every one of the seven final sets carried a stop reason and
+all seven were `failure`, where 2026-12-15's A rows carry none at all. Details and per-slot reasoning
+on [[Training plan]].
+
+What the session established, rather than what it logged:
+
+- **Leg press 8/8/18 at 100 kg** — a second consecutive overshoot. +20 kg bought five fewer reps, the
+  first usable load-to-reps slope this slot has produced. Staged again to 120 kg rather than
+  extrapolating to the 130-150 kg the slope implies off two points. The e1RM the tool flagged as a PR
+  (~160 kg) is arithmetic, not a measurement: Epley holds to roughly 12 reps.
+- **Chest press 8/8/7 at failure, identical to 2026-12-15.** He chose to hold 47 kg over the offered
+  per-set drop, which converted a reading into a test — rest was no longer available as a lever, and
+  the shape recurred. 47 kg is at its three-set ceiling, and today's stop reason makes the 7 a
+  measurement where 2026-12-15's could have been a floor. The set-3 drop to 44.5 kg is his call.
+- **Seated row 10/10/10 at failure** — the cleanest progression close in the series: every set at the
+  range top with the final set stopped at a real limit exactly there. 45 kg next A.
+- **Calf raise 15/17 at failure.** Set 2 exceeding set 1 proves set 1 found no limit, which reads
+  backwards: 2026-12-11's 15/15 and 2026-12-15's 15/14 are floors, so the 65 -> 70 kg step bought reps
+  off an already-unlimiting load. Third instance of this blind spot after the leg press and the face
+  pull, and all three were invisible until a real AMRAP ran.
+- **Ab crunch machine identified, measured and baselined at 30 kg** — the slot's open question since
+  2026-12-15. Stack 5-70 kg in 5 kg steps with no add-ons, confirmed at the machine; the photo
+  answered the plates and only his answer closed the add-ons, which is the cable-tower lesson applied
+  in advance. The ramp's first two steps were stopped at the prescribed reps and measured nothing;
+  only 35 kg found a limit.
+
+**decision — two cardio-only days per week, on days without lifting (his proposal).** Agreed, and the
+reason is structural rather than preference: every lifting day in this plan is a leg day, so the
+standing rule that the hard session belongs on a day without leg work is unsatisfiable inside the
+current structure. That is why it was stretched on 2026-12-07 and why the hard session was owed again
+all of W51. The easy session does not need its own day — under 129 bpm after lifting is active
+recovery and has worked three times. Cost stated: five training days a week against a plan that names
+adherence as the dominant variable, set against 3/3 in two consecutive weeks.
+
+**correction accepted from him, recorded because the reply was wrong as stated.** The first answer
+warned against putting the hard run on the day *before* a lifting day. He pointed out the rule governs
+ordering within one day, and two separate days satisfy it either way. What survives is a watch item,
+not a constraint: a threshold run the day before leaves calves and hamstrings fatigued, usually
+recovered at ~24 h, and the leg numbers will show it if not.
+
+**defect — `plan.json` was prescribing a machine he retired two days earlier.** His 2026-12-17
+decision to leave the MTS latzug was written into the row notes and onto [[Training plan]], and the
+mirror's `exercise` field still named it, so `next`, `overview` and the HTML all offered
+"MTS Latzug -> 32.5 kg x 6-10 (up from 30 kg)" with B as the next session. Nothing was lifted on it,
+as in the 2026-12-15 instance in the hinge slot. **Twice-confirmed now, so it is a pattern rather than
+an incident: a retirement decided mid-session gets recorded faithfully in prose and dropped from the
+mirror, because nothing fails when it is**, and the decision is days old before the slot comes round.
+Fixed: `exercise` is `null`, the name moved to `exercise_retired`, `increment_kg` is `null` rather
+than inheriting 2.5 kg, and the pending block carries the availability argument and the
+closed-segment rule. All three read paths re-run and verified to render "pick the machine first".
+
+**LT1 evidence, third consecutive observation.** Segment 4 ran at 6.5 km/h — above his measured LT1
+pace of 6.3 — at HR 120 against an LT1 heart rate of 130. The 2025-09-09 test predates his cessation
+by 14 months and reads as a floor; three observations is the point at which a retest is worth more
+than a fourth note.
+
+Files: `data/training/sessions.csv` (+19 rows), `data/training/plan.json` (B3 retired, A7 increment
+measured, ab crunch registry entry), `areas/Training plan.md`, `raw/assets/2026-12-19-ab-crunch-machine.jpg`.
+Cardio written to Yuvomi as five segments.
