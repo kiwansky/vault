@@ -19,6 +19,7 @@ worth looking at. More sections are expected.
 |---|---|---|
 | `/vault/` | Overview: one card per section, today's journal entry, page counts, inbox, recent activity | everything below, `inbox.md`, `log.md` |
 | `/vault/health` | The training dashboard described on [[Training plan]], unchanged in content | `data/training/`, `data/nutrition/foods.json`, and **[[Yuvomi]]** for bodyweight, cardio and protein |
+| `/vault/sessions` | Session recaps, summarised; `/vault/sessions/YYYY-MM-DD` for the full prose of one | `data/training/sessions.csv`, `data/chores/durations.csv`, and the `### Workout …` sections of [[Training plan]] |
 | `/vault/journal` | Daily notes by month, newest first; `/vault/journal/YYYY-MM-DD` for one day | `journal/`, plus the same two sources for the per-day chips |
 
 `/gym` still works and redirects to `/vault/health`.
@@ -311,6 +312,73 @@ Not checked: **nothing was looked at on his actual phone**, only at a 390px view
 scheme is **dark only**, as before — a light scheme would mean a second set of surfaces, charts
 and verdict colours to test rather than a free switch, so it was left out deliberately.
 
+## The Sessions section — 2026-12-20
+
+Keven asked for the training session recaps to be reachable on `vault.iwansky.dev` **in
+summarised form**. They are at `/sessions`, with the full prose of one at `/sessions/<date>`.
+
+### It selects from the prose rather than rewriting it
+
+The recaps are hand-written sections of [[Training plan]], one per session:
+`### Workout <A|B>, YYYY-MM-DD — <subtitle>`. **The section writes no summary of its own.** It
+extracts the three parts that already carry one:
+
+- the **subtitle**, which is the session's one-line verdict;
+- the **lead paragraph**, which every recap opens with;
+- the **lift table** — `| Lift | This session | Against <date> | Next <A|B> |` — the session
+  condensed to one row per slot, and the densest thing on either page;
+- the **finding headings** (`#### …`), which are written as statements rather than labels
+  ("The leg press overshot again, and 100 kg is still not a 5–8 rep load"), so the list of
+  them reads as the session's conclusions.
+
+That is the whole design decision. Paraphrasing the prose into shorter prose would put a
+second account of each session on a second surface, free to drift from the vault's; selecting
+from it cannot. A recap with no `####` headings simply shows none — 2026-12-13 is such a case.
+
+### The list comes from the data, so a missing recap is visible
+
+**Which sessions exist is read from `data/training/sessions.csv`, never from the page.** Built
+from the headings instead, the page would have shown four sessions and looked complete, when
+seven are on file: the per-session write-ups only start at 2026-12-13. The three earlier ones
+(2026-12-05, -07 and -11) appear as outlined cards carrying their set and lift counts with
+"no write-up for this session", and the overview card says so too. Set counts, lift counts and
+durations come from `data/` on both pages; the prose is never parsed for a number.
+
+### What the build surfaced
+
+- **`.badge.a` / `.badge.b` were in the Health-only stylesheet.** Two surfaces now label a
+  session with them, so the workout badge rendered grey on the page whose entire subject is
+  which workout it was. Moved to the shared `base.css`. This is the same class of bug the
+  three-layer split was made to prevent, found by adding the second surface.
+- **Headings inside rendered prose were smaller than the body text they introduce**, so a
+  finding read as a stray line. Size now carries the distinction rather than weight: the vault's
+  prose is full of `**bold**` at weight 700, which was out-shouting a 500-weight heading at body
+  size. Fixed for the journal too.
+- **`mdlite.render`'s `shift` is now clamped at both ends.** A recap body consists only of
+  `####` headings under the page's own `<h1>`, so it is rendered with `shift=-2` to keep the
+  document outline contiguous; the old `min(6, …)` would have emitted `<h2>` fine but had no
+  floor, and a deeper negative shift would have produced `<h0>`.
+- **The lift table reflows into one block per lift below 600px.** Four columns of prose in a
+  390px window show two and a half and scroll sideways with nothing on screen saying the rest
+  is there. Each cell carries its column name in `data-label`.
+
+### Correction to the 2026-12-19 note above
+
+That section listed "`mdlite.py` does not render Markdown tables" as an open question, from a
+screenshot read during the redesign. **It was wrong and has been removed.** `mdlite` has had
+pipe-table support all along (`_TABLE_SEP`, `_is_table_at`, the table branch of `render`), and
+the journal's three tables were checked rendering correctly as `<table>` in the served HTML.
+A defect reported against working code, which is the expensive direction to be wrong in.
+
+### Checked
+
+All four pages at 1280px and 390px; the parser against the real page (7 logged sessions,
+4 recaps, and the non-session heading *The hinge slot is being re-based — decided 2026-12-13*
+correctly not matched); the Health page's badges after the stylesheet move; `dashboard.py next`
+and `html`; the sessions page **with JavaScript disabled**; and the gate — `/sessions` and
+`/sessions/<date>` both 303 to `/login` unauthenticated, while an authenticated request for a
+date with no session, or for a path-traversal attempt, answers 404.
+
 ## Open questions
 
 - Should `hermes.iwansky.dev/vault` be retired now that the DNS name is deployed, or kept as a
@@ -320,9 +388,6 @@ and verdict colours to test rather than a free switch, so it was left out delibe
 - Which section comes next?
 - Is a light scheme wanted? The tokens now make it a contained change — one more block of colour
   roles — but every surface, chart and verdict colour would need checking in it.
-- **`mdlite.py` does not render Markdown tables**, which showed up in the redesign pass: the
-  training tables inside the 2026-12-07 journal entry display as raw pipe characters. A rendering
-  gap, not a design one, and unrelated to this change.
 
 ## See also
 

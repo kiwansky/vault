@@ -5495,3 +5495,44 @@ a 390px viewport.
 **Found in passing, not fixed:** `mdlite.py` renders no Markdown tables, so the training tables
 inside the 2026-12-07 journal entry show as raw pipes. Filed as an open question on the project
 page.
+
+## [2026-12-20] note | The training recaps are on the dashboard, summarised, at /sessions
+
+Keven asked for his session recaps to be reachable on `vault.iwansky.dev` **in summarised
+form**. New section `/sessions`, with one card per session and the full prose at
+`/sessions/<date>`. Detail on [[Vault dashboard]]; the two decisions worth keeping:
+
+**It selects from the prose, it does not rewrite it.** Each recap is a hand-written
+`### Workout <A|B>, YYYY-MM-DD` section of [[Training plan]], and the card shows the parts that
+already carry a summary: the heading's subtitle, the lead paragraph, the lift table, and the
+`#### …` finding headings - which the recaps write as statements rather than labels, so the
+list of them reads as the session's conclusions. A generated paraphrase would be a second
+account of each session on a second surface, free to drift from the vault's. Selecting cannot
+drift, and a recap with no findings (2026-12-13) simply shows none.
+
+**The list of sessions comes from `data/training/sessions.csv`, never from the page.** Built
+from the headings it would have shown four sessions and looked complete, when seven are logged:
+the per-session write-ups start at 2026-12-13. The three earlier sessions render as outlined
+cards with their set counts and "no write-up for this session", and the overview card carries
+the same note. Set counts, lift counts and durations come from `data/`; the prose is never
+parsed for a number.
+
+**Three defects the second surface surfaced**, all pre-existing: `.badge.a` / `.badge.b` lived
+in the Health-only stylesheet, so the workout badge rendered grey on the page whose whole
+subject is which workout it was (moved to the shared layer - exactly the bug the three-layer
+split exists to prevent, found by adding a consumer); headings inside rendered prose were
+*smaller* than the body text they introduce, and were being out-shouted by the `**bold**` runs
+in it, which is now fixed for the journal too; and `mdlite.render`'s `shift` had no lower clamp.
+The lift table also reflows into one block per lift below 600px rather than scrolling sideways.
+
+**A correction to yesterday's entry.** It recorded "`mdlite.py` does not render Markdown tables"
+as a finding from the redesign pass. **That was wrong** - `mdlite` has had pipe-table support all
+along, and the journal's three tables were verified rendering as real `<table>` elements in the
+served HTML. The open question has been removed from the project page. A defect reported against
+working code, which is the expensive direction to be wrong in.
+
+Verified: all four pages at 1280 and 390px, the parser against the real page (7 sessions,
+4 recaps, and the non-session heading *The hinge slot is being re-based* correctly not matched),
+the Health badges after the stylesheet move, the CLI, the page **without JavaScript**, and the
+gate - `/sessions` and `/sessions/<date>` 303 to `/login` unauthenticated, 404 for a date with
+no session or a path-traversal attempt.
