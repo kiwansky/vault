@@ -2,7 +2,7 @@
 title: Household
 type: area
 created: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-20
 tags: [home, household, karlsruhe]
 confidence: high
 ---
@@ -46,7 +46,12 @@ that the shared half is not settled.
 
 - Does Fabiola want to use [[Yuvomi]]? It covers the chore split below if she does, and is an
   onboarding cost rather than a feature if she does not.
-- Who does what: is there a split of chores between Keven and Fabiola worth recording?
+- Who does what: is there a split of chores between Keven and Fabiola worth recording? **First hard
+  data point, 2026-12-20:** the `Wäsche falten` task on the board was completed by **Fabiola**, not
+  by Keven — so the laundry chain is split across both of them (she folded, he put part of it away,
+  and it is still unfinished). One observation is not a split, but it does answer whether the
+  question is real: it is. **Who pressed the box is not known** and must not be read as evidence
+  either way on the question above — a tick records the completion, not the hand.
 - Any home-maintenance or appliance dates worth tracking (filter changes, service, warranties)?
   Rocky's dock consumables (dust bag, mop pads, filters) are the obvious recurring one.
 

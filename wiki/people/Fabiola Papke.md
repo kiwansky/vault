@@ -2,7 +2,7 @@
 title: Fabiola Papke
 type: person
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-20
 tags: [family, people]
 confidence: high
 ---
@@ -19,6 +19,20 @@ the calendar as "Fabi". Works as a **physiotherapist**.
   reduced and ramping up, not at her normal load (Keven, 2026-12-06).
 - The underlying illness is not recorded: he said "längere Krankheit" without naming it, and
   nothing is being inferred.
+- **The return to work is fragile, and the mechanism is why (2026-12-20).** She has **panic about
+  going in to work in the mornings** — Keven's words, *"immer noch"*, so this is a recurrence rather
+  than something new. What makes it acute is the procedure's own logic: **an interruption restarts
+  the Wiedereingliederung from the beginning**, and she is **afraid of losing her job**. So on
+  2026-12-20, with influenza A still clearing, she intended to go in the next morning anyway. The
+  incentive runs the wrong way — the thing that protects the return is attendance, and attendance is
+  exactly what the anxiety attacks.
+
+## Health
+
+- **Influenza A, clearing as of 2026-12-20.** Keven and she are **sleeping in separate bedrooms**
+  while it does; he gave the flu as the reason.
+- Whether the morning panic above *is* the "längere Krankheit" the Wiedereingliederung follows is
+  **not known** — see the open questions. Both are recorded; the link between them is not asserted.
 
 ## Notes
 
@@ -39,7 +53,11 @@ the calendar as "Fabi". Works as a **physiotherapist**.
 
 - Anything she'd want remembered?
 - How far along is the Wiedereingliederung — are there dates or review appointments worth having
-  in the calendar?
+  in the calendar? **Sharper since 2026-12-20**, because a restart is now known to be the penalty
+  for an interruption: the current step and its end date decide how much a sick day actually costs.
+- **Is the morning work panic the illness the Wiedereingliederung follows, or a separate strand?**
+  Not asked, and not to be guessed — the answer changes whether the return-to-work procedure and the
+  anxiety are one problem or two.
 
 ## See also
 

@@ -5959,3 +5959,37 @@ Three things follow, and the first is the one worth keeping:
   with insurance noted as never having been an anchor question; the anchor's make and model recorded
   as a documentation gap that explicitly needs no answer from him. The superseded block stays on the
   page with its own correction attached rather than being rewritten into a clean story.
+
+## [2026-12-20] journal | Evening entry: dog, game, Fabi's health, and one ambiguous training decision
+Day entry extended with his own account of the evening, the three recap prompts ticked, and the
+findings filed where they belong.
+
+- **Logged:** a third `Dog walk` duration, 15 min `reported` (his own volunteered figure, unlike the
+  morning's `guessed` 30 min). The activity now prices for the first time: **15–35 min, median 30**,
+  n=3, weakest confidence `guessed`.
+- **Not logged, deliberately:** brushing [[Sam]] and cleaning his ears. No activity in
+  `data/chores/activities.json`, no duration given, one observation — the same call as the sauna
+  earlier today. Recorded as events on the day file and on [[Sam]], in no series.
+- **The training decision was NOT written into [[Training plan]] or `plan.json`.** *"Ich denke wir
+  können die harten Cardio Einheiten langsam strecken"* has two readings that need opposite edits —
+  spacing the hard sessions further apart (`cardio.sessions_per_week`) or lengthening the hard block
+  from 10 toward 15 min (the hard kind's `duration_min`). He was asked rather than having one
+  reading silently written in; the quote is kept in German because the wording is the thing in
+  question. Until he answers, the prescription stands unchanged. **This is the third time in two
+  days that asking beat reconstructing** — see the two invented explanations corrected on this same
+  page today.
+- **Completion 52 is explained and it was not his act:** `Wäsche falten` was done by
+  [[Fabiola Papke]]. Nothing needed writing in [[Yuvomi]] — the record was already correct; only
+  whose work it recorded was open. **Who pressed the box is still unknown**, and
+  [[Household]] now says so explicitly so it is not mistaken for evidence that she uses the board.
+- **`Wäsche einräumen` stays open on the board**, overdue since 2026-12-16: partly put away is not
+  done, and the task schema has no partial state.
+- **[[Fabiola Papke]] gained a `## Health` section and a sharper picture of the Wiedereingliederung.**
+  Influenza A, clearing, is why they are in separate bedrooms; the morning work panic is back
+  (*"immer noch"*); an interruption restarts the procedure from the beginning and she fears losing
+  her job, so she intended to go in ill. The incentive runs the wrong way: what protects the return
+  is attendance, and attendance is what the anxiety attacks. **The link to the "längere Krankheit"
+  behind the procedure is recorded as an open question, not inferred** — he has never named it, and
+  two facts arriving in one message is not evidence that one causes the other.
+- **[[Household]]'s chore-split question has its first data point**: the laundry chain ran across
+  both of them in one day (she folded, he put part of it away, it is unfinished).
