@@ -5703,3 +5703,64 @@ voice a report clock would have been indistinguishable from an observation.
 bullet-lists bullet; the approval prompt for the protected file timed out, and silence is not
 consent, so it was not applied and was not routed around. The block above is the exact text to
 insert. Until it lands, the schema is silent on a convention the skill already enforces.
+
+## [2026-12-20] decision | The journal time is a prefix, with `~` for approximations — superseding the inline form agreed an hour earlier
+
+**His instruction (German):** "Nutze ein Prefix Format: ~ für ungefähre Zeiten, ~ x - y für
+spannen."
+
+**This supersedes the format half of the entry above, and only that half.** The permission itself
+is unchanged: a time appears when he states one, never otherwise, and the report-clock prohibition
+stands — it matters *more* under a prefix, because a prefixed clock reads as an observation rather
+than as a remark inside a sentence.
+
+**What was decided before, and why it was wrong.** The earlier entry chose an inline form
+(`Trained Workout A, starting 17:57`) on the reasoning that a prefix "costs his voice and imposes a
+shape that every timeless bullet then visibly lacks". He overruled it immediately. The reasoning
+was mine, not a preference he had expressed, and it was weighing a stylistic cost against a
+legibility gain that is his to judge — he scans the day file himself, so how it reads to him is the
+only measure that counts. Recorded here rather than dropped because the inline argument is
+plausible enough to be reinvented by a later session.
+
+**The grammar now in force**, written into the skill and `references/journaling.md`:
+
+| Prefix | Means |
+|---|---|
+| `17:57 — ` | he gave that clock |
+| `~08:00 — ` | he gave it approximately |
+| `14:00 - 19:05 — ` | a span |
+| `~14:00 - 19:05 — ` | an approximate span |
+
+His two tokens were specified for approximations and spans; the composition — `~` binding to
+whichever figure it precedes, so a front `~` qualifies a whole span and `14:00 - ~19:00` qualifies
+one bound — is the reading that accepts his own `~ x - y` example without inventing a second rule.
+An em dash separates prefix from text and the span uses a spaced hyphen, so the two separators
+never read as one range. Consequences the format forces: the text after the prefix no longer
+restates the time, one prefix per bullet (two clocked events are two bullets), and "kurz vor acht"
+now becomes `~08:00` because the hedge lives in the marker instead of in his phrasing.
+
+**An open-ended span gets no span prefix.** Where one bound is an event rather than a clock, the
+prefix carries only the clock that exists and the event stays in the text —
+`14:00 — Drank 900 ml Holy Energy, until the cardio started`. A dangling `14:00 - ` would assert a
+second bound, and resolving one out of the logs asserts a precision he did not report. That is the
+2026-12-19 Holy Energy row exactly: its end bound was inferred from the 19:04 set and the 19:05
+cardio announcement, not given.
+
+**Nothing is retrofitted.** Days already written, including yesterday's inline "starting 17:57",
+stand as they are.
+
+**Checked, not assumed:** the vault dashboard counts bullets with a line-level regex
+(`tools/vaultdash/journal.py`, `_make_section`) and never inspects bullet content, so the prefix
+touches no parser and the day-file contract is unaffected.
+
+**The `AGENTS.md` write is still pending and its text has changed.** The block quoted in the entry
+above is superseded; the bullet to insert in *Journaling*, after the bullet-lists bullet, now reads:
+
+> - **A time he states explicitly is kept in the bullet; a time he did not state is never added**
+>   (Keven's request, 2026-12-20). Optional by design, and written as a **prefix**: `17:57 — `,
+>   `~08:00 — ` for an approximation, `14:00 - 19:05 — ` for a span, `~` marking whatever figure it
+>   precedes as approximate. 24-hour, zero-padded, local time; a bullet without a stated time
+>   carries no prefix. Nothing else may produce one: not the minute he messaged, not a plausible
+>   hour, not a series row's clock — a prefixed report clock reads as an observation and turns the
+>   day's distribution statistics into a description of his messaging. Full grammar, open-ended
+>   bounds and UTC timestamps in the `second-brain` skill's `references/journaling.md`.
