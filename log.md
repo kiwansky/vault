@@ -5536,3 +5536,32 @@ Verified: all four pages at 1280 and 390px, the parser against the real page (7 
 the Health badges after the stylesheet move, the CLI, the page **without JavaScript**, and the
 gate - `/sessions` and `/sessions/<date>` 303 to `/login` unauthenticated, 404 for a date with
 no session or a path-traversal attempt.
+
+## [2026-12-20] decision | The session table closes every turn of a live training session
+
+Keven's standing instruction, given today: **show the table of the day's training at the start of
+the session and after every exchange, stating what is done and what is not.** He approved the
+format off a worked example before it was fixed.
+
+Why it is worth a rule rather than a habit: he is in a gym with a phone, and the state of the
+session is the one thing the conversation has to keep re-stating - scrolling back through fifteen
+turns to find which slots are done is exactly what the terse lifting register (2026-12-13) was
+meant to spare him.
+
+The shape, as agreed: a status column (done / in progress / open / **blocked on a decision**),
+the slot, `Soll` quoted from `plan.json` including its non-numeric cases ("more than 80 kg - size
+the step from the AMRAP"), and `Ist` listing every set with the AMRAP in bold and the stop reason
+after it. Table **last** in the message, with the next action in one line above it; a counter
+beneath. No "why" column - the one clause of reasoning belongs in the prose answer for that slot,
+not repeated twenty times.
+
+Two parts that are decisions rather than formatting. A slot whose mirror identifier is `null`
+gets its own **blocked** marker instead of an empty checkbox, because an unassigned slot stops the
+session there and needs an answer from him - workout B's vertical pull is in that state now. And
+the `Ist` column is built by **reading the day's rows back out of `sessions.csv`**, never from the
+conversation: a parallel session may have logged a slot, an amend may have changed a figure, and a
+write can land on a turn whose reply did not, so the table is precisely where remembered state
+would become a false claim about what he has already done.
+
+Fixed in the `second-brain` skill (`references/coaching-a-live-session.md`), which is what loads
+for a live session; the vault records the decision rather than the procedure.
