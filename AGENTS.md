@@ -461,6 +461,14 @@ side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
   his vocabulary. Compression may drop connective filler but never a fact, name, number or reason.
   Applies to his entries; the assistant's own sections (evening scaffold, assistant notes) keep
   their own shape.
+- **A time he states explicitly is kept in the bullet; a time he did not state is never added**
+  (Keven's request, 2026-12-20). Optional by design, and written as a **prefix**: `17:57 — `,
+  `~08:00 — ` for an approximation, `14:00 - 19:05 — ` for a span, `~` marking whatever figure it
+  precedes as approximate. 24-hour, zero-padded, local time; a bullet without a stated time carries
+  no prefix. Nothing else may produce one: not the minute he messaged, not a plausible hour, not a
+  series row's clock — a prefixed report clock reads as an observation and turns the day's
+  distribution statistics into a description of his messaging. Full grammar, open-ended bounds and
+  UTC timestamps in the `second-brain` skill's `references/journaling.md`.
 - Pull durable material out of journal entries into the wiki (a decision, a person, a project
   update) and link it. The journal is the capture surface; the wiki is where it compounds.
 - **Completed [[Yuvomi]] tasks become bullets in his entry too**, in his voice, whether he reported

@@ -5699,10 +5699,11 @@ clocked at their *report* times, and the hydration report's "longest gap ~5 h" t
 he messaged rather than when he drank — labelled an artefact in that day's assistant notes. In his
 voice a report clock would have been indistinguishable from an observation.
 
-**The `AGENTS.md` write is pending.** It adds the quoted bullet to *Journaling*, directly after the
-bullet-lists bullet; the approval prompt for the protected file timed out, and silence is not
-consent, so it was not applied and was not routed around. The block above is the exact text to
-insert. Until it lands, the schema is silent on a convention the skill already enforces.
+**The `AGENTS.md` write was initially blocked, then approved and applied.** The approval prompt
+timed out on the first attempt, so the bullet was not written and was not routed around; he
+approved it the same day and it now sits in *Journaling*, directly after the bullet-lists bullet —
+but in the **prefix** form of the entry below, not the inline text quoted here. The block above
+records what the rule said for the hour the inline form was in force.
 
 ## [2026-12-20] decision | The journal time is a prefix, with `~` for approximations — superseding the inline form agreed an hour earlier
 
@@ -5753,8 +5754,9 @@ stand as they are.
 (`tools/vaultdash/journal.py`, `_make_section`) and never inspects bullet content, so the prefix
 touches no parser and the day-file contract is unaffected.
 
-**The `AGENTS.md` write is still pending and its text has changed.** The block quoted in the entry
-above is superseded; the bullet to insert in *Journaling*, after the bullet-lists bullet, now reads:
+**The `AGENTS.md` write is done.** He approved it after this format change, so the schema carries
+the prefix rule and not the superseded inline one. As written into *Journaling*, after the
+bullet-lists bullet:
 
 > - **A time he states explicitly is kept in the bullet; a time he did not state is never added**
 >   (Keven's request, 2026-12-20). Optional by design, and written as a **prefix**: `17:57 — `,
@@ -5764,3 +5766,7 @@ above is superseded; the bullet to insert in *Journaling*, after the bullet-list
 >   hour, not a series row's clock — a prefixed report clock reads as an observation and turns the
 >   day's distribution statistics into a description of his messaging. Full grammar, open-ended
 >   bounds and UTC timestamps in the `second-brain` skill's `references/journaling.md`.
+
+The schema states the rule and the grammar; the composition of `~`, the open-ended-bound case and
+the UTC conversion stay in the skill's reference, which is where a session writing a bullet is
+already reading.
