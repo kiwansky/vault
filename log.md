@@ -5565,3 +5565,57 @@ would become a false claim about what he has already done.
 
 Fixed in the `second-brain` skill (`references/coaching-a-live-session.md`), which is what loads
 for a live session; the vault records the decision rather than the procedure.
+
+## [2026-12-20] decision | The second-brain skill was split into five, along the lines its own content already had
+
+Keven asked whether training deserved its own Hermes **profile**. It did not — a profile is a
+hard boundary (own memory, skills, sessions, cron, config) and would have cut exactly the
+cross-domain questions that make this useful, while not separating the vault at all, since
+`/workspace/brain` is a filesystem path both profiles would see. He then asked where else the
+work could be split for sharper focus, and told this session to carry it out and decide freely.
+
+**What was actually wrong.** `second-brain/SKILL.md` sat at **99,999 of 100,000 characters** and
+`references/tracked-data-and-dashboards.md` at 99,536 — the session that added the live-session
+table rule had to shorten three sentences to make it fit, and failed twice before that. A
+measurement found **76 % of the body was health and training material**, in a skill named for the
+vault. The size limit was the symptom; the subject boundary was the cause.
+
+**The split, by cluster rather than by taste.** Every reference file's cross-citations pointed
+almost exclusively at others in its own cluster, so the boundaries already existed in the content:
+
+| Skill | Holds | Tree |
+|---|---|---|
+| `second-brain` | the vault: capture, ingest, query, lint, journal, the planner API, the schema | 154k |
+| `strength-training` | live coaching, progression, photo evidence, retired scales | 89k |
+| `nutrition-logging` | resolving a reported quantity, writing the row | 114k |
+| `tracked-series` | series design, charts, targets, forecasts, the rendered surface | 148k |
+| `careful-file-edits` | patch seams, the truncating append, duplicate JSON keys | 7k |
+
+Body sizes fell from one file at 99,999 to **67,521 / 3,969 / 3,684 / 3,636 / 7,320** — each now a
+router to its own references rather than a container.
+
+**Three findings the work turned up, which are the reason it was worth doing:**
+
+- **Live-session logging existed twice**, 13,718 characters in `tracked-data-and-dashboards.md`
+  and the whole of `coaching-a-live-session.md`. Intended as "building the tool" versus "using
+  it"; grown into two accounts of one job that would drift. A per-bullet probe found **three
+  lessons the coaching file did not carry** — the ramp budget, scoping an instrument claim to the
+  instruments checked, and rewriting a rotation's status section in place — so those were moved
+  before the duplicate was deleted.
+- **`File tools, not shell` (14,591 chars) was never vault-specific.** Patch seams and the
+  truncating-append trap apply to any file, and sat in a skill that loads for vault work only —
+  so during code and tooling work the rules were absent. **This very session walked into the
+  anchor trap again** while editing the dashboard project page. It is now its own skill.
+- **One section was lost by a bad slice and recovered**: `Editing a machine-readable plan the
+  tooling computes from`. A heading-level diff of the backup against the result is what caught
+  it — the char count alone would not have, since the refactor was meant to shrink.
+
+**Verification, because a dead cross-reference only fails mid-task.** A new checker
+(`hermes-agent` skill, `scripts/check_skill_links.py`) validates every `references/` citation
+across all 54 installed skills, flags orphan references, and warns at 90 % of the char limit. It
+took two passes to stop reporting correct cross-skill pointers as dead. The five skills touched
+here now report **0 problems, 0 warnings**; a heading-level diff reports **0 unexplained
+disappearances**. It also surfaced 9 pre-existing faults in unrelated skills, left alone.
+
+Net −7,337 characters, all of it the deleted duplication. `.hermes.md` and the user profile were
+updated to route to the new skills; the full decision log with alternatives is in the session.
