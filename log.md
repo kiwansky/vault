@@ -5666,3 +5666,40 @@ skills that had pointed at the old locations — all repaired; the five health/v
 report **0 problems**. A heading-level diff against the pre-split backup reports **0
 disappearances** (73 headings before, 76 after, the three new ones being routing headers). The 9
 remaining checker findings are pre-existing faults in unrelated skills, untouched.
+
+## [2026-12-20] decision | Journal bullets may carry a time, but only one he stated
+
+**His request (German):** "Ich möchte das ab sofort im Journal optional die Uhrzeiten mit notiert
+werden wenn ich eine für etwas explizit angebe." — times noted in the journal, optionally, when he
+explicitly gives one for something.
+
+Practice had already drifted there without a rule: the 2026-12-19 entry carries "starting 17:57"
+and "between 14:00 and the start of the cardio", while neither this file nor the `second-brain`
+skill said whether a time was allowed, required or forbidden.
+
+**The rule, as it now reads in the skill and in its `references/journaling.md`** — and as it is
+*pending* in this vault's own schema, see below:
+
+> **A time he states explicitly is kept in the bullet; a time he did not state is never added**
+> (Keven's request, 2026-12-20). Optional by design: when he says when something happened —
+> "started at 17:57", "between 14:00 and the cardio", "got up around eight" — the bullet carries it
+> inline, in his voice, written as a 24-hour `HH:MM` in local time. Nothing else may produce one:
+> not the minute he messaged, not a plausible hour, not a series row's clock. An approximation
+> keeps its hedge ("around 08:00"), because a bare `08:00` is indistinguishable from a reading he
+> never gave. Detail — ranges, UTC timestamps, the series-row case — in the `second-brain` skill's
+> `references/journaling.md`.
+
+Why inline rather than a `17:57 —` prefix: the prefix parses better, but it costs his voice and
+imposes a shape that every timeless bullet then visibly lacks. Day files are read, not mined for
+times, and the series that need machine-readable clocks already carry their own columns.
+
+Why the "never added" half is stated as hard as the permission: a licence to write times makes one
+specific error cheap, and it has already been made once. On 2026-12-19 the three coffees were
+clocked at their *report* times, and the hydration report's "longest gap ~5 h" then described when
+he messaged rather than when he drank — labelled an artefact in that day's assistant notes. In his
+voice a report clock would have been indistinguishable from an observation.
+
+**The `AGENTS.md` write is pending.** It adds the quoted bullet to *Journaling*, directly after the
+bullet-lists bullet; the approval prompt for the protected file timed out, and silence is not
+consent, so it was not applied and was not routed around. The block above is the exact text to
+insert. Until it lands, the schema is silent on a convention the skill already enforces.
