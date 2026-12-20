@@ -5810,3 +5810,35 @@ that declares no floor.
 grain is only as good as its narrowest consumer. Whenever a store is segmented to preserve a
 distinction, every read path that reduces it to one number is a candidate for silently destroying
 that distinction — and the output looks plausible either way.
+
+## [2026-12-20] lint | Weekly review
+Scheduled weekly pass over the vault, week of 2026-12-14 → 2026-12-20.
+
+`vault_lint.py`: 80 pages, 14 raw sources, **one finding** — `wiki/concepts/Memex.md` is still
+`confidence: low` with its primary source un-ingested. No broken links, no orphans, no frontmatter
+or title/filename problems. `inbox.md` is empty, so no stale capture.
+
+**Fixed in this pass (mechanical):**
+
+- [[Wedding]] — its open question still routed an anniversary reminder through "a recurring Proton
+  Calendar event", which contradicts the 2026-12-07 single-source decision (Proton out of scope)
+  and the 2026-12-11 reminder path ([[Yuvomi]] → [[ntfy]] topic `lab-family`). Reworded, with the
+  correction dated in place.
+- [[Yuvomi]] — two open questions the page itself had already answered were closed with the
+  `~~…~~ **Answered**` convention: the MCP-versus-REST and write-scope question (settled
+  2026-12-07 in *The MCP endpoint* and *The three decisions*, i.e. the page has been contradicting
+  its own open-questions list for a fortnight), and whether the Proton calendars are subscribed
+  (verified 2026-12-07; `last_sync` read as `2026-12-20T16:00:30Z` today, so the mirror is live).
+  The adoption half — is the household actually using the planner — stays open. `updated:` bumped.
+- `index.md` — the [[Vault dashboard]] entry predated the 2026-12-20 Sessions section and the
+  Material Design 3 change; both added, `updated:` bumped to 2026-12-20. No page was missing from
+  the index.
+
+**Surfaced, not touched** (needs his call): the waist and resting-HR series decided on 2026-12-17
+still hold zero rows; `Wäsche falten` (task 57) was ticked on 2026-12-20 with no account of when
+the folding happened, while `Wäsche einräumen` (task 58, due 2026-12-16) is still open; `Masken`
+remains an unchecked shopping item with no task behind it; `Küchen Sockelleiste montieren` (task
+11) and the two Rocky tasks (39, 48) carry no due date; and the adherence assumption in
+[[Expected results if the current training continues]] (2.0 sessions/week) is now two full weeks of
+3.0, which moves its own stated checkpoint earlier. No contradiction was resolved and nothing was
+deleted.

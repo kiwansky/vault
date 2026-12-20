@@ -1,7 +1,7 @@
 ---
 title: Index
 type: index
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 # Index
@@ -101,7 +101,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
   awaiting the part.
 - [[Vault dashboard]] — read-only web view of this vault at `vault.iwansky.dev`: overview,
-  health, journal; password-protected. Relies on the day-file format in `AGENTS.md`.
+  health, journal and sessions (the training recaps, since 2026-12-20); Material Design 3,
+  password-protected. Relies on the day-file format in `AGENTS.md`.
 
 ## Areas
 

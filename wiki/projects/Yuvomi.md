@@ -2,7 +2,7 @@
 title: Yuvomi
 type: project
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-20
 tags: [home-lab, orga, yuvomi, household, tasks, meal-planning, calendar, sqlcipher, traefik]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -293,9 +293,15 @@ day-file contract needs no fourth reserved heading.
   the planner is now running before that was asked.
 - Should appointments ever move out of Proton into the planner, or does the read-only mirror
   suffice? Deliberately deferred; it is the only expensive-to-reverse decision here.
-- Should Hermes integrate through the MCP endpoint, and which modules may it write to?
-- Are the Proton calendars actually subscribed in yet, and is the household using the planner?
-  Deployment is not adoption.
+- ~~Should Hermes integrate through the MCP endpoint, and which modules may it write to?~~
+  **Answered 2026-12-07, on this page:** MCP, because it is the whole REST surface plus six
+  shortcuts (*The MCP endpoint*), with read and write on every module and the guardrail moved
+  from scope to trigger (*The three decisions*). Closed 2026-12-20 — the page had been answering
+  its own question for a fortnight.
+- ~~Are the Proton calendars actually subscribed in yet?~~ **Answered 2026-12-07:** subscription 1
+  ("Keven") returns ICS-sourced events, and its `last_sync` was 2026-12-20T16:00:30Z when checked
+  on 2026-12-20, so the mirror is live and refreshing. **Still open: is the household using the
+  planner?** Deployment is not adoption.
 
 ## See also
 

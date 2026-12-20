@@ -32,7 +32,10 @@ celebration was away from home rather than local.
 ## Open questions
 
 - Which date he counts as the anniversary — and whether he wants either surfaced as a reminder,
-  which per the contact-data rule means a recurring Proton Calendar event, not this page.
+  which per the single-source rule means a recurring event in [[Yuvomi]] (whose reminders reach
+  his phone through [[ntfy]]), not a fact on this page. *(Corrected 2026-12-20: this question
+  used to name a Proton Calendar event; Proton has been out of scope as a data source since
+  2026-12-07.)*
 
 ## See also
 
