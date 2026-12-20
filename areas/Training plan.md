@@ -50,6 +50,79 @@ Workout B's baseline, as logged:
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
 
+### Cardio-only, 2026-12-20 — the first hard session on file
+
+45 min treadmill, no lifting. Ten segments, **4.85 km**, duration-weighted mean **127.6 bpm** —
+which is the figure that caused the tooling defect below, because the session was anything but easy.
+
+| Block | Duration | Speed | Pace | HR |
+|---|---|---|---|---|
+| Warm-up | 5 min | 5.5 km/h | 10:55/km | 96 |
+| Warm-up | 5 min | 5.5 km/h | 10:55/km | 102 |
+| Transition | 3 min | 7.5 km/h | 8:00/km | 140 |
+| Ramp | 2 min | 8.0 km/h | 7:30/km | 153 |
+| **Hard** | **5 min** | **8.5 km/h** | **7:04/km** | **164** |
+| **Hard** | **5 min** | **8.0 km/h** | **7:30/km** | **158** |
+| Easy | 5 min | 6.5 km/h | 9:14/km | 130 |
+| Easy | 5 min | 6.0 km/h | 10:00/km | 120 |
+| Easy | 5 min | 5.5 km/h | 10:55/km | 118 |
+| Cool-down | 5 min | 5.0 km/h | 12:00/km | 115 |
+
+**Prescription met.** The plan asks for 10–15 min at 155+ bpm: 10 min were held at 155+ (164 then
+158), 12 min at 153–164 counting the ramp. **First cardio-only day**, per the structure agreed
+2026-12-19, and the first time *"the hard session belongs on a day without a leg session"* was
+satisfied without being stretched — every lifting day in this plan is a leg day, which is why the
+rule had been unsatisfiable since 2026-12-07.
+
+Reported as a **cumulative treadmill clock** for the third session running (5/10/13/15/20/25/30/
+35/40/45) and converted. Certain rather than probable this time: the 13-minute line breaks the
+5-minute raster at exactly the point the prescribed transition block sat, and read as durations the
+ten lines would total 163 min. Paces derived from the km/h he reported.
+
+#### The threshold anchor held — and that cuts against the LT1 evidence
+
+The 2025-09-09 lab put LT2 at **155 bpm / 8.0 km/h**. Today 8.0 km/h gave 153 bpm climbing and 158
+descending, and 8.5 km/h gave 164. **At the threshold end the 15-month-old test describes him
+well.**
+
+That is the opposite of what three easy sessions showed: on 2026-12-11, -17 and -19 he ran *above*
+the 6.3 km/h LT1 pace at 120–122 bpm, roughly 10 bpm better than the test predicts — and this page
+has been reading the whole model as a floor on that basis.
+
+**Both readings can be true, and the distinction is worth more than either.** The honest statement
+is that the **aerobic end may have moved while the threshold has not**, which is a normal shape for
+someone returning to training: easy-pace economy recovers before threshold power does. It is one
+hard observation against three easy ones, so it does not settle anything — but it does mean a
+retest should report LT1 and LT2 separately rather than being read as a single verdict on the
+model's age. **The prediction that separates them:** if this reading is right, the next hard
+session will again find 155+ at or near 8.0 km/h while easy sessions keep sitting ~10 bpm under
+the predicted heart rate for their pace.
+
+**Segment 7 is not an LT1 observation.** 6.5 km/h at HR 130 appears to contradict the earlier
+120–122 at that speed, but it came directly out of the hard block with heart rate still decaying.
+
+#### `cardio_due` classified this session as easy — found and fixed 2026-12-20
+
+The defect, in the direction that matters: **all four read paths reported *"owed: hard"* on the
+very day the hard session was finally run.** `cardio_due` in `dashboard.py` classified a session by
+its duration-weighted **mean** heart rate against the 129 bpm easy ceiling, and this session's mean
+is 127.6 — so a 45-minute session containing 10 minutes at 155–164 bpm came out `easy`.
+
+This is exactly the failure the series is stored per **segment** to avoid, in the schema's own
+words: *a mean heart rate over 30 minutes cannot distinguish an easy run from 20 minutes near max
+with a walk either side.* The data was right, stored at the right grain, and the consumer collapsed
+it back to a mean.
+
+**The spec was right and the code was wrong** — `plan.json`'s hard kind states `hr_floor_bpm: 155`
+and `duration_min: [10, 15]`, which only a per-segment test can evaluate. Classification is now
+**minutes at or above the floor**.
+
+Verified rather than asserted: re-classifying all seven sessions on file changes **only this one**
+(easy → hard) and leaves the other six identical, and `next`, `overview`, the HTML export and the
+vault dashboard's collector all now read 2 easy / 1 hard / nothing owed. The vault dashboard binds
+`dashboard.py` once at module import, so the running user unit was still serving the old classifier
+until it was restarted.
+
 ### Workout A, 2026-12-19 — the fourth full A session, and the first A under the AMRAP rule
 
 Logged live, slot by slot. All seven slots done, plus an extra easy cardio session. **Every one of

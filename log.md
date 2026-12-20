@@ -5770,3 +5770,43 @@ bullet-lists bullet:
 The schema states the rule and the grammar; the composition of `~`, the open-ended-bound case and
 the UTC conversion stay in the skill's reference, which is where a session writing a bullet is
 already reading.
+
+---
+
+## 2026-12-20 — fix: cardio session type was classified by the session MEAN heart rate
+
+**Kind:** defect in assistant tooling (`/workspace/tools/dashboard.py`), found by its own output
+disagreeing with the session that had just been logged.
+
+`cardio_due` decided whether a week's **hard** cardio session was done by comparing each session's
+**duration-weighted mean** heart rate to the easy ceiling of 129 bpm. Today's cardio-only session
+ran 45 minutes with 10 of them at 155–164 bpm and a mean of **127.6** — so it classified as `easy`,
+and `next`, `overview`, the HTML export and the vault dashboard all reported **"owed: hard"** on
+the very day the hard session, outstanding since W50, was finally run.
+
+**This is the failure the series exists in segmented form to prevent.** `AGENTS.md` states it
+directly — *"a mean heart rate over 30 minutes cannot distinguish an easy run from 20 minutes near
+max with a walk either side"* — and cardio is stored one row per SEGMENT for that reason. The store
+was right, the grain was right, and the consumer collapsed it back to a mean.
+
+**The spec was right and the code was wrong.** `data/training/plan.json` defines the hard session
+as `hr_floor_bpm: 155` with `duration_min: [10, 15]`; a floor plus a duration window can only be
+evaluated per segment. Classification is now **minutes at or above the floor**, via a new
+`minutes_at_or_above(session, floor)`. The old mean test survives only as a fallback for a plan
+that declares no floor.
+
+**Verified, not asserted:**
+
+- Re-classified all seven cardio sessions on file: **only 2026-12-20 changes** (easy → hard); the
+  other six are identical under both rules, so the fix corrects the case the mean could not see and
+  disturbs nothing else.
+- All four read paths re-run and agreeing at 2 easy / 1 hard / nothing owed: `dashboard.py next`,
+  `dashboard.py overview`, the HTML export, and `vaultdash.health.collect()`.
+- The vault dashboard binds `dashboard.py` once at module import (`DASH = _load_dashboard()`), so
+  the running user unit kept serving the old classifier after the edit and was restarted. Runtime
+  state on this VM, not a change to Keven's provisioned configuration.
+
+**The general lesson, recorded because it will recur:** a series deliberately stored at a fine
+grain is only as good as its narrowest consumer. Whenever a store is segmented to preserve a
+distinction, every read path that reduces it to one number is a candidate for silently destroying
+that distinction — and the output looks plausible either way.
