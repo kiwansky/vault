@@ -99,8 +99,9 @@ every ingest. Read this first when answering a question, then drill into the pag
   vendor cloud. Researched 2026-12-10, nothing bought: his Pixel Watch cannot do it, Garmin plus
   Gadgetbridge can. Holds the selection criteria and why wrist calorie figures stay unused.
 - [[Cargo bike wall anchor]] — locking the e-cargo bike in the Tiefgarage; permission granted,
-  anchor bought 2026-12-20 and the lock threads through it, mounting is all that is left. The
-  keyed-alike blocker was retired the same day: the anchor has no lock of its own.
+  anchor bought 2026-12-20 and the bike lock already owned, **only the mounting is left**. The
+  keyed-alike blocker fell with a product change: the lock-carrying variant scored a lower security
+  class, so he took the model without one.
 - [[Vault dashboard]] — read-only web view of this vault at `vault.iwansky.dev`: overview,
   health, journal and sessions (the training recaps, since 2026-12-20); Material Design 3,
   password-protected. Relies on the day-file format in `AGENTS.md`.

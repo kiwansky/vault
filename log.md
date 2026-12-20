@@ -5928,3 +5928,34 @@ Two findings for him rather than for the file. The portion carries **~5.5 g of s
 whole day's guideline on its own, from the Spätzle, the cordon bleu and the stock powder — an
 observation, not a verdict, since the series holds no salt target. And the row's **energy is an
 upper bound**: the 2 EL of frying oil is what went in the pan, not what reached the plate.
+
+## [2026-12-20] correction | The keyed-alike requirement was real; a product change retired it
+The entry above this one ("The Wandanker has no lock, so the keyed-alike blocker never existed") got
+the *fact* right and the *reason* wrong, and Keven corrected it within the hour. There was no
+mis-attachment of the requirement to the wrong part:
+
+**A lock-carrying Wandanker was the original plan.** For that model the 2026-12-08 keyed-alike
+requirement was exactly correct — an anchor with its own cylinder would have had to take the
+household's key. He then compared the variants, found **that model sits in a lower security class**,
+and switched to the lock-free one, where the security lives in the bike lock instead. So the
+requirement was satisfied by *abandoning the product it applied to*: neither met, nor dropped, nor
+imaginary.
+
+Three things follow, and the first is the one worth keeping:
+
+- **The mistake was repeated twice in one evening, which makes it a pattern rather than a slip.**
+  "Bought and it fits" was handed the invented reading that the keying requirement might have been
+  set aside; "the anchor has no lock" was handed the invented reading that the part had been
+  misunderstood. Both times the real cause was a decision he had taken and not narrated, and both
+  times asking would have cost one sentence. A reported fact deserves a question about its cause,
+  not a reconstruction of it — and the reconstruction is especially tempting when it also explains
+  away earlier work.
+- **The security class is vindicated, not retired.** This page has now carried three readings of it:
+  the 2026-12-06 concern, "not a problem" on 2026-12-08 (true of the model he was heading for), and
+  finally the criterion that actually decided the purchase. The earliest reading was closest.
+- **The project is closed but for mounting**, on his word, and the bike lock is already owned.
+  `Cargo bike wall anchor`'s open questions were resolved or retired accordingly — Bauhaus, the key
+  system and the lock choice resolved; insurance and the neighbours' comparison retired as his call,
+  with insurance noted as never having been an anchor question; the anchor's make and model recorded
+  as a documentation gap that explicitly needs no answer from him. The superseded block stays on the
+  page with its own correction attached rather than being rewritten into a clean story.
