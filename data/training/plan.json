@@ -361,12 +361,23 @@
       {
         "name": "hard",
         "duration_min": [
-          10,
-          15
+          12,
+          17
         ],
+        "qualifies_min": 10,
         "intensity": "higher",
         "hr_floor_bpm": 155,
-        "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session."
+        "progression": {
+          "rule": "Lengthen the hard block, do not speed it up: hold 8.0 km/h (his measured IAS pace) and add 2 min to both ends of duration_min after any hard session that reaches the window's TOP with every segment at or under 168 bpm (the top of the lab's ETL band) and no mid-block step-down in speed. Ceiling 25 min at or above the floor. Miss the top, drift over 168, or step the speed down, and the window repeats unchanged.",
+          "step_min": 2,
+          "ceiling_min": 25,
+          "hold_speed_kmh": 8.0,
+          "decided": "2026-12-20",
+          "decided_by": "Keven, asked which of the two readings of 'die harten Cardio Einheiten langsam strecken' he meant; answer: longer, not less often.",
+          "why_not_faster": "8.5 km/h gave 164 bpm on 2026-12-20 and he stepped back to 8.0 after 5 min, where 158 held. 8.0 is the lab's LT2 pace and is the sustainable end; duration is therefore the lever with headroom and speed is not.",
+          "evidence_gap": "The cardio series has no stop_reason column, so a block that ended at a limit is indistinguishable from one he chose to end - the exact ambiguity stop_reason was added to the strength series to fix on 2026-12-15. The window's new floor of 12 is therefore read off what he DELIVERED (12 min at 153-164 on 2026-12-20), not off what he could have done."
+        },
+        "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session. The window was 10-15 min from 2026-12-05 until 2026-12-20, when he asked for the hard sessions to be lengthened - see progression."
       }
     ],
     "hr": {

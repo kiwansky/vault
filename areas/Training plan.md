@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-19
+updated: 2026-12-20
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -1542,8 +1542,60 @@ clearly degraded sleep and recovery. Then take one week at ~60% of normal load o
 ## Cardio
 
 Two easy sessions per week for the general-fitness goal and cardiovascular health — one 15–30 min
-low-intensity, one 10–15 min harder. **Do not put a hard run *before* leg work; the same day after
-lifting is fine.**
+low-intensity, one **12–17 min** harder. **Do not put a hard run *before* leg work; the same day
+after lifting is fine.**
+
+### Lengthen the hard block, don't speed it up — decided 2026-12-20
+
+His instruction: *"ich denke wir können die harten Cardio Einheiten langsam strecken"*. The German
+reads two ways and they need opposite edits — fewer hard sessions, or longer ones — so he was asked
+rather than having one written in. **Answer: longer.**
+
+| | |
+|---|---|
+| **Window** | 12–17 min at ≥155 bpm, up from 10–15 min (2026-12-05 to 2026-12-20) |
+| **Step** | +2 min on both ends per qualifying session |
+| **Ceiling** | 25 min at or above the floor |
+| **Speed** | held at **8.0 km/h**, his measured IAS pace — the duration moves, not the pace |
+| **Advances when** | the window's **top** is reached with every segment ≤168 bpm (top of the ETL band) and no mid-block step-down in speed. Otherwise the window repeats. |
+
+**Why duration and not pace is the lever.** On 2026-12-20 he ran 8.5 km/h for 5 min at 164 bpm and
+then stepped back to 8.0, where 158 held. 8.0 km/h is the lab's LT2 pace and is where he can stay;
+8.5 put him 9 bpm over LT2 and he came off it. So the pace already sits at the top of what is
+sustainable, and minutes are the only dimension with headroom.
+
+**Why the floor moved to 12 and not to 15.** The two hard sessions on file disagree: 2026-12-07
+delivered **15 min at 162 bpm**, 2026-12-20 only **10 min at 155+** (12 counting the 153 bpm ramp).
+The new floor is read off what he *delivered* most recently, not off the better of the two.
+
+**The reason it cannot be read off capacity is a gap in the series, and it is worth naming.** The
+cardio series has **no `stop_reason` column**, so a hard block that ended at a limit is
+indistinguishable from one he chose to end — exactly the ambiguity `stop_reason` was added to the
+strength series to fix on 2026-12-15, where an uncalibrated leg press sat still for three sessions
+because every set 3 ended unmarked. Here it means the 10 minutes of 2026-12-20 cannot be graded. If
+that block was a choice rather than a ceiling, the window should start at 17–19 instead and this
+page is a step behind; **one word from him moves it**, and the conservative version costs a single
+session either way.
+
+### The prescription and the classification are now separate fields — 2026-12-20
+
+A consequence of a moving window, found before it could bite. `cardio_due` read its "was this a hard
+session" threshold off `duration_min[0]`, so **raising the prescription would have reclassified
+history**: the moment the floor passed 10, the 2026-12-20 session would have stopped counting as
+hard and the week would again have reported the hard session owed on the day it was run — the
+identical failure fixed four hours earlier the same day, from the opposite direction.
+
+`plan.json`'s hard kind therefore carries both:
+
+- **`qualifies_min: 10`** — fixed. Minutes at or above 155 bpm for a session to *count* as hard.
+- **`duration_min: [12, 17]`** — moving. What he is *prescribed* next.
+
+Verified rather than asserted: re-running the old and new rule over all seven sessions reclassifies
+**none**, while the naive edit (just raise `duration_min`) flips 2026-12-20 to easy. All four read
+paths — `next`, the HTML export, `render_html` and the served page's `render_fragment` — render
+"12–17 min, 155+ bpm", the last two exercised with a synthetic owed state because nothing is
+actually owed this week. The user unit was restarted, since `vaultdash/health.py` binds
+`dashboard.py` at module import.
 
 > **Reworded 2026-12-07.** This said "keep it away from leg-session days where practical", and
 > that wording failed twice in two weeks — first on 2026-12-07 when the hard session followed
@@ -1579,7 +1631,9 @@ right now.** Use the lab's numbers instead:
 - **Low-intensity session: stay under 129 bpm** (the lab's LDL/RL band, i.e. slower than
   6.3 km/h). This is much lower than the 145 bpm first guessed from an age formula — in practice
   it means brisk walking or a very slow jog, and it will feel almost too easy. That is correct.
-- **Harder session: 155–168 bpm** (ETL, 8.0–9.4 km/h), the 10–15 min one, on a day without a leg
+- **Harder session: 155–168 bpm** (ETL, 8.0–9.4 km/h), the 10–15 min one *(the window is 12–17 min
+  since 2026-12-20 and growing — see **Lengthen the hard block** above; the band itself is
+  unchanged)*, on a day without a leg
   session.
 - Between them sit MDL (130–141) and TDL (142–154), available when the plan grows a third
   cardio session.

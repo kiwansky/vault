@@ -5993,3 +5993,35 @@ findings filed where they belong.
   two facts arriving in one message is not evidence that one causes the other.
 - **[[Household]]'s chore-split question has its first data point**: the laundry chain ran across
   both of them in one day (she folded, he put part of it away, it is unfinished).
+
+## [2026-12-20] decision | Hard cardio: lengthen the block, and split prescription from classification
+He was asked which reading of *"die harten Cardio Einheiten langsam strecken"* he meant and answered
+**longer**, not less often. `Training plan` and `data/training/plan.json` updated together.
+
+- **New prescription:** 12-17 min at >=155 bpm, up from 10-15 (held since 2026-12-05). +2 min per
+  qualifying session, ceiling 25 min, **speed pinned at 8.0 km/h**. Advances only when the window's
+  TOP is reached with every segment <=168 bpm and no mid-block step-down in speed.
+- **Pace is not the lever, and the session is the evidence.** 8.5 km/h gave 164 bpm and he stepped
+  back to 8.0, where 158 held. 8.0 is the measured LT2 pace, so the pace is already at its sustainable
+  limit and minutes are the only dimension with headroom.
+- **The floor is 12 because the series cannot grade the alternative.** The two hard sessions on file
+  disagree (15 min at 162 bpm on 2026-12-07, 10 min today), and the cardio series has **no
+  `stop_reason` column** - so a block ended at a limit is indistinguishable from one he chose to end.
+  That is the same hole `stop_reason` was added to the strength series to close on 2026-12-15, in the
+  series that did not get the column. The floor is read off what he DELIVERED; one word from him
+  moves it to 17-19. **Whether to add the column at all is now a real question**, not a style point:
+  the progression rule above has an input the store cannot supply.
+- **A moving window would have broken `cardio_due`, and it was caught before it ran.** The classifier
+  took its "was this a hard session" threshold from `duration_min[0]`, so raising the prescription
+  would have un-classified the 2026-12-20 session the moment the floor passed 10 - reporting the hard
+  session owed on the day it was run, which is the identical failure fixed four hours earlier the same
+  day, approached from the opposite direction. **A field that both prescribes and classifies is one
+  field too few; the second a prescription starts moving, the classifier needs its own constant.**
+  `qualifies_min: 10` is now fixed and separate from the moving `duration_min`.
+- **Verified rather than asserted:** re-running the old rule against the new over all seven cardio
+  sessions reclassifies **none**, while the naive edit (just raise `duration_min`) flips 2026-12-20 to
+  easy. All four read paths render "12-17 min, 155+ bpm"; the two HTML surfaces (`render_html` and the
+  served page's `render_fragment`) were exercised with a **synthetically owed** state, because nothing
+  is owed this week and the branch would otherwise never have run. The `vault-dashboard` user unit was
+  restarted - `vaultdash/health.py` binds `dashboard.py` at module import, the same trap as this
+  morning.
