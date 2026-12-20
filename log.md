@@ -5619,3 +5619,50 @@ disappearances**. It also surfaced 9 pre-existing faults in unrelated skills, le
 
 Net −7,337 characters, all of it the deleted duplication. `.hermes.md` and the user profile were
 updated to route to the new skills; the full decision log with alternatives is in the session.
+
+## [2026-12-20] decision | tracked-series split three ways, after its hub file turned out to be three concerns fused
+
+A follow-up to this morning's five-way split, which left `tracked-series` as the largest tree
+(148k) and flagged it as the next candidate. Keven said to carry it out.
+
+**The hub looked indivisible and was not.** `tracked-data-and-dashboards.md` (58,819 chars) was
+cited by **7 of the skill's 10 reference files**, which normally means infrastructure that must
+not be broken up. Reading the citations changed the picture: every one of them sits in a header
+("Pairs with…") and names a *different* aspect — "where a series lives", "writing rows", "the
+writer/viewer split", "building the tracker itself". The citations scatter because the file was
+three things at once. Grouping its 18 sections by concern gave a clean partition with no section
+needing to be in two places:
+
+| New reference | Chars | Holds |
+|---|---|---|
+| `series-store.md` | 30,694 | where a series lives, what a row is, identity, comparability |
+| `plan-mirror.md` | 17,320 | the machine-readable plan the tooling computes prescriptions from |
+| `series-writer.md` | 11,604 | the one tool allowed to write, and what it owes its caller |
+
+**Then the skill itself, along the activity rather than the subject.** Storing a metric, drawing
+it and judging it are three kinds of work with three different triggers, and the old single
+description — "designing, charting or judging a metric" — was trigger-matching for all three at
+once:
+
+- **`tracked-series`** — the store, the writer, the plan mirror, plus choosing a new metric,
+  acquiring a data source, auditing the tooling. 7 references.
+- **`series-visualisation`** — charting, the surface it is served on, adopting a design system.
+- **`series-analysis`** — targets, verdicts, forecasts.
+
+**Where the lines were argued.** `wearables-and-device-data-sources` went to `tracked-series`
+rather than to analysis: it answers "should this metric exist and can we get it", which is
+acquisition, not judgement. `auditing-tooling-and-data` (the only file citing nothing and cited by
+nothing) went there too, since it audits the tooling for consistency. `design-system-adoption`
+stayed with visualisation even though it generalises beyond series — its trigger is "I am building
+or restyling a page", which is where it will be needed.
+
+**A four-way split was considered and rejected**: separating the store from the writer and plan
+would have cut the one group that genuinely co-occurs — a new series, its writer and its mirror
+are designed in a single pass.
+
+**Verification.** The cross-reference checker found 8 broken citations immediately after the move
+and, after re-routing each by the words of the citation itself, a further 13 across unrelated
+skills that had pointed at the old locations — all repaired; the five health/vault skills now
+report **0 problems**. A heading-level diff against the pre-split backup reports **0
+disappearances** (73 headings before, 76 after, the three new ones being routing headers). The 9
+remaining checker findings are pre-existing faults in unrelated skills, untouched.
