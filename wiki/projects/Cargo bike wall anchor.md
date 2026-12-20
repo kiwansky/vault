@@ -29,32 +29,37 @@ otherwise liftable.
   brief reads, a page is not. Nothing bought and nothing mounted yet — **superseded 2026-12-20,
   the anchor has been bought; see below.**
 
-## The real blocker is a custom build, not the security class (2026-12-08)
+## Resolved (2026-12-20): the anchor carries no lock, so there was never a keyed-alike build
 
-**Keven corrected this on 2026-12-08, and it changes what the job is.** Two things were wrong on
-this page as written:
+This section stood from 2026-12-08 to 2026-12-20 as *"The real blocker is a custom build, not the
+security class"*. It is superseded, and the evidence trail is kept because it explains two weeks of
+chasing a supplier.
 
-- **The anchor's security class is not a problem** and is not the question to put to Bauhaus. This
-  page had it as the thing that mattered more than availability; it does not.
-- **The anchor has to be specially manufactured to fit the household's key system.** It must take
-  the same key as their existing locks rather than arriving with its own, so an off-the-shelf
-  anchor does not fit the requirement at all. What Bauhaus has to clarify is **whether they can
-  set that in motion** — i.e. whether they can place and handle such a special order, not whether
-  they have one in stock.
+- **What was recorded (2026-12-06):** the anchor's **security class** was the thing that mattered
+  more than availability, and the open question to Bauhaus was whether they stocked one of the
+  right rating.
+- **What contradicted it (2026-12-08):** Keven said the class is not a problem, and that the
+  anchor **has to be specially manufactured to take the same key as the household's existing
+  locks** — so an off-the-shelf anchor did not fit the requirement and the live question became
+  whether Bauhaus could place such a special order at all. This page then recorded two
+  consequences: that a "no" would redirect the job to a locksmith or the lock manufacturer rather
+  than end it, and that the "fixings are included" note described a catalogue product that a
+  custom build might not carry.
+- **What settled it (2026-12-20):** **a Wandanker has no lock of its own.** Keven's words: the
+  bike lock is simply threaded through it (*"Der Anker hat kein Schloss, das Fahrrad Schloss wird
+  lediglich dort eingefädelt"*). It is a passive eyelet, so there is no cylinder to match and no
+  key system to share — the keyed-alike requirement was a misunderstanding of what the part is,
+  not an unmet specification.
+- **Why the two disagreed:** the keying requirement is real, but it belongs to the **lock**, not
+  to the anchor. The household wanting one key across its locks is a constraint on which chain or
+  U-lock gets bought; it was wrongly attached to the mounting point, and that single mis-attachment
+  is what turned a shelf purchase into a custom order with an unanswered feasibility question in
+  front of it.
 
-So this is **not** essentially procurement any more. It is a special order with an open feasibility
-question in front of it, and a supplier who has not called back once. Two consequences worth
-stating rather than rediscovering:
-
-- **A "no" from Bauhaus does not end the project, it redirects it.** Keyed-alike hardware is
-  normally arranged through the lock manufacturer or a locksmith rather than a DIY chain, so the
-  fallback is a different kind of supplier, not a different product.
-- **The fixings and Bob's help are unaffected**, but the "fixings are included" note above
-  describes the catalogue product and may not survive a custom build — re-confirm it when the
-  actual item is specified.
-
-What was left at that point, in order: an answer on feasibility, then the special order, then a
-time with Bob. The first two are overtaken by the purchase below.
+Consequences, stated so the trail is not re-walked: the Bauhaus chase and the locksmith fallback
+were **both chasing a requirement that did not exist**, so neither is owed an answer; the "fixings
+are included" caveat falls away with the custom build it was conditioned on; and the security class
+remains, as of 2026-12-08, not a concern.
 
 ## The anchor is bought, and the lock fits it (2026-12-20)
 
@@ -65,38 +70,36 @@ question, so the page had the project parked one stage further back than it actu
 - **The lock fits.** He held the bike lock against the anchor's diameter on 2026-12-20 and it
   passes. That is the geometry half of the lock-pairing question settled by trial rather than by
   specification.
-- **Procurement no longer gates anything**, so the Bauhaus feasibility question and the fallback
-  route through a locksmith are both moot unless this anchor turns out not to meet the keyed-alike
-  requirement.
+- **Procurement no longer gates anything.** The Bauhaus feasibility question and the locksmith
+  fallback are dead rather than merely moot: per the resolved section above, the anchor carries no
+  lock, so the keyed-alike special order they existed to arrange was never needed.
 - **Mounting is what is left**, and arranging a time with the caretaker is a dated task on the
   [[Yuvomi]] board as of 2026-12-20 (task 68) rather than a line here. His help and his tools were
   never in question.
-- **What the purchase does not say** is whether this anchor satisfies the key-system requirement
-  the section above records as the real blocker, or whether that requirement was set aside. He did
-  not say, and both readings fit "bought and it fits" equally well — see the open questions.
+- **The remaining purchase is the LOCK, not the anchor.** With a passive eyelet in the wall, the
+  chain or U-lock that goes through it is the part that carries the security rating, the key, and
+  whatever an insurer requires — so every question this page once attached to the anchor now
+  attaches to the lock.
 
 ## Open questions
 
-- **Resolved (2026-12-08):** what came back from Bauhaus — nothing, they never called. But the
-  question this page was waiting on was the wrong one. It asked whether they stock an anchor of
-  the right security class, on the reasoning that sold-security rating mattered more than
-  availability. Keven corrected both halves on 2026-12-08: the class is not a problem, and the
-  anchor needs **custom manufacture to match the household's key system**. The live question is
-  therefore whether Bauhaus can set a special order in motion at all.
-- **Which key system is it** that the anchor has to match — manufacturer and the existing locks it
-  has to share a key with? That is the information Bauhaus will need before they can answer, and
-  the vault does not hold it.
-- **Which anchor did he buy** — make and model, and where from? Nothing on this page identifies it,
-  and the answer is what decides whether the "fixings are included" note above still holds and
-  whether the keyed-alike requirement was met or dropped.
-- **Does the bought anchor take the household's key?** The section above records custom
-  manufacture to match the existing key system as the real blocker; an anchor bought off a shelf
-  normally arrives with its own keys. Either the requirement was satisfied some other way or it was
-  set aside, and only he knows which.
-- **Resolved (2026-12-20):** which lock pairs with it. He tested his bike lock against the anchor's
-  diameter and it fits, so the geometry question is closed by trial. What that test does *not*
-  cover is the keyed-set question above — a lock that physically fits is not a lock that shares a
-  key.
+- **Resolved (2026-12-08, and again 2026-12-20):** what came back from Bauhaus — nothing, they
+  never called. The question this page waited on was wrong twice over. It first asked whether they
+  stocked an anchor of the right security class, on the reasoning that the rating mattered more
+  than availability; Keven corrected that on 2026-12-08 and the question became whether they could
+  place a keyed-alike special order. On 2026-12-20 that premise fell too — the anchor has no lock —
+  so **there is nothing left to ask Bauhaus at all.**
+- **Resolved (2026-12-20):** which key system the anchor has to match. None: a Wandanker is a
+  passive eyelet with no cylinder. The keying constraint moved to the lock, where it belongs.
+- **Which anchor did he buy** — make and model, and where from? Nothing on this page identifies it.
+  Worth having for the insurance question below and for the neighbours' comparison.
+- **Resolved (2026-12-20):** which lock pairs with it, on the geometry. He threaded his bike lock
+  through the anchor and it fits. What remains open is whether that lock is the one that *should*
+  pair with it — see the insurance question.
+- **Which lock, and does it carry the household key?** With the anchor passive, this is the only
+  hardware decision left: the chain or U-lock through it carries the security rating, the keying
+  and the insurer's requirement. The lock he tested the diameter with may or may not be the one
+  that stays on the bike.
 - Insurance: is [[Gudrun]] covered, and does the policy require a particular lock standard or a
   fixed anchor point?
 - Worth asking the neighbours which anchor they bought, given it is already mounted in the same

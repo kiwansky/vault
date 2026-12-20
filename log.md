@@ -5868,3 +5868,63 @@ Also logged today, a **second protein shake** (34 g `tracked`, 30 g Rocka scoop 
 Barista) as its own row rather than a correction of the 11:09 one, which was 600 ml. The scoop is
 carried from the standing 2026-12-11 figure, not restated; the day closes the fluid band at
 2850 ml and stands 24 g short of the protein band.
+
+## [2026-12-20] resolved | The Wandanker has no lock, so the keyed-alike blocker never existed
+One sentence from Keven retired the question [[Cargo bike wall anchor]] had been built around for
+twelve days: *"Der Anker hat kein Schloss, das Fahrrad Schloss wird lediglich dort eingefädelt."*
+A Wandanker is a passive eyelet. There is no cylinder in it, so there was never a key system for it
+to match, and the custom-manufacture requirement recorded on 2026-12-08 was attached to the wrong
+part. **The keying constraint is real and belongs to the lock** — the chain or U-lock threaded
+through the anchor is what carries the rating, the key and whatever the insurer wants.
+
+Handled as a contradiction rather than an edit: the 2026-12-08 section was **replaced in place with
+a dated `Resolved:` block** holding what was recorded, what contradicted it, what settled it and why
+the two disagreed — not a third layer appended beneath the first two. Two open questions built on
+the dead premise are closed with the same date; the Bauhaus chase and the locksmith fallback are
+dead rather than pending, because they existed to arrange an order nobody needs. What is left is
+mounting (task 68 with the caretaker) and deciding which lock stays on the bike.
+
+The correction is this agent's rather than his: the page asserted the requirement, he only ever
+reported what he was told.
+
+## [2026-12-20] ingest | Four registry entries and a recipe for the Cordon-Bleu dinner
+He reported eating one portion of the evening meal. Resolving it needed no question about grams —
+Yuvomi recipe 9 states 2 servings and meal 12's note records a **double recipe cooked for 4
+portions**, half earmarked for Monday lunch (confirmed from the other side by meal 15, *Reste vom
+Sonntagabend*), so one portion is x0.5 of the recipe: a structural denominator, not a yield
+estimated off leftovers. Row: **33.3 g protein, 967 kcal, `estimated`**, putting the day at 141 g,
+inside the 131-164 g band at 1.71 g/kg.
+
+Two questions *were* worth asking, and were asked **before** the write because the packs were still
+in the kitchen — one form, both answers, no amend. The recipe is deliberately brand-free, and the
+German vegan cordon bleu class spans threefold on protein (Vemondo 7 g/100 g, Rügenwalder 12,
+Garden Gourmet 15), which is an 8 g swing and the largest single term in the row; the cream choice
+rode along in the same form because it moves energy by ~100 kcal and protein by under 1 g. He
+confirmed Rügenwalder Mühle and pflanzliche Kochcreme.
+
+Added to `data/nutrition/foods.json` (73 → 77 foods, 8 → 9 recipes, verified structurally against
+`HEAD` — nothing lost or changed, every component resolving, no duplicate keys):
+
+- **Rügenwalder Mühle Veganes Mühlen Cordon Bleu** — `label`, off the brand's own page, with the
+  full ingredient list (no animal-derived ingredient) and a do-not-substitute line naming the two
+  rival SKUs and what each would do to a row.
+- **Spätzle, fresh egg (chilled)** — `reference`, median of 44 German labels. The entry's whole
+  point is the warning: **the word Spätzle covers two populations that differ by 2.4x on protein**,
+  dried at ~370 kcal / ~15 g per 100 g against fresh chilled at ~164 / ~6.3. The recipe's *frisch
+  aus dem Kühlregal* settles that half; egg-vs-egg-free is the remaining inference, worth ~4.5 g
+  over a 250 g portion, and it was resolved from the record — the recipe marks its other components
+  vegan explicitly and leaves the Spätzle unmarked.
+- **Champignons, white, fresh (raw)** — `reference`, from three fresh German punnet labels. Carries
+  an explicit gap: **USDA FoodData Central refused every request from this host today** (HTTP 400 on
+  search, 404 on a known SR Legacy id), so no composition-authority cross-check exists and the
+  protein column may run ~0.8 g/100 g low. Recorded on the entry rather than left looking verified.
+  Also warns off the canned entries that dominate that category by count.
+- **Plant cooking cream** — `reference`, median of 212 German labels inside a 120-230 kcal band,
+  with the caveat that its **saturated-fat column is the least transferable one**: the class median
+  of 16.3 g out of 18 g total fat says coconut, while oat and soy cuisine creams reach the same
+  energy with a fraction of it.
+
+Two findings for him rather than for the file. The portion carries **~5.5 g of salt**, close to a
+whole day's guideline on its own, from the Spätzle, the cordon bleu and the stock powder — an
+observation, not a verdict, since the series holds no salt target. And the row's **energy is an
+upper bound**: the 2 EL of frying oil is what went in the pan, not what reached the plate.

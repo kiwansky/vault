@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -101,6 +101,120 @@
       "fiber_g": null,
       "source": "Open Food Facts EAN 4002468223454 ('patros pflanzlich natur', 150 g), label transcription per 100 g, read 2026-12-15. Its ingredient list is corroborated by Hochland's own patros.de FAQ, which states the product is made on a basis of Mandelmehl and Kokosnussöl and names Carrageen and Natriumascorbat - the same four markers. Fibre is not declared, so it stays null and any row containing this entry carries no fibre total.",
       "note": "Ingredients: Wasser, 19 % Kokosnussöl, 9 % Mandelmehl teilentölt, Speisesalz, Geliermittel Carrageen, Säuerungsmittel Milchsäure, Säureregulator Calciumlactat, Antioxidationsmittel Natriumascorbat, natürliches Aroma. The protein cell (5.3) equals the carbohydrate cell, which is the duplicated-cell tell for a faulty crowd entry - but this record is internally coherent and was kept for that reason: 19 % coconut oil implies ~16.5 g saturated out of the 20 g total fat it declares, and 9 % partially defatted almond flour supports roughly 4-5 g protein. Re-read the pack when one is in the fridge and amend if it differs. NOT Patros Natur, the dairy original (279 kcal, 15 g protein) - a different food with three times the protein, so a report of 'Patros' alone must be resolved before use. Some 2026 listings show a plant formulation with Mandelmark and Ackerbohnenprotein instead; if the pack names fava bean protein, this is the wrong run."
+    },
+    "ruegenwalder veganes muehlen cordon bleu": {
+      "name": "Rügenwalder Mühle Veganes Mühlen Cordon Bleu",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "veganes cordon bleu",
+        "cordon bleu vegan",
+        "cordon bleu",
+        "muehlen cordon bleu",
+        "ruegenwalder cordon bleu",
+        "veganes muehlen cordon bleu"
+      ],
+      "typical_serving": "200 g pack = 2 pieces, so one piece = 100 g: 209 kcal and 12 g protein. The piece weight is a pack declaration divided by a declared count, not an estimate. Already fried and cooked, so the pan oil is a separate component and is never inside this figure - the brand's own instruction calls for 3-4 EL of oil for the pack.",
+      "energy_kcal": 209,
+      "fat_g": 11.0,
+      "saturated_fat_g": 0.9,
+      "carbs_g": 13.0,
+      "sugar_g": 1.1,
+      "protein_g": 12.0,
+      "salt_g": 1.5,
+      "fiber_g": 5.0,
+      "source": "Rügenwalder Mühle's own product page (ruegenwalder.de/de/produkte/vegane-produkte/vegane-pfannen-grillprodukte/veganes-cordon-bleu), section 'Nährwerte', '100 g enthalten durchschnittlich', read 2026-12-20. Cross-checked against Open Food Facts EAN 4000405005026, which agrees column for column except sugar, where the crowd record says 0.6 g and the brand says 1.1 g - the brand's figure is used, per the manufacturer-beats-crowd rule.",
+      "note": "Ingredients off the brand page: \"Wasser, Weizenmehl, Rapsöl, Sojaprotein, Weizenprotein, Haferhalmfasern, Stärke, Maismehl, natürliche Aromen, Weizenstärke, Jodsalz (Salz, Kaliumjodat), Verdickungsmittel: Methylcellulose, Branntweinessig, Gewürze, Hefe, Zucker, Flohsamenschalen, Kartoffelprotein, Farbstoffe: Carotin, Anthocyane\" - no animal-derived ingredient, and the page states the filling is an alternative to cheese (8 %) and ham (6 %), so both are plant-based too. RIVAL SKUs, DO NOT SUBSTITUTE: the German vegan cordon bleu class spans threefold on protein - Vemondo/Lidl EAN 4056489790440 is 241 kcal / 7 g protein per 100 g and Garden Gourmet 'Knuspertaschen Cordon Bleu-Art' is ~225 kcal / 15 g, so one 100 g piece differs by up to 8 g of protein between brands. ASK WHICH BRAND whenever a cordon bleu is reported without one; on 2026-12-20 Keven confirmed this Rügenwalder product."
+    },
+    "spaetzle fresh egg": {
+      "name": "Spätzle, fresh egg (chilled, German class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "spaetzle",
+        "spätzle",
+        "frische spaetzle",
+        "frische spätzle",
+        "eierspaetzle",
+        "eierspätzle",
+        "frische eierspaetzle",
+        "knoepfle",
+        "knöpfle"
+      ],
+      "typical_serving": "500 g chilled pack. Yuvomi recipe 9 uses 500 g for 2 servings, i.e. 250 g a portion = 410 kcal and 15.8 g protein.",
+      "energy_kcal": 164,
+      "fat_g": 3.1,
+      "saturated_fat_g": 0.6,
+      "carbs_g": 26.0,
+      "sugar_g": 0.5,
+      "protein_g": 6.3,
+      "salt_g": 0.98,
+      "fiber_g": 1.7,
+      "source": "Median of 44 German chilled fresh Spätzle/Knöpfle labels from Open Food Facts (category de:spatzle, country Germany), read 2026-12-20, restricted to the 130-200 kcal/100 g band that separates fresh from dried and with egg-free, vegan, cheese, spinach and ready-meal variants excluded by name. Class spread 137-186 kcal, 5.5-8.1 g protein, 1.0-5.0 g fat, 21-35 g carbohydrate; fibre is declared by only 22 of the 44 (median 1.7 g) and salt by 41 (one record declares 6.39 g, which is a transcription fault and does not move the median).",
+      "note": "TWO POPULATIONS SHARE THE WORD SPÄTZLE AND DIFFER BY 2.4x ON PROTEIN - never resolve a Spätzle report to this entry without establishing fresh vs dried. Dried/dry Spätzle noodles are ~370 kcal and ~15 g protein per 100 g (their own class in the same OFF category, 35 labels, 357-380 kcal), because this entry is the hydrated chilled product. Yuvomi recipe 9 says 'frisch aus dem Kühlregal', which is what fixes it here. THE EGG-FREE VARIANT IS A THIRD READING: German vegan fresh Spätzle run ~142 kcal and ~4.5 g protein per 100 g (7 labels: Henglein, Vemondo, Food for Future, K-take it veggie, Schmid's, Tegut), so a 250 g portion is ~4.5 g of protein lower than this entry. This entry assumes egg Spätzle because the recipe marks its other components vegan explicitly ('Veganes Cordon Bleu', 'pflanzliche Kochcreme') and leaves the Spätzle unmarked; one word from Keven switches it."
+    },
+    "champignons fresh": {
+      "name": "Champignons, white, fresh (raw)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "champignons",
+        "champignon",
+        "kulturchampignons",
+        "weisse champignons",
+        "braune champignons",
+        "mushrooms",
+        "pilze"
+      ],
+      "typical_serving": "250-400 g fresh punnet. Yuvomi recipe 9 uses 300 g for 2 servings, i.e. 150 g a portion = 33 kcal and 3.5 g protein. Weight is as bought (raw); they lose roughly half their weight in the pan, but the amount logged is the raw weight that went in.",
+      "energy_kcal": 22,
+      "fat_g": 0.2,
+      "saturated_fat_g": 0.1,
+      "carbs_g": 0.6,
+      "sugar_g": 0.2,
+      "protein_g": 2.3,
+      "salt_g": 0.13,
+      "fiber_g": 1.9,
+      "source": "Open Food Facts EAN 4388860275643, REWE Beste Wahl 'Kulturchampignons, weiß, mittel, Klasse I' (250 g), read 2026-12-20 - a FRESH punnet rather than a can. Corroborated by two further fresh German packs in the same category: Freshona/Lidl 'Champignon de Paris' (EAN 20004088, 20 kcal, 2.3 g protein) and Albachamp 'Champignons de Paris Blanc' (EAN 20242169, 22 kcal, 1.8 g protein), so the fresh class sits at 1.8-2.3 g protein and 20-22 kcal. NO COMPOSITION-AUTHORITY CROSS-CHECK WAS OBTAINED: USDA FoodData Central refused every request from this host on 2026-12-20 (HTTP 400 on search and 404 on a known SR Legacy id), so the figure rests on fresh retail labels alone and the protein column may be ~0.8 g/100 g low if the authority tables run higher.",
+      "note": "DO NOT RESOLVE A CHAMPIGNON REPORT TO A CANNED ENTRY. German canned/preserved champignons dominate the OFF category by count and declare 0.4-1.0 g salt per 100 g against 0.13 here, plus sugar and vinegar in the marinated ones (up to 50 kcal and 6.6 g sugar for 'Party-Champignons'); they are a different food and the salt column is where the error shows. Contributes little protein in absolute terms, so in a protein row this entry mainly moves the fibre and energy columns."
+    },
+    "plant cooking cream": {
+      "name": "Plant cooking cream (pflanzliche Kochcreme, German class median)",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "pflanzliche kochcreme",
+        "kochcreme",
+        "pflanzliche sahne",
+        "vegane sahne",
+        "pflanzliche kochsahne",
+        "hafercreme",
+        "sojacreme",
+        "cuisine"
+      ],
+      "typical_serving": "200 ml carton. Yuvomi recipe 9 uses 200 ml for 2 servings, i.e. 100 ml a portion = 184 kcal and 1.6 g protein.",
+      "energy_kcal": 184,
+      "fat_g": 18.0,
+      "saturated_fat_g": 16.3,
+      "carbs_g": 2.9,
+      "sugar_g": 1.9,
+      "protein_g": 1.6,
+      "salt_g": 0.05,
+      "fiber_g": 0.5,
+      "source": "Median of 212 German plant-cream labels from Open Food Facts (category de:pflanzliche-sahne, country Germany), read 2026-12-20, restricted to the 120-230 kcal/100 ml cooking-cream band - which excludes both the solid coconut-fat blocks at up to 720 kcal and the light products down to 12 kcal, 88 members in all. Class spread 121-225 kcal, 0.0-3.6 g protein, 9.6-22.4 g fat. Fibre is declared by only 71 of the 212 (median 0.5 g) and salt by 192, so those two columns rest on a third to a half of the class rather than all of it.",
+      "note": "THE SATURATED-FAT COLUMN IS THE LEAST TRANSFERABLE ONE HERE: a median of 16.3 g saturated out of 18 g total fat says the class is dominated by COCONUT-fat creams, while oat-, soy- and sunflower-based cuisine creams reach similar energy with a fraction of the saturated fat. So a row using this entry can be badly wrong on saturated fat while being fine on energy and protein - name the base when it is known. NOT the same as dairy cream: the registry's 'Cream, whipping, 30 % fat' entry is 290 kcal and 2.4 g protein per 100 ml, so swapping them moves energy by ~100 kcal/100 ml and protein by under 1 g. This is a CLASS PROXY to be replaced by the actual carton's label when one is in the fridge."
     },
     "buckwheat raw": {
       "name": "Buckwheat groats, raw (dry)",
@@ -1965,6 +2079,46 @@
         }
       ],
       "note": "The source recipe (zuckerjagdwurst.com, 2 Portionen, read 2026-12-15) and Yuvomi recipe 6, as Keven actually cooks it. ASK WHICH CHEESE WENT IN, EVERY TIME - he varies it between cooks (his word, 2026-12-15), which is why Yuvomi's ingredient row says only 'Feta' and must NOT be resolved by precedent. The Patros component below is what he used on 2026-12-15; dairy feta is ~14 g protein/100 g against Patros' 5.3, so the wrong one puts a portion out by ~9 g of protein - the largest single error available in this recipe. UNIT CONVERSIONS, because the recipe states volumes and this registry is per 100 g: 70 ml olive oil = 64 g (density 0.916), 25 ml agave (20 ml + 1 TL) = 35 g (density ~1.4), 2 EL cider vinegar = 30 ml. PROXIES, each declared on its own entry: the 25 g of fresh turmeric is carried as ginger root (hence 50 g of ginger for 25 g ginger + 25 g turmeric - no composition table holds fresh turmeric), and the 1 EL of lemon (the source says 'Lemon Balsam', Yuvomi says Zitronensaft) as lime juice. PIECE WEIGHTS ARE ESTIMATES and are the softest inputs: 1 apple 165 g, half a pomegranate 80 g of arils, 1 onion 110 g, 2 large carrots 200 g, 2 beetroot 300 g, salt 2 g for the whole recipe. Together they are worth roughly a tenth of the energy, so a row from this recipe is `estimated` at best from its components and `guessed` once an eyeballed portion is involved. On 2026-12-15 he cooked a DOUBLE batch (4 portions, everything scaled x2 including the Patros), which divides identically: one portion is still x0.5 of this entry."
+    },
+    "veganes cordon bleu mit spaetzle": {
+      "name": "Veganes Cordon Bleu mit Spätzle in Champignon-Rahmsauce",
+      "yuvomi_recipe_id": 9,
+      "servings": 2,
+      "components": [
+        {
+          "food": "ruegenwalder veganes muehlen cordon bleu",
+          "amount": 200
+        },
+        {
+          "food": "spaetzle fresh egg",
+          "amount": 500
+        },
+        {
+          "food": "champignons fresh",
+          "amount": 300
+        },
+        {
+          "food": "onion raw",
+          "amount": 70
+        },
+        {
+          "food": "garlic raw",
+          "amount": 3
+        },
+        {
+          "food": "plant cooking cream",
+          "amount": 200
+        },
+        {
+          "food": "rapeseed oil",
+          "amount": 26
+        },
+        {
+          "food": "table salt",
+          "amount": 2.5
+        }
+      ],
+      "note": "Yuvomi recipe 9, Keven's own (created 2026-12-19, ingredients read back 2026-12-20T14:13:28Z), stated as 'Für 2 Portionen'. Mostly convenience products assembled rather than cooked, so the two packs carry the arithmetic and the sauce is the only derived part. UNIT CONVERSIONS, because the recipe states spoons and this registry is per 100 g: 2 EL Pflanzenöl = 26 g at the registry's 13 g/EL; the oil is entered as rapeseed rather than olive because the recipe says neutral 'Pflanzenöl' and the two differ by 6.4 g of saturated fat per 100 g. PROXY, declared: the 1 TL Gemüsebrühe-Pulver is carried as 2.5 g of table salt - the registry's broth entry is per 100 ml of PREPARED broth and cannot express a spoon of powder stirred into a sauce, and salt is the only column a teaspoon of it materially moves. PIECE WEIGHTS ARE ESTIMATES and are the softest inputs: '1 kleine Zwiebel' as 70 g and '1 Zehe Knoblauch' as 3 g; together they are worth under 1 % of the energy. OMITTED as negligible: 'einige Stängel' parsley, and the pepper and nutmeg. NOT ALL THE OIL REACHES THE PLATE - the cordon bleu is pan-fried and the recipe's 2 EL is what goes in the pan, not what is eaten, so the energy column is an upper bound by up to ~200 kcal across the recipe. THE SPÄTZLE ASSUMPTION IS THE LARGEST OPEN TERM: see that entry's note - an egg-free pack would take a 250 g portion down by ~4.5 g of protein. On 2026-12-20 Keven cooked a DOUBLE batch (4 portions, 'also doppeltes Rezept', Yuvomi meal 12), half of it earmarked for Monday lunch; a double divides identically, so one portion is still x0.5 of this entry."
     },
     "bananen porridge": {
       "name": "Bananen Porridge",
