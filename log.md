@@ -5842,3 +5842,29 @@ remains an unchecked shopping item with no task behind it; `Küchen Sockelleiste
 [[Expected results if the current training continues]] (2.0 sessions/week) is now two full weeks of
 3.0, which moves its own stated checkpoint earlier. No contradiction was resolved and nothing was
 deleted.
+
+## [2026-12-20] update | The Wandanker is bought and the lock fits it
+Keven reported testing the anchor's diameter against his bike lock — "passt". The page said
+nothing had been bought, so the test had no object; asked what he tested it against, he answered
+that he **has bought an anchor**. [[Cargo bike wall anchor]] therefore moves past procurement
+entirely: the 2026-12-06 "nothing bought and nothing mounted yet" is marked superseded in place
+rather than deleted, a dated section records the purchase and the fit test, and the lock-pairing
+open question is closed by trial.
+
+Two things deliberately **not** inferred from "bought and it fits": which anchor it is, and whether
+it satisfies the keyed-alike requirement that the 2026-12-08 section records as the real blocker.
+An off-the-shelf anchor normally arrives with its own keys, so the purchase is equally consistent
+with the requirement having been met another way and with it having been dropped — both are open
+questions on the page instead of a guess in either direction. The Bauhaus feasibility question and
+the locksmith fallback are moot unless the keyed question reopens them.
+
+Mounting is all that is left, and arranging a time with the caretaker went onto the [[Yuvomi]]
+board as task 68, due 2026-12-21, on his instruction — read back off the board rather than trusted
+from the create response. Its title is German like every other title on a board [[Fabiola Papke]]
+also reads, including the two Wandanker tasks this agent created on 2026-12-07; the vault stays
+English.
+
+Also logged today, a **second protein shake** (34 g `tracked`, 30 g Rocka scoop in 500 ml vly
+Barista) as its own row rather than a correction of the 11:09 one, which was 600 ml. The scoop is
+carried from the standing 2026-12-11 figure, not restated; the day closes the fluid band at
+2850 ml and stands 24 g short of the protein band.
