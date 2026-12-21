@@ -176,7 +176,15 @@ below limiting than the 21 suggested. Every earlier "15" on this lift remains a 
 is meant to be *control* — load beyond that turns it into a rhomboid swing. A 20 % jump absorbed
 with no rep cost is also what a changed movement looks like, and **nothing in the data separates
 the two**. He was cued and reported no breakdown, but whether he watched for it was not asked.
-Ask where he felt it before taking the next step.
+
+**Location answered in the recap: the rear shoulder, on the back** — the rear delt, which is the
+tissue this slot exists for, and *not* where a torso-driven swing would be felt most (that is
+between the shoulder blades and across the mid-back). So the clean reading is the better-supported
+one and **15.0 kg reads as correctly calibrated**, not above the control limit. It is evidence
+rather than proof — a set can be swung and still be felt in the rear delt — and the torso half of
+the question went unanswered, so the next step is taken on the location while the lean becomes a
+**pre-set stop criterion** rather than another post-hoc question. Same correction the Pallof slot
+took the same day.
 
 #### The Pallof press is answered: trunk, not arms — and a prescription error was found
 
@@ -2217,12 +2225,15 @@ plan for the lower half of published novice ranges.
   step; 2026-12-21 showed the position failing **inside** the range (clean 15, then 12 of 15, then
   12 at the limit), so the load is limiting by this slot's own criterion. Hold 12.5 kg per side
   until all three sets reach 15 **with the position intact**, then take it.
-- **Does the face pull's 20 % jump change the exercise?** — OPEN, and it is the price of the
-  AMRAP-sized step. 15/15 at 15.0 kg with the AMRAP failing at 16 is a clean close; it is also what
-  a rhomboid swing would look like, and **nothing in the data separates the two** on a slot whose
-  limiter is control rather than force. He reported no breakdown but was not asked whether he
-  watched for it. **Ask where he felt it and whether the torso stayed still before prescribing
-  15.625 kg.**
+- **Does the face pull's 20 % jump change the exercise?** — **LOCATION ANSWERED 2026-12-21, torso
+  half still open.** He reported feeling it in the **rear shoulder, on the back** — the rear delt,
+  the tissue this slot exists for, and not where a torso-driven rhomboid swing would be felt most
+  (between the shoulder blades, across the mid-back). That makes the clean reading the
+  better-supported one and **15.0 kg correctly calibrated**, so **15.625 kg is prescribed**. It is
+  evidence, not proof: a set can be swung and still be felt in the rear delt, and he was never
+  asked whether the torso stayed still. **The fix is procedural, not another question** — next
+  session the lean is a *pre-set* stop criterion (stop if the torso leans back or the shoulders
+  shrug), the same correction the Pallof slot took the same day.
 - **Is the hip thrust slot position-limited like the pull-through was?** — **ANSWERED 2026-12-21:
   no, it is force-limited.** 90 kg gave 8/8/6 with the AMRAP failing at 7 and no lumbar takeover,
   against the written prediction that ~12 reps again would mean position. The hinge does not need
