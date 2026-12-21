@@ -6106,3 +6106,24 @@ rotary torso station **produces** rotation under load where the slot exists to *
 trunk-flexion reading would be anti-extension, which workout A already covers three times a week.
 Either adoption leaves anti-rotation trained nowhere. As an *addition* it is a separate and
 legitimate question, with the lumbar-rotation caveat still needing research rather than assertion.
+
+## [2026-12-21] decision | A relative time statement is a stated time, written with `~`
+
+**His instruction, 2026-12-21:** when he gives a time relatively or verbally — "now", "just now",
+"half an hour ago", "five minutes ago" — the journal bullet carries a `~`-prefixed clock resolved
+against the clock at the moment he said it, rounded to five minutes. First application: "came home
+from training five minutes ago", said at 14:49, logged as `~14:45 — Got home from the gym.`
+
+This **refines** the 2026-12-20 time-prefix convention rather than reversing it. That convention
+also carried a trap — *the minute he messaged is never the minute it happened*, written after
+2026-12-19's coffees took their report times and made a hydration gap statistic describe his
+messaging. The two now separate cleanly on one test: **did he refer to a time at all?** A relative
+phrase is his own statement about when the event happened and earns a prefix; a bare report with no
+time reference still gets none, however recent it obviously is. Rounding to five minutes is
+deliberate — `~14:44` would claim an arithmetic precision his phrasing never had, and the hedge
+belongs in the marker.
+
+Recorded in the `second-brain` skill: `references/journaling.md` (*Times, when he gave one*, as a
+sibling bullet to the messaged-minute rule, plus the case of a phrase anchored to an earlier
+message rather than to now) and one clause in SKILL.md's journaling section. No change to
+`AGENTS.md` — the prefix grammar has always lived in the skill, not the schema.
