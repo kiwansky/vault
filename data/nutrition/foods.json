@@ -316,6 +316,33 @@
       "source": "USDA FoodData Central, SR Legacy 'Pomegranates, raw' (fdc 169134), per 100 g, retrieved 2026-12-15. Salt derived from sodium 3 mg. The row is the edible arils, not the whole fruit with peel.",
       "note": "The aril yield of a whole fruit is the soft term, not the composition: a fruit runs 250-400 g whole and yields roughly half its weight in arils, so 'half a pomegranate' is 60-100 g and that band carries the whole uncertainty of this component. Pomegranate JUICE (fdc 167787) is a different food at 54 kcal and 0.15 g protein."
     },
+    "butter": {
+      "name": "Butter, unsalted (German class median, 82 % fat)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "butter",
+        "deutsche markenbutter",
+        "suessrahmbutter",
+        "sussrahmbutter",
+        "mildgesaeuerte butter",
+        "sweet cream butter"
+      ],
+      "typical_serving": "On bread: thin ~5 g a slice, normal ~10 g, thick ~15 g. For frying, a knob for a pan of eggs is ~10 g. At 10 g the protein contribution is 0.06 g, i.e. nil - this entry is an ENERGY and SATURATED-FAT term only, never a protein one.",
+      "energy_kcal": 744,
+      "fat_g": 82.0,
+      "saturated_fat_g": 54.0,
+      "carbs_g": 0.7,
+      "sugar_g": 0.7,
+      "protein_g": 0.6,
+      "salt_g": 0.03,
+      "fiber_g": 0.0,
+      "source": "Median of 47 unsalted German butter labels from Open Food Facts (category butters, country Germany), read 2026-12-21, restricted to 78-86 g fat and 700-780 kcal per 100 g and filtered for internal consistency (saturated <= total fat, protein <= 2 g, carbohydrate <= 2 g). Spread across the cleaned class: 705-752 kcal, 78-83.2 g fat, 37-59 g saturated, 0-1.0 g protein, 0.5-1.1 g carbohydrate, 0.00-0.10 g salt. Internal consistency holds: 82.0 x 9 + 0.6 x 4 + 0.7 x 4 = 743.2 kcal against a declared class median of 744.",
+      "note": "THE CATEGORY IS BIMODAL AND THE MEDIAN WAS SPLIT ON PURPOSE: the raw 'butters' pull returns real butter at ~744 kcal / 82 % fat beside 65 %-fat butter-and-rapeseed blends (Kerrygold extra, Kaergarden, Milsani Streichfein, Meggle Butter Kueche) at ~589 kcal, and a pooled median would describe neither. The split is the EU butter definition, minimum 80 % milk fat; anything at 65 % is a Mischstreichfett and is NOT this entry. SALTED BUTTER IS A SEPARATE POPULATION on one column only: the 3 salted members ran 1.0-2.5 g salt per 100 g against 0.03 here, so a salted pack puts ~0.25 g of salt on a 10 g spread where this entry puts 0.003 g. Ask which when salt is the column in question; nothing else moves. CARBOHYDRATE IS LACTOSE, so sugar equals carbohydrate by composition rather than by a part-sum. Fibre stored 0.0 rather than null: butter genuinely contains none. NOT INTERCHANGEABLE WITH 'margarine', which is the 70 % plant-fat class at 630 kcal with 20 g saturated against 54 g here - the saturated-fat column differs by nearly a factor of three, so the two must never be substituted for each other in a row."
+    },
     "carrot raw": {
       "name": "Carrot, raw",
       "basis": "100 g",
@@ -1867,6 +1894,31 @@
       "source": "Manufacturer declaration read off the pack back in his photo of 2026-12-17 (EDEKA Zentrale Stiftung & Co. KG, EAN 4311501055113, 175 g, best before 16.02.2027, dairy mark NL Z0814 EU): per 100 g 1512 kJ / 365 kcal, 30.4 g fat of which 21.0 g saturated, 0 g carbohydrate of which 0 g sugar, 22.8 g protein, 1.89 g salt; per 29 g slice 106 kcal, 8.8 g fat, 6.1 g saturated, 6.6 g protein, 0.55 g salt. Ingredients: Milch, Speisesalz, Säuerungskulturen, Labaustauschstoff, Farbstoff Annatto Norbixin (rind only), Konservierungsstoff Natamycin (rind only, rind not to be eaten).",
       "note": "VEGETARIAN AS A FINDING, NOT A DEFAULT: the ingredient list names 'Labaustauschstoff' (rennet substitute) and the pack carries the V-Label VEGETARIAN mark - so for this product the conservative default on the generic 'gouda' entry is overridden by the label itself. THIS IS THE 48 % FETT I.TR. SKU (EAN 4311501055113). Do not substitute the 51 % Herzstücke SKU (EAN 4311501041413), which Open Food Facts gives at 382 kcal / 24.1 g protein / 31.3 g fat - a different product in the same packaging design, and the online lookup for 'EDEKA Herzstücke Gouda' returns it first. The 2026-12-17 research hit exactly that trap and the pack photo corrected it. Fibre stored as 0.0 rather than null: the label declares no fibre because German labelling does not require it, but a rindless hard cheese genuinely contains none, so this is a composition fact and not a part-sum. Figures are per the pack as eaten WITHOUT the rind, which the label excludes from consumption."
     },
+    "edeka allgaeuer emmentaler gu": {
+      "name": "EDEKA Allgäuer Emmentaler g.U., 45 % Fett i.Tr., sliced",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "allgaeuer emmentaler",
+        "allgauer emmentaler",
+        "edeka emmentaler",
+        "edeka allgaeuer emmentaler"
+      ],
+      "typical_serving": "150 g pack = 6 slices a ca. 25 g, the MAKER'S OWN count line printed beside the table, so a reported slice count is arithmetic rather than an estimate. One slice = 94 kcal and 7.3 g protein, which the pack also declares in its own per-Scheibe column.",
+      "energy_kcal": 377,
+      "fat_g": 29.0,
+      "saturated_fat_g": 20.0,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 29.0,
+      "salt_g": 0.60,
+      "fiber_g": 0.0,
+      "source": "The pack's own back-of-label nutrition table, photographed 2026-12-21 (EAN 4311501031797, EDEKA Zentrale, DE BY 70576 EU, 150 g). Per 100 g: 1566 kJ / 377 kcal, 29.0 g fat, 20.0 g saturated, 0 g carbohydrate, 0 g sugar, 29.0 g protein, 0.60 g salt; per 25 g slice: 94 kcal, 7.3 g fat, 5.0 g saturated, 7.3 g protein, 0.15 g salt. INTERNALLY CONSISTENT: 29 x 9 + 29 x 4 = 377, exactly the declared energy. CORROBORATED INDEPENDENTLY by the Open Food Facts record for the same EAN (377 kcal, 29 g fat, 20 g saturated, 0 carbohydrate, 0 sugar, 29 g protein, 0.59 g salt - salt differs only by the label's rounding).",
+      "note": "VEGETARIAN CONFIRMED BY THE PACK'S OWN V-LABEL INTERNATIONAL 'VEGETARISCH' CERTIFICATION, photographed 2026-12-21, so the rennet question is settled for THIS SKU by the strongest evidence available short of the ingredient list. THIS DOES NOT GENERALISE: the generic 'emmentaler' entry keeps vegetarian false as its CONSERVATIVE DEFAULT, which was never a finding about any particular cheese - but that entry's note additionally asserted that *Allgaeuer* Emmentaler uses animal rennet, and this certified Allgaeuer pack contradicts that specific claim. The claim was too broad, not merely cautious; corrected in that entry's note on 2026-12-21. A clearance covers the product he buys, never the category, so the next Emmentaler still needs its own pack read. Also on the pack: 'mit Rohmilch hergestellt' (raw milk) and 'Ohne Gentechnik'. DO NOT SUBSTITUTE the generic 'emmentaler' entry, which runs 396 kcal and 31 g fat against 377 and 29 here - a 5 % energy gap on the same protein figure. Fibre stored 0.0 rather than null: a hard cheese genuinely contains none, so this is a composition fact and not a part-sum."
+    },
     "emmentaler": {
       "name": "Emmentaler, 45 % fat i.Tr. (generic)",
       "basis": "100 g",
@@ -1889,7 +1941,7 @@
       "salt_g": 0.698,
       "fiber_g": 0.0,
       "source": "Fddb generic 'Käserei, Emmentaler, 45% Fett i.Tr.', per 100 g, checked 2026-12-13: 396 kcal, 29 g protein, 31 g fat, 0 g carbohydrate, 0.698 g salt. Fddb publishes no saturated-fat figure; 21.4 g is 0.69 x total fat, the ratio converging across Open Food Facts Emmentaler labels (codes 4061459287974 and 4388844007567 at 0.71, 4056489972129 and 4337185626104 at 0.70, 4061458046367 at 0.655).",
-      "note": "CARRIES A THIRD MORE PROTEIN THAN GOUDA at a nearly identical fat figure (29 g vs 21.9 g), so a row that cannot tell the two apart is uncertain by ~3.5 g of protein per 50 g of cheese - say which was assumed. Vegetarian status recorded false as the conservative default: Allgäuer Emmentaler and Swiss Emmentaler AOP use animal rennet, and EAT SMARTER lists Emmentaler among the cheeses that almost always do, though microbial-rennet products exist and must be checked individually."
+      "note": "CARRIES A THIRD MORE PROTEIN THAN GOUDA at a nearly identical fat figure (29 g vs 21.9 g), so a row that cannot tell the two apart is uncertain by ~3.5 g of protein per 50 g of cheese - say which was assumed. Vegetarian status recorded false as the CONSERVATIVE DEFAULT for an unidentified Emmentaler, and it stays false: the coagulant is a per-producer fact for this cheese, both versions sell side by side, and the name carries no information in either direction. CORRECTION 2026-12-21: this note previously asserted that 'Allgäuer Emmentaler and Swiss Emmentaler AOP use animal rennet', citing EAT SMARTER's listing of Emmentaler among the cheeses that almost always do. The Allgäuer half of that claim is WRONG and was too broad rather than merely cautious - Keven's own EDEKA Allgäuer Emmentaler g.U. pack carries a V-Label INTERNATIONAL 'VEGETARISCH' certification, photographed that day and filed as its own entry 'edeka allgaeuer emmentaler gu'. Note that g.U./PDO status does NOT settle rennet by itself here, unlike Parmigiano Reggiano DOP or Gorgonzola DOP whose specifications mandate animal rennet and which therefore have no vegetarian version at all; the Allgäuer Emmentaler designation evidently permits a microbial-rennet product. The Swiss AOP half of the claim was never checked and is left unverified rather than carried forward as fact. Read the pack."
     },
     "parmesan": {
       "name": "Parmesan, 35 % fat i.Tr. (grated, generic)",
