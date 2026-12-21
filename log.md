@@ -6025,3 +6025,84 @@ He was asked which reading of *"die harten Cardio Einheiten langsam strecken"* h
   is owed this week and the branch would otherwise never have run. The `vault-dashboard` user unit was
   restarted - `vaultdash/health.py` binds `dashboard.py` at module import, the same trap as this
   morning.
+
+## 2026-12-21 — session: Workout B, the vertical pull re-based, and a prescription defect that would have been loaded
+
+Fourth full B session, all seven slots, 21 sets, plus a 15-minute easy cardio block. Run in **plan
+order for the first time** (compounds first, cable tower last), prescribed deliberately so slot 3's
+new baseline would not sit on biceps pre-fatigued by the cable curl.
+
+**Six of seven AMRAPs ended at a real limit** — the first session on file where that holds for every
+slot that could produce one. Two progressions closed (shoulder press → 24 kg, face pull →
+15.625 kg), three loads hold, and one slot was re-based.
+
+- **The vertical pull has a station: Latzug (Gym 80).** One shared stack, so the logged load is a
+  **TOTAL** — the MTS's per-side 30 kg converts to nothing, in either direction. 5 kg steps from
+  5 kg, no add-ons, both halves asked separately. Grip fixed as the series standard: overhand, hands
+  just outside shoulder width. **Baseline 60 kg**, resting on three genuine failure stops (65×8
+  fresh, 60×9, 60×6) rather than on a ramp. Mirror, registry, prose page and open items all updated
+  in the same pass.
+- **At a 60 kg working load its 5 kg step is +8.3 %**, against +25 % on the standing leg curl and
+  +20 % on the lateral raise — same make, same grid, same absence of add-ons. The coarse-step
+  problem is a **ratio**, not a step size, and nothing from those two decisions transfers here.
+- **Two open questions closed by measurement, both against their own written predictions.** The hip
+  thrust is **force-limited**, not position-limited (8/8/6 failing at 7, no lumbar takeover), so the
+  hinge does not need re-basing a second time. The Pallof press trains the **trunk**, not the arms —
+  he reported the lateral trunk on the tower-away side, reversing 2026-12-17's "largely in the
+  shoulders", and the difference was issuing the cue *before* the slot rather than between sets.
+- **The Pallof's 12.5 kg holds for a third session, now for a measured reason.** Double progression
+  closed formally on 2026-12-17 and the tool still prescribes 13.125 kg; the position fails *inside*
+  the range, so the load is limiting by the criterion this slot actually uses.
+- **A prescription error found mid-slot, and it generalises.** The stop-at-first-compensation
+  instruction was given for set 3 only, so set 2 ran to the prescribed 15 having lost the position at
+  13. **On a position-limited lift that criterion belongs on every set** — reps past the position are
+  not lower-quality reps, they are a different exercise. Written into the slot note.
+
+### fix: the tool fused max(weight) with every rep count in the session
+
+`prescribe()` took `top = max(weights)` from the last session and paired it with **all** of that
+session's reps. Correct on a single-load session, and wrong the moment a session contains a ramp or
+a mid-exercise drop — it fuses a load he could not hold with reps earned at a lighter one and prints
+a target that was never performed.
+
+- **Ab Crunch Machine**, standing since 2026-12-19 and live for the *next* A session: "35 kg, aim
+  for 12 reps". 35 kg was the ramp step that **failed at 5**; the session's own note set the
+  baseline at 30. He would have loaded it.
+- **Latzug (Gym 80)**, today: "65 kg, aim for 10 reps", where the session had deliberately dropped
+  to 60 after 65 failed at 8.
+- **Worse than the retired-machine defect of 2026-12-15 and -19**, because that one printed an
+  obviously stale name while this prints a plausible number on a live slot.
+
+**Fixed:** the prescription reads the **trailing run** — the sets at the load the final set was
+performed at — and names the excluded loads in its `why` line, so a window over three of five logged
+sets cannot look like silently lost rows. The trailing run beats `min()` or the mode because the
+final set is the AMRAP, `stop_reason` is already read off that row alone, and a drop mid-exercise is
+a decision the following sets carry out. Single-load sessions are unaffected. **Same cause one layer
+up:** the session summary rendered "65 kg × 6/6/8/9/6" — nine reps attributed to a load they were not
+performed at — and now renders per load in both the terminal overview and the HTML.
+
+### The clock misread survived being asked about
+
+Cardio came as a cumulative treadmill clock for the **fourth consecutive session**, and this time the
+prescription had **explicitly asked for per-block durations**. So the ask is not the control; the
+arithmetic check is. `coaching-a-live-session.md` claims asking up front is "the only thing that
+prevents the misread" — falsified, and the skill needs correcting.
+
+### Cardio: LT1 evidence for the fourth time, and it is past the point of another note
+
+15 min treadmill after the lifting, 5.0/6.0/6.5 km/h at 105/115/120 bpm, mean 113.3, every segment
+under the 129 bpm ceiling. **6.5 km/h at 120 bpm for the fourth straight easy session** (122, 122,
+120, 120) — above the lab's 6.3 km/h LT1 pace, ten beats below its 130 bpm LT1 heart rate. The
+threshold end of the same test held exactly on 2026-12-20, so the aerobic end has moved and LT2 has
+not. **The retest is cheap and must now be prescribed rather than offered:** inside an easy session,
+raise the speed in 0.5 km/h steps until the watch reads 130 and record it.
+
+He went to the sauna afterwards — uncounted fluid loss, so today's hydration verdict is a floor.
+
+### Declined: a Sygnum machine for the anti-rotation slot
+
+Third time asked, third time no, and the answer does not depend on which machine the frame is: a
+rotary torso station **produces** rotation under load where the slot exists to **resist** it, and the
+trunk-flexion reading would be anti-extension, which workout A already covers three times a week.
+Either adoption leaves anti-rotation trained nowhere. As an *addition* it is a separate and
+legitimate question, with the lumbar-rotation caveat still needing research rather than assertion.
