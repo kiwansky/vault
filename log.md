@@ -6281,3 +6281,44 @@ third item.
 Frequency, time of day and habit are separate facts that need separate reports, and in this vault
 an unrecorded frequency stays unrecorded — see the `game-journaling` skill, where the same trap
 already governs ratings ("war es definitiv wert" is a quote, not an 8/10).
+
+
+## [2026-12-22] data | The coffee series' 250 ml stand-in becomes his own figure: 17 rows lifted to estimated
+
+**His answer, 2026-12-22:** asked whether the long-standing 250 ml assumption matches his actual
+vessel, he said *"Bleibt bei ~250 ml, das passt."*
+
+**What changed and what did not.** All 17 `guessed` coffee rows in
+`data/nutrition/hydration.csv`, 2026-12-07 to 2026-12-22, were amended to `estimated`. **Not one
+millilitre moved.** The volume stops being an assistant stand-in and becomes his own approximate
+measure of his own cup — a provenance change. It is deliberately NOT `measured`: he endorsed the
+estimate rather than measuring the vessel, so the scaling unknown is narrowed and owned, not
+removed.
+
+**The prompt was his wording, and it was deliberately not taken literally.** He wrote *"eine
+Tasse"* where the series has always assumed a mug, and a cup and a mug differ by roughly 100 ml.
+Switching the figure mid-series on an incidental word would have forked the series into two
+populations whose averages cannot be compared — and his phrasing is not a measurement either. The
+prior figure was carried and the question put to him instead, which is what a single answer then
+repaired across the whole back-series.
+
+**It repaired a real defect, not just a cautious label.** He had already confirmed ~250 ml from
+options once before, on **2026-12-18** — that row was logged `estimated` for exactly that reason,
+and then every later row fell back to `guessed`. A question answered once was being treated as
+open, so the series was inconsistent on provenance rather than uniformly conservative.
+
+**Consequence.** Six days whose fluid confidence floor was set by their coffee row alone — 12-07,
+12-14, 12-16, 12-19, 12-20, 12-22 — now read `estimated` rather than `guessed`. Nine days stay at
+`guessed` on *other* rows (recalled day totals, modelled clocks), which is correct and untouched:
+the confidence column records how the VOLUME was obtained, never when the drink was placed, so
+every other soft term named in those notes still stands.
+
+**Verification, because an amend pass can silently destroy what it edits.** The pre-edit file was
+compared field by field in code: 64 rows before and after, zero changes to any column other than
+`confidence` and `note`, all 20 coffee volumes still 250 ml, the three already-`estimated` rows
+untouched. Each row's original note was preserved and the lift appended, so the reasoning recorded
+on the day it was written survives.
+
+**Method note.** An earlier attempt batched all 17 amends into one script; its approval timed out
+and nothing ran. Independent rows fail independently, so this pass ran in three blocks (4/6/7) and
+a refusal could have cost at most one block.
