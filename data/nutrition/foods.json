@@ -216,6 +216,32 @@
       "source": "Median of 212 German plant-cream labels from Open Food Facts (category de:pflanzliche-sahne, country Germany), read 2026-12-20, restricted to the 120-230 kcal/100 ml cooking-cream band - which excludes both the solid coconut-fat blocks at up to 720 kcal and the light products down to 12 kcal, 88 members in all. Class spread 121-225 kcal, 0.0-3.6 g protein, 9.6-22.4 g fat. Fibre is declared by only 71 of the 212 (median 0.5 g) and salt by 192, so those two columns rest on a third to a half of the class rather than all of it.",
       "note": "THE SATURATED-FAT COLUMN IS THE LEAST TRANSFERABLE ONE HERE: a median of 16.3 g saturated out of 18 g total fat says the class is dominated by COCONUT-fat creams, while oat-, soy- and sunflower-based cuisine creams reach similar energy with a fraction of the saturated fat. So a row using this entry can be badly wrong on saturated fat while being fine on energy and protein - name the base when it is known. NOT the same as dairy cream: the registry's 'Cream, whipping, 30 % fat' entry is 290 kcal and 2.4 g protein per 100 ml, so swapping them moves energy by ~100 kcal/100 ml and protein by under 1 g. This is a CLASS PROXY to be replaced by the actual carton's label when one is in the fridge."
     },
+    "bresso vegan": {
+      "name": "Bresso 100 % Pflanzlich (vegan cream-cheese alternative, almond-based, line median)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "bresso vegan",
+        "veganes bresso",
+        "bresso pflanzlich",
+        "bresso 100% pflanzlich",
+        "veganer frischkaese bresso"
+      ],
+      "typical_serving": "140 g tub. On bread: thin ~10 g a slice, normal ~15 g, thick ~20 g. The spread weight is nowhere declared, same situation as the 'miree meerrettich' entry, so the amount is always his report or a stated assumption - never read off the pack.",
+      "energy_kcal": 227,
+      "fat_g": 19.0,
+      "saturated_fat_g": 1.7,
+      "carbs_g": 7.4,
+      "sugar_g": 1.1,
+      "protein_g": 4.6,
+      "salt_g": 1.1,
+      "fiber_g": 4.0,
+      "source": "Median of the three Bresso 100 % Pflanzlich variants on Open Food Facts, read 2026-12-22: Kräuter der Provence (EAN 3272770015653) and Knoblauch & Kräuter (3272770016100) both 227 kcal / 4.6 g protein / 19 g fat / 1.7 g saturated / 7.4 g carbohydrate / 1.1 g sugar / 4.0 g fibre / 1.1 g salt; Kirschtomaten & Chili (3272770016117) 233 / 5.2 / 17 / 1.2 / 12 / 2.6 / 5.7 / 1.0. INTERNALLY CONSISTENT: 19 x 9 + 4.6 x 4 + 7.4 x 4 + 4.0 x 2 (EU counts fibre at 2 kcal/g) = 227 kcal, exactly the declared figure. Vegan confirmed by the European Vegetarian Union Vegan label on all three records.",
+      "note": "A TIGHT LINE, so the median is usable without knowing the flavour: the whole range spans 227-233 kcal and 4.6-5.2 g protein, i.e. under 3 % on energy and ~0.1 g of protein on a 15 g spread. Two of the three variants are identical column for column. The flavour therefore does NOT need asking before a row is written - say which basis was used and move on. ALMOND-BASED, not soy: the base is 65 % Mandelerzeugnis (16 % Mandelpüree), so this is a tree-nut product and the Knoblauch & Kräuter record additionally warns of traces of milk and other nuts. That matters for anyone else at the table, never for a macro figure. DO NOT SUBSTITUTE the dairy 'miree meerrettich' entry (241 kcal, 5.5 g protein, Doppelrahmstufe) - the protein figures are close enough to look interchangeable while the products are not, and the saturated fat is the column that separates them: 1.7 g here against a dairy double-cream cheese. This entry is the PLANT line only; dairy Bresso is a different product and has no entry yet."
+    },
     "buckwheat raw": {
       "name": "Buckwheat groats, raw (dry)",
       "basis": "100 g",
