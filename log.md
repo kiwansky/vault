@@ -6127,3 +6127,33 @@ Recorded in the `second-brain` skill: `references/journaling.md` (*Times, when h
 sibling bullet to the messaged-minute rule, plus the case of a phrase anchored to an earlier
 message rather than to now) and one clause in SKILL.md's journaling section. No change to
 `AGENTS.md` — the prefix grammar has always lived in the skill, not the schema.
+
+
+## [2026-12-21] journal | Evening prompts answered: Latzug, Pallof, GTA 6 — and the missing walk explained
+
+All three prompts of the 2026-12-21 scaffold ticked, answered five minutes after it was written
+(00:05 on the 22nd, filed under the 21st — same evening's recap, and every event it describes
+belongs to the 21st). His section: `## Looking back on the day`.
+
+**The walk gap closed itself.** The assistant note had recorded that the day's second dog walk
+had no row — he numbered the evening one third while only the 09:00-09:30 morning round was
+written. It was the **midday round, walked with [[Fabiola Papke]], with the Apotheke errand folded
+into it**. No duration row: he gave no length, so `Dog walk` stays at n=4. `Apotheke` (Yuvomi task
+64, due 2026-12-21, high) ticked on his report.
+
+**Latzug: "felt better" than the MTS.** Propagated to [[Training plan]] beside the move decision.
+The switch was made purely on availability, so this is an independent second reason to keep it —
+but recorded as the bare preference it is: he named no mechanism, and none was asked for.
+
+**Pallof: the hold was sustainable, the execution is still hard.** Two findings, and the second is
+the live one. Sustainable retires the failure mode the suitcase-carry fallback existed for — the
+cue does not decay across the slot. Still hard means the difficulty **moved** rather than went:
+holding the position is now the work, which is what an anti-rotation slot should feel like and
+matches the hip giving out before the arms did. So difficulty here is explicitly **not** a reason
+to drop the load, change the cue or substitute the exercise. The thing to watch is only a return
+of the arms taking over.
+
+**GTA 6 finale finished — "war es definitiv wert", and he expects to keep playing for a while.**
+Added to [[About Keven]] under his interests, as a standing claim on his evenings rather than a
+completed one. No page of its own: one sentence does not carry a page, and the gaming interest
+already has a home.

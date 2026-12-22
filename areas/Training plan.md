@@ -197,6 +197,15 @@ press out **once** and hold 2–3 s, hands at sternum height, ribs down and glut
 given *before* the slot this time rather than between sets. The slot stays; the suitcase-carry
 fallback is not needed. Keep issuing the cue, because it is the only guard the exercise has.
 
+**His recap verdict, 2026-12-21: the hold was sustainable, but the execution is still hard.** Those
+are two separate findings and the second is the live one. *Sustainable* retires the failure mode
+the carry fallback existed for — the cue does not decay across the slot, so the suitcase carry can
+stay retired. *Still hard* says the difficulty has moved rather than gone: holding the position is
+now the work, which is exactly what an anti-rotation slot is supposed to feel like, and it matches
+the hip giving out before the arms did. So difficulty here is **not** a reason to change anything
+— no load drop, no cue change, no substitution. Watch only that it does not turn back into the
+arms taking over, which is the failure the cue guards and the location question detects.
+
 **And it produced the slot's first real measurement.** Every count ever logged here — 15/15/15 on
 2026-12-13, 15/15/15 on 2026-12-17 — was stopped at the prescribed range top. Today's 12 is the
 first time this lift has found a limit at all.
@@ -2245,6 +2254,10 @@ plan for the lower half of published novice ranges.
   steps from 5 kg, no add-ons, overhand grip just outside shoulder width as the series standard.
   **Baseline 60 kg** from three genuine failure stops (65×8 fresh, 60×9, 60×6). The MTS rows to
   2026-12-17 are a closed segment and its per-side figures convert to nothing.
+  **His verdict on the machine, 2026-12-21 recap: it "felt better" than the MTS.** The move was
+  decided purely on availability, so this is a second, independent reason to keep it — but it is a
+  bare preference, not a mechanism: he named neither grip, path nor range, and none was asked for.
+  Record it as the one-line verdict it is rather than reading a biomechanical claim into it.
 - **Does the Latzug's 60 kg hold on fresh muscles?** — OPEN, and next B session answers it. The
   9 → 6 fade at an unchanged load was steep, and the obvious cause is the 65 kg opener that failed
   at 8. Set 1 at 60 kg clearing 10 means the fade was the opener; 8 or fewer puts a ceiling

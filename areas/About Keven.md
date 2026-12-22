@@ -45,7 +45,9 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
 - Gaming, including **Retro Games e.V.** in Karlsruhe (Schauenburgstraße 5) — *"Ich mag das Retro
   Games sehr"* (2026-12-10). He goes as a **visitor, not a member** (2026-12-10). Worth separating
   from the occasion: the IONOS team meeting held there on 2026-12-10 was his employer's, the club
-  is his own interest.
+  is his own interest. Current game: **GTA 6**, whose finale he finished on 2026-12-21 — *"war es
+  definitiv wert"*, and he expects to keep playing it for a good while yet, so it is a standing
+  claim on his evenings rather than a finished one.
 - Owns an **e-cargo bike**, kept in the building's Tiefgarage — see
   [[Cargo bike wall anchor]].
 - [[Household]] — the flat, its appliances (incl. the robot vacuum *Rocky*) and recurring chores.
