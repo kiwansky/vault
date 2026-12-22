@@ -20,12 +20,21 @@ through December 2026 — he calls it GTA 6.
 | Genre | Action-adventure |
 | Mode | Single-player |
 | Platforms | PlayStation 5, Xbox Series X/S |
-| Played on | unknown — see open questions |
+| Played on | PlayStation 5 — inference, see below |
 | Keven's rating | none given |
 
 Source for the table: the English Wikipedia infobox and article lead, read 2026-12-22,
 cross-checked against Rockstar's own release announcement. Set in the fictional state of Leonida,
 based on Florida; engine RAGE; it follows Jason Duval and Lucia Caminos.
+
+## The platform, and why it is an inference
+
+**He played it on a PlayStation 5 by elimination, not because he said so.** The game shipped for
+PlayStation 5 and Xbox Series X/S only — no PC release and nothing older — and of the ten platforms
+he listed on 2026-12-22 (see [[Gaming]]) the PlayStation 5 is the only one that can run it. He owns
+no Xbox at all. So the conclusion is forced rather than assumed, which is a different thing from a
+plausible guess, and it is recorded here as a reading of his platform list rather than as his own
+statement. He has never named the console he played on.
 
 ## Play journal
 
@@ -45,12 +54,10 @@ stays the primary record of that day.
 
 ## Open questions
 
-- **Which platform did he play it on?** It shipped only for PlayStation 5 and Xbox Series X/S, and
-  the only console he has named is a PlayStation 3 (2026-12-22), which cannot run it. Unresolved and
-  deliberately not inferred — his PC is a plausible guess and a wrong one, since there is no PC
-  release.
 - What he thought of it beyond the verdict above: the finale, the open world, how it compares with
   *Grand Theft Auto V*. Nothing recorded, and he may simply not care to.
+- Whether the PlayStation 5 reading above is right. It is forced by his platform list rather than
+  guessed, but one sentence from him would turn it into a fact.
 
 ## See also
 

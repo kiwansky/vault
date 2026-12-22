@@ -6213,3 +6213,39 @@ a later session does not re-litigate it.
 both as a bullet in that day's file (it is part of his day) and as a dated entry on the game page
 (the per-game thread is the whole point). The day file stays the primary record and the game-page
 entry cites it.
+
+
+## [2026-12-22] decision | Gaming platforms: ten of them, and the GTA 6 platform question closes
+
+**The platform question of an hour ago was answered with one console because he hit Enter early**
+(*"Habe zu frueh Enter gedrueckt"*). The full list: PlayStation 2, PlayStation 2 Slim,
+PlayStation 3, PlayStation 5, Super Nintendo, Nintendo Switch, Nintendo Switch 2, Game Boy Advance,
+"Game Boy 3 DS XL - Majoras Mask Edition", and a gaming PC. Written as a table on [[Gaming]].
+
+**[[Grand Theft Auto VI]]'s platform is now settled by elimination, and the page says so in those
+words.** The game runs on PlayStation 5 and Xbox Series X/S only; he owns no Xbox and no other
+machine of his can run it, so the PlayStation 5 is forced rather than guessed. That is still an
+inference and not his statement, so the facts table reads `PlayStation 5 — inference, see below`,
+a section explains the elimination, and an open question invites one sentence from him to make it a
+fact. The distinction matters because the *reason* is what a later session needs: "he said PS5" and
+"nothing else he owns can run it" survive differently if he turns out to own an Xbox after all.
+
+**Two entries were normalised against their actual hardware rather than copied verbatim:**
+
+- *"Game Boy 3 DS XL - Majoras Mask Edition"* conflates two product lines. The Majora's Mask system
+  exists **only** as a New Nintendo 3DS XL, launched 2015-02-13 alongside *The Legend of Zelda:
+  Majora's Mask 3D* (Nintendo UK; in Europe the bundle shipped the game pre-installed on a 4 GB
+  microSDHC card). No Game Boy ever carried that edition, so the identification is unambiguous and
+  the page records the canonical name with his wording quoted beside it — flagged, not silently
+  corrected, since the name is his and the correction is mine.
+- **PlayStation 2 and PlayStation 2 Slim are one platform in two units**, the Slim being the
+  SCPH-70000 revision of November 2004. Recorded as such, because a reader counting platforms off
+  the list would otherwise count a hardware revision as a separate machine.
+
+**The "Gaming PC" is left as an open question rather than resolved to `kyi-ws`.** Checking
+[[Dotfiles]] rather than assuming turned up the opposite of the expected answer: the `gaming` module
+is enabled on **both** machines, and on the laptop it even carries the comment *"remove this line if
+you don't want Steam on kyi-nb"* — so the repo does not designate a gaming machine at all. The
+desktop remains the likelier candidate on hardware grounds, and that is all the page claims. Noted
+alongside: the module installs Steam with Proton GE and loads `hid-playstation`
+(`modules/gaming.py`), which is consistent with a PlayStation household.
