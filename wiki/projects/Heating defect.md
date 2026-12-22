@@ -7,9 +7,10 @@ tags: [home, heating, defect, karlsruhe]
 confidence: medium
 ---
 
-The heating in Keven and [[Fabiola Papke]]'s flat is defective. Reported 2026-12-10; as of
-2026-12-22 it sits with the **Bauträger**, who asked for tests to be carried out before responding.
-Keven has now run them and found **no signal at the actuators**.
+The heating in Keven and [[Fabiola Papke]]'s flat is defective. Reported to the **landlord**
+2026-12-10, who **passed it to the Bauträger**; as of 2026-12-22 Keven is in **direct exchange with
+the Bauträger**, who asked for tests to be carried out before responding. Keven has now run them and
+found **no signal at the actuators**.
 
 This page holds the diagnosis and the state of the exchange. The *tasks* live in [[Yuvomi]].
 
@@ -17,8 +18,11 @@ This page holds the diagnosis and the state of the exchange. The *tasks* live in
 
 - **2026-12-09** — Noticed and written down the same evening, together with holes in the grout in
   both bathrooms. Both were to be reported "to the landlords, with photos" (`journal/2026-12-09.md`).
-- **2026-12-10** — Both reports made. The matching Yuvomi tasks (heating, grout) were closed that
-  day after lapsing once.
+- **2026-12-10** — Both reports made, **to the landlord**. The matching Yuvomi tasks (heating,
+  grout) were closed that day after lapsing once.
+- **Between 12-10 and 12-22** — The landlord **forwarded the heating defect to the Bauträger**, who
+  became Keven's direct counterparty for it (Keven, 2026-12-22). No date recorded for the handover;
+  he did not give one and none is inferred.
 - **2026-12-17** — Getting at the **heating manifold cabinet** (Heizkreisverteiler) turned out to
   need a tool: it is held by a **slotted quarter-turn catch, not a cylinder lock**. He looked up
   which key fits and bought a **Knipex TwinKey (00 11 01)** from Bauhaus — 10 profiles including
@@ -57,11 +61,18 @@ Stated as inference, not as his conclusion — he reported observations, not a d
 
 - **What did the flow check show** with the levers opened by hand? Everything below turns on it.
 - **How many actuators show no signal** — one circuit, or all of them?
-- **Bauträger or landlord?** The 2026-12-09/10 record says the defects went "to the landlords";
-  today he says *Bauträger*. These may be the same party in his situation, or two — and the
-  distinction is not cosmetic: a Bauträger implies a **Gewährleistung** claim on a new build with
-  its own deadlines, a landlord implies a tenancy defect (Mietmangel). Nobody has stated which
-  frame applies, so this page does not pick one.
+- **Bauträger or landlord? — ANSWERED 2026-12-22.** Both: the **first request went to the
+  landlord, who passed it on to the Bauträger**, and the exchange is now **direct with the
+  Bauträger**. So the 2026-12-09/10 record ("to the landlords") and today's wording are the same
+  thread at two stages, not two parties — and the counterparty changed mid-case rather than either
+  entry being wrong. Which legal frame governs is still unstated and is **not** inferred here: a
+  landlord forwarding a defect is routine in both a tenancy (Mietmangel, the landlord stays
+  Keven's counterparty and merely delegates the work) and a warranty case (Gewährleistung against
+  the Bauträger on a new build, with its own deadlines). The practical question that survives is
+  below.
+- **Who is Keven's counterparty for the obligation**, as opposed to for the correspondence? He now
+  talks to the Bauträger directly, but it does not follow that the landlord has dropped out of the
+  duty to fix it. Worth knowing before any deadline matters.
 - **What exactly did the Bauträger ask to be tested**, and does the draft answer all of it?
 - **Is there a deadline** attached to the Bauträger's request or to the warranty period?
 

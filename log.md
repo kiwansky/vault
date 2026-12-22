@@ -6358,3 +6358,26 @@ rather than duplicated onto the page — the same split that page already applie
 callback. **A report of contact is not a report of completion:** "Termin ausmachen" closes when
 there is a time, not when the message goes out. The heating's own task (34) closed on 2026-12-10,
 so today's work belongs to no open board item and none was created to tidy the record.
+
+
+## [2026-12-22] update | The heating's counterparty chain: landlord first, forwarded, now direct with the Bauträger
+
+**Answered by him the same afternoon**, hours after [[Heating defect]] raised it as an open
+question: the **first request went to the landlord, who passed it to the Bauträger**, and the
+exchange is now **direct with the Bauträger**.
+
+**Neither earlier record was wrong.** The 2026-12-09/10 day files route the defect "to the
+landlords"; today's report says Bauträger. Those are the same thread at two stages, so the page
+records a counterparty that *changed mid-case* rather than a contradiction to resolve. Worth noting
+because the raising of the question was itself correct — the two words genuinely could have meant
+two parties, and asking cost nothing.
+
+**The legal frame is still NOT inferred, and the question was reframed instead.** A landlord
+forwarding a defect to the builder is routine in both readings: a tenancy defect (Mietmangel, where
+the landlord remains Keven's counterparty and merely delegates the work) and a warranty claim
+(Gewährleistung against the Bauträger, with its own deadlines). Talking to the Bauträger directly
+does not establish which. So the page now asks the question that actually has consequences: **who
+owes the fix, as opposed to who holds the correspondence.**
+
+Also updated: the page's opening paragraph, its timeline (a handover entry between 12-10 and 12-22,
+with **no date** — he gave none and none was invented), and the `index.md` line.
