@@ -102,6 +102,10 @@ every ingest. Read this first when answering a question, then drill into the pag
   anchor bought 2026-12-20 and the bike lock already owned, **only the mounting is left**. The
   keyed-alike blocker fell with a product change: the lock-carrying variant scored a lower security
   class, so he took the model without one.
+- [[Heating defect]] — the flat's heating, reported 2026-12-10 and now with the Bauträger. Tests
+  run 2026-12-22 found **no signal at the actuators**; the levers were opened by hand to check the
+  flow, which leaves those circuits unregulated until it is fixed. A reply e-mail is drafted,
+  unsent.
 - [[Vault dashboard]] — read-only web view of this vault at `vault.iwansky.dev`: overview,
   health, journal and sessions (the training recaps, since 2026-12-20); Material Design 3,
   password-protected. Relies on the day-file format in `AGENTS.md`.

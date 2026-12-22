@@ -6322,3 +6322,39 @@ on the day it was written survives.
 **Method note.** An earlier attempt batched all 17 amends into one script; its approval timed out
 and nothing ran. Independent rows fail independently, so this pass ran in three blocks (4/6/7) and
 a refusal could have cost at most one block.
+
+
+## [2026-12-22] ingest | The heating defect becomes a project page; Bob contacted, nothing ticked
+
+Two reports from him this afternoon, routed differently.
+
+**[[Heating defect]] — new page.** The defect was noticed 2026-12-09 and reported 2026-12-10, and
+had been living as day-file bullets plus two closed tasks. It crossed the promotion test on
+2026-12-17 (getting into the heating manifold cabinet needed a bought tool — a slotted quarter-turn
+catch, hence the Knipex TwinKey) and today it gained findings, a counterparty and a pending reply.
+Timeline reconstructed from `journal/2026-12-09.md`, `2026-12-10.md` and `2026-12-17.md`.
+
+**Today's findings, as he reported them:** the tests the Bauträger required were carried out, there
+is **no signal at the actuators**, and he opened the corresponding levers by hand to check the flow.
+A reply e-mail is **drafted and, as reported, unsent**.
+
+**What was deliberately not written.** He did not say what the flow check showed, and that one fact
+is what separates a control-side fault from a hydraulic one — so it is the page's first open
+question rather than a guess. The number of affected actuators is likewise unstated; the page's
+reading says "several" is an assumption, not a report. The draft e-mail's contents were not read
+and are not in the vault: Proton is out of scope as a source, so only its existence is recorded.
+
+**The levers are a diagnostic state, not a fix** — those circuits now heat unregulated — and the
+page says so, because a later reader would otherwise take the manual opening for a repair.
+
+**"Bauträger" against "the landlords".** The 2026-12-09/10 record routes both defects to *the
+landlords*; today he says *Bauträger*. Kept as an open question rather than silently merged: a
+Bauträger implies a Gewährleistung claim on a new build with its own deadlines, a landlord a
+Mietmangel. They may be one party in his case, but nobody has stated it.
+
+**Bob contacted about the anchor mounting; task 68 NOT ticked.** Recorded on
+[[Cargo bike wall anchor]] as contact made and a reply awaited, with the chase left on the board
+rather than duplicated onto the page — the same split that page already applies to the Bauhaus
+callback. **A report of contact is not a report of completion:** "Termin ausmachen" closes when
+there is a time, not when the message goes out. The heating's own task (34) closed on 2026-12-10,
+so today's work belongs to no open board item and none was created to tidy the record.

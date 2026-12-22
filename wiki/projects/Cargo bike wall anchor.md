@@ -2,7 +2,7 @@
 title: Cargo bike wall anchor
 type: project
 created: 2026-12-06
-updated: 2026-12-20
+updated: 2026-12-22
 tags: [home, cargo-bike, security, karlsruhe]
 confidence: high
 ---
@@ -23,6 +23,9 @@ otherwise liftable.
   (Sicherheitsdübel), so no separate anchor-hardware decision is needed.
 - **Installation help offered.** The caretaker, Bob, offered to help with the mounting and owns
   the necessary machines — so no hammer drill needs buying or renting either.
+  - **Contacted 2026-12-22 to arrange a time; a reply is awaited** (Keven, that afternoon). The
+    mounting slot therefore still has no date. Chasing it stays task 68 in [[Yuvomi]] rather than
+    a line here, same as the Bauhaus callback below — the board is what a brief reads.
 - Phoned **Bauhaus** on 2026-12-05; a callback was expected Monday 2026-12-07, morning.
   **It never came** (Keven, 2026-12-07 evening). Chasing it is now a dated task in [[Yuvomi]]
   (task 12, due 2026-12-08, assigned to him) rather than a line on this page — the board is what a
