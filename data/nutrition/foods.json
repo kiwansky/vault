@@ -35,7 +35,7 @@
     "Mirrors nothing - this file is the only place these figures are written down."
   ],
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "nutrients": {
     "_comment": "The keys every entry uses, in Yuvomi's own column order and units.",
     "energy_kcal": "kcal",
@@ -48,6 +48,33 @@
     "fiber_g": "g"
   },
   "foods": {
+    "cinnamood speculas roll": {
+      "name": "CINNAMOOD Speculas Roll (Most Wanted, vegan) - class proxy",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "speculas roll",
+        "spekulatius zimtschnecke",
+        "cinnamood spekulatius",
+        "spekulatius roll",
+        "cinnamood roll",
+        "cinnamood"
+      ],
+      "typical_serving": "one roll = ~160 g, which is a MIDPOINT, not a declaration - CINNAMOOD publishes no piece weight and no nutrition table anywhere. Band 140-180 g, derived two independent ways that bracket it: (a) a consumer nutrition site states 150 g for the Classic roll, and a Most Wanted carries noticeably more filling and topping; (b) third-party per-roll energy estimates for the Most Wanted line (590-680 kcal) divided by this entry's 430 kcal/100 g imply 137-158 g. At 160 g: 688 kcal, 8.6 g protein, 41.6 g sugar. ALWAYS ask whether the roll was weighed; absent that, a row built on this is `guessed` however good the per-100 g figures look. SETTLED FOR 2026-12-22 AND NOT RE-OPENABLE for that date: he had no scale and the second roll was gone, so that row's midpoint stands permanently.",
+      "energy_kcal": 430,
+      "fat_g": 21.0,
+      "saturated_fat_g": 10.8,
+      "carbs_g": 53.8,
+      "sugar_g": 26.0,
+      "protein_g": 5.4,
+      "salt_g": 0.8,
+      "fiber_g": 1.8,
+      "source": "CLASS PROXY for an iced/frosted American-style cinnamon roll, median of four internally consistent third-party sources, compiled 2026-12-22. CINNAMOOD GmbH publishes NO nutrition data at all - confirmed on its own site (only an allergen/additive PDF, 'Allergens-Additives-Languages-November.pdf', Ueberpruefung 10/2026) and stated outright by a menu aggregator ('Kalorien veroeffentlicht das Haus selbst nicht'). The four sources, all per 100 g: getvytal.de generic 'Zimtschnecke mit Zuckerguss' 452 kcal / 4.5 P / 27 F / 13 sat / 49 C / 26 sug / 1.2 fib / 0.76 salt (from 305 mg sodium x 2.5 / 1000); fddb.info user entry 'CINNAMOOD Zimtschnecke' 450 / 7.2 / 20 / - / 60 / 25 / - / -; fddb.info 'Durchschnittswert Cinnamood Zimtschnecke' 400 / 5.0 / 22 / - / 50 / 29 / 2 / -; eatbetter.app 'Cinnamood Original Cinnamon Roll' 410 / 5.8 / 17.8 / 8.6 / 57.5 / 19 / 1.8 / 0.85 (divided down from its 150 g serving). All four pass the 4/4/9 energy-consistency test within 5 %, and so does the median set itself (5.4x4 + 53.8x4 + 21x9 + 1.8x2 = 429 against a median energy of 430), which is what makes the medians usable rather than merely averaged. REJECTED CELL: the fddb user entry declares 0 g fibre, which is a non-entry for a wheat product, not a measurement. REJECTED SOURCE: the Open Food Facts category `cinnamon-rolls` is NOT a class - 5 members spanning 220-411 kcal, and they are un-iced Scandinavian kanelbullar plus a cinnamon-raisin bagel, i.e. a different food from a frosted roll; `cinnamon-rolls` filtered to Germany returns 0 and `de:zimtschnecken` returns 1. No composition-authority cross-check was obtained.",
+      "note": "DIETARY FLAG IS A FINDING, NOT A DEFAULT: the Speculas Roll is VEGAN per CINNAMOOD's own allergen table (Ueberpruefung 10/2026) - milk appears only as 'S' (traces possible) and the roll carries the Vegan tick. The table is self-consistent on that point: of the seven rolls in its block, exactly the three with milk='S' (Oreo, Red Velvet, Speculas) are ticked vegan and the four with milk='v' are ticked vegetarian only. Contains gluten (wheat, oat) and additive 8 (phosphate); nuts only as traces. The Uber Eats and veganspots listings agree, but the allergen table is the operator's own declaration and is what the flag rests on. COMPOSITION IS A CLASS PROXY AND LIKELY AN UNDERSTATEMENT FOR THIS VARIETY: the four source figures all describe a CLASSIC frosted cinnamon roll, while the Speculas is a Most Wanted - fluffy dough with speculaas-cream filling, signature icing, speculaas cream and Lotus biscuit crumble on top. The extra topping should push energy, sugar and fat above these medians; no figure exists to quantify it, so nothing was inflated and the direction of the error is recorded instead. DO NOT SUBSTITUTE a supermarket Zimtschnecke for this entry, and that is why the bare alias 'zimtschnecke' is deliberately NOT registered: packaged German Zimtschnecken and Scandinavian kanelbullar are un-iced and run 340-365 kcal with 6-7.6 g protein per 100 g, a different food under a shared name. SUGAR IS THE COLUMN WORTH READING: at the 160 g midpoint this is ~42 g, and unlike most stored sugar figures it is almost entirely ADDED sugar (icing, speculaas cream, biscuit crumble), so for once the column is judgeable - that is roughly 80 % of the WHO 10 %-of-energy free-sugar guideline in one item. Protein barely moves across the whole 140-180 g portion band (7.6-9.7 g), so refining the weight would buy the protein series almost nothing; the uncertainty lives in energy and sugar. Store: Kaiserstr. 142, Karlsruhe (opened 2025-05-31); the line was 6.10 EUR in December 2026."
+    },
     "juicy marbles thick-cut filet": {
       "name": "Juicy Marbles Thick-Cut Filet",
       "basis": "100 g",
