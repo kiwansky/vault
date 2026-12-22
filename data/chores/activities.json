@@ -18,6 +18,11 @@
                   "dog walk", "hund gassi"],
       "scope_note": "Varies with route and weather; 2-3 per day per the journal. The daily walks are what the PAL activity base is assembled from - see 'Grundumsatz measurement KIT 2025'."
     },
+    "Tidy the Loggia": {
+      "category": "household",
+      "aliases": ["loggia aufraeumen", "loggia aufraumen", "loggia", "balkon aufraeumen", "tidy the loggia", "tidy loggia"],
+      "scope_note": "The flat's loggia. Expect a WIDE and bimodal spread rather than a stable figure: a seasonal clear-out (furniture in or out, plants, storing things for winter) is a different job from a quick tidy, and only the scope field separates them. Not a cleaning job - no 'Clean the Loggia' activity exists, and one should only be created if he actually reports scrubbing it, per the Tidy/Clean split already made for the kitchen."
+    },
     "Tidy the kitchen": {
       "category": "household",
       "aliases": ["kueche aufraeumen", "kuche aufraumen", "tidy kitchen", "tidy the kitchen"],
