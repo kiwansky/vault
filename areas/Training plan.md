@@ -94,6 +94,35 @@ min still stands — the rule's clauses are duration, speed and the 168 bpm cap,
 next qualifying session should be checked on a day without caffeine and inside the fluid band
 before this is treated as his normal cost.
 
+**His recap answer rules out the one benign explanation: it felt harder too.** Asked whether the
+session *felt* harder than 2026-12-20 or merely looked that way on the watch, he said harder. So the
+offset was not a strap artefact or a misread — the same workload genuinely cost more that evening,
+and perceived effort moved with heart rate rather than against it. That raises the value of the
+three state candidates and removes a fourth that would otherwise have sat unexamined. It does **not**
+identify which one: a hard session two days after the previous one, with caffeine on board and
+500–850 ml short of the band, is three plausible causes wearing the same symptom.
+
+### The block was not a ceiling — his answer, 2026-12-22
+
+Asked whether 17 min at 8.0 km/h was the top of what is sustainable or whether he had minutes left,
+his answer was **"ich denke es wäre noch etwas gegangen"**. So the block ended because the
+prescription said 17, not because he ran out — and 17 min is a **floor on his capacity, not a
+measurement of it**, the same distinction `stop_reason` draws on the strength series.
+
+**This does not change the step, and the reason matters.** The progression rule he set is +2 min per
+qualifying session to a ceiling of 25; it is deliberately not "add as much as he had left", because
+nothing in the series measures how much that was. 14–19 stands. What his answer does change is the
+confidence in it: the window is now known to be behind him rather than possibly ahead of him, so the
+next sessions should keep qualifying and the ceiling arrives in roughly three more steps.
+
+**Third time this ambiguity has decided something, and it is now the series' main gap.** The 10
+minutes of 2026-12-20 could not be graded, the floor of 12 was read off delivery rather than
+capacity for the same reason, and today a prescribed top was reached with room to spare. Each time
+the answer came from asking him afterwards. **The fix is a `stop_reason` on the cardio series** —
+`prescription | failure | choice` — which would let the progression rule read capacity directly
+instead of inferring it from a duration that only records what was asked for. Not added yet: it is
+a schema change to a Yuvomi-backed series and needs his word.
+
 #### No new zone evidence at either end, deliberately
 
 The 7.5 km/h bridge averaging 155 bpm sits **above** the lab's TDL band (142–154 at 7.1–8.0 km/h)
