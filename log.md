@@ -6253,3 +6253,31 @@ alongside: the module installs Steam with Proton GE and loads `hid-playstation`
 **Resolved the same day: the gaming PC is `kyi-ws`**, on his word. The config genuinely could not
 have answered it — the module is on both machines — so this is one of the cases where asking was
 the only path, and the question existed for a real reason rather than for want of looking.
+
+
+## [2026-12-22] correction | GTA 6 was never "a standing claim on his evenings" — that was an invented inference
+
+**He rejected it on 2026-12-22:** *"GTA 6 ist kein laufender Anspruch meiner Abende. Das war eine
+Fehlinterpretation deinerseits zu meiner Aussage dass ich das Spiel noch länger spielen werde."*
+
+**What he actually said** (2026-12-21 recap): the game was definitely worth it, and he will go on
+playing it for a while. **What was written instead**: that it is therefore a standing claim on his
+*evenings* — a claim about frequency and about when he plays, neither of which he mentioned. The
+tell is the familiar one: he reported an intention, and the assistant converted it into a habit
+with a time of day attached. An intent to keep playing says nothing about how often.
+
+**Where it had already propagated in under a day**, which is why this is a log entry and not a
+one-line fix: the `[2026-12-21] journal` entry above (left standing, append-only, and the wrong
+phrasing is visible there on purpose), `areas/About Keven.md` — since superseded when gaming was
+promoted to its own section — `wiki/games/Grand Theft Auto VI.md`'s play journal, and
+`areas/Gaming.md`'s own promotion rationale, which described the retired hub bullet as having
+carried "a standing evening habit" it never carried.
+
+Both live pages corrected. The game page keeps the error visible as a dated correction beneath his
+actual words rather than being quietly rewritten; `areas/Gaming.md` simply drops the invented
+third item.
+
+**The rule this is an instance of:** a verdict or an intention he states is recorded as what it is.
+Frequency, time of day and habit are separate facts that need separate reports, and in this vault
+an unrecorded frequency stays unrecorded — see the `game-journaling` skill, where the same trap
+already governs ratings ("war es definitiv wert" is a quote, not an 8/10).

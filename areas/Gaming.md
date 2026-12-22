@@ -12,8 +12,8 @@ per-game pages under `wiki/games/`.
 
 Promoted from a single line on [[About Keven]] on 2026-12-22, at his request — *"Spiele sollen
 eine eigene Sektion im second brain bekommen, da dies ein vollwertiges Hobby von mir ist."* The
-line on the hub page had been carrying a club, a current game and a standing evening habit, which
-is more than a hobby bullet can hold.
+line on the hub page had been carrying a club and a current game, which is more than a hobby
+bullet can hold.
 
 ## How this section works
 

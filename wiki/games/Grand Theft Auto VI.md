@@ -49,8 +49,12 @@ stays the primary record of that day.
 
 - Finished the finale. (`journal/2026-12-21.md`)
 - Worth it, and he expects to keep playing for a good while yet — *"war es definitiv wert"*
-  (German, his wording; recorded in `log.md` the same day). So the game is a standing claim on his
-  evenings rather than a finished one: credits rolled, play did not stop.
+  (German, his wording). (`journal/2026-12-21.md`)
+  *Correction, 2026-12-22: an earlier version of this entry read that the game is therefore "a
+  standing claim on his evenings rather than a finished one". That was the assistant's inference
+  and he rejected it — he said he would go on playing the game, nothing about how often or when.
+  What he actually reported is the verdict and the intent to keep playing; the frequency is
+  unrecorded and is not to be inferred from either.*
 
 ## Open questions
 
