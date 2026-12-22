@@ -2,7 +2,7 @@
 title: ntfy
 type: project
 created: 2026-12-11
-updated: 2026-12-18
+updated: 2026-12-22
 tags: [home-lab, orga, notifications, ntfy, self-hosting, monitoring]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -216,11 +216,17 @@ orga.
   no webhook workaround after all: it has had a **native ntfy agent** since upstream PR #1599
   (merged 2025-05, released), so the pinned v3.5.2 offers it under *Settings → Notifications →
   ntfy.sh* — server, topic, optional tags and priority, no account needed against this ACL.
-- Does the Jellyfin Webhook plugin's config survive a rebuild? Near-certainly not, and nothing
-  reports its absence — see *Where this configuration lives* above.
+- Does the Jellyfin Webhook plugin's config survive a rebuild? `[since: 2026-12-11]` Near-certainly
+  not, and nothing reports its absence — see *Where this configuration lives* above. **This is a
+  silent alerting hole, not a tidiness item**: the failure mode is a rebuild that leaves Jellyfin
+  quiet, which is indistinguishable from Jellyfin being healthy.
 - Are the chatty *arr events (Grab, Import) switched off, so a health issue is still visible?
-- Should Hermes send to a `lab-*` topic? See [[Hermes VM]] — this is the first push channel the
-  agent could technically reach, and it is unconfigured and untested.
+  `[since: 2026-12-11]`
+- Should Hermes send to a `lab-*` topic? `[since: 2026-12-04]` See [[Hermes VM]] — this is the first
+  push channel the agent could technically reach, and it is unconfigured and untested. Carried in
+  the same words on [[Home lab open questions]], where the 2026-12-11 narrowing is recorded: with
+  [[Yuvomi]] pushing reminders itself, the agent's only remaining share is failure states of its own
+  VM.
 - Does `lab-prices` ever fire? It stays silent until a Mana Pool price source is configured in
   [[Deck Lotus]], so a quiet topic currently proves nothing.
 

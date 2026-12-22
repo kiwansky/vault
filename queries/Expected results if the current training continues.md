@@ -2,7 +2,7 @@
 title: Expected results if the current training continues
 type: query
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 tags: [fitness, strength-training, hypertrophy, training-plan, tracking, prediction]
 confidence: medium
 ---
@@ -168,6 +168,18 @@ Written now so the claims are falsifiable rather than re-derived later:
   was added alongside, against the 78 bpm on file from
   [[Leistungsdiagnostik KIT IfSS 2025]]. Protocol and tooling: [[Fitness and health]].
   The 6-month checkpoint below is therefore now verifiable rather than merely inferable.
+- **Is this page's 2.0 sessions/week input stale, or still the right figure?** `[since: 2026-12-20]`
+  Raised by the 2026-12-20 review, which reported it as a contradiction — **and that report was
+  wrong, corrected here 2026-12-22.** The review said he had "run 3.0/week for two consecutive
+  weeks", which is true of W50 and W51 and *not* a contradiction of this page: `training.py report`
+  still prints **average 2.0 sessions/week**, because W49 opened at 1 (the plan was four days old)
+  and W52 stands at 1 with the week unfinished. The page's input and the tool's output agree
+  exactly. The live question is therefore not "which number is right" but **whether 2.0 is an
+  average over a ramp-up that is now finished**, and the test needs no new instrument: if W52 and
+  2027-W01 both close at 3, the two-week run was the new baseline and this page's checkpoints move
+  earlier; if either closes at 1 or 2, 2.0 was the honest long-run figure all along. Decided by
+  looking, in two weeks — nothing to change on the page before then, and **no silent edit to the
+  assumption in the meantime.**
 - Does the protein shortfall reflect intake or reporting? 41 of 59 meals are soft, so the weekly
   averages may understate. A week of `tracked` or `weighed` rows would separate the two.
 - Session length is still only observable from logs, never estimated — the 2026-12-17 session ran

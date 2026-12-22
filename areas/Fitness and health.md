@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-18
+updated: 2026-12-22
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -478,9 +478,25 @@ beverage target with the food contribution already subtracted.
 
 ## Open questions
 
-- Is the quit-smoking anniversary something he wants noted, or left alone? (He answered the
-  2026-12-04 journal prompt about the cessation willingly, so asking is evidently not unwelcome —
-  but whether he wants the dated milestones surfaced is still unconfirmed.)
+- Is the quit-smoking anniversary something he wants noted, or left alone? `[since: 2026-12-04]`
+  (He answered the 2026-12-04 journal prompt about the cessation willingly, so asking is evidently
+  not unwelcome — but whether he wants the dated milestones surfaced is still unconfirmed.)
+- **Do the waist and resting-HR series start, or were they a decision without a habit?**
+  `[since: 2026-12-17]` Both were decided on 2026-12-17 and the tooling shipped the same day
+  (`training.py waist`, `training.py rhr`); five days on, `training.py report` prints *nothing
+  logged* for both. They are **weekly** measurements needing **four readings** before any direction
+  can be printed, so a first reading on the coming Sunday puts the first trend in late January and
+  every week of delay pushes that back by a week. The concrete choice: pick a fixed weekly slot and
+  take both readings in it, or drop the two series and accept that
+  [[Expected results if the current training continues]] loses the only instruments that can
+  separate muscle from fat — the exact gap whose closure that page recorded on 2026-12-17.
+- **Does the gym "Fit In" deserve a page?** `[since: 2026-12-06]` Surfaced by the first weekly
+  review and untouched since. It is named on this page, on [[Training plan]] and in two day files
+  but has no page of its own, so every mention is a dead name; against that, almost nothing about
+  it is actually known beyond "this is where he trains", and a page asserting little is worse than a
+  linked name. Either he says one sentence about it (opening hours, why that gym, what equipment it
+  is missing) and it earns a page, or this is dropped as a non-gap. The 2026-12-06 framing — "the
+  vault's first org page" — is itself stale: [[Schwarz Digits]] took that slot.
 
 Answered since, kept here only as a record of what closed: whether gym progress should be tracked
 in the vault at all (yes — tracking built 2026-12-04), whether a baseline was worth recording

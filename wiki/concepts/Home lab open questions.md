@@ -2,7 +2,7 @@
 title: Home lab open questions
 type: concept
 created: 2026-12-04
-updated: 2026-12-18
+updated: 2026-12-22
 tags: [home-lab, risks, open-questions, backlog]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -213,22 +213,32 @@ residual is the drills nobody has run yet** — see the questions below.
   `lab-media`?~~ **Done 2026-12-11**, all of it, in each app's own UI. One follow-up still live:
   whether the chatty *arr events are off (finding 24's useful half). The Jellyfin plugin backup gap
   it also raised was **fixed on 2026-12-18** (finding 23).
-- **Is a second, offline age identity worth making?** Finding 25, and the only item on this page
+- **Is a second, offline age identity worth making?** `[since: 2026-12-04]` Finding 25, and the only
+  item on this page
   with a documented fix that has not been applied. It is one `age-keygen` run, one line in
   `backup-recipients.txt` and a release; without it the Proton Pass item is a single point of
   failure for every restore in the lab.
-- **Has the full `orga-rebuild-drill` been run against the real store yet?** The commit bodies say
+- **Has the full `orga-rebuild-drill` been run against the real store yet?** `[since: 2026-12-04]` The commit bodies say
   the per-archive identity drills passed and that `yuvomi-key-drill.sh` was tried with a stand-in
   store, noting *"the run with the real key is the operator's"*. So the mechanism is proven and the
   end-to-end rehearsal with the live identity may still be outstanding — worth one answer, because
   it is the difference between encrypted backups and *restorable* encrypted backups.
-- Should Hermes be given a `lab-*` topic to push to? See [[Hermes VM]] — it would be the agent's
-  first push channel, and it is currently neither configured nor tested.
-- Mirror the deleted `media/README.md` NFS diagnosis into the vault?
+- Should Hermes be given a `lab-*` topic to push to? `[since: 2026-12-04]` See [[Hermes VM]] — it
+  would be the agent's first push channel, and it is currently neither configured nor tested. The
+  2026-12-11 ntfy rollout **narrowed** rather than advanced this: [[Yuvomi]] now pushes its own
+  reminders to `lab-family`, so the only share left for the agent is failure states of its own VM
+  (a cron run that errored, a vault push that broke), never briefs or logged numbers.
+- Mirror the deleted `media/README.md` NFS diagnosis into the vault? `[since: 2026-12-04]` Surfaced
+  by the 2026-12-06 review and untouched since. The diagnosis exists **only in git history** of a
+  clone this agent reads but cannot write, so the day that history is rewritten or the clone is
+  re-made, the reasoning is gone. The narrative half already lives on [[Home lab decisions]] as the
+  NFS→SMB war story — the open part is whether the deleted file's own text is worth copying in.
 - Is the media rebuild checklist worth turning into a script or a playbook step, given finding 3?
+  `[since: 2026-12-04]`
 - Should `terminal.backend` go back to `docker` on the [[Hermes VM]], now that the container
-  boundary is gone?
+  boundary is gone? `[since: 2026-12-04]`
 - What's the intended offsite backup target — another NAS, cloud object storage, rotating disks?
+  `[since: 2026-12-04]`
 
 ## See also
 

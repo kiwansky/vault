@@ -2,7 +2,7 @@
 title: Bouldering
 type: concept
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-22
 tags: [fitness, training-history, bouldering, friends]
 confidence: medium
 ---
@@ -88,15 +88,24 @@ the loads in `data/training/sessions.csv`, not the RPE figures.
 
 ## Open questions
 
-- Why did he stop? Gym instead of bouldering, bouldering stopped and gym filled the gap, or
-  something about the hall or the partner — the vault has the fact and none of the cause.
-- Is it stopped or paused? This bears on whether it is worth planning around at all: 3×/week
-  climbing on top of 3×/week lifting would be a recovery problem, and climbing as an occasional
-  return would not.
-- What grades, and how hard were the sessions really? Three times a week of easy social climbing
-  and of projecting near limit are different training histories, and the push/pull reading above
-  is stronger the harder the sessions were.
-- Did he ever train pressing or legs in those years, or was it climbing only?
+All four of these have stood unanswered since the page was written on 2026-12-08 and were ranked
+third in the 2026-12-20 review. They are cheap — four sentences from him — and they change how the
+push/pull asymmetry in the baseline data is read, so they are worth either asking once or dropping
+as a set rather than carrying forever.
+
+- Why did he stop? `[since: 2026-12-08]` Gym instead of bouldering, bouldering stopped and gym
+  filled the gap, or something about the hall or the partner — the vault has the fact and none of
+  the cause.
+- Is it stopped or paused? `[since: 2026-12-08]` This bears on whether it is worth planning around
+  at all: 3×/week climbing on top of 3×/week lifting would be a recovery problem, and climbing as an
+  occasional return would not.
+- What grades, and how hard were the sessions really? `[since: 2026-12-08]` Three times a week of
+  easy social climbing and of projecting near limit are different training histories, and the
+  push/pull reading above is stronger the harder the sessions were.
+- Did he ever train pressing or legs in those years, or was it climbing only? `[since: 2026-12-08]`
+  **This is the one with a live consequence**: it decides whether the chest press and leg press
+  baselines are a true untrained starting point or a detrained one, which is what the six-month
+  projection in [[Expected results if the current training continues]] rests on.
 
 ## See also
 

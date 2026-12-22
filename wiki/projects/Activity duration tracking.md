@@ -2,7 +2,7 @@
 title: Activity duration tracking
 type: project
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-22
 tags: [household, planning, tracking, data]
 confidence: medium
 ---
@@ -88,8 +88,27 @@ itself worth knowing.
 
 ## Open questions
 
-- Will the bands narrow enough to plan with? Deliberately unanswered; revisit after ~3 weeks of
-  observations.
+- Will the bands narrow enough to plan with? `[since: 2026-12-10]` Deliberately unanswered; revisit
+  after ~3 weeks of observations. **Status at 12 days (2026-12-22): 12 observations across 4
+  activities, 2 of them plannable** — `Strength training` (n=3) and `Dog walk` (n=6). Thirteen
+  registered activities still have **zero** observations, including `Cooking`, `Clean the kitchen`
+  and all three laundry stages, all of which he has performed repeatedly in that window. The
+  pattern is clear enough to name early: durations get logged when a *session is in progress* and
+  he is asked, and never when a job is reported after the fact — so the series is sampling his
+  conversations rather than his week.
+- **Are the two self-reported round numbers per activity evidence, or one figure repeated?**
+  `[since: 2026-12-22]` `Tidy the kitchen` now reads 20 and 20 min, but the second came from him
+  picking a "same as yesterday" option, and the two 30-minute dog walks of 2026-12-22 are both
+  recalled round figures. The series is accumulating self-reports that agree *because they are the
+  same recollection*, which looks identical to a tight band once n reaches 3. A single clocked
+  observation per activity would settle it; the alternative is to accept that these bands are
+  planning hints, not measurements, and say so wherever they are printed.
+- **Which day does the paper recycling belong to?** `[since: 2026-12-12]` The vault's only open
+  contested block, in `journal/2026-12-11.md`, surfaced by the 2026-12-13 review and untouched
+  since. It is also the reason `Take out the paper recycling` can never gain its first observation
+  while the date is disputed. **Not resolved here** — a contradiction between his recounting and
+  the board's completion timestamp is his to settle, and one sentence from him closes both the
+  block and the series gap.
 
 Answered since, kept as a record of what closed (both by Keven, 2026-12-10): the two dog-blanket
 jobs are **not** the same activity and were split into separate canonical names; `Laundry: wash`

@@ -2,7 +2,7 @@
 title: Work
 type: area
 created: 2026-12-03
-updated: 2026-12-06
+updated: 2026-12-22
 tags: [work, kubernetes, go, ai-infrastructure, schwarz-digits]
 confidence: high
 ---
@@ -53,11 +53,18 @@ the same problem, and worth drawing on when discussing the new one.
 
 ## Open questions
 
+**Both of these are parked until January by their own terms, not by neglect.** The 2026-12-06
+review surfaced five questions here and flagged that one of them blocked the other four; the
+restructure that day answered three and left these two, both of which can only be answered once the
+new job is real. They are therefore **not tracked weekly** from 2026-12-22 — a review that re-raises
+a question whose answer arrives on a known future date is just noise. Revisit when the start date
+passes.
+
 - Start date in January, and whether anything before then needs tracking (notice period, handover,
-  leave).
-- Whether he wants work knowledge recorded here **once the new job starts**. The answer for the
-  old job was no, and that does not automatically carry over — worth asking again in January
-  rather than assuming either way.
+  leave). `[since: 2026-12-06]`
+- Whether he wants work knowledge recorded here **once the new job starts**. `[since: 2026-12-06]`
+  The answer for the old job was no, and that does not automatically carry over — worth asking again
+  in January rather than assuming either way.
 
 ## See also
 

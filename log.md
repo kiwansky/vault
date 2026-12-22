@@ -6381,3 +6381,40 @@ owes the fix, as opposed to who holds the correspondence.**
 
 Also updated: the page's opening paragraph, its timeline (a handover entry between 12-10 and 12-22,
 with **no date** — he gave none and none was invented), and the `index.md` line.
+
+## [2026-12-22] lint | Weekly review
+Test run fired manually, two days after the scheduled 2026-12-20 pass. New window is 2026-12-21 to
+2026-12-22 only; the real work was the backlog that the three earlier reviews wrote into `log.md`
+prose, where nothing re-read it. `vault_lint.py`: 85 pages, 14 raw sources, finding set unchanged
+from 2026-12-20. `inbox.md` holds one line, from today.
+
+Changed in the vault:
+
+- [[Training plan]] — the "MTS Latzug leg pad has no scale, find a reference mark next session" item
+  had been asserting an action on a machine retired 2026-12-17 and last used that day. Closed as
+  retired-with-the-machine, with the live successor question (the Gym 80 Latzug's thigh pad) written
+  beside it. LT1 retest and pushdown tower stamped.
+- [[Yuvomi]] — recorded the verified state of the completion loop. The dedup state file **does**
+  exist and holds completions 2–5, 24 and 28–31; `journal/2026-12-19.md`, `journal/2026-12-20.md`
+  and the 2026-12-20 review entry all assert that it does not, which is wrong and was never true.
+  Those are append-only and stay as written; the correction is on the page, with the real gap
+  (completions 32–59 absent, ≥10 of them already journalled by hand).
+- [[Expected results if the current training continues]] — the 2026-12-20 review reported a
+  contradiction between its 2.0 sessions/week input and "two weeks at 3.0". There is none:
+  `training.py report` still prints 2.0. Corrected on the page and reframed as a question settled by
+  W52 and W01 closing.
+- `[since:]` stamps and decide-or-drop framing written into the `## Open questions` of
+  [[Home lab open questions]], [[ntfy]], [[Yuvomi]], [[Gudrun]], [[Bouldering]], [[Work]],
+  [[Fitness and health]] and [[Activity duration tracking]], each dated to the review or decision
+  that first raised the item. Two items retired by reclassification: Gudrun's make and model is now
+  a documentation gap rather than a question for him, and both [[Work]] items are parked until
+  January and dropped from weekly tracking.
+
+Also corrected: the 2026-12-06 review called `data/training/dashboard.html` a stale artefact whose
+deletion was his call. It was regenerated 2026-12-19 and is in active use; no vault page ever
+carried the claim, so nothing needed rewriting.
+
+Yuvomi board state (undated tasks, an unchecked shopping item with no task behind it) was raised by
+the 2026-12-20 review and is **dropped from this review's tracking**: `AGENTS.md` is explicit that
+an absent or untidy record in the system of record is not a vault gap and must not be reported as a
+finding. Nothing was created or ticked there. No contradiction was resolved and nothing deleted.

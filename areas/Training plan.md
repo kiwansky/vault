@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-20
+updated: 2026-12-22
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -2211,8 +2211,8 @@ plan for the lower half of published novice ranges.
   (no add-ons, a single oversized step). Climb all three sets to 20, then take the 5 kg and expect
   a fall back to ~10–12 — the coarse tool working as designed, not a regression. A property of
   this machine's stack, not a general change.
-- **Does the fourth consecutive LT1 observation get a retest?** — **OPEN, and it is now the
-  oldest unanswered measurement question in the plan.** 6.5 km/h at 120–122 bpm on 2026-12-11,
+- **Does the fourth consecutive LT1 observation get a retest?** `[since: 2026-12-11]` — **OPEN, and
+  it is now the oldest unanswered measurement question in the plan.** 6.5 km/h at 120–122 bpm on 2026-12-11,
   -17, -19 and -21: above the lab's 6.3 km/h LT1 pace at ten beats below its 130 bpm LT1 heart
   rate. The threshold end of the same test held exactly on 2026-12-20, so the honest reading is
   that the aerobic end has moved and LT2 has not — not that the model is broken. **The cheap
@@ -2318,9 +2318,10 @@ plan for the lower half of published novice ranges.
   empty on all 91 historical rows, and deriving one from an RPE (RPE 10 ⇒ `failure`) would be
   filling a column from a different column and would look identical to a reported value afterwards.
   He can supply any he actually remembers; otherwise the series simply starts here.
-- **Identify the usual pushdown tower** — the registry has said "tower not identified" since
-  2026-12-05, and 2026-12-15 used a second tower with different stack steps. Three sessions, three
-  implements. Until the usual one is identified, pushdown loads only compare within a session.
+- **Identify the usual pushdown tower** `[since: 2026-12-05]` — the registry has said "tower not
+  identified" since 2026-12-05, and 2026-12-15 used a second tower with different stack steps.
+  Three sessions, three implements. Until the usual one is identified, pushdown loads only compare
+  within a session. **The oldest live item on this page, 17 days.**
 - **Workout B baseline** — CLOSED 2026-12-07. All seven slots have a machine, a setting and a
   logged load; `baseline_captured: true`. See Status above.
 - **Equipment registry** — CLOSED 2026-12-07, all fourteen rows filled with the measured increment
@@ -2329,10 +2330,18 @@ plan for the lower half of published novice ranges.
 - **Measured thresholds are on file** ([[Leistungsdiagnostik KIT IfSS 2025]]) but **predate his
   cessation by 14 months** and give no true HRmax. Retest after six to twelve smoke-free months
   if cardio becomes a focus; until then the thresholds are a floor, not current values.
-- **MTS Latzug leg pad has no scale** — the setting is stepless and currently not reproducible.
-  Find a reference mark next session, or the seat-9 row is only half a setting. **Narrowed
-  2026-12-14 by photo**: the *seat* runs on a ratcheted rack, so its notches are countable and
-  seat 9 is reproducible; the leg pad is genuinely stepless, which is the half that stays open.
+- ~~**MTS Latzug leg pad has no scale** — find a reference mark next session~~ — **RETIRED WITH THE
+  MACHINE, closed 2026-12-22.** The item asked for an action on the MTS, which was retired
+  2026-12-17 and last used that day; the vertical pull has run on the Gym 80 Latzug since
+  2026-12-21, so there is no next session on it and the seat-9 rows are a closed segment either
+  way. Narrowed 2026-12-14 by photo (the *seat* ratchets and is countable, the leg pad is genuinely
+  stepless) and never settled. Retired because the machine left the plan, **not** because the
+  question was answered — the same gap now sits on the successor, one item below. This item had
+  been asserting "next session" in the present tense for five days after the move.
+- **Does the Gym 80 Latzug's thigh pad carry a numbered scale?** `[since: 2026-12-21]` — the live
+  successor to the item above, raised when the machine was adopted and unanswered after one
+  session. Read it off at the machine, or the setting is not reproducible and the 60 kg baseline is
+  half a setting, exactly as the MTS's was.
 - **Leg Curl (Gym 80) add-on weights** — **ANSWERED 2026-12-17: there are none.** Open since
   2026-12-07, asked three times, and the 2026-12-14 photo could not settle it because the stack
   sits behind a mesh guard — in the end he simply checked the machine. The only step is therefore

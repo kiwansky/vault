@@ -2,7 +2,7 @@
 title: Yuvomi
 type: project
 created: 2026-12-07
-updated: 2026-12-20
+updated: 2026-12-22
 tags: [home-lab, orga, yuvomi, household, tasks, meal-planning, calendar, sqlcipher, traefik]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -272,6 +272,24 @@ state file of item IDs outside the vault; conventions in `AGENTS.md`, *The task-
 The journal-heading problem therefore dissolved: nothing machine-shaped is appended, so the
 day-file contract needs no fourth reserved heading.
 
+**State of the loop as of 2026-12-22, checked against the file and the API rather than inferred.**
+The dedup state file **exists** at `~/.hermes/state/yuvomi-journalled.json`, last written 2026-12-13
+when the weekly review backfilled completions 29–31; it holds nine completion ids (2, 3, 4, 5, 24,
+28, 29, 30, 31) and its own comment block records the keying convention and the UTC trap. Three
+places in the vault assert the opposite — `journal/2026-12-19.md`, `journal/2026-12-20.md` and the
+2026-12-20 review entry in `log.md` all state that no state file exists at all. **That claim is
+wrong and was never true**; the file predates all three by six days. Those are append-only records
+of what each session believed, so they stay as written and the correction lives here. The likely
+cause is sessions reasoning from "no import pass has ever run" to "no file exists", which are
+different facts — the second half is still true.
+
+The consequence is the part that matters: completions **32–59 are absent from the file**, 28 of
+them, covering 2026-12-13 to today. At least ten of those demonstrably reached the journal by hand
+(46, 49, 50, 53, 54, 55, 56, 57, 58, 59, each named in the day file for its date), and completion 52
+was deliberately *not* journalled. So the first import pass that ever runs would re-journal roughly
+a dozen events and skip the one that genuinely needs placing — exactly the failure the 2026-12-13
+backfill fixed for ids 29–31, re-opened by nine days of hand-ticking.
+
 ## Fragilities
 
 - **Release cadence is every two to four days** from essentially one maintainer, on a repository
@@ -289,10 +307,23 @@ day-file contract needs no fourth reserved heading.
 
 ## Open questions
 
-- Does [[Fabiola Papke]] want a household app at all? Nothing is known about her preference, and
-  the planner is now running before that was asked.
+- Does [[Fabiola Papke]] want a household app at all? `[since: 2026-12-07]` Nothing is known about
+  her preference, and the planner is now running before that was asked. **Fifteen days on, every
+  task, completion and shopping item this agent has read carries `user_name: Keven`** — the planner
+  has one user's traffic in it. That is not proof she is unaware of it, but deployment is still not
+  adoption, and this question decides whether the meal and shopping half of the build earned its
+  place.
 - Should appointments ever move out of Proton into the planner, or does the read-only mirror
-  suffice? Deliberately deferred; it is the only expensive-to-reverse decision here.
+  suffice? `[since: 2026-12-07]` Deliberately deferred; it is the only expensive-to-reverse
+  decision here.
+- **Does the completion-loop import pass ever run, and starting from which completion?**
+  `[since: 2026-12-13]` Raised when the 2026-12-13 review found ids 6–27 outside the state file;
+  the gap is now ids 6–27 *and* 32–59 (see *The three decisions* above for the verified counts).
+  Three choices, and only he can make it: run a pass with the state file backfilled for everything
+  already journalled by hand; declare every completion before a cut-off date out of scope and write
+  that cut-off into the file; or retire the import half of the loop and keep only the direction that
+  works — he reports, the agent journals and ticks. The loop has produced zero imports in fifteen
+  days, which is itself an argument for the third.
 - ~~Should Hermes integrate through the MCP endpoint, and which modules may it write to?~~
   **Answered 2026-12-07, on this page:** MCP, because it is the whole REST surface plus six
   shortcuts (*The MCP endpoint*), with read and write on every module and the guardrail moved
