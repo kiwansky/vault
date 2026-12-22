@@ -362,8 +362,8 @@
       {
         "name": "hard",
         "duration_min": [
-          12,
-          17
+          14,
+          19
         ],
         "qualifies_min": 10,
         "intensity": "higher",
@@ -376,9 +376,18 @@
           "decided": "2026-12-20",
           "decided_by": "Keven, asked which of the two readings of 'die harten Cardio Einheiten langsam strecken' he meant; answer: longer, not less often.",
           "why_not_faster": "8.5 km/h gave 164 bpm on 2026-12-20 and he stepped back to 8.0 after 5 min, where 158 held. 8.0 is the lab's LT2 pace and is the sustainable end; duration is therefore the lever with headroom and speed is not.",
-          "evidence_gap": "The cardio series has no stop_reason column, so a block that ended at a limit is indistinguishable from one he chose to end - the exact ambiguity stop_reason was added to the strength series to fix on 2026-12-15. The window's new floor of 12 is therefore read off what he DELIVERED (12 min at 153-164 on 2026-12-20), not off what he could have done."
+          "evidence_gap": "The cardio series has no stop_reason column, so a block that ended at a limit is indistinguishable from one he chose to end - the exact ambiguity stop_reason was added to the strength series to fix on 2026-12-15. The 2026-12-20 floor of 12 was therefore read off what he DELIVERED (12 min at 153-164), not off what he could have done.",
+          "advanced": [
+            {
+              "date": "2026-12-22",
+              "from": [12, 17],
+              "to": [14, 19],
+              "why": "First session to satisfy every clause of the rule: 17 min at 8.0 km/h (the window's exact top) at 155 then 163 bpm, both under 168, and the speed went up into the block and never came down. The 2026-12-20 failure mode (8.5 -> 8.0 mid-block) did not recur.",
+              "caveat": "Every matched speed ran 5-22 bpm hotter than 2026-12-20 (5.5 km/h: 96/102 -> 118; 8.0 km/h: 153/158 -> 155/163; 6.0 km/h cool-down: 118 -> 130). A uniform offset across warm-up, work and cool-down is a state effect, not a fitness change. The step still stands - the rule's clauses are about duration, speed and a 168 bpm cap, all of which were met - but the next qualifying session should be checked against a day without caffeine on board and inside the fluid band before 163 bpm at 8.0 km/h is treated as his normal cost."
+            }
+          ]
         },
-        "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session. The window was 10-15 min from 2026-12-05 until 2026-12-20, when he asked for the hard sessions to be lengthened - see progression."
+        "why": "Starts at the measured IAS heart rate. Belongs on a day without a leg session. The window was 10-15 min from 2026-12-05 to 2026-12-20 and 12-17 min to 2026-12-22, when the first qualifying session advanced it - see progression.advanced."
       }
     ],
     "hr": {

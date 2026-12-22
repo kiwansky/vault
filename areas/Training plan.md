@@ -50,6 +50,75 @@ Workout B's baseline, as logged:
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
 
+### Cardio-only, 2026-12-22 — the first session to earn the progression step
+
+45 min treadmill, no lifting, **5.02 km**, duration-weighted mean **139.2 bpm**. Second hard session
+on file and the first to satisfy every clause of the 2026-12-20 rule, so **the window moves to
+14–19 min**.
+
+| Block | Prescribed | Delivered | HF |
+|---|---|---|---|
+| Warm-up | 10 min ≤ 129 | 5 min @ 5.5, 5 min @ 6.5 km/h | 118, 124 |
+| Bridge | 3 min ~140 | 3 min @ 7.5 km/h | 155 |
+| **Hard** | **17 min @ 8.0, 155–168** | **7 + 10 min @ 8.0 km/h** | **155, 163** |
+| Easy out | 15 min ≤ 129 | 7.5 min @ 6.0, 7.5 min @ 5.0 km/h | 130, 120 |
+
+**Executed block for block as written — the first time a cardio prescription has been.** 17 minutes
+at the window's exact top, both hard segments under the 168 bpm cap, and the speed went *up* into
+the block and never came back down. The 2026-12-20 failure mode (8.5 → 8.0 mid-block) did not recur,
+which is the one clause that session missed. Counting the bridge, 20 min sat at or above 155 bpm.
+
+#### Every matched speed ran 5–22 bpm hotter than 2026-12-20, and that is the session's real finding
+
+Same treadmill, same structure, two days apart:
+
+| Speed | 2026-12-20 | 2026-12-22 |
+|---|---|---|
+| 5.5 km/h | 96, 102 | **118** |
+| 6.5 km/h | 120–122 *(four earlier easy sessions)* | **124** |
+| 8.0 km/h | 153, 158 | **155, 163** |
+| 6.0 km/h cool-down | 118 | **130** |
+
+A uniform offset across warm-up, work *and* cool-down is a **state effect, not a fitness change** —
+nobody loses 20 bpm of warm-up economy in 48 hours. Three candidates are present in today's record
+and none is established:
+
+- **900 ml of Holy Energy from 13:00**, i.e. caffeine on board at 19:12, where 2026-12-20's
+  afternoon session carried none.
+- **Fluid at 1650 ml against a 2500–3000 ml training-day band at session time.** Hypohydration
+  raises heart rate at a fixed workload and is the best-evidenced of the three.
+- **A full Workout B plus sauna roughly 31 h earlier**, and a 19:12 start against an afternoon one.
+
+**Do not read 163 bpm at 8.0 km/h as a decline and do not re-anchor LT2 off it.** The step to 14–19
+min still stands — the rule's clauses are duration, speed and the 168 bpm cap, all met — but the
+next qualifying session should be checked on a day without caffeine and inside the fluid band
+before this is treated as his normal cost.
+
+#### No new zone evidence at either end, deliberately
+
+The 7.5 km/h bridge averaging 155 bpm sits **above** the lab's TDL band (142–154 at 7.1–8.0 km/h)
+and would ordinarily read as hot at the tempo end. It is a 3-minute ramp out of 124 bpm, so its mean
+*understates* the steady state — but the whole-session offset above explains it without any
+threshold having moved, and one ramp segment cannot separate the two. Segment 6 (6.0 km/h at 130)
+is heart rate **decaying out of the hard block**, the same non-observation as segment 7 on
+2026-12-20, and is not an LT1 reading.
+
+So the four-observation LT1 contradiction and the open easy-ceiling retest are **untouched**: this
+session offered no clean low-intensity steady state, because the warm-up was itself offset.
+
+#### Two notes on how it was run
+
+**The clock was cumulative for the fifth consecutive session** (5/10/13/20/30/37.5/45 → 5/5/3/7/10/
+7.5/7.5). The 13-minute line breaks the raster exactly where the bridge sat, 37.5 is not a plausible
+block length, and read as durations the seven lines total 108 min. Per the 2026-12-21 note the ask
+has been dropped: convert, and state the arithmetic check.
+
+**All treadmills were occupied at the prescribed start.** He was told to run the HF-capped warm-up
+on any machine and hold the hard block for a treadmill, since 8.0 km/h is what the progression rule
+is written against — a bike or cross-trainer can satisfy the 155 bpm floor and still leave the
+window unable to advance. One freed up before the warm-up was needed elsewhere, so the substitution
+never happened and the whole session is treadmill.
+
 ### Workout B, 2026-12-21 — the fourth full B session, and the vertical pull is re-based
 
 All seven slots, 21 sets, run in **plan order for the first time** (compounds first, cable tower
@@ -1798,7 +1867,7 @@ clearly degraded sleep and recovery. Then take one week at ~60% of normal load o
 ## Cardio
 
 Two easy sessions per week for the general-fitness goal and cardiovascular health — one 15–30 min
-low-intensity, one **12–17 min** harder. **Do not put a hard run *before* leg work; the same day
+low-intensity, one **14–19 min** harder. **Do not put a hard run *before* leg work; the same day
 after lifting is fine.**
 
 ### Lengthen the hard block, don't speed it up — decided 2026-12-20
@@ -1809,7 +1878,7 @@ rather than having one written in. **Answer: longer.**
 
 | | |
 |---|---|
-| **Window** | 12–17 min at ≥155 bpm, up from 10–15 min (2026-12-05 to 2026-12-20) |
+| **Window** | **14–19 min** at ≥155 bpm since 2026-12-22; 12–17 from 2026-12-20, 10–15 from 2026-12-05 |
 | **Step** | +2 min on both ends per qualifying session |
 | **Ceiling** | 25 min at or above the floor |
 | **Speed** | held at **8.0 km/h**, his measured IAS pace — the duration moves, not the pace |
@@ -1832,6 +1901,13 @@ because every set 3 ended unmarked. Here it means the 10 minutes of 2026-12-20 c
 that block was a choice rather than a ceiling, the window should start at 17–19 instead and this
 page is a step behind; **one word from him moves it**, and the conservative version costs a single
 session either way.
+
+**The conservative version cost exactly the one session it was supposed to — 2026-12-22.** The first
+session under the 12–17 window hit its top on the first attempt (17 min at 8.0 km/h, 155 then 163
+bpm, no step-down), so the window advanced to **14–19 min** and the whole question of whether the
+floor should have opened at 17 is settled by a single session rather than by an argument. The
+`stop_reason` gap is **not** closed by this: 17 min was the prescribed top, so what ended the block
+is still a prescription and not a limit, and the series still cannot say whether he had more.
 
 ### The prescription and the classification are now separate fields — 2026-12-20
 
