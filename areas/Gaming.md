@@ -49,7 +49,7 @@ e.V. visits below read as part of the same interest rather than a separate one.
 | Nintendo Switch 2 | |
 | Game Boy Advance | |
 | New Nintendo 3DS XL, Majora's Mask Edition | He named it *"Game Boy 3 DS XL - Majoras Mask Edition"*; the Majora's Mask system exists only as a **New Nintendo 3DS XL** (launched 2015-02-13 alongside *The Legend of Zelda: Majora's Mask 3D*, with the game pre-installed on a 4 GB microSDHC card in Europe — Nintendo UK). Recorded under the canonical name. |
-| Gaming PC | `kyi-ws`, presumably — see [[Dotfiles]]. Not confirmed as the same machine. |
+| Gaming PC | `kyi-ws`, his desktop (Intel + NVIDIA) — confirmed by him 2026-12-22. See [[Dotfiles]]. |
 
 The first answer to this question named only the PlayStation 3 (*"Habe zu frueh Enter gedrueckt"*),
 which is why the pages briefly recorded a single console and an unresolvable platform for GTA 6.
@@ -68,21 +68,21 @@ a section here rather than a page of its own.
 
 ## Open questions
 
-- **Is the "Gaming PC" the same machine as `kyi-ws`?** Probably, but it is an inference. [[Dotfiles]]
-  enables the `gaming` module on **both** of his machines — `kyi-ws` (desktop, Intel + NVIDIA) and
-  `kyi-nb` (laptop, AMD), where the module is even commented *"remove this line if you don't want
-  Steam on kyi-nb"* — so the repo does not single one out as the gaming machine; the desktop is just
-  the likelier candidate. Worth noting that the module installs Steam with Proton GE and loads
-  `hid-playstation` for PlayStation controller support (`modules/gaming.py`), which fits a
-  PlayStation household.
 - Which of his games are worth a page retroactively, if any. The rule above only starts from
   2026-12-22 forward.
 
-Answered since, kept as a record of what closed: **which platform he played
-[[Grand Theft Auto VI]] on** (2026-12-22). The first answer to the platform question named only a
-PlayStation 3, which cannot run the game; the full list resolved it, since the PlayStation 5 is the
-only machine he owns that can.
+Answered since, kept as a record of what closed:
+
+- **Which platform he played [[Grand Theft Auto VI]] on** (2026-12-22). The first answer to the
+  platform question named only a PlayStation 3, which cannot run the game; the full list resolved
+  it, since the PlayStation 5 is the only machine he owns that can.
+- **The "Gaming PC" is `kyi-ws`**, his desktop (2026-12-22, on his word). Worth keeping the reason
+  the question existed: [[Dotfiles]] enables the `gaming` module on **both** of his machines, and on
+  the laptop it carries the comment *"remove this line if you don't want Steam on kyi-nb"* — so the
+  repo designates no gaming machine and the config could not have answered this. The module installs
+  Steam with Proton GE and loads `hid-playstation` for PlayStation controller support
+  (`modules/gaming.py`), which fits the console list above.
 
 ## See also
 
-[[About Keven]] · [[Grand Theft Auto VI]]
+[[About Keven]] · [[Grand Theft Auto VI]] · [[Dotfiles]]

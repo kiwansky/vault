@@ -6249,3 +6249,7 @@ you don't want Steam on kyi-nb"* — so the repo does not designate a gaming mac
 desktop remains the likelier candidate on hardware grounds, and that is all the page claims. Noted
 alongside: the module installs Steam with Proton GE and loads `hid-playstation`
 (`modules/gaming.py`), which is consistent with a PlayStation household.
+
+**Resolved the same day: the gaming PC is `kyi-ws`**, on his word. The config genuinely could not
+have answered it — the module is on both machines — so this is one of the cases where asking was
+the only path, and the question existed for a real reason rather than for want of looking.
