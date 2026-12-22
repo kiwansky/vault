@@ -2,7 +2,7 @@
 title: About Keven
 type: area
 created: 2026-12-03
-updated: 2026-12-08
+updated: 2026-12-22
 tags: [profile, meta]
 confidence: high
 ---
@@ -42,12 +42,9 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
   the gym replaced it.
 - [[Reaching 62 F]] — his band; he plays bass, and also piano.
 - [[3D printing]] — owns a Bambu Lab H2C.
-- Gaming, including **Retro Games e.V.** in Karlsruhe (Schauenburgstraße 5) — *"Ich mag das Retro
-  Games sehr"* (2026-12-10). He goes as a **visitor, not a member** (2026-12-10). Worth separating
-  from the occasion: the IONOS team meeting held there on 2026-12-10 was his employer's, the club
-  is his own interest. Current game: **GTA 6**, whose finale he finished on 2026-12-21 — *"war es
-  definitiv wert"*, and he expects to keep playing it for a good while yet, so it is a standing
-  claim on his evenings rather than a finished one.
+- [[Gaming]] — a full hobby with its own section as of 2026-12-22, not a line here: platforms,
+  Retro Games e.V. in Karlsruhe, and a page per game he plays. Currently
+  [[Grand Theft Auto VI]].
 - Owns an **e-cargo bike**, kept in the building's Tiefgarage — see
   [[Cargo bike wall anchor]].
 - [[Household]] — the flat, its appliances (incl. the robot vacuum *Rocky*) and recurring chores.
@@ -83,9 +80,11 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
 - Goals for the next year, and which topics are worth ingesting deeply.
 
 Answered since, kept as a record of what closed: he is a **visitor** at Retro Games e.V., not a
-member (2026-12-10) — so the club stays a line on this page rather than earning a page of its own.
+member (2026-12-10) — so the club earns a section rather than a page of its own, and that section
+now sits on [[Gaming]].
 
 ## See also
 
-[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Dotfiles]] ·
-[[Home lab]] · [[Fabiola Papke]] · [[Sam]] · [[Heike Pradth]] · [[Hartmuth Pradth]] · [[Wedding]]
+[[Work]] · [[Fitness and health]] · [[Reaching 62 F]] · [[3D printing]] · [[Gaming]] ·
+[[Dotfiles]] · [[Home lab]] · [[Fabiola Papke]] · [[Sam]] · [[Heike Pradth]] ·
+[[Hartmuth Pradth]] · [[Wedding]]

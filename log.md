@@ -6157,3 +6157,59 @@ of the arms taking over.
 Added to [[About Keven]] under his interests, as a standing claim on his evenings rather than a
 completed one. No page of its own: one sentence does not carry a page, and the gaming interest
 already has a home.
+
+
+## [2026-12-22] schema | Games become their own section: `wiki/games/`, `type: game`, [[Gaming]] hub
+
+**Keven's instruction, and it reverses yesterday's call directly.** The 2026-12-21 entry above
+closed with *"No page of its own: one sentence does not carry a page, and the gaming interest
+already has a home"* — judged against a hobby line on [[About Keven]]. He says the premise was
+wrong: *"Spiele sollen eine eigene Sektion im second brain bekommen, da dies ein vollwertiges
+Hobby von mir ist."* Gaming is not an interest that fits on a bullet, and he intends to report
+his experience of every game he plays from here on. So the reversal is about the size of the
+hobby, not about whether one sentence carries a page — that reasoning was sound and simply applied
+to the wrong unit.
+
+**What was created.** `areas/Gaming.md` as the hub (platforms, Retro Games e.V., the rules) and
+`wiki/games/Grand Theft Auto VI.md` as the first game page, backfilled from the day files of
+2026-12-20 and 2026-12-21. The Retro Games e.V. material and the GTA 6 sentences moved off
+[[About Keven]], which now carries one line pointing at [[Gaming]]. `index.md` gained a `## Games`
+section.
+
+**Schema changes, all applied to `AGENTS.md`:** `games/` in the directory map, `game` added to the
+frontmatter `type` enum, and a new `### wiki/games/` subsection holding the rules below.
+`vault_lint.py` gained `game` in `VALID_TYPES` — without it every game page would have reported
+`FM BAD TYPE`. Lint after the change: 84 pages, one pre-existing finding ([[Memex]], low
+confidence).
+
+**The four decisions he was asked for, with his answers:**
+
+- **Own directory, not `concepts/`** — a specific game is an entity, not an idea. The cost was a
+  protected schema write plus a linter change; he took it rather than mislabel the pages.
+- **Rating is an optional 1–10 integer.** Recorded with the explicit rule that its absence is *not*
+  an open question, because a lint pass and the morning brief both read an open question as
+  something to put to him, and a rating he never wanted to give would be re-requested forever.
+- **A page per game PLAYED, collection uncatalogued.** He owns many games and did not ask for an
+  inventory, so an absent game page is never a gap. This also keeps the section from becoming a
+  data-entry chore that kills it.
+- **Platform: PlayStation 3** is the only console he named.
+
+**The platform answer contradicts the game and is left unresolved.** GTA 6 shipped on 2026-11-19
+for PlayStation 5 and Xbox Series X/S only (Rockstar Games; English Wikipedia infobox and
+Rockstar's own release note, both read 2026-12-22) — there is no PS3 and no PC release, so the
+console he named cannot be the one he played it on. Either he owns a current console he did not
+list or the answer was a slip. Recorded as an open question on both pages and asked in the reply;
+**not** inferred, because "he has a gaming PC, so it must be the PC" is exactly the plausible wrong
+answer the hard rules exist to stop.
+
+**Yuvomi was checked before the vault was chosen as the home, not after.** Its inventory module is
+reachable, empty, and built for durable goods: five categories (electronics, vehicles, household,
+sports, other), service logs, odometers, purchase prices, tracked maintenance dates. It has no
+field for publisher, release date, genre or a rating, so a games collection there would be free
+text, and the *Single source of truth* rule does not reach these pages. Written into the schema so
+a later session does not re-litigate it.
+
+**The one deliberate duplication in the vault, named as such in the schema:** a play report lands
+both as a bullet in that day's file (it is part of his day) and as a dated entry on the game page
+(the per-game thread is the whole point). The day file stays the primary record and the game-page
+entry cites it.

@@ -26,6 +26,7 @@ wiki/         LLM-owned pages
   concepts/   ideas, techniques, topics, how-things-work
   projects/   active and past projects, with state and open questions
   sources/    one summary page per ingested source, linking to the raw file
+  games/      one page per video game he plays: facts block + play journal (see below)
 journal/      daily notes, YYYY-MM-DD.md — what happened, decisions, feelings, raw capture
 areas/        ongoing life/work areas (health, finances, career, home…) — slow-changing
 queries/      filed answers to questions worth keeping (see Query below)
@@ -168,6 +169,36 @@ Rules for `data/`:
 - The tool refuses duplicates by default, validates ranges, and reports e1RM, adherence and
   stalls — see `training.py --help`.
 - `vault_lint.py` ignores `data/` (it only inspects `*.md`), so CSVs need no frontmatter.
+
+### `wiki/games/` — one page per game he plays
+
+**Added 2026-12-22 at Keven's request**: gaming is a full hobby of his, not a line on
+[[About Keven]], so it gets its own page class rather than being filed under `concepts/` — a
+specific game is an entity, not an idea. [[Gaming]] is the hub (platforms, Retro Games e.V., the
+rules below); `vault_lint.py` accepts `type: game` as of the same day.
+
+- **A game earns a page when he plays it, not when he owns it.** He owns many games and several
+  consoles; the collection is **deliberately not catalogued** (his decision). An absent game page is
+  therefore never a vault gap, and no lint pass or brief may report one.
+- **This is not a Yuvomi record.** Its inventory module is built for durable goods with service
+  logs, odometers and purchase prices, and has no field for publisher, release date, genre or a
+  rating (checked against the live API, 2026-12-22). The *Single source of truth* rule below does
+  not reach these pages.
+- **Every page carries a facts table**: developer, publisher, release date, genre, mode, the
+  platforms the game exists on, the platform **he** played it on, and his rating. Externally
+  sourced rows cite where they were read and when, like any other claim.
+- **The rating is an optional 1–10 integer** (his chosen scale). A game with no rating is a game he
+  has not rated — never estimate one from a verdict he gave in words, and never raise its absence
+  as an open question, or lint and the briefs will ask for one forever.
+- **`## Play journal` holds his experiences, dated, newest at the bottom**, in his voice and in
+  English, as bullets under a `### YYYY-MM-DD` sub-heading — the same voice and shape rule as a
+  journal entry. The **day file stays the primary record of the day**: a play-journal entry cites
+  the day file it came from rather than replacing it. The game page is the per-game thread, the
+  journal the chronological one.
+- **A play report is journalled in both places**, which is the one deliberate duplication in this
+  vault: the bullet in `journal/YYYY-MM-DD.md` because it is part of his day, and the entry on the
+  game page because the per-game thread is the whole point of the section. Keep the game-page entry
+  to what he actually said about the game.
 
 ### Flat by default; nesting is available
 
@@ -350,7 +381,7 @@ Every page in `wiki/`, `areas/`, `queries/` starts with YAML frontmatter:
 ```yaml
 ---
 title: Exact Page Title
-type: person | org | concept | project | source | area | query
+type: person | org | concept | project | source | area | query | game
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 tags: [lowercase-hyphenated]

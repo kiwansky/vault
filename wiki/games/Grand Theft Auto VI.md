@@ -1,0 +1,57 @@
+---
+title: Grand Theft Auto VI
+type: game
+created: 2026-12-22
+updated: 2026-12-22
+tags: [gaming, game]
+confidence: high
+---
+
+The eighth main entry in Rockstar's *Grand Theft Auto* series, and the game Keven was playing
+through December 2026 — he calls it GTA 6.
+
+## Facts
+
+| Field | Value |
+|---|---|
+| Developer | Rockstar Games |
+| Publisher | Rockstar Games |
+| Released | 2026-11-19 |
+| Genre | Action-adventure |
+| Mode | Single-player |
+| Platforms | PlayStation 5, Xbox Series X/S |
+| Played on | unknown — see open questions |
+| Keven's rating | none given |
+
+Source for the table: the English Wikipedia infobox and article lead, read 2026-12-22,
+cross-checked against Rockstar's own release announcement. Set in the fictional state of Leonida,
+based on Florida; engine RAGE; it follows Jason Duval and Lucia Caminos.
+
+## Play journal
+
+His own account, dated, newest at the bottom. Each entry cites the day file it came from, which
+stays the primary record of that day.
+
+### 2026-12-20
+
+- Played in the evening, with [[Fabiola Papke]] watching. (`journal/2026-12-20.md`)
+
+### 2026-12-21
+
+- Finished the finale. (`journal/2026-12-21.md`)
+- Worth it, and he expects to keep playing for a good while yet — *"war es definitiv wert"*
+  (German, his wording; recorded in `log.md` the same day). So the game is a standing claim on his
+  evenings rather than a finished one: credits rolled, play did not stop.
+
+## Open questions
+
+- **Which platform did he play it on?** It shipped only for PlayStation 5 and Xbox Series X/S, and
+  the only console he has named is a PlayStation 3 (2026-12-22), which cannot run it. Unresolved and
+  deliberately not inferred — his PC is a plausible guess and a wrong one, since there is no PC
+  release.
+- What he thought of it beyond the verdict above: the finale, the open world, how it compares with
+  *Grand Theft Auto V*. Nothing recorded, and he may simply not care to.
+
+## See also
+
+[[Gaming]] · [[About Keven]]

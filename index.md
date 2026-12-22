@@ -1,7 +1,7 @@
 ---
 title: Index
 type: index
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 # Index
@@ -119,6 +119,16 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Email, calendar and tasks]] — Proton Mail (migrated from Gmail, unfinished), the read-only
   calendar feed and why it looks thin, and the task integration (live since 2026-12-07/08 through
   [[Yuvomi]]).
+- [[Gaming]] — platforms, Retro Games e.V., and the hub for the per-game pages. A game gets a page
+  when he plays it; the collection itself is deliberately not catalogued.
+
+## Games
+
+One page per game he actually plays: developer, publisher, release date, genre, platform, an
+optional 1–10 rating, and a dated play journal in his voice. New section as of 2026-12-22.
+
+- [[Grand Theft Auto VI]] — Rockstar Games, 2026-11-19, action-adventure. Finale finished
+  2026-12-21, *"war es definitiv wert"*, still playing. Platform he used is an open question.
 
 ## Sources
 
