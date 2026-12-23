@@ -6478,3 +6478,45 @@ false claim the 2026-12-22 review already corrected in three earlier day files. 
 
 No duration row for the laundry or the dishwasher — he gave no times, and both activities still sit
 at 0 observations in the registry.
+
+## [2026-12-23] journal | Midday: Butter Chicken cooked, and `Cooking` gets its first observation
+
+Appended to `journal/2026-12-23.md` as a new sub-section of the day's assistant notes, plus two
+bullets in his section.
+
+- **Cooked the planned Indisches Butter Chicken** (Yuvomi recipe 8, 4 servings, vegan — tofu,
+  coconut milk, tomato paste, basmati rice), started 11:00.
+- **Third laundry load running, second in the dryer.** 60 °C through, coloureds running, sports kit
+  and whites still to go.
+
+**`Cooking` has its first observation since the activity was registered: 55 min, 11:00–11:55,
+`reported`.** The tool prints the floor honestly — three observations before it yields a planning
+figure. **The two bounds are deliberately unequal and the row note says so:** 11:00 is his own
+stated clock, 11:55 is resolved from his "gerade" against the 11:58 report time and rounded to five
+minutes per the 2026-12-21 convention. Start observed, end inferred, hence `reported` and not
+`clocked`.
+
+**No meal row.** He reported cooking, not eating. Two things are recorded for when he does eat it,
+so neither gets guessed then: **four of the recipe's components are absent from
+`data/nutrition/foods.json`** — tofu, coconut milk, coconut oil, tomato paste, which carry most of
+the energy and protein — and **the pot's divisor is unknown**, because whether he cooked single or
+double batch was not reported.
+
+**Task 66 `Kochen` (due 2026-12-22) ticked, completion id 62.** It was put to him rather than
+inferred: the task was yesterday's and today carried no cooking task, so whether this closed 66 or
+needed a new row was his decision. He chose to tick 66. **The id was written into the dedup file
+from the task id before being read back** — it happened to be right, but a dedup key asserted from
+plausibility is the one field that must always be read; corrected by querying
+`GET /tasks/completions` and noted in the day file.
+
+**`Wäsche waschen` (73) stays open** — two loads short of the day's washing. No duration row for any
+load; he has given no times, and the series takes one row per performance.
+
+**Not written, deliberately:**
+
+- **The meal-plan entries for 22-12 and 23-12 both carry the note "Am Montagabend vorgekocht", which
+  did not happen** — yesterday's Butter Chicken was never eaten (dinner was the last Spätzle
+  portion) and today's was cooked fresh this morning. Left as written and offered to him in the
+  reply: correcting a note in his own records is a write he has not asked for.
+- **No pantry decrement.** He reported no stock running out, so decrementing the tofu, coconut milk
+  and tomato paste would be a background reconciliation rather than an action on his report.
