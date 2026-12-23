@@ -548,6 +548,32 @@
       "source": "USDA FoodData Central, SR Legacy 'Vinegar, cider' (fdc 173469), per 100 g, treated as per 100 ml (density ~1.0), retrieved 2026-12-15. Salt derived from sodium 5 mg.",
       "note": "Negligible in every column at culinary doses; entered so a dressing's component list is complete rather than silently short. Balsamic vinegar (fdc 172241) is a different food at 88 kcal and 15 g sugar and must not be substituted - nor must the sweetened 'Lemon Balsam' style condiments some recipes call for."
     },
+    "vly high protein": {
+      "name": "vly High Protein (Erbsen- und Ackerbohnendrink, 1 l)",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "vly high protein",
+        "high protein vly",
+        "vly protein",
+        "vly high protein milch",
+        "vly hp"
+      ],
+      "typical_serving": "600 ml as a shake base with 30 g of protein powder, his standing combination (reported 2026-12-23; the same shake on 2026-12-11 used vly Barista instead). 600 ml carries 30 g of protein on its own, so on this drink the BASE contributes more protein than it does on any other in the registry - a shake built on it is not comparable to one built on Barista even at an identical powder dose.",
+      "energy_kcal": 42,
+      "fat_g": 1.8,
+      "saturated_fat_g": 0.2,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 5.0,
+      "salt_g": 0.11,
+      "fiber_g": 2.2,
+      "source": "Manufacturer declaration, vlyfoods.com/products/highprotein, 'Naehrwerte pro 100ml (1L Verpackung)', read 2026-12-23: 174 kJ / 42 kcal, 1.8 g fat of which 0.2 g saturated (plus 1.0 g monounsaturated, 0.6 g polyunsaturated), 0.0 g carbohydrate of which 0.0 g sugar, 2.2 g fibre, 5.0 g protein, 0.11 g salt; fortified with vitamin D3 0.75 ug, vitamin B12 0.75 ug, calcium 60 mg, selenium 4.1 ug, iodine 11.3 ug per 100 ml. Ingredients: Wasser, Ackerbohnenprotein (3,7 %), Erbsenprotein (2,2 %), pflanzliche Ballaststoffe (Zichorie), Rapsoel, natuerliche Aromen, Calciumcarbonat, Zitrusfasern, Meersalz, Kaliumiodat, Natriumselenat, Vitamin D3, Vitamin B12. CORROBORATED COLUMN FOR COLUMN by the combi.de retail listing (article 4503080374, read the same day), which reproduces all eight figures and the ingredient list exactly. INTERNAL CONSISTENCY: 1.8 x 9 + 5.0 x 4 + 2.2 x 2 = 40.6 against a declared 42, i.e. 3 % apart, the usual gap where a maker derives kcal from the kJ figure. OPEN FOOD FACTS DISAGREES SLIGHTLY AND WAS REJECTED: the record for EAN 4280001939400 ('vly High Protein v2.2') gives 43 kcal, 1.9 g fat, 2.3 g fibre and 0.1275 g salt on the .org host while the .net mirror of the same barcode returns the manufacturer's figures exactly - a contributor rounding rather than a reformulation, and the maker's own page plus an independent retailer outrank it.",
+      "note": "DO NOT SUBSTITUTE 'vly barista', the pea-protein line already in this registry: Barista is 2.0 g protein and 45 kcal per 100 ml against 5.0 g and 42 kcal here, so using Barista for this product understates a 600 ml shake base by 18 g of protein - more than half a meal's worth. The two cartons sit side by side in the same brand's range and only the pack name separates them; the Barista entry's own note already carries the reciprocal warning. SECOND SIBLING, ADDED TO THIS WARNING 2026-12-23: vly also sells a BIO High Protein (vlyfoods.com/products/bio-high-protein) which is a DIFFERENT product, not an organic version of this one - 36 kcal and 4.0 g protein per 100 ml, 1.2 g fibre, 0.13 g salt, and a different formulation (Erbsenprotein 2,4 %, Ackerbohnenprotein 2,4 %, Agaveninulin, Vanilleextrakt, no added vitamins or calcium, may contain traces of lupin). Over 600 ml that is 24 g of protein against 30 g here, a 20 % gap, and the retail names differ by one word. Check which carton before reusing this entry. VEGAN AND VEGETARIAN AS A FINDING: the ingredient list is wholly plant-based and the pack carries a Vegan label (Open Food Facts labels_tags en:vegan, en:vegetarian for the same EAN). The allergen matrix on the combi.de listing declares No to milk, soy, egg, gluten-containing cereals and nuts. FORTIFIED, which matters for a product used as a milk replacement: vitamin B12 at 0.75 ug/100 ml is 30 % of the reference per 100 ml, so a 600 ml shake base covers roughly 180 % of a day's B12 - worth knowing for a vegetarian whose other B12 sources are limited. Zero carbohydrate and zero sugar are declarations, not part-sums."
+    },
     "vly barista": {
       "name": "vly Barista",
       "basis": "100 ml",
@@ -556,9 +582,8 @@
       "vegetarian": true,
       "vegan": true,
       "aliases": [
-        "vly",
-        "vly barista 1l",
-        "vly drink"
+        "vly barista",
+        "vly barista 1l"
       ],
       "typical_serving": "125 ml in porridge, 40 ml splash in a coffee, 500 ml as a shake base",
       "energy_kcal": 45,
@@ -570,7 +595,7 @@
       "salt_g": 0.13,
       "fiber_g": 0.1,
       "source": "Open Food Facts barcode 4280001939066 (vly Barista, 1 l), checked 2026-12-10. Protein agrees with the 2.0-2.1 g/100 ml used for every earlier row from REWE/Coop/fatsecret labels (2026-12-07). Pea protein 2.5 %, rapeseed oil, fermented rice; labelled vegan, Nutri-Score A.",
-      "note": "The pea-protein Barista line, NOT vly High Protein (a separate product at a much higher figure). Check which carton is in the fridge before reusing this entry."
+      "note": "DO NOT SUBSTITUTE 'vly high protein', which was registered 2026-12-23 and is a genuinely different product rather than a variant: 5.0 g protein and 42 kcal per 100 ml against 2.0 g and 45 kcal here. Over a 600 ml shake base that is an 18 g protein gap - more than half a meal's worth - so the two cartons are never interchangeable even though they sit side by side in the same brand's range. The reciprocal warning is on that entry. THE GENERIC ALIASES 'vly' AND 'vly drink' WERE DELETED FROM THIS ENTRY ON 2026-12-23, when High Protein was added, and must not be restored: an alias resolver returns the first match in file order, so a bare 'vly' kept resolving silently to Barista with a complete and plausible set of figures attached, and nothing in the output marked the substitution. An ambiguous name must fail rather than pick. Verified by driving the resolver over the bare word after the edit. Also in this range: vly Bio High Protein (36 kcal, 4.0 g protein per 100 ml), a third product again - see the High Protein entry's note."
     },
     "dominos cheesyo pasta": {
       "name": "Domino's Cheesy-O Pasta (as served, whole portion)",
