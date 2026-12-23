@@ -6621,3 +6621,65 @@ meal cannot be computed until the type is named; the `tofu natur` entry carries 
 Observed, not his report and not attributed: the shopping list went from 23 unchecked items at 09:40
 to 31 now (eleven added, three gone), and three tasks appeared for tomorrow - 75 `Saugen`,
 76 `Bad putzen`, 77 `Kochen`, all due 2026-12-24. Recorded because the item count is cited above.
+
+## [2026-12-23] data | Barebells Chocolate registered, and a generic alias that would have resolved to the wrong flavour
+
+He drank a Barebells Milkshake Chocolate at ~16:20 (his "gerade" against the 16:24 report clock).
+Two rows: snack **188 kcal / 24.1 g protein, `tracked`** and its 330 ml fluid row, `measured`. A
+sealed single-serve bottle, so the volume is a package declaration and there is no portion question
+at all - that is what earns `tracked` with nothing weighed.
+
+### The flavour was a real question with a near-null answer
+
+New entry `barebells milkshake chocolate`: 57 kcal / 1.3 g fat / 0.8 g saturated / 3.6 g carbs /
+3.5 g sugar / 7.3 g protein / 0.20 g salt per 100 ml. Against the vanilla sibling that is **3.3 kcal
+lower over a 330 ml bottle and IDENTICAL in the tracked column** (24.09 g protein both ways). The
+per-flavour rule still earned its keep: that equivalence is only knowable by reading both labels,
+and the figures could as easily have diverged.
+
+**A crowd record was rejected, and the signature is the transferable part.** Open Food Facts
+7340001800944 - the *German-market chocolate* EAN - declares 58 / 1.4 / 0.9 / 3.8, which is the
+**vanilla table in every column except sugar**. A contributor copied the sibling flavour onto the
+chocolate barcode. It loses to barebells.de's own page, whose per-100 g and per-330 ml columns
+cross-check each other exactly at 3.3x on all seven columns, plus the Swedish (7340001804195) and
+French (3339955220629) records, which both agree with the manufacturer. The computed bottle
+reproduces the maker's per-bottle column exactly. Do not re-adopt the German crowd record.
+
+### The alias trap, which is the finding worth keeping
+
+The vanilla entry carried the generic aliases `barebells` and `barebells milkshake`, and
+`canon_food` returns the **FIRST** match by dict order. With a second flavour registered, a bare
+"barebells" would have silently resolved to vanilla - forever, and with a full set of plausible
+figures attached. **A generic alias is safe only while a line has one member.**
+
+Both generic aliases were removed from the vanilla entry. `canon_food("barebells")` now raises and
+offers both flavours as near-matches, which is the correct behaviour for an ambiguous term; verified
+by driving the real function rather than by reading the diff. The cross-reference was written into
+**both** entries, each naming the other and the columns that differ.
+
+Registry 90 -> 91 foods. `check_json_entries.py`: duplicate keys none, `LOST: none`,
+`CHANGED: barebells milkshake vanilla` (the aliases and the note, intended).
+
+### Left alone, deliberately
+
+- **The hydration factor stays at the registry default for the fourth time.** `shake` carries 1.0,
+  justified in its own source note by his shakes being PEA-PROTEIN based; this product is real dairy
+  (low-fat milk 64 %, milk protein concentrate 31 %) and the registry's `milk` entry carries a
+  MEASURED 1.50 from Maughan 2016. At 1.5 the row would count 495 ml rather than 330 ml. Logged at
+  the default to stay comparable with the 2026-12-07, 12-12 and 12-16 rows instead of forking the
+  series. The open question belongs to the `shake` ENTRY, not to any row: splitting it into a
+  plant-base and a dairy-base factor retroactively moves every Barebells row, and that is Keven's
+  decision.
+- **Size assumed, and named as this row's only soft term:** 330 ml from the German chocolate SKU and
+  his own three previous Barebells rows. A 165 ml bottle exists in the line (not found for chocolate)
+  and would halve every figure.
+
+### Shopping
+
+**Round 1 done, `Einkaufen` (70) left OPEN** - he said outright he has to go out again, so his own
+half is unfinished. Not the counterparty case; simply an incomplete errand.
+
+The list corroborates the report and shows what the second trip is for: **26 of 31 items cleared, 5
+remain** - Rotwein, Antikal, Bildschirmreiniger fuer TV, Masken, Aufbackbroetchen. Four of the five
+are exactly the non-supermarket items flagged at 14:47, so the drugstore split predicted before he
+left is what is left over. He checked the items off himself; nothing was ticked from here.
