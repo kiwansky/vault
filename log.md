@@ -6683,3 +6683,35 @@ The list corroborates the report and shows what the second trip is for: **26 of 
 remain** - Rotwein, Antikal, Bildschirmreiniger fuer TV, Masken, Aufbackbroetchen. Four of the five
 are exactly the non-supermarket items flagged at 14:47, so the drugstore split predicted before he
 left is what is left over. He checked the items off himself; nothing was ticked from here.
+
+## [2026-12-23] journal | Laundry closes, and a third dog walk graded a class lower than its siblings
+
+- **`Waesche waschen` (73) ticked, completion id 63** (17:55 CET), read back from the API rather
+  than inferred. The task was created OPEN this morning while two machines were still running - work
+  reported as beginning is not a completion - and closes now on his own report. Three loads: 60
+  degrees, coloureds, and the sports kit and whites still owed at 11:58.
+- **He scoped it himself ("durch (waschen)"), so `Waesche einraeumen` (58) stays open.** Putting the
+  laundry away is a different job, open since 2026-12-22; sweeping it along would write a completion
+  the system never observed.
+- **Still no duration row for the laundry** - no times given for any of the three loads, so
+  `Laundry: wash` sits at zero observations after a day it ran three times. Stated rather than fixed
+  by guessing.
+- **Third `Dog walk`: 15 min, `guessed`, scope "short evening round", `--allow-duplicate`.** Three
+  outings today, three scopes, three rows.
+
+**The confidence grading is the entry worth keeping.** He volunteered only the word "kurz"; the 15
+minutes came out of a list of options I offered (5/10/15/20), so the figure carries MY anchoring and
+is graded `guessed` - while this morning's 20 and this afternoon's 30 were unprompted and are
+`reported`. **Three rows of one activity on one day legitimately holding two confidence classes is
+information, not an inconsistency**, and the next session should not tidy it into uniformity.
+
+The options were a plain spread with no recommendation, and none was labelled with what an earlier
+row held - a carry-over wearing an observation's clothes is exactly what that rule prevents. The
+~17:50 clock (his "gerade" against the 17:53 report time) is NOT stored as a bound, because
+start/end would make the writer compute the duration and dress a picked value as a clocked span.
+
+**This is the first sub-20-minute walk since 2026-12-19 and the series needed one** - the band had
+been filling with repeated 30s. But it widens the spread (15-35 min, n=9) on weaker evidence than
+the figures beside it, which is the caveat the row carries.
+
+His "nochmal" is an ordinal and it reconciles: three walks reported, three rows on file.
