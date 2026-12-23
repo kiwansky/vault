@@ -50,6 +50,222 @@ Workout B's baseline, as logged:
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
 
+### Workout A, 2026-12-23 — the fifth full A session, and three readings this page carried are retired
+
+All seven slots, 18 sets, plus an extra easy cardio session carrying the LT1 step test. **Sixteen
+of the eighteen sets ended at a stop reason, and fifteen of those were `failure`** — the ab crunch
+produced the series' first exercise in which *every* set found a limit.
+
+| Slot | Result | Stop | Next A session |
+|---|---|---|---|
+| 2 Chest Press | 8 / 8 / **10** @ 47 kg | failure @ 11 | **49.5 kg** — progression closes |
+| 3 Seated Row | 10 / 9 / **8** @ 45 kg | choice on set 2, failure @ 9 | hold 45 kg |
+| 5 Cable Pushdown | **9** / **8** @ 18.75 kg | failure, failure | **ask: down one step** |
+| 1 Leg Press | 8 / 8 / **9** @ 120 kg | failure @ 10 | **125 kg** — progression closes |
+| 6 Calf Raise | 15 / **18** @ 75 kg | failure @ 19 | **90 kg — sized from the AMRAP** |
+| 4 Lateral Raise | 20 / **18** @ 25 kg | failure @ 19 | **his call — the +20 % jump, see below** |
+| 7 Ab Crunch | **13** / **12** / **9** @ 30 kg | failure ×3 | hold 30 kg |
+
+#### The chest press ceiling never existed, and the reading was wrong for two sessions
+
+**8/8/10 at 47 kg, failing on the eleventh** — two reps past the top of the 5–8 range, at the same
+seat, the same handles and the same load as the two sessions before it.
+
+**That retires the three-set-ceiling reading, and the retirement is the session's most important
+correction.** This page concluded on 2026-12-15 that 47 kg was at its three-set ceiling, then
+*reproduced* the conclusion on 2026-12-19 and called it tested rather than inferred: two identical
+8/8/7 sessions, rest explicitly applied as a lever, the shape recurring anyway, and the fatigue
+explanation retired on those grounds. The argument was sound and the conclusion was false. Three
+extra reps on set 3 at an unchanged load says 47 kg was not at a ceiling — it was a load that still
+had room and needed a third session at it.
+
+**What was wrong was the inference from a repeated observation, not the observation.** Two
+identical sessions are consistent with a ceiling *and* with a load that simply has not moved yet,
+and nothing in the data separated them; the page chose the first reading and then treated its
+recurrence as confirmation. The lesson worth keeping: a recurrence confirms the measurement, not
+the explanation of it.
+
+**The per-set drop to 44.5 kg is therefore superseded, not deferred.** It was live from 2026-12-15,
+offered again today, and he chose to hold instead — and the hold answered the question the drop was
+designed to work around. Struck from the next-session column rather than carried forward.
+
+Next A session **49.5 kg** (pin 47 plus one 2.5 kg add-on, +5.3 %), dropping back toward the bottom
+of the range. The overshoot is two reps, so the step is sized from the table rather than from the
+AMRAP.
+
+#### The leg press is calibrated for the first time, and the staged approach is finished
+
+**8/8/9 at 120 kg, failing on the tenth** — one rep past the range top, and **the first time this
+slot's AMRAP has landed anywhere near its range.**
+
+The slope is now the evidence rather than the extrapolation:
+
+| Session | Load | AMRAP | Reps bought per +20 kg |
+|---|---|---|---|
+| 2026-12-15 | 80 kg | 23 | — |
+| 2026-12-19 | 100 kg | 18 | −5 |
+| 2026-12-23 | 120 kg | **9** | **−9** |
+
+A slope that steepens as the load rises is exactly what approaching a true 5–8 region looks like.
+**The 2026-12-19 extrapolation to 130–150 kg was too high**, which is the expected direction for an
+estimate resting on two uncalibrated points — and it is why that session prescribed a staged jump
+instead of the calculated target.
+
+**The local-endurance caveat is retired rather than deferred.** 2026-12-19 recorded that a leg
+press at 18 reps might be bounded by local endurance rather than force, in which case the load
+would keep absorbing steps without the rep count falling into the range. One step has now cost nine
+reps, so force is the limiter and the caveat is withdrawn.
+
+Next A session **125 kg** (one 5 kg pin step, +4.2 %) — a one-rep overshoot is a table step, and
+the staged era on this slot is over.
+
+#### The calf raise step was sized from the wrong instrument, and this page made that call
+
+**15/18 at 75 kg, failing on the nineteenth**, against 15/17 at 70 kg. **A +5 kg step bought one
+extra rep and no fall-back toward the range bottom at all.**
+
+A correctly sized increment costs reps. This one did not, so 75 kg is still well below a 10–15 rep
+load and **the 2026-12-19 decision to size this slot from the table rather than from the AMRAP was
+wrong.** That session read the two-rep overshoot as small; the slot's own history said its counts
+were floors, which is the context that should have outranked the overshoot's size.
+
+Next A session **90 kg** (+20 %, three 5 kg pin steps), sized from the AMRAP, with set 2 again a
+true AMRAP and the step sized from the AMRAP again if it runs past 15. **Expect one jump not to be
+enough** — the leg press needed two, and a second consecutive overshoot here is the staged approach
+working rather than failing.
+
+The caveat the leg press just shed applies here with more force, and is recorded rather than acted
+on: a calf raise is the movement in this plan most likely to be bounded by local endurance, in
+which case the load will keep absorbing steps without the rep count entering the range.
+
+#### The lateral raise has run out of grid, and the extension lever is spent
+
+**20/18 at 25 kg, failing on the nineteenth.** Four sessions at an unchanged load: 14/13 → 15/14 →
+16/14 → **20/18**. Four reps on each set, which is the clearest vindication in this plan of the
+2026-12-15 decision to extend the range rather than take the load step.
+
+Double progression does not formally close — set 2 is two short of 20 — so **25 kg holds for one
+more A session**. But the slot is one session from a decision it cannot defer again, and the
+arithmetic is already fixed: this machine has **no add-on weights** and its stack coarsens to 5 kg
+steps from 25 kg upward, so the only available step is **25 → 30 kg = +20 %** on a side-delt
+accessory, with a fall to roughly 10–12 reps.
+
+**Extending the range a second time is not available.** It would push a lateral raise past 20 reps,
+where the limiter stops being the side delt and becomes local endurance. The lever was used once,
+correctly, and it is spent — the jump is what remains. **His decision next session.**
+
+Worth separating from the calf raise, because the two look alike and are not: set 2 at 18 is a
+genuine limit two reps under the range top, so **this load is correctly calibrated and has run out
+of equipment**, where the calf raise's is still far below limiting.
+
+#### The pushdown is measured at last, and it is above its range
+
+**9 then 8 at 18.75 kg, both at failure.** The slot's first session in which both sets found a
+limit, and it inverts what the slot has been assumed to be.
+
+**The prescribed test was overtaken by the result.** Set 1 was to be stopped deliberately at 10 reps
+to see whether a shorter first set lifted set 2, after 2026-12-19's 12/7 — this slot's largest fade.
+It went to failure at 9 on fresh muscles instead, which is an undershoot of an instructed stop and
+therefore a genuine limit rather than a floor. **The test is inconclusive rather than failed:** set 1
+could not be held back, because the load does not permit 10 reps fresh. What it did deliver is the
+flattest profile the slot has produced — **−11 % against −42 %** at the same load and handle — which
+is what the test predicted a shorter set 1 would do, arrived at through the load rather than the
+instruction.
+
+**The finding is that 18.75 kg sits above a 10–15 rep load**, not inside it. Two failure stops below
+the range *bottom* mean the range is not reachable at this weight, so waiting for reps the load
+forbids is not a progression plan. **The question for the next A session is whether to come down one
+grid step** — raised in the recap, his decision.
+
+**The tower is now partly identified: Life Fitness**, his report at the machine. The series key
+stays `Cable Pushdown` and is deliberately **not** renamed to include the make — the name was fixed
+at the first row on 2026-12-05 and renaming would fork the history for a cosmetic gain.
+
+**The registry gap is narrowed, not closed, and one figure in it is now suspect.** The make still
+does not say *which* of the two towers a row used, so attribution from the data alone remains
+impossible. Worse, the registry's **1.25 kg stack steps for this tower was never measured**: the
+2026-12-17 cable-tower survey corrected the curl, face pull and Pallof towers to 2.5 kg pin steps
+off a 1.25 kg first plate plus two 0.625 kg add-ons, and explicitly left the pushdown towers
+untouched. So a one-step drop cannot be quoted as a figure yet — **what is needed is the printed
+steps and the add-ons, as two separate questions**, asked at the machine rather than photographed.
+
+#### The ab crunch's first full prescription, and three sets is what the load costs
+
+**13 / 12 / 9, every set to failure** — the slot's first three-set session (the 2026-12-19 baseline
+ran two, which is normal for a ramp session) and **the first exercise in this series in which no set
+is a floor.**
+
+Double progression does not close: set 1 is two reps below the top and set 3 is one rep below the
+*bottom*. **30 kg is correctly calibrated and marginally above a three-set 10–15 load** — set 1
+failing at 13 on fresh muscles is what fixes that, and the monotonic 13/12/9 fade is fatigue
+accumulating, not a dropped set.
+
+Against 2026-12-19's 10 (choice) / 11 (failure), only the 11 → 12 comparison is real; the 10 was a
+floor. Hold 30 kg and climb all three sets toward 15, expecting set 3 to be the slow one — it now
+starts 25 reps deep where on 2026-12-19 it did not run at all. When the range closes the only step
+is **+5 kg = +16.7 %**, the same coarse-step problem as the lateral raise and the standing leg curl.
+
+**The form cue was issued before set 1 this session** rather than mid-slot, which is the correction
+the 2026-12-19 rows needed. Whether he applied it was not asked, and per the Pallof slot's lesson
+that question is unanswerable afterwards: next session it becomes a **pre-set criterion** instead.
+
+#### The seated row's increment landed exactly where an increment should
+
+**10 / 9 (choice) / 8 (failure at the ninth).** Double progression does not close — set 3 is two
+reps below the 6–10 top — so **45 kg holds** and the reps are the currency.
+
+**The step was correctly sized, and that is the point worth recording:** +2.5 kg (+5.9 %) converted
+10/10/10 into 10/9/8. Against this session's calf raise, where +7.1 % bought an extra rep, it is a
+direct illustration that a step size is judged per slot against that slot's own AMRAP and never
+from the increment table.
+
+Set 2 carries `choice`, which is unusual on a working set and is recorded as reported rather than
+reinterpreted: it makes set 2 a floor alongside set 1 (stopped at the range top), leaving set 3 as
+the session's only measurement on this slot.
+
+**Ordering caveat, and it does not bite:** this slot ran second today, directly after the chest
+press, where on 2026-12-19 it ran third in plan order. A press does not pre-fatigue a pull, so the
+rows stay comparable.
+
+#### Cardio: the LT1 step test ran, and it answers a question open since 2026-12-11
+
+20 min treadmill straight after the lifting, converted from a cumulative clock (5/7/9/11/15/20 →
+5/2/2/2/4/5). Duration-weighted mean **115 bpm**, every segment under the 129 ceiling. **W52's third
+cardio session and an extra one** — the week was already 2/2 before it, so nothing was owed.
+
+| Block | Speed | HR |
+|---|---|---|
+| Warm-up, 5 min | 5.5 km/h | 105 |
+| Step, 2 min | 6.0 km/h | 112 |
+| Step, 2 min | 6.5 km/h | 118 |
+| **Step, 2 min** | **7.0 km/h** | **128, peak 130** |
+| Easy out, 4 min | 6.5 km/h | 125 |
+| Cool-down, 5 min | 5.5 km/h | 110 |
+
+**130 bpm arrives at 7.0 km/h, not at the lab's 6.3.** The 2025-09-09 test put LT1 at 130 bpm /
+6.3 km/h; the same heart rate now sits **0.7 km/h faster, an 11 % pace improvement at the aerobic
+threshold.** Four sessions had pointed this way (6.5 km/h at 122, 122, 120, 120 bpm) and this is the
+first to *measure* it rather than imply it, which is what the retest was prescribed for.
+
+**Two caveats, pulling in opposite directions.** Each step ran only ~2 min, so heart rate had not
+plateaued and the true steady state at 7.0 km/h is somewhat above 128 — that biases the finding
+conservative. Against it, the test ran on legs that had just done 18 sets including 120 kg of leg
+press. Neither is quantified; the direction of each is what is recorded.
+
+**Segment 5 is not an independent observation.** 6.5 km/h at 125 bpm is heart rate decaying out of
+the step test, the same non-observation as the post-block cool-downs of 2026-12-20 and -22.
+
+**The threshold end is untouched and stays untouched.** 8.0 km/h reproduced its predicted 155 bpm on
+both 2026-12-20 and -22. So the aerobic end has moved while LT2 has not — one coherent picture for
+someone returning to training, and exactly why the two ends were retested separately rather than the
+whole table being discounted.
+
+#### The cumulative clock, for the sixth consecutive session
+
+5/7/9/11/15/20, converted. Read as durations the six lines total 67 minutes, several times any
+session on file. Per the 2026-12-21 note the ask has been dropped and the arithmetic check is the
+control; the conversion is stated here and in the row note rather than being requested again.
+
 ### Cardio-only, 2026-12-22 — the first session to earn the progression step
 
 45 min treadmill, no lifting, **5.02 km**, duration-weighted mean **139.2 bpm**. Second hard session
