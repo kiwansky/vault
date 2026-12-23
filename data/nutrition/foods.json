@@ -1973,6 +1973,58 @@
       "source": "Manufacturer declaration read off the pack back in his photo of 2026-12-17 (EDEKA Zentrale Stiftung & Co. KG, EAN 4311501055113, 175 g, best before 16.02.2027, dairy mark NL Z0814 EU): per 100 g 1512 kJ / 365 kcal, 30.4 g fat of which 21.0 g saturated, 0 g carbohydrate of which 0 g sugar, 22.8 g protein, 1.89 g salt; per 29 g slice 106 kcal, 8.8 g fat, 6.1 g saturated, 6.6 g protein, 0.55 g salt. Ingredients: Milch, Speisesalz, Säuerungskulturen, Labaustauschstoff, Farbstoff Annatto Norbixin (rind only), Konservierungsstoff Natamycin (rind only, rind not to be eaten).",
       "note": "VEGETARIAN AS A FINDING, NOT A DEFAULT: the ingredient list names 'Labaustauschstoff' (rennet substitute) and the pack carries the V-Label VEGETARIAN mark - so for this product the conservative default on the generic 'gouda' entry is overridden by the label itself. THIS IS THE 48 % FETT I.TR. SKU (EAN 4311501055113). Do not substitute the 51 % Herzstücke SKU (EAN 4311501041413), which Open Food Facts gives at 382 kcal / 24.1 g protein / 31.3 g fat - a different product in the same packaging design, and the online lookup for 'EDEKA Herzstücke Gouda' returns it first. The 2026-12-17 research hit exactly that trap and the pack photo corrected it. Fibre stored as 0.0 rather than null: the label declares no fibre because German labelling does not require it, but a rindless hard cheese genuinely contains none, so this is a composition fact and not a part-sum. Figures are per the pack as eaten WITHOUT the rind, which the label excludes from consumption."
     },
+    "edeka maasdamer leicht": {
+      "name": "EDEKA Maasdamer Leicht, Schnittkäse 30 % Fett i.Tr., in Scheiben (175 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "maasdamer",
+        "maasdamer leicht",
+        "edeka maasdamer",
+        "maasdammer",
+        "maasdamer scheibe"
+      ],
+      "typical_serving": "One slice = 25 g (175 g / 7 slices), so two slices are 50 g. SETTLED BY HIS OWN COUNT on 2026-12-23: the pack back carries NO 'N Scheiben à ca. X g' line, unlike the EDEKA Gouda and Allgäuer Emmentaler packs which declare theirs, so he was asked to count the pack and answered 7. That makes the declared 175 g the divisor and the slice weight a measurement rather than an estimate. It SUPERSEDES Open Food Facts' contributor-entered serving_size of 30 g for this EAN, which implies 5.83 slices - not a clean count, and the tell that the field was a guess rather than a division. Re-run the arithmetic when the next pack empties: one pack is one observation, and slice thickness varies within a pack.",
+      "energy_kcal": 277,
+      "fat_g": 17.0,
+      "saturated_fat_g": 11.4,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 31.0,
+      "salt_g": 1.0,
+      "fiber_g": 0.0,
+      "source": "Pack back photographed by Keven on 2026-12-23 (EAN 4311501166499, EDEKA Zentrale Stiftung & Co. KG, D-22291 Hamburg, article 5216302, 175 g, best before 02.04.2027, dairy mark DE BY 70534 EU): per 100 g 1156 kJ / 277 kcal, 17.0 g fat of which 11.4 g saturated, 0 g carbohydrate of which 0 g sugar, 31.0 g protein, 1.0 g salt. Lactose < 0.1 g/100 g. Ingredients: Milch, Speisesalz, Säuerungskulturen, Labaustauschstoff. INTERNALLY CONSISTENT: 17.0 x 9 + 31.0 x 4 = 277, exactly the declared energy, so the transcription off the photo is confirmed by its own arithmetic. CORROBORATED INDEPENDENTLY by Open Food Facts for the same EAN, checked 2026-12-23: 277 kcal, 17 g fat, 11.4 g saturated, 0 carbohydrate, 0 sugar, 31 g protein, salt 0.9825 (the label rounds to 1.0).",
+      "note": "VEGETARIAN AS A FINDING, NOT A DEFAULT, on two independent signals: the ingredient list names 'Labaustauschstoff' (rennet substitute) and the pack carries the V-Label INTERNATIONAL 'VEGETARISCH' mark. Also 'Ohne Gentechnik'. THE 'LEICHT' CLAIM IS COMPARATIVE, NOT ABSOLUTE: the pack defines it as at least 30 % less fat than a 45 % Fett i.Tr. Schnittkäse, so at 17 g fat per 100 g this is still roughly a sixth fat and is not a low-fat food. HIGHEST-PROTEIN CHEESE IN THIS REGISTRY at 31 g per 100 g - above Emmentaler's 29 and well above Gouda's 22.8 - and it carries that at 277 kcal against their 377 and 365, so per gram of protein it is by some distance the cheapest cheese here in energy. Worth naming against 'unsere heimat bio bergkaese', the registry's opposite extreme (28 g protein at 431 kcal): a row that does not say which cheese was eaten is uncertain by about 55 % of that component's energy. Fibre stored 0.0 rather than null: a hard cheese genuinely contains none, so this is a composition fact and not a part-sum."
+    },
+    "unsere heimat bio bergkaese": {
+      "name": "Unsere Heimat Bio Bergkäse, mind. 50 % Fett i.Tr., aus Heumilch g.t.S. (200 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "bergkaese",
+        "bio bergkaese",
+        "unsere heimat bergkaese",
+        "heumilch bergkaese",
+        "bergkase"
+      ],
+      "typical_serving": "Sold as a 200 g block of slices with NO declared slice count or unit weight on the pack (photographed 2026-12-23). He WEIGHED 35 g on 2026-12-23, so that row needed no estimate at all. If a future report comes by the slice, ask for a weight rather than guessing: a block cheese has no maker's unit to divide the net weight by, which is exactly the term that dominates such a row.",
+      "energy_kcal": 431,
+      "fat_g": 35.0,
+      "saturated_fat_g": 23.0,
+      "carbs_g": 0.1,
+      "sugar_g": 0.1,
+      "protein_g": 28.0,
+      "salt_g": 1.42,
+      "fiber_g": 0.0,
+      "source": "Pack back photographed by Keven on 2026-12-23 (EAN 4313920016829, Bauhofer Käserei GmbH, Kofeld 4, 88285 Bodnegg; EDEKA own-brand line 'Unsere Heimat - echt & gut'; organic code DE-ÖKO-001; dairy mark DE BW 211 EU; 200 g net; best before 13.01.27): per 100 g 1788 kJ / 431 kcal, 35.00 g fat of which 23.00 g saturated, 0.10 g carbohydrate of which 0.10 g sugar, 28.00 g protein, 1.42 g salt. Ingredients: Heumilch g.t.S. (Rohmilch), Salz, mikrobieller Labaustauschstoff, Kulturen. Lactose-free through natural ripening, < 0.1 g/100 g. INTERNAL CONSISTENCY: 35.0 x 9 + 28.0 x 4 + 0.1 x 4 = 427.4 against a declared 431, i.e. 0.8 % apart, the usual gap where a maker derives kcal from the kJ figure - so the transcription off the photo holds. NO INDEPENDENT CROSS-CHECK EXISTS: Open Food Facts returns 404 for this EAN on both the .org and .net hosts (checked 2026-12-23), so this entry rests on the photographed label alone rather than on two agreeing sources.",
+      "note": "VEGETARIAN AS A FINDING, NOT A DEFAULT: the ingredient list names 'mikrobieller Labaustauschstoff' outright, which is the German declaration vocabulary that settles the coagulant, so the conservative default applied to unidentified hard cheeses does not arise here. Raw milk ('mit Rohmilch hergestellt') and certified organic. 'g.t.S.' is garantiert traditionelle Spezialität (EU TSG) and governs the hay-milk production method only - it says nothing about rennet, and must not be read the way Parmigiano Reggiano DOP or Gorgonzola DOP are, whose specifications mandate animal rennet. THE RICHEST CHEESE IN THIS REGISTRY on both fat and energy: 35 g fat and 431 kcal per 100 g against Old Amsterdam's 33 / 401 and Emmentaler's 29 / 377, with 23 g of it saturated - so a 35 g portion carries 8.1 g of saturated fat, around 40 % of a 20 g daily reference, and saturated fat is the column this cheese moves rather than protein. Its 28 g protein per 100 g is BELOW the EDEKA Maasdamer Leicht's 31 at 1.6x the energy, so the two sit at opposite ends of the registry's energy-per-protein range and a row must say which was eaten. Fibre stored 0.0 rather than null: a hard cheese genuinely contains none."
+    },
     "edeka allgaeuer emmentaler gu": {
       "name": "EDEKA Allgäuer Emmentaler g.U., 45 % Fett i.Tr., sliced",
       "basis": "100 g",
