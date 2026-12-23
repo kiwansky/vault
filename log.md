@@ -6520,3 +6520,68 @@ load; he has given no times, and the series takes one row per performance.
   reply: correcting a note in his own records is a write he has not asked for.
 - **No pantry decrement.** He reported no stock running out, so decrementing the tofu, coconut milk
   and tomato paste would be a background reconciliation rather than an action on his report.
+
+## [2026-12-23] data | Lunch logged, and the food registry gains nine components plus the Butter Chicken recipe
+
+Keven ate one of four portions of the Butter Chicken at 12:30 (his clock); Fabiola Papke ate a
+second. Logged to Yuvomi: **805 kcal, 23.8 g protein, 40.2 g fat, 29.6 g saturated, 84.6 g carbs,
+7.3 g sugar, 5.7 g fibre, 2.45 g salt, `estimated`.**
+
+**Three questions were put to him in one form before the write, and each was a factor rather than a
+refinement:** plain Naturtofu versus Raeuchertofu (~6 g protein per portion), a single versus a
+double batch (the divisor), and whether rice was included. The third answer was the surprise — he
+cooked **350 g of dry basmati where Yuvomi recipe 8 states 250 g**, worth +1.78 g protein and
++91 kcal on this portion. Recorded as a one-off deviation on the row; the registry recipe keeps the
+recipe's own 250 g so it still mirrors Yuvomi.
+
+### `data/nutrition/foods.json`: 81 -> 90 foods, 9 -> 10 recipes
+
+Nine entries were needed because the dish could not be computed from the registry at all this
+morning: `tofu natur`, `coconut milk`, `coconut oil`, `tomato paste`, `cornstarch`, `curry powder`,
+`garam masala`, `cayenne pepper`, `ginger ground`. Plus the recipe `indisches butter chicken`
+(Yuvomi recipe 8, 4 servings, vegan — tofu and coconut milk, no dairy and no poultry).
+
+Verified with `check_json_entries.py` against `HEAD`: **LOST none, CHANGED none**, duplicate keys
+none, counts up by exactly what was added. Key and alias collisions were checked against all 81
+existing entries before patching.
+
+**The class medians needed the class cut first, and that is the transferable part.** Open Food
+Facts' `tofu` category is not a class — it holds silken/soft at 46–90 kcal, European firm block at
+107–161, marinated filets at 170–256, smoked at 188 and minced at 267–279, so a median across it
+describes none of them. Cut on a 100 kcal energy window plus a name filter: n=33. Coconut milk the
+same, against coconut *drinks* (14–35 kcal), light cans (120–146) and coconut cream (201–252):
+n=56. Tomatenmark n=38, Speisestaerke n=10. Every median set was then reconstructed at 4/4/9 plus
+2 kcal/g fibre and had to land within a few per cent of its own declared median energy — tofu
+-0.3 %, coconut milk +0.1 %, Tomatenmark +1.1 %, starch +0.3 %.
+
+**Four members were rejected as physically impossible rather than merely outlying:** Grace 'Lait de
+coco' at 18 g fat of which 2 g saturated (coconut fat is ~90 % saturated), ja! Tomatenmark at
+54 kcal with 17.8 g carbohydrate, and two tofus whose declared energy missed their own macros by
+15–20 %. Each rejection is named in the entry's `source`.
+
+**A convention trap worth recording: this registry stores USDA carbohydrate BY DIFFERENCE, which
+includes fibre.** Harmless on rice and onions; extreme on spices, where curry powder is 53.2 g
+fibre out of 55.8 g carbohydrate, so an EU label for the same powder would declare ~2.6 g. The
+cayenne row does not reconcile the EU way at all (376 kcal computed against USDA's 318, because
+USDA applies spice-specific Atwater factors). Both entries carry the discrepancy in their notes
+rather than having it silently resolved.
+
+`garam masala` is a **declared proxy** on USDA curry powder — no composition authority lists it, and
+third-party figures (333–389 kcal) bracket the curry-powder row rather than contradicting it. Same
+footing as the existing ginger-root-for-fresh-turmeric stand-in.
+
+### What the row says
+
+- **Saturated fat 29.6 g in one portion, ~1.5x the EFSA/DGE ~20 g day reference** — 16.8 g coconut
+  milk, 11.2 g frying oil. A property of the recipe, not of the portion.
+- **Energy is an upper bound twice over:** the 4 EL of coconut oil went in the pan to fry the tofu
+  rather than onto the plate (up to 121 kcal of this portion), and the coconut-milk class spans
+  604–908 kcal per 400 g can (+-38 kcal per portion). Naming the can collapses the largest term left.
+- **Protein is the tofu and the rice:** 14.0 g and 6.2 g of 23.8 g; the coconut milk gives 1.6 g.
+- Salt 2.45 g, of which 2.25 g is the recipe's own 1.5 TL.
+- **Batch audit open: 2 of 4 portions accounted for.**
+
+Yuvomi: nothing written for this meal beyond the nutrition entry. **No pantry decrement** — checked
+`GET /api/v1/pantry` (21 batches) and tofu, coconut milk and tomato paste have no stock line at
+all, so creating one in order to decrement it would enter a holding the household never recorded.
+No fluid row: he named the food only.

@@ -2077,6 +2077,235 @@
       "source": "Manufacturer label figures as transcribed by Fddb 'Coca-Cola, Original Taste', read 2026-12-13: 42 kcal (176 kJ), 0 g protein, 0 g fat, 10.6 g carbohydrate of which 10.6 g sugar, 0 g fibre, 0 g salt, plus 8 mg caffeine and 91 % water. Corroborated at 42 kcal / 10.6 g by myfoodfact.de (17 Oct 2026, stated as from the pack) and at 42 kcal / 10.5 g by wikifit, so the sugar figure spreads only 10.5-10.6 g.",
       "note": "ALL OF ITS CARBOHYDRATE IS FREE SUGAR - the figure WHO's <10 % of energy guideline actually addresses, unlike the lactose in cream or the sugar in fruit. On a 2500 kcal day the whole guideline is ~62 g, which a single 0.4 l glass spends two thirds of. ZERO AND LIGHT VARIANTS ARE A DIFFERENT PRODUCT at near-zero energy and sugar, and must never be substituted for this row: always settle which one before logging. Counts 1:1 for hydration (registry key `softdrink`, measured by Maughan 2016), so a cola is both a nutrition row and a fluid row and neither is a double count."
     },
+    "tofu natur": {
+      "name": "Tofu natur, firm (German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "tofu",
+        "naturtofu",
+        "tofu natur",
+        "plain tofu",
+        "firm tofu",
+        "fester tofu"
+      ],
+      "typical_serving": "a German block is 200-400 g; 400 g is a 4-serving curry",
+      "energy_kcal": 130,
+      "fat_g": 7.6,
+      "saturated_fat_g": 1.3,
+      "carbs_g": 0.7,
+      "sugar_g": 0.5,
+      "protein_g": 14.0,
+      "salt_g": 0.03,
+      "fiber_g": 1.2,
+      "source": "CLASS MEDIAN over 33 distinct German retail Naturtofu products (Taifun, Berief, Alnatura, Edeka My Veggie, REWE Bio, dmBio, Vemondo/Lidl, K-take it veggie, Penny, Dennree, GAZi, Treiber, Tofutown and others), pulled from Open Food Facts on 2026-12-23 with the German country filter and deduplicated on the kcal/protein/fat triple. Spread across the class: 107-161 kcal, 11-17 g protein, 6.2-9.8 g fat, 0-1.8 g carbs, 0.9-2.1 g saturated, 0-0.5 g salt; fibre declared by only 13 of the 33 (0-2.5 g). The median set reconstructs to 130 kcal at 4/4/9 plus 2 kcal/g fibre against a median declared 130, i.e. -0.3 %, so the four columns belong to one food rather than being four numbers stacked in a column. Two members were rejected on internal inconsistency (Nagel Nigari Tofu Natur, declared 126 kcal against 145 reconstructed; Bio Company Tofu Natur, 122 against 103).",
+      "note": "PLAIN FIRM BLOCK TOFU ONLY. The Open Food Facts 'tofu' category is not a class: it holds at least five populations - Asian silken and soft tofu at 46-90 kcal and 4.7-9.7 g protein, this European firm block tofu at 107-161, marinated and flavoured filets at 170-256, smoked at 188, and tofu 'Hack' or shredded at 267-279. The split used here is an energy window at 100 kcal, which separates the silken/soft cluster cleanly, plus a name filter for the flavoured, smoked and minced lines. Medianing the whole category would describe none of them. DO NOT SUBSTITUTE for Raeuchertofu, which runs ~188 kcal and 20.7 g protein - a factor the shopping list's own 'Raeuchertofu 400 g' line makes a live risk. A reference class, so it caps any row at 'estimated' however exactly the block was weighed; naming the actual brand would lift it, and Taifun natur specifically sits at the BOTTOM of the protein band at 13-14 g."
+    },
+    "coconut milk": {
+      "name": "Coconut milk, canned, full-fat (class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "kokosmilch",
+        "coconut milk",
+        "kokosnussmilch",
+        "lait de coco"
+      ],
+      "typical_serving": "one standard can = 400 g / 400 ml",
+      "energy_kcal": 180,
+      "fat_g": 18.0,
+      "saturated_fat_g": 16.8,
+      "carbs_g": 2.8,
+      "sugar_g": 1.9,
+      "protein_g": 1.6,
+      "salt_g": 0.04,
+      "fiber_g": 0.5,
+      "source": "CLASS MEDIAN over 56 distinct full-fat canned coconut milks (Aroy-D, Chaokoh, Real Thai, Thai Kitchen, Alnatura, dmBio, Rapunzel, Morgenland, Dennree, Edeka Bio, REWE Bio, Bamboo Garden, Shan'shi, KoRo and others), Open Food Facts, read 2026-12-23, deduplicated on kcal/protein/fat. Spread: 151-227 kcal, 15-23 g fat, 13-22 g saturated, 0.6-2.4 g protein, 1-5.8 g carbs. Median set reconstructs to 180 kcal against a declared median of 180 (+0.1 %). Rejected: Campo Verde 'Kokosmilch natur' (declared 181 kcal against 225 reconstructed - its 16.6 g carbohydrate is an order out for the class) and Grace 'Lait de coco' (18 g fat of which 2 g saturated, physically impossible for coconut fat, which is ~90 % saturated).",
+      "note": "FULL-FAT COOKING MILK FROM A CAN - NOT a coconut drink and NOT coconut cream. Three neighbouring populations were excluded by name and by an energy window of 150-240 kcal: chilled coconut DRINKS at 14-35 kcal (Alpro, Bjorg 'Coco'), light/fettreduziert cans at 120-146 kcal and 12-14 g fat, and Creme de coco / Crema di cocco at 201-252 kcal. Using the drink figure for a can understates a curry by about a factor of ten. THE REMAINING SPREAD IS THE DOMINANT ERROR IN ANY DISH BUILT ON A WHOLE CAN: 151 to 227 kcal per 100 g is 604 to 908 kcal for a 400 g can, and the German organic brands cluster high (Alnatura, dmBio, Morgenland, Dennree at 218-221 with 22 g fat) while the Thai brands cluster low (Aroy-D, Real Thai, Chaokoh at 180-189 with 18-19 g fat). Naming the can collapses it. Protein is negligible either way, so this spread lands in the energy and saturated-fat columns, not in the tracked one."
+    },
+    "coconut oil": {
+      "name": "Coconut oil",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "kokosoel",
+        "coconut oil",
+        "kokosfett",
+        "kokosnussoel"
+      ],
+      "typical_serving": "1 EL ~13.6 g, 1 TL ~4.5 g (USDA servings)",
+      "energy_kcal": 892,
+      "fat_g": 99.1,
+      "saturated_fat_g": 82.5,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 0.0,
+      "salt_g": 0.0,
+      "fiber_g": 0.0,
+      "source": "USDA FoodData Central, SR Legacy 'Oil, coconut' (fdc 171412), per 100 g, read 2026-12-23 from the keyless portal-data endpoint. Sodium 0 mg, so salt is 0. Spoon weights are USDA's own foodMeasures for this record (13.6 g and 4.5 g).",
+      "note": "A THIRD OIL ENTRY, AND THE SATURATED-FAT COLUMN IS WHY IT EXISTS: 82.5 g per 100 g against 13.8 g for olive and 7.4 g for rapeseed. Do not substitute any of the three for another when that column matters - 4 EL of coconut oil carries 45 g of saturated fat, which is more than one and a half times the WHO/EFSA day reference on its own. Note the energy and fat differ slightly from the sibling oil entries (892 kcal and 99.1 g fat here, against 884 and 100.0 for olive and rapeseed): that is USDA's own figure for this record, not a rounding choice, and it is left as read. Carries no protein, so in a protein row this moves only energy and fat."
+    },
+    "tomato paste": {
+      "name": "Tomatenmark, plain, 2-3x konzentriert (German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "tomatenmark",
+        "tomato paste",
+        "tomatenpueree",
+        "tomato puree concentrate"
+      ],
+      "typical_serving": "a small tin is 70-100 g; a tube 200 g",
+      "energy_kcal": 96,
+      "fat_g": 0.5,
+      "saturated_fat_g": 0.1,
+      "carbs_g": 16.7,
+      "sugar_g": 15.0,
+      "protein_g": 4.8,
+      "salt_g": 0.5,
+      "fiber_g": 3.7,
+      "source": "CLASS MEDIAN over 38 distinct plain German Tomatenmark products (Oro di Parma, Mutti, Edeka, Edeka Bio, K-Classic, K-Bio, ja!, Aldi/Gut Bio/King's Crown, Alnatura, dmBio, Rapunzel, Dennree, Baresa/Lidl, Jeden Tag, Pomito, Netto and others), Open Food Facts with the German country filter, read 2026-12-23, deduplicated on kcal/protein/fat. Spread: 74-127 kcal, 3.9-6.2 g protein, 12-23 g carbs, 4.1-20 g sugar, 0.03-1.8 g salt; fibre declared by 22 of 38 (0-6.3 g). Median set reconstructs to 98 kcal against a declared median 96 (+1.1 %). Rejected on internal inconsistency: Baresa Tomatenmark (124 kcal declared, 105 reconstructed), Baresa Tomato Puree Double Concentrate (66.9 against 89) and ja! Tomatenmark (54 kcal with 17.8 g carbohydrate, which cannot be).",
+      "note": "PLAIN MARK ONLY. Flavoured variants were excluded by name (mit Knoblauch, Wuerzgemuese, Basilikum, scharf), as was Hengstenberg Paprikamark and the 395 kcal / 39.6 g fat 'Tomatenpaste' from Mani, which is an oil-based product and a different food. THE CONCENTRATION IS NOT RESOLVED AND IS THE REAL SPREAD: 2-fach and 3-fach konzentriert sit in this class together, and Edeka's 3-fach alone is 122 kcal with 5.8 g protein against ~88-95 for the 2-fach lines. The Yuvomi recipe says only 'Tomatenmark', so the median spans both deliberately. SALT IS THE OTHER FORK, and it is not a small one: the class runs 0.03 to 1.8 g per 100 g depending on whether salt is added at all, so 90 g of it is anywhere between 0.03 g and 1.6 g of salt in a dish. Both forks collapse the moment the tin is named."
+    },
+    "cornstarch": {
+      "name": "Speisestaerke / cornstarch (German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "speisestaerke",
+        "staerke",
+        "cornstarch",
+        "maisstaerke",
+        "corn starch",
+        "mondamin"
+      ],
+      "typical_serving": "1 EL ~8 g (USDA: 1 cup = 128 g)",
+      "energy_kcal": 352,
+      "fat_g": 0.3,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 87.0,
+      "sugar_g": 0.0,
+      "protein_g": 0.5,
+      "salt_g": 0.01,
+      "fiber_g": 0.3,
+      "source": "CLASS MEDIAN over 10 distinct German Speisestaerke / Maisstaerke products, Open Food Facts with the German country filter, read 2026-12-23. Spread: 344-375 kcal, 0-1.1 g protein, 85.9-88 g carbs. Median set reconstructs to 353 kcal against a declared median 352 (+0.3 %). CROSS-CHECKED against USDA FoodData Central SR Legacy 'Cornstarch' (fdc 169698), which gives 381 kcal, 0.26 g protein, 0.05 g fat, 91.3 g carbohydrate and 0.9 g fibre - about 8 % higher in energy and carbohydrate than the German retail class. The German class figure is used because the product he cooks with is a German pack; the USDA row is recorded here so the gap is visible rather than discovered later. Spoon weight is USDA's own cup measure divided by 16.",
+      "note": "A THICKENER IN GRAM QUANTITIES, so it moves nothing. 1 EL in a 4-serving curry is 8 g, i.e. about 7 kcal and 0.04 g protein per portion - entered so a recipe's component list is complete rather than silently part-summed, on the same basis as the garlic and lime-juice entries. The German class and USDA disagree by ~8 %, which at this dose is well under one kcal per portion."
+    },
+    "curry powder": {
+      "name": "Curry powder (spice blend)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "currypulver",
+        "curry powder",
+        "curry",
+        "kariepulver"
+      ],
+      "typical_serving": "1 TL = 2.0 g, 1 EL = 6.3 g (USDA servings)",
+      "energy_kcal": 325,
+      "fat_g": 14.0,
+      "saturated_fat_g": 1.65,
+      "carbs_g": 55.8,
+      "sugar_g": 2.76,
+      "protein_g": 14.3,
+      "salt_g": 0.13,
+      "fiber_g": 53.2,
+      "source": "USDA FoodData Central, SR Legacy 'Spices, curry powder' (fdc 170924), per 100 g, read 2026-12-23 from the keyless portal-data endpoint. Salt derived from sodium 52 mg. Spoon weights are USDA's own foodMeasures for this record.",
+      "note": "CARBOHYDRATE IS USDA 'BY DIFFERENCE' AND THEREFORE INCLUDES THE FIBRE - the same convention every other USDA-sourced entry in this registry uses (see the basmati rice and onion entries), but on a spice it is extreme rather than cosmetic: 53.2 of the 55.8 g is fibre, so an EU label for the same powder would declare about 2.6 g of carbohydrate. Reconstructing energy the EU way (fibre at 2 kcal/g, carbohydrate net of fibre) gives 300 kcal against USDA's Atwater 325, an 8 % gap that is the convention and not an error. At culinary doses none of this matters: 2 TL in a 4-serving dish is 4 g, worth ~3 kcal and 0.14 g protein per portion. Entered for completeness of the component list, and because Indian cooking recurs in this household."
+    },
+    "garam masala": {
+      "name": "Garam masala (spice blend) - curry-powder proxy",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "garam masala",
+        "garam-masala"
+      ],
+      "typical_serving": "1 TL = 2.0 g, 1 EL = 6.3 g (carried from the curry-powder measures)",
+      "energy_kcal": 325,
+      "fat_g": 14.0,
+      "saturated_fat_g": 1.65,
+      "carbs_g": 55.8,
+      "sugar_g": 2.76,
+      "protein_g": 14.3,
+      "salt_g": 0.13,
+      "fiber_g": 53.2,
+      "source": "PROXY, DECLARED: there is no garam masala row in USDA SR Legacy or Foundation, so this entry carries the figures of 'Spices, curry powder' (fdc 170924) unchanged - see the 'curry powder' entry for the reading and the date. Third-party figures found for garam masala on 2026-12-23 span 333-389 kcal, 11-13.3 g protein, 13-13.3 g fat and 53.3-57 g carbohydrate, i.e. they bracket the curry-powder row rather than contradicting it, and one of those sources states outright that USDA curry powder is the standardised mixed-spice reference. No single third-party value was adopted, because none of them is a composition authority.",
+      "note": "A PROXY ENTRY, on the same footing as the ginger-root-for-fresh-turmeric stand-in: both are mixed warming spice blends of similar composition, and culinary doses are 1-2 spoons. 1 EL in a 4-serving dish is 6.3 g, worth ~5 kcal and 0.22 g protein per portion, so the proxy cannot move a row materially. Any recipe using this entry must say in its own note that it is a proxy. The USDA carbs-by-difference caveat on the curry-powder entry applies here identically."
+    },
+    "cayenne pepper": {
+      "name": "Cayenne pepper, ground",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "cayennepfeffer",
+        "cayenne",
+        "cayenne pepper",
+        "chilipulver",
+        "chili powder"
+      ],
+      "typical_serving": "1 TL = 1.8 g, 1 EL = 5.3 g (USDA servings)",
+      "energy_kcal": 318,
+      "fat_g": 17.3,
+      "saturated_fat_g": 3.26,
+      "carbs_g": 56.6,
+      "sugar_g": 10.3,
+      "protein_g": 12.0,
+      "salt_g": 0.075,
+      "fiber_g": 27.2,
+      "source": "USDA FoodData Central, SR Legacy 'Spices, pepper, red or cayenne' (fdc 170932), per 100 g, read 2026-12-23 from the keyless portal-data endpoint. Salt derived from sodium 30 mg. Spoon weights are USDA's own foodMeasures.",
+      "note": "USDA carbs-by-difference again, so the 56.6 g includes 27.2 g of fibre. THIS ROW DOES NOT RECONCILE THE EU WAY and the gap runs the other direction from curry powder: net carbohydrate 29.4 g at 4 kcal/g plus protein, fat and fibre reconstructs to 376 kcal against USDA's declared 318, 18 % high. USDA applies spice-specific Atwater factors that this registry's generic 4/4/9 check cannot reproduce, so the declared energy is kept and the discrepancy recorded rather than resolved. Irrelevant at dose: 0.5 TL is 0.9 g, about 0.7 kcal in a whole 4-serving pot. ALSO USED FOR GENERIC 'Chilipulver' where no brand is named - note that retail chili powder is often a blend cut with cumin, oregano and salt, which would raise the salt column, so a named pack should replace this."
+    },
+    "ginger ground": {
+      "name": "Ginger, ground (dried)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "ingwer getrocknet",
+        "ingwerpulver",
+        "ground ginger",
+        "dried ginger",
+        "ingwer gemahlen"
+      ],
+      "typical_serving": "1 TL = 1.8 g, 1 EL = 5.2 g (USDA servings)",
+      "energy_kcal": 335,
+      "fat_g": 4.24,
+      "saturated_fat_g": 2.6,
+      "carbs_g": 71.6,
+      "sugar_g": 3.39,
+      "protein_g": 8.98,
+      "salt_g": 0.0675,
+      "fiber_g": 14.1,
+      "source": "USDA FoodData Central, SR Legacy 'Spices, ginger, ground' (fdc 170926), per 100 g, read 2026-12-23 from the keyless portal-data endpoint. Salt derived from sodium 27 mg. Spoon weights are USDA's own foodMeasures. Unlike the two spice entries above, this row reconciles cleanly the EU way as well: net carbohydrate 57.5 g gives 332 kcal against a declared 335.",
+      "note": "THE DRIED POWDER, AND A DIFFERENT FOOD FROM THE REGISTRY'S 'ginger root raw' ENTRY - 335 kcal against 80, because this is the same rhizome with the water removed. Using the fresh figure for a teaspoon of powder understates it fourfold and, more importantly, using the powder figure for a thumb of fresh ginger overstates it fourfold, which is the larger risk because recipes call for fresh ginger in 20-25 g pieces. The Yuvomi Butter Chicken recipe explicitly says 'Ingwer (Getrocknet)', which is why this entry exists."
+    },
     "yfood vegan vanilla": {
       "name": "yfood This Is Food Vegan Vanilla (500 ml bottle)",
       "basis": "100 ml",
@@ -2224,6 +2453,70 @@
         }
       ],
       "note": "Yuvomi recipe 9, Keven's own (created 2026-12-19, ingredients read back 2026-12-20T14:13:28Z), stated as 'Für 2 Portionen'. Mostly convenience products assembled rather than cooked, so the two packs carry the arithmetic and the sauce is the only derived part. UNIT CONVERSIONS, because the recipe states spoons and this registry is per 100 g: 2 EL Pflanzenöl = 26 g at the registry's 13 g/EL; the oil is entered as rapeseed rather than olive because the recipe says neutral 'Pflanzenöl' and the two differ by 6.4 g of saturated fat per 100 g. PROXY, declared: the 1 TL Gemüsebrühe-Pulver is carried as 2.5 g of table salt - the registry's broth entry is per 100 ml of PREPARED broth and cannot express a spoon of powder stirred into a sauce, and salt is the only column a teaspoon of it materially moves. PIECE WEIGHTS ARE ESTIMATES and are the softest inputs: '1 kleine Zwiebel' as 70 g and '1 Zehe Knoblauch' as 3 g; together they are worth under 1 % of the energy. OMITTED as negligible: 'einige Stängel' parsley, and the pepper and nutmeg. NOT ALL THE OIL REACHES THE PLATE - the cordon bleu is pan-fried and the recipe's 2 EL is what goes in the pan, not what is eaten, so the energy column is an upper bound by up to ~200 kcal across the recipe. THE SPÄTZLE ASSUMPTION IS THE LARGEST OPEN TERM: see that entry's note - an egg-free pack would take a 250 g portion down by ~4.5 g of protein. On 2026-12-20 Keven cooked a DOUBLE batch (4 portions, 'also doppeltes Rezept', Yuvomi meal 12), half of it earmarked for Monday lunch; a double divides identically, so one portion is still x0.5 of this entry."
+    },
+    "indisches butter chicken": {
+      "name": "Indisches Butter Chicken (vegan, Tofu)",
+      "yuvomi_recipe_id": 8,
+      "servings": 4,
+      "components": [
+        {
+          "food": "tofu natur",
+          "amount": 400
+        },
+        {
+          "food": "coconut oil",
+          "amount": 54.4
+        },
+        {
+          "food": "cornstarch",
+          "amount": 8
+        },
+        {
+          "food": "curry powder",
+          "amount": 4.0
+        },
+        {
+          "food": "table salt",
+          "amount": 9
+        },
+        {
+          "food": "onion raw",
+          "amount": 110
+        },
+        {
+          "food": "garlic raw",
+          "amount": 6
+        },
+        {
+          "food": "ginger ground",
+          "amount": 1.8
+        },
+        {
+          "food": "garam masala",
+          "amount": 6.3
+        },
+        {
+          "food": "cayenne pepper",
+          "amount": 0.9
+        },
+        {
+          "food": "tomato paste",
+          "amount": 90
+        },
+        {
+          "food": "coconut milk",
+          "amount": 400
+        },
+        {
+          "food": "lime juice raw",
+          "amount": 30
+        },
+        {
+          "food": "basmati rice raw",
+          "amount": 250
+        }
+      ],
+      "note": "Mirrors Yuvomi recipe 8 (4 servings, lunch/dinner, created 2026-12-12, ingredients read back 2026-12-23), after Bianca Zapatka's 'Veganes Butter Chicken'. VEGAN DESPITE THE NAME - the 'chicken' is 400 g of plain tofu and the creaminess is coconut milk; there is no dairy butter and no poultry in it. ONE PORTION IS x0.25 OF THIS ENTRY. UNIT CONVERSIONS, because the recipe states spoons and this registry is per 100 g, all taken from the components' own USDA foodMeasures rather than guessed: 4 EL Kokosoel = 54.4 g at 13.6 g/EL, 1 EL Speisestaerke = 8 g (USDA cup 128 g / 16), 2 TL Currypulver = 4.0 g at 2.0 g/TL, 1 EL Garam Masala = 6.3 g, 0.5 TL Cayennepfeffer = 0.9 g at 1.8 g/TL, 1 TL getrockneter Ingwer = 1.8 g, 1.5 TL Salz = 9 g at this registry's 6 g/TL. PIECE WEIGHTS ARE ESTIMATES and are among the softest inputs: '1 Zwiebel' as 110 g and '2 Zehen Knoblauch' as 6 g from the registry's own typical_serving fields, and the juice of one lime as 30 ml. PROXY, DECLARED: garam masala carries USDA curry-powder figures because no composition authority lists it - see that entry; at 6.3 g in a 4-serving pot it is worth ~5 kcal per portion. THE RICE IS THE RECIPE'S 250 g DRY, AND IT IS A DRY WEIGHT - entering a cooked weight against the basmati entry overstates it about threefold. He cooked this on 2026-12-23 with 350 g of rice instead, which is a one-off deviation recorded on that row and NOT folded in here. NOT ALL THE OIL REACHES THE PLATE: 4 EL is what goes in the pan to fry the tofu, so the energy column is an upper bound. THE DOMINANT ERROR IS THE COCONUT MILK CAN, not any of the above - the class spans 604 to 908 kcal for 400 g, i.e. +-38 kcal per portion, and naming the can collapses it. OMITTED as negligible: nothing; every ingredient of recipe 8 is represented."
     },
     "bananen porridge": {
       "name": "Bananen Porridge",
