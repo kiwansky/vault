@@ -6585,3 +6585,39 @@ Yuvomi: nothing written for this meal beyond the nutrition entry. **No pantry de
 `GET /api/v1/pantry` (21 batches) and tofu, coconut milk and tomato paste have no stock line at
 all, so creating one in order to decrement it would enter a holding the household never recorded.
 No fluid row: he named the food only.
+
+## [2026-12-23] journal | Afternoon: 900 ml Holy Energy as a period, a second dog walk, shopping announced
+
+Appended to `journal/2026-12-23.md` — three bullets in his section, one assistant sub-section.
+
+- **Holy Energy 900 ml, PERIOD 06:30-14:45, `measured`.** His "noch 900 ml" is in addition to the
+  breakfast coffee. `measured` is CARRIED rather than restated: 900 ml is the bottle he mixes one
+  scoop into, confirmed 2026-12-21 as one bottle in one go, and the confirmed-stand-in rule says that
+  answer travels forward instead of being re-asked. The window is partly mine and the row says which
+  half - "seit heute morgen" is his start bound but not a clock, so 06:30 comes from the day's first
+  logged drink and 14:45 from "bis jetzt" against the 14:47 report time. The even spread is a MODEL,
+  so no spread, gap or late-share figure for today is an observation while 1 of 2 timed drinks is a
+  period.
+- **Second `Dog walk`: 30 min, `reported`, `--allow-duplicate`, scope "early afternoon round".** Two
+  outings six hours apart; the scope column is the only thing keeping them apart, as on 2026-12-22.
+  No start/end stored - "gerade" places it near 14:15-14:45 but storing that would turn his round 30
+  into arithmetic off a clock he never read.
+- **Series caution recorded on the row:** `Dog walk` is now 15-35 min at n=8, median 30 - but 30 is
+  largely ONE figure reported repeatedly (twice on 12-22, again today) beside this morning's 20. Self
+  reports accumulating, not independent measurements converging.
+
+**Nothing was ticked.** The shopping is announced, not done, so `Einkaufen` (70, due today) stays
+open - an errand he is about to run is not a completion.
+
+**The errand-versus-board cross produced exactly one useful pairing, and it is a negative one:** the
+shopping list is not a supermarket list. Antikal, Bildschirmreiniger fuer TV and Masken need a
+drugstore, so one supermarket trip cannot close task 70 by itself.
+
+**`Seidentofu 400 g` is on the list beside `Raeuchertofu 400 g`,** which makes three tofu types in
+the house and is worth a flag precisely because of this morning's registry work: silken 46-90 kcal
+and 4.7-9.7 g protein per 100 g, plain firm block 130 and 14.0, smoked ~188 and 20.7. The next tofu
+meal cannot be computed until the type is named; the `tofu natur` entry carries that warning.
+
+Observed, not his report and not attributed: the shopping list went from 23 unchecked items at 09:40
+to 31 now (eleven added, three gone), and three tasks appeared for tomorrow - 75 `Saugen`,
+76 `Bad putzen`, 77 `Kochen`, all due 2026-12-24. Recorded because the item count is cited above.
