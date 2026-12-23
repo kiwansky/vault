@@ -6418,3 +6418,63 @@ Yuvomi board state (undated tasks, an unchecked shopping item with no task behin
 the 2026-12-20 review and is **dropped from this review's tracking**: `AGENTS.md` is explicit that
 an absent or untidy record in the system of record is not a vault gap and must not be reported as a
 finding. Nothing was created or ticked there. No contradiction was resolved and nothing deleted.
+
+## [2026-12-23] journal | Morning of the 23rd: 82 kg, the porridge breakfast, and two new board tasks
+
+Day file `journal/2026-12-23.md` created — nothing writes one unprompted since the morning brief
+was retired on 2026-12-08, so his first report of a day has to create it.
+
+Written from his report: got up 06:00 and weighed 82 kg, made breakfast and ate it with
+[[Fabiola Papke]] (banana porridge, coffee with vly Barista), 08:00 dog walk of about 20 minutes,
+planned the Christmas dinner and a second meal with the ingredients onto the shopping list, laundry
+running, dishwasher loaded and started.
+
+Rows written:
+
+- Bodyweight 82 kg. W52 average 82.1 kg, flat against W50 (82.2) and W51 (82.1).
+- Breakfast 11.0 g protein / 342 kcal, `estimated` — recomputed from the `bananen porridge` recipe
+  plus the ~40 ml vly splash, reproducing 2026-12-21 exactly. The recipe identity is carried: he
+  named the dish and gave no quantities.
+- Coffee 250 ml, `estimated`, 06:30.
+- `Dog walk` 20 min, `reported`, no start/end bound. Series now n=7, 15–35 min, median 30.
+
+**The 06:30 on both breakfast rows was picked from options I offered, not volunteered.** He stated
+06:00 for getting up and 08:00 for the walk, which bounds the meal without placing it. It lands on
+the same 06:30 as the 2026-12-21 breakfast coffee, and that agreement is recorded as *not*
+corroboration — one anchored value, not two observations converging.
+
+**Error recorded on the day file:** the breakfast row was written by a call issued as a syntax
+probe, in the belief that `nutrition.py meal` has a dry-run mode. It does not; only `amend` does.
+The nutrient figures were correct and unmoved; the placeholder note was replaced through `amend`.
+
+Yuvomi, on his instruction to create tasks for the jobs that had none and assign them to him:
+
+- **73 `Wäsche waschen`**, due 2026-12-23, assigned Keven, **open** — one load in the dryer and one
+  running is work reported as beginning, so ticking it would write a completion the system never
+  observed.
+- **74 `Spülmaschine einräumen`**, due 2026-12-23, assigned Keven, **done** (completion 60).
+- **69 `Essen planen`** (due 2026-12-22) ticked (completion 61) — the planning and the shopping list
+  are the task.
+- `Einkaufen` (70) left open: the list was written, nothing was bought.
+
+**No task was created for breakfast or the dog walk, on his explicit answer.** Both were put to him
+because neither has ever appeared on the board or in the completion log; he answered "neither — only
+laundry and the dishwasher". Recorded as a decision so no later pass offers to add them.
+
+Two API facts worth keeping:
+
+- The dishwasher job **has** board precedent the task listing does not show: the completion log
+  carries task 13 `Spülmaschine aus- und einräumen` and task 33 `Geschirrspülmaschine Ein und
+  Ausräumen` — one job under two titles, which is why `data/chores/activities.json` exists.
+- `GET /tasks` with `archived: true` and `include_future: true` returned 41 rows while
+  `GET /tasks/completions` references at least 15 task ids absent from it. An absence read off the
+  listing alone is not an absence from the store.
+
+**Correction to this session's own first claim:** it asserted that no completion-loop dedup state
+file exists. It does, at `~/.hermes/state/yuvomi-journalled.json` — the `find` searched the inferred
+names `*completion*` and `*journal_state*`, which the real filename matches neither, the same
+false claim the 2026-12-22 review already corrected in three earlier day files. Completions 60 and
+61 were appended to it; the 32–59 backlog is untouched and remains his decision.
+
+No duration row for the laundry or the dishwasher — he gave no times, and both activities still sit
+at 0 observations in the registry.
