@@ -1396,6 +1396,32 @@
       "source": "CLASS MEDIAN of eight German instant vegetable-broth products' own PREPARED (per 100 ml) declarations, all read 2026-12-16: Maggi Gemüse Brühe Glas (3 kcal, 0.77 g salt), Maggi Professional Bio Klare Gemüsebrühe (2 kcal, 1.1 g), Maggi Professional Plus Klare Gemüsesuppe (5 kcal, 0.80 g), Grubauer's Gemüsebrühe (3 kcal, 0.79 g), Grubauer's Suppe (3 kcal, 1.1 g), Erntesegen Gemüsebrühe (3 kcal, 0.91-0.93 g), Natur Compagnie Gemüsebrühe klar (5 kcal, 0.6 g), bleibwacker Bio klassisch (7 kcal, 0.83 g).",
       "note": "A CLASS FIGURE, not a product: he has not named a brand, and the spread across the category is 2-7 kcal and 0.6-1.1 g salt per 100 ml at full dose. ENERGY AND PROTEIN ARE IRRELEVANT HERE - a 400 ml bowl carries ~12 kcal and ~0.4 g of protein, inside the rounding of any meal it is part of. SALT IS THE ONLY COLUMN THAT MATTERS and it is worth +-25 %: at the class median a 400 ml bowl at full dose is 3.3 g, two thirds of the WHO daily guideline, which is why the dose has to be carried rather than assumed. Fibre stays null: most of the eight declare none. Vegan as a class, but a few products carry milk or egg traces; a named brand should get its own entry."
     },
+    "edeka kaffeedrink latte espresso xxl": {
+      "name": "EDEKA Kaffeedrink Latte Espresso XXL (370 ml Becher)",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "cold latte espresso",
+        "edeka latte espresso",
+        "kaffeedrink latte espresso",
+        "edeka kaffeedrink espresso",
+        "latte espresso becher"
+      ],
+      "typical_serving": "One sealed 370 ml cup = 208 kcal, 11.1 g protein, 30.3 g sugar. The pack declares '1 Portion a 370 ml', so the cup IS the portion and the volume is never an estimate - a row built on a whole cup is label-class in both the figure and the amount.",
+      "energy_kcal": 56,
+      "fat_g": 1.2,
+      "saturated_fat_g": 0.8,
+      "carbs_g": 8.2,
+      "sugar_g": 8.2,
+      "protein_g": 3.0,
+      "salt_g": 0.18,
+      "fiber_g": null,
+      "source": "THE PACK ITSELF, photographed by him on 2026-12-24 and read off the cup - not a listing, so this outranks any online figure for this product. Per 100 ml: 237 kJ / 56 kcal, Fett 1,2 g davon gesaettigte 0,8 g, Kohlenhydrate 8,2 g davon Zucker 8,2 g, Eiweiss 3,0 g, Salz 0,18 g. Per Becher (370 ml): 878 kJ / 208 kcal, 4,4 g, 3,0 g, 30,3 g, 30,3 g, 11,1 g, 0,65 g. THE TWO EXPRESSIONS CROSS-CHECK EXACTLY at 3.7x on all seven columns, which is what makes this a reading rather than a transcription. Internal consistency at 4/4/9: 3.0x4 + 8.2x4 + 1.2x9 = 55.6 kcal against a declared 56. Ingredients, verbatim: \"78% fettarme Milch, 18% aufgebruehter Roestkaffee**, Zucker, Stabilisator: Natriumcarbonate, Carrageen.\" Caffeine declared at 52 mg/100 ml = 192 mg/Becher. EDEKA own brand (the pack carries the EDEKA Kunden- und Ernaehrungsservice line and no other maker).",
+      "note": "VEGETARIAN BUT NOT VEGAN - 78 % low-fat cow's milk. Nothing in the list is animal-derived beyond the milk: Natriumcarbonate is a mineral acidity regulator and Carrageen is a seaweed extract. SUGAR IS THE COLUMN THAT MATTERS HERE AND ROUGHLY HALF OF IT IS ADDED: the list names Zucker as its own ingredient, and 288.6 ml of low-fat milk (78 % of the cup) carries about 13.9 g of intrinsic lactose at ~4.8 g/100 ml, so of the declared 30.3 g per cup approximately 16 g is free sugar - about two thirds of the WHO's 25 g/day conditional guideline in one drink. That derivation is a reference-class estimate of the lactose, not a declaration; the 30.3 g total is the label's. CONTRAST WITH THE BAREBELLS ENTRIES, which carry no added sugar at all and declare 24 g protein to this cup's 11.1 g - as a protein vehicle this product is less than half as dense per unit energy (11.1 g for 208 kcal against 24 g for 188 kcal). CAFFEINE 192 mg IN ONE CUP is the figure worth reading beside the macros: roughly two filter coffees, and the pack carries its own 'erhoehter Koffeingehalt' advisory. HYDRATION FACTOR CAVEAT, same shape as the Barebells entries: the hydration registry maps 'latte' to coffee at 1.0, while dairy milk - 78 % of this drink - is the measured 1.50 (Maughan 2016). Rows are logged at the registry default anyway so the series does not fork; at 1.5 a 370 ml cup would count 555 ml instead of 370. THE 'XXL' IS A SIZE VARIANT: the same product line sells in smaller cups, so read the cup's own declared volume before reusing the per-portion figures. Fibre is not declared and stays null."
+    },
     "barebells milkshake chocolate": {
       "name": "Barebells Milkshake Chocolate",
       "basis": "100 ml",
