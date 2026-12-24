@@ -384,7 +384,7 @@
         "mildgesaeuerte butter",
         "sweet cream butter"
       ],
-      "typical_serving": "On bread: thin ~5 g a slice, normal ~10 g, thick ~15 g. For frying, a knob for a pan of eggs is ~10 g. At 10 g the protein contribution is 0.06 g, i.e. nil - this entry is an ENERGY and SATURATED-FAT term only, never a protein one.",
+      "typical_serving": "On bread: thin ~5 g a slice, normal ~10 g, thick ~15 g. HIS STANDING SPREAD: asked on 2026-12-23 how thickly he butters, he picked the normal spread (~10 g a slice) FROM OFFERED OPTIONS - anchored, not volunteered, so it is carried forward without re-asking and never counts as a measurement; on 3 slices the 5-15 g band is 15-45 g, i.e. about +-110 kcal and +-8 g saturated fat. Carried on 2026-12-24 breakfast. For frying, a knob for a pan of eggs is ~10 g. At 10 g the protein contribution is 0.06 g, i.e. nil - this entry is an ENERGY and SATURATED-FAT term only, never a protein one.",
       "energy_kcal": 744,
       "fat_g": 82.0,
       "saturated_fat_g": 54.0,
@@ -1056,7 +1056,7 @@
         "normales brot",
         "rye bread"
       ],
-      "typical_serving": "one slice ~45 g. Band per slice: 35-55 g depending on loaf and cut.",
+      "typical_serving": "one slice ~45 g. Band per slice: 35-55 g depending on loaf and cut. HIS STANDING CLASS: asked on 2026-12-23 which loaf his bread comes from, he chose the normal sliced loaf (~45 g a slice) FROM OFFERED OPTIONS - an anchored choice, not a volunteered figure, so it is carried forward without re-asking but never counts as a measurement; it stays the dominant error term of every bread row and a row containing it cannot beat `estimated`. Carried on 2026-12-24 breakfast.",
       "energy_kcal": 259,
       "fat_g": 3.3,
       "saturated_fat_g": 0.63,
