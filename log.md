@@ -6765,3 +6765,45 @@ Open and deliberately unresolved: which way the group trades spa against price; 
 is a ceiling or a target; and **vegetarian provision, which is "auf Anfrage" at every shortlisted
 house and never a printed menu** - that needs a phone call per candidate, not another search.
 Nothing is booked and no enquiry has been sent.
+
+
+## [2026-12-25] ingest | Ski trip: Tiroler Zugspitz Arena added, and a case where the components beat the bundle
+
+Four more researchers from the superseded 300-EUR-per-person brief reported after
+[[Ski trip March 2027]] was already written and committed. Most of their work was aimed at the
+wrong ceiling and is not carried over - but one finding is new, verified at source, and is now on
+the page.
+
+**Tiroler Zugspitz Arena** (Ehrwald, Lermoos, Berwang, Bichlbach, Biberwier + Garmisch and
+Mittenwald on one card): **213 piste km, 87 lift installations, incl. the Zugspitzbahn and the
+Zugspitzplatt glacier**, measured **3.3-3.4 h** from Karlsruhe - the second-shortest drive of any
+candidate. The 4-day Top Snow Card is 268 EUR normally but **241 EUR on the Superskiwochentarif**,
+and the printed discount windows are season start-18.12.2026, 09.01.-29.01.2027 and
+**06.03.-19.03.2027** - the last one lands exactly on his window. Read from the operator's own
+tariff, <https://www.bergbahnen-langes.at/tarife/winter/>.
+
+**The structural point, and the reason the bundle search missed it entirely: here the components
+beat the package.** 600 - 241 = 359 EUR for four nights half board, about 90 EUR pp/night, which
+buys a four-star spa house in that valley. Bought as a bundle the same region prices WORSE - Hotel
+Thaneller **** Berwang ("Wellnessbereich mit Schwimmbad") 689 EUR for 06.03.27 with the pass valued
+at 502 EUR, Rotlechhof **** 709 EUR. The Superskiwochen rate is a direct-sale discount conditional
+on a local guest card, so an operator cannot pass it on. **The standing advice to check the bundle
+market before declaring a budget impossible still holds - but it has a mirror: where a region's own
+discount is conditional on buying direct, the bundle is the expensive route.** Both checks belong
+in `priced-options-research`.
+
+The lead is **not closed**: no four-star spa hotel in Ehrwald or Lermoos could be priced, because
+those houses load rates by JavaScript and publish nothing retrievable (Alpenhof Ehrwald with a
+Zugspitz-facing panorama pool, Laerchenhof Lermoos with a 2.500 m2 spa). The 90 EUR/night figure is
+therefore an affordability headroom, not a quote, and it is written on the page as such plus a new
+open question. One enquiry each would settle whether a 213 km glacier area, a 3.3 h drive and a
+Walliserhof-class spa fit inside 600 EUR - the best unexplored combination in the whole search.
+
+Also filed as a footnote: **Jungholz runs no lifts at all in 2026/27** (bergfex). It is three hours
+away and appears on cheap-ski-area lists, so it will come up again.
+
+Not carried over, for the record: the Czech, Vosges/Black Forest and cheap-Austrian-valley passes
+were researched against the 300 EUR ceiling and are irrelevant at 600 EUR - their areas are small
+and low, and price stopped being the binding constraint. One figure from that work is worth keeping
+as calibration: the cheapest fully-sourced combination anywhere within 6 h was Laterns at 404 EUR
+pp (27 km, no spa), which is what the floor of this market actually looks like.

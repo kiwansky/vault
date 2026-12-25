@@ -90,6 +90,36 @@ Full table with every candidate and its source in
    Sauna, steam bath, infrared cabin, solarium — but the **pool is open in summer only**, so on
    the spa criterion it is weaker than the two above. 4.53 h. **29 € over budget.**
 
+### The late addition: Tiroler Zugspitz Arena, bought as separate parts
+
+A second research pass (reported 2026-12-25, after the shortlist above was written) turned up the
+one candidate the bundle search had missed entirely, because **its discount exists only outside the
+package market**:
+
+**Tiroler Zugspitz Arena** — Ehrwald, Lermoos, Berwang, Bichlbach, Biberwier, plus Garmisch-
+Partenkirchen and Mittenwald on the same Top Snow Card: **213 piste km, 87 lift installations,
+including the Zugspitzbahn and the Zugspitzplatt glacier**. Drive **3.3–3.4 h** — the second-
+shortest of every candidate, and only Riezlern is closer.
+
+The pass, from the operator's own tariff
+(<https://www.bergbahnen-langes.at/tarife/winter/>): 4 days **268 €** at the normal tariff, but
+**241 € at the "Superskiwochentarife"**, available from 4 days up on presentation of a valid
+Tiroler Zugspitz Arena guest card. The discount windows are printed as season start–18.12.2026,
+09.01.–29.01.2027 and **06.03.–19.03.2027** — the last one covers the trip's own window exactly.
+
+**The arithmetic, and why it matters.** 600 € − 241 € leaves **359 € for four nights of half
+board, i.e. about 90 € per person per night** — a normal four-star-with-spa rate in that valley.
+Bought as a bundle instead, the same region prices *worse*: Hotel Thaneller **** in Berwang
+("Wellnessbereich mit Schwimmbad") comes to **689 €** for 06.03.27 with a pass valued at 502 €,
+and Hotel Rotlechhof **** to 709 €. **So in this one region the components beat the package**,
+because the Superskiwochen rate is a direct-sale discount an operator cannot pass on.
+
+This is the strongest unexplored lead on the page: biggest ski area in reach, a glacier behind it,
+the shortest drive, and a pass discount that happens to be timed to his window. **What is missing
+is a priced four-star spa hotel in Ehrwald or Lermoos** — both candidates found there (Alpenhof
+Ehrwald with a Zugspitz-facing panorama pool, Lärchenhof Lermoos with a 2.500 m² spa) publish no
+rates in retrievable form, so the 90 €/night assumption is unverified. One enquiry each settles it.
+
 ### If the budget holds — inside 600 €, with a smaller spa
 
 4. **Sonne Bezau ****, Bezau — 539 €** (07.03.27). The only genuine four-star inside budget with
@@ -123,6 +153,9 @@ Full table with every candidate and its source in
 
 - **Which way does the group want to go — the 719 € Mittagspitze with the spa, or a cheaper house
   inside budget with a sauna and no pool?** This is the decision the research cannot make.
+- **Price a four-star spa hotel in Ehrwald or Lermoos.** It is the one gap that could put a
+  213 km glacier area, a 3.3 h drive and a Walliserhof-class spa inside 600 € — and the only
+  reason it is unanswered is that those houses publish no retrievable rates.
 - **Does Jonas and Kaedy's 600 € hold as a hard ceiling, or is it a target?** The three best spa
   options sit 29–119 € above it.
 - **Vegetarian half board is "auf Anfrage" at every shortlisted house**, never a printed menu, and
@@ -141,4 +174,11 @@ Full table with every candidate and its source in
 - Reference hotel: <https://www.walliserhof.at/schlafen/preise/>
 - Bundled offers: <https://www.snowtrex.de/> (search with `duration=4-4`, board filter
   *HP – Halbpension*, 4 adults, 27.02.–16.03.2027)
+- Top Snow Card tariff: <https://www.bergbahnen-langes.at/tarife/winter/>
 - Drive times: OSRM via the maps skill, measured 2026-12-25.
+
+## Footnote: one negative finding worth keeping
+
+**Jungholz has no lift operation in the 2026/27 season** — bergfex states it outright
+(<https://www.bergfex.at/jungholz/>). It appears on plenty of "cheap ski areas near Karlsruhe"
+lists and is a three-hour drive, so it will come up again; it is not bookable this winter.
