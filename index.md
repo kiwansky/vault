@@ -90,6 +90,8 @@ every ingest. Read this first when answering a question, then drill into the pag
   Deployed, healthy and delivery-tested to his phone 2026-12-11.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
 - [[NetBird VM]] — remote access routing peer.
+- [[Ski trip March 2027]] — 4 nights with Jonas and Kaedy, early March 2027. Budget works; the
+  Walliserhof-class spa costs 30–120 € pp more than the ceiling. Nothing booked.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass
   synth.
 - [[Activity duration tracking]] — how long chores, walks and errands actually take, so a day can
@@ -138,6 +140,9 @@ optional 1–10 rating, and a dated play journal in his voice. New section as of
 
 ## Sources
 
+- [[Ski trip price harvest March 2027]] — priced options for a 4-night ski-and-wellness break,
+  2026-12-25; dated bundle quotes incl. lift pass, measured drive times.
+  Raw: `raw/clippings/2026-12-25-ski-trip-2027-price-harvest.md`
 - [[Resistance training evidence for beginners]] — cited research, 2026-12-04; what the
   volume/frequency/failure literature actually supports for a novice.
 - [[Vegetarian nutrition for muscle gain]] — cited research, 2026-12-04; protein targets,

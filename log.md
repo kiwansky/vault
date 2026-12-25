@@ -6715,3 +6715,53 @@ been filling with repeated 30s. But it widens the spread (15-35 min, n=9) on wea
 the figures beside it, which is the caveat the row carries.
 
 His "nochmal" is an ordinal and it reconciles: three walks reported, three rows on file.
+
+
+## [2026-12-25] ingest | Ski trip March 2027: priced options against a 600 EUR per-person ceiling
+
+Keven asked for research into a ski-and-wellness week with [[Fabiola Papke]] and their friends
+Jonas and Kaedy, using last winter's Designhotel Walliserhof (Brand im Brandnertal) as the
+reference. Filed as [[Ski trip March 2027]] with the harvest at
+[[Ski trip price harvest March 2027]]; raw table at
+`raw/clippings/2026-12-25-ski-trip-2027-price-harvest.md`.
+
+**The brief moved three times in one afternoon, and that is the lesson worth keeping.** The same
+phrase - "600 Euro fuer 4 Naechte" - was successively read as per couple for lodging only, per
+couple including the lift pass, and finally **per person including half board and the lift pass**.
+The first two readings make the trip arithmetically impossible and a full research pass was
+dispatched under each of them before the correction arrived; the third makes it comfortable. Two
+fan-outs (6 children, then 5) were discarded as a result, and a third was run once the basis was
+fixed. **A budget is a number AND a denominator AND an inclusion list**, and all three belong in
+one clarify call before any research is dispatched - this is now the opening gate of the
+`priced-options-research` skill.
+
+He also stopped all research mid-pass and asked for the vault to be reverted; one raw clipping
+written at that point was deleted and the tree returned to a clean `git status`. The later writes
+above were made only after the parameters settled on early March, 600 EUR per person, max 6 h.
+
+**The finding.** The budget buys a far bigger and more snow-sure ski area than Brandnertal's
+51-64 km, but not a Walliserhof-class spa. Inside 600 EUR per person the lift pass can reach
+**541 km** (Zillertaler Superskipass) or **275 km** (SkiWelt Wilder Kaiser-Brixental), but the
+houses are Gasthoefe with a sauna at best. Four-star hotels with an indoor pool start at about
+**630-720 EUR**, so the spa requirement costs roughly **30-120 EUR per person** over the ceiling -
+a bridgeable gap, and the decision now sits with the group.
+
+**Two methodological points that changed the answer, both from checking rather than assuming:**
+
+- **Teaser "ab" prices did not survive a date query.** SnowTrex advertises Hotel Soulsisters
+  Kaprun at "4 Naechte ab 599 EUR"; asked for real dates it returned 649 EUR on 17.01.27 and no
+  availability at all in early March, while REVIER Boutique Kaprun quoted 849 EUR for 07.03.27
+  against the same 599 EUR teaser. Early March is high season. Every figure on the pages is a
+  dated quote for that reason.
+- **Three candidate regions failed the 6 h drive limit, and only measurement showed it.** Bad
+  Kleinkirchheim 6.36 h, Nassfeld 6.46 h, Bad Gastein 6.54 h (OSRM, Karlsruhe). A delegated pass
+  had ranked a Bad Gastein hotel third overall on price and spa before any drive time was checked.
+
+**Checked rather than asserted:** the Walliserhof's own current list (131-401 EUR per room per
+night, three spa areas, 55 EUR vegan/classic evening menu) was read first and used as the scoring
+rubric, per the price-the-reference-first rule.
+
+Open and deliberately unresolved: which way the group trades spa against price; whether 600 EUR
+is a ceiling or a target; and **vegetarian provision, which is "auf Anfrage" at every shortlisted
+house and never a printed menu** - that needs a phone call per candidate, not another search.
+Nothing is booked and no enquiry has been sent.
