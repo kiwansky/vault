@@ -944,6 +944,32 @@
       "source": "Manufacturer declaration, ruegenwalder.de/de/produkte/vegane-produkte/veganer-wurstaufschnitt/veganer-hauchgenuss/klassisch, per-100-g table, checked 2026-12-12. Ingredients: water, wheat protein, wheat straw fibre, rapeseed oil, spice extracts, wheat flour, potato protein, thickeners (carrageenan, konjac), iodised salt, citrus fibre, natural flavouring, spices, colouring foods (radish and carrot concentrate), lemon juice concentrate. V-Label vegan on the pack photo he sent. The 6.36 g slice weight is the declared serving on Open Food Facts for EAN 4000405001738 (same 70 g pack), i.e. pack weight divided by slice count - reference-class for the slice, label-class for the per-100-g figures.",
       "note": "THE FRONT-OF-PACK 'Fettarm & reich an PROTEIN' CLAIM IS MISLEADING FOR THIS SERIES: 7.0 g protein per 100 g means one slice carries 0.45 g, so six slices are 2.7 g - less than a splash of vly. It qualifies as 'rich in protein' only because the product is very low in energy (81 kcal/100 g), which is a percentage-of-energy test, not an absolute one. The real protein in a Hauchgenuss sandwich comes from whatever else is on it. Sugar is declared '< 0,5 g' and stored at the upper bound 0.5. Sibling flavours (Typ Schinken, Curry, Mediterrane Kräuter) are separate SKUs with their own figures - do not substitute."
     },
+    "billie green vegane salami baguette style": {
+      "name": "Billie Green Vegane Salami Baguette-Style (70 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "vegane salami baguette style",
+        "vegane baguette salami",
+        "baguette salami",
+        "salami baguette style",
+        "billie green baguette style"
+      ],
+      "typical_serving": "70 g pack = 12 slices, so one slice is 5.83 g and six slices are 35 g. SETTLED BY HIS OWN COUNT on 2026-12-25: no slice count is declared on the pack, on billiegreen.de or in any retail listing, and Open Food Facts' serving_size for this EAN reads '100 g', which is the labelling reference portion restated rather than a piece weight - read as absent, never as a slice. His count makes the declared 70 g the divisor, so a reported slice count resolves as a measurement. Re-run the arithmetic when the next pack empties: one pack is one observation and slice thickness varies within a pack. NOTE the slice is nearly twice the 3.2 g of the 'billie green vegane salami pfeffer' sibling, which is a thinner, smaller-calibre product - the two counts are not interchangeable.",
+      "energy_kcal": 258,
+      "fat_g": 10.0,
+      "saturated_fat_g": 8.7,
+      "carbs_g": 8.5,
+      "sugar_g": 3.4,
+      "protein_g": 32.0,
+      "salt_g": 3.0,
+      "fiber_g": 3.0,
+      "source": "Manufacturer declaration via Open Food Facts EAN 4099498000063 (70 g pack), read 2026-12-25: per 100 g 1083 kJ / 258 kcal, 10 g fat of which 8.7 g saturated, 8.5 g carbohydrate of which 3.4 g sugar, 3.0 g fibre, 32 g protein, 3.0 g salt. CORROBORATED column for column by three independent German retail listings the same day - rewe.de/shop/p/billie-green-vegane-salami-baguette-style-70g/8947946 (1.083 kJ / 258 kcal, 10 g fat, 8,7 g gesaettigte), flaschenpost.de (1083 kJ / 259 kcal, identical macros) and knuspr.de (1083 kJ / 258 kcal). INTERNALLY CONSISTENT: 10 x 9 + 32 x 4 + 8.5 x 4 + 3.0 x 2 (EU counts fibre at 2 kcal/g) = 258 kcal, exactly the declared figure. The FIBRE column rests on the Open Food Facts record alone - the retail listings omit it. billiegreen.de's own product page was fetched and carries no server-rendered nutrition table (unlike the sibling's page in 2026-12-12), so the maker's site could not be used directly. Ingredients (OFF, same EAN): Trinkwasser, 30 % Weizengluten, 10 % texturiertes Pflanzenprotein (Weizen-, Erbsenprotein), KOKOSFETT, Knoblauch, Zwiebel, faerbende Lebensmittel (Rettich-, Karotten-, karamellisiertes Karottenkonzentrat), Speisesalz, natuerliches Aroma, Zitronensaftkonzentrat, Weizenstaerke, Dextrose, Hefeextrakt, Gewuerze, Zitrusfaser, Reismehl, Buchenholzrauch; kann Spuren von Ei, Soja, Milch und Laktose enthalten. European Vegetarian Union VEGAN label on the record.",
+      "note": "DO NOT SUBSTITUTE 'billie green vegane salami pfeffer', and the trap is that the column the series tracks is IDENTICAL: both declare 32 g protein per 100 g, so a protein-only reader sees no difference at all. The two separate on the fat: this one is built on KOKOSFETT and carries 8.7 g saturated fat per 100 g against the Pfeffer variant's 3.0 g on Rapsoel, i.e. nearly triple, and salt is 3.0 g against 1.2 g - so six slices here are 1.05 g of salt and 3.0 g of saturated fat where the sibling's six slices are 0.23 g and 0.58 g. The slice weights also differ (5.83 g vs 3.2 g). THE GENERIC ALIASES 'vegane salami' AND 'billie green salami' WERE DELETED FROM THE PFEFFER ENTRY in the same pass that registered this one: an alias resolver returns the first match in file order, so those bare words would have kept resolving to the Pfeffer figures - complete, plausible and silently wrong on saturated fat and salt. An ambiguous Billie Green salami name must now fail rather than pick. BILLA's Austrian listing warns that several variants of this product are in circulation, so re-read the pack's own table if the figures ever look off. VEGAN (EVU label); wheat-gluten based and emphatically not gluten-free."
+    },
     "billie green vegane salami pfeffer": {
       "name": "Billie Green Vegane Salami mit Pfeffer",
       "basis": "100 g",
@@ -952,10 +978,9 @@
       "vegetarian": true,
       "vegan": true,
       "aliases": [
-        "vegane salami",
-        "billie green salami",
         "vegane salami mit pfeffer",
-        "salami mit pfeffer"
+        "salami mit pfeffer",
+        "billie green salami pfeffer"
       ],
       "typical_serving": "70 g pack. One slice = 3.2 g, so ~22 slices per pack; his report 2026-12-12 was 6 slices on one slice of bread.",
       "energy_kcal": 282,
@@ -1067,6 +1092,34 @@
       "fiber_g": 5.8,
       "source": "USDA FoodData Central SR Legacy 172684 'Bread, rye', per 100 g, retrieved 2026-12-12 (salt derived from 603 mg sodium x 2.5). Used as a PROXY for the German Mischbrot/Graubrot class.",
       "note": "This is what 'eine Scheibe normales Brot' is resolved to when he does not say which bread. The class matters less than the slice weight, which varies by nearly a factor of two between a small sliced loaf and a hand-cut piece of a farmhouse loaf - ask the slice size before the bread type if only one question is available. A wholemeal loaf would carry more fibre and protein, so this entry understates those two for a Vollkornbrot."
+    },
+    "broetchen weizen": {
+      "name": "Broetchen, Weizen (German wheat roll, retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": null,
+      "aliases": [
+        "broetchen",
+        "brötchen",
+        "weizenbroetchen",
+        "weizenbrötchen",
+        "semmel",
+        "broetchen weizen",
+        "wheat roll"
+      ],
+      "typical_serving": "THE PIECE WEIGHT IS THE DOMINANT ERROR TERM and must always be asked as a size class, never guessed: small Aufback-/Fruehstuecksbroetchen ~50 g, normal Weizen-/Baeckerbroetchen ~60 g, Steinofen-/Land-/Sonntagsbroetchen ~75 g, grosse Krusti/gemischte Broetchen ~90 g. The declared serving sizes across 266 German listings run 29-110 g with a median of 70 g (quartiles 60 and 80), so two rolls span 100-180 g - about 255-459 kcal and 8.7-15.7 g of protein, which is a factor the composition figures cannot come close to. HIS ANSWER 2026-12-25: ~60 g a roll, the normal Weizenbroetchen class, CHOSEN FROM OPTIONS OFFERED rather than volunteered or weighed. That makes it an ANCHORED stand-in: it is his figure and need not be re-asked, but it is not a measurement, so a row containing it CANNOT BEAT 'estimated'.",
+      "energy_kcal": 255,
+      "fat_g": 1.7,
+      "saturated_fat_g": 0.4,
+      "carbs_g": 49.9,
+      "sugar_g": 3.1,
+      "protein_g": 8.7,
+      "salt_g": 1.2,
+      "fiber_g": 3.2,
+      "source": "CLASS MEDIAN over German retail labels from Open Food Facts (categories_tags=en:bread-rolls, countries_tags_en=germany, 396 records pulled 2026-12-25), cleaned to 188 members: excluded by name were Laugen/Brezel, Vollkorn/Mehrkorn/Koerner/Saaten/Dinkel/Roggen/Chia/Kuerbis, protein and Eiweiss rolls, sweet rolls (Schoko, Rosinen, Zimt, Brioche, Milchbroetchen), burger buns, hot-dog rolls, toast rolls, Ciabatta/Panini and Kaese rolls - each of which is its own population - plus an energy window of 200-320 kcal/100 g and a physical-consistency test (Atwater at 4/4/9 with EU fibre at 2 kcal/g within 12 % of the declared energy, which also dropped records with a zero carbohydrate cell). Class spread of the cleaned set: 206-300 kcal, 1.3-12.3 g protein, 23.3-55.3 g carbohydrate. THE MEDIAN SET PASSES THE SAME CONSISTENCY TEST: 1.7 x 9 + 8.7 x 4 + 49.9 x 4 + 3.2 x 2 = 256.1 against a median energy of 255, +0.4 %. FIBRE rests on the 99 of 188 members that declare it (German labelling does not require the column); every other column is from all 188.",
+      "note": "A CLASS PROXY to be replaced by the actual label whenever a specific pack is in the kitchen - but the composition is NOT where the uncertainty lives. The neighbouring populations that were excluded differ from this median by far less than the piece weight does: Koerner/Vollkorn rolls median 263 kcal and 9.6 g protein, Laugenbroetchen 274 and 8.9, against 255 and 8.7 here, so reading a Mehrkornbroetchen off this entry costs about 3 % on energy and 1 g of protein per 100 g, where mistaking a 50 g roll for a 90 g one costs 80 %. Ask the SIZE, not the grain. VEGAN IS NULL, NOT TRUE: a plain German Weizenbroetchen (flour, water, yeast, salt, malt) normally is vegan, but bakery and bake-off rolls routinely carry milk powder, whey or butter and the class cannot settle it - vegetarian is safe either way. DISTINCT FROM 'toast bread white' and 'mixed rye bread', which are sliced-loaf entries with their own slice conventions; a roll is counted in pieces, a loaf in slices, and the two unit conventions must not be mixed on one row."
     },
     "garlic baguette": {
       "name": "Garlic / herb-butter baguette, part-baked frozen (German supermarket class, generic)",
@@ -2178,6 +2231,31 @@
       "fiber_g": 0.5,
       "source": "Fddb 'Eisbergsalat, frisch', per 100 g, checked 2026-12-13: 13 kcal, 1.1 g protein, 0.2 g fat, 2.4 g carbohydrate of which 1.6 g sugar, 0.5 g fibre, 0.03 g salt. Saturated fat is not declared; 0.03 g is scaled from USDA SR Legacy iceberg lettuce, which gives 0.018 g against 0.14 g total fat.",
       "note": "STANDS IN FOR A MIXED LEAF BASE, which is what a German restaurant salad actually is - iceberg plus whatever else the kitchen has. Every column is negligible except that it carries the water and bulk, so it is entered to keep a component list complete rather than part-summed. Picking a different leaf (romaine, lamb's lettuce) would move the row by well under a gram in any column."
+    },
+    "paulaner limo zitrone": {
+      "name": "Paulaner Limo Zitrone (0,33 l)",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "paulaner limo zitrone",
+        "paulaner limo",
+        "limo zitrone",
+        "paulaner zitronenlimo"
+      ],
+      "typical_serving": "0,33 l bottle or can = 112 kcal and 27.4 g sugar; 0,5 l bottle = 170 kcal and 41.5 g sugar. THOSE TWO ARE THE ONLY SIZES PAULANER SELLS, so a reported '0,3 l' is a rounding of the 0,33 l unit rather than a pour - confirmed as the whole 0,33 l bottle by him on 2026-12-25 for the 2026-12-24 row. A sealed unit's volume is a package declaration, so no portion question arises once the size is settled; a poured glass out of the 0,5 l bottle is a different case and must be asked.",
+      "energy_kcal": 34,
+      "fat_g": 0.0,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 8.3,
+      "sugar_g": 8.3,
+      "protein_g": 0.0,
+      "salt_g": 0.0,
+      "fiber_g": 0.0,
+      "source": "Manufacturer declaration via Open Food Facts, read 2026-12-25, agreeing across BOTH pack EANs of the line - 4066600208402 (0,5 L) and 4066600203834 (330 ml) - at 34 kcal, 0 g fat, 8.3 g carbohydrate of which 8.3 g sugar, 0 g protein, 0 g salt per 100 ml. CORROBORATED independently by dosenmatrosen.de (146 kJ / 34,0 kcal per 100 ml as sold) and mynetdiary (34 kcal/100 ml). CONSISTENT: 8.3 x 4 = 33.2 kcal against the declared 34, i.e. -2.4 %, which is the rounding expected of a drink whose entire energy is sugar. Ingredients (both EANs, identical): Wasser, Zucker, Zitronensaft aus Zitronensaftkonzentrat (3,0 %), Orangensaft aus Orangensaftkonzentrat (1,9 %), Kohlensaeure, Saeuerungsmittel Citronensaeure, Limettensaft aus Limettensaftkonzentrat (0,1 %), natuerliches Zitronenaroma mit anderen natuerlichen Aromen, Stabilisator Johannisbrotkernmehl, Antioxidationsmittel Ascorbinsaeure. Both records carry VEGAN and gluten-free labels. Fibre and saturated fat stored 0.0 rather than null: a clear sugar lemonade genuinely contains neither, so this is a composition fact and not a part-sum.",
+      "note": "ALMOST THE ENTIRE SUGAR COLUMN IS FREE SUGAR, and that is this entry's only real finding: Zucker is named in its own right and the QUID shares let the split be derived without a second source - 3.0 % lemon juice at ~2.4 g sugar/100 ml, 1.9 % orange juice at ~8.4 and 0.1 % lime juice at ~1.7 contribute about 0.23 g/100 ml intrinsic, so ~8.07 g of the declared 8.3 g is added. One 0,33 l bottle is therefore ~26.6 g of free sugar, slightly ABOVE the whole WHO 25 g/day conditional guideline, and 0.4 g more than a 0,33 l can of Coca-Cola. The derived intrinsic figure is reference-class; the total is the label's. NOT A RADLER AND NOT A WEISSBIER-ZITRONE: Paulaner's similarly named Weissbier-Zitrone products are beer mixes with their own figures and, in the alcoholic versions, a different hydration factor - do not substitute. SIBLINGS IN THE SAME LINE, none of them registered: Paulaner Limo Orange is 37 kcal and 9.1 g sugar per 100 ml with 7 % orange juice, and Paulaner Spezi and Spezi Zero differ again - the aliases here are deliberately specific so a bare 'limo' fails rather than resolving to the lemon one. For hydration the line sits under the registry's 'softdrink' factor of 1.0 (Maughan 2016 measured cola and diet cola as not different from still water)."
     },
     "coca-cola original taste": {
       "name": "Coca-Cola Original Taste",
