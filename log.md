@@ -6965,3 +6965,43 @@ question. Left open for a later round: the band roster's three identical "how lo
 together" questions, the bekanntenkreis "how do you know them", his mug and glass volumes, the
 gym "Fit In", the four live [[Heating defect]] items and the [[Ski trip March 2027]] group
 decisions.
+
+
+---
+
+## 2026-12-25 — query: heating defect, four open questions answered and one reversal
+
+**Kind:** gap sweep, second round — the four live items on [[Heating defect]] plus the status of
+the reply, put to him as five questions. All five answered. Two change the page's reasoning rather
+than merely filling it in.
+
+- **The reply to the Bauträger was sent between 12-22 and 12-25; no answer yet.** The case is
+  blocked on the counterparty, and **nothing on the board holds it** — Yuvomi task 34 was scoped to
+  *reporting* the defect and closed 2026-12-10, so the matter has been live and unowned for fifteen
+  days. That is the closed-reporting-task failure the skill names, observed in the wild; recorded in
+  the page's timeline and under *Not recorded here* so a brief's silence on it is explained.
+- **REVERSAL: exactly two actuators show no signal, the bedroom's and the bathroom's.** *Reading it,
+  carefully* had reasoned that "several actuators failing at once makes a common upstream cause more
+  likely", explicitly flagging "several" as an unverified assumption. It was wrong, and in the
+  informative direction: a blown fuse or an unpowered wiring centre would silence every circuit, not
+  two. The suspects move to what those two circuits do **not** share with the rest — their own
+  thermostats and wiring, or their two channels on the wiring centre. Corrected in place with the
+  superseded weighting named, per the don't-overwrite-contradictions rule.
+- **The bathroom's lever was confirmed open and it stayed cold.** The page had carefully kept two
+  readings alive ("he said the bathroom stayed cold, not that he opened its lever and it stayed
+  cold"); the first is now established, so the bathroom has **two stacked faults** rather than one
+  unexplained room. The towel-radiator-on-another-circuit candidate survives as the only one that
+  would still make the test misleading, and is now the first thing worth checking.
+- **Tenancy, landlord remains obligated.** The Bauträger carries out the work; the duty does not
+  travel with the correspondence. Consequence recorded: the landlord is who to hold to it if the
+  Bauträger goes silent, and he is currently outside a thread he has not left.
+- **No deadline from anyone.** Written as the finding it is rather than as reassurance — nothing
+  obliges a reply by any date, so a silent counterparty can run indefinitely while the flat is cold.
+
+**Opened in the same pass:** how long the bathroom has been unheated and whether a Mietminderung is
+being considered — raised by the four answers together (defect noticed 2026-12-09, landlord
+obligated, no deadline anywhere), and nothing in the vault speaks to it. **Retired as moot:**
+whether the draft carried the bedroom/bathroom differential, since the mail has gone.
+
+Still unrecorded, and lower value now: what exactly the Bauträger asked to be tested. It lives in
+his mail client and would only matter in a dispute about completeness.
