@@ -2,7 +2,7 @@
 title: Self-hosted YouTube frontends for the home lab
 type: query
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-25
 tags: [self-hosted, home-lab, media, youtube, invidious, piped, jellyfin, evaluation]
 confidence: high
 ---
@@ -111,8 +111,12 @@ subscriptions that are the same object on every device, or a TV client.
 
 - Which of the three wants above is actually his — the whole recommendation turns on it, and the
   question was not asked in the original request.
-- Whether anyone but Keven would use it. Nothing is known about whether Fabiola wants another
-  household service; a shared frontend is a cost for her until she says otherwise.
+- Whether anyone but Keven would use it. **Narrowed 2026-12-25, not answered:** asked about
+  [[Yuvomi]], Keven said [[Fabiola Papke]] is not using it yet and *needs time to adjust*. So a
+  household service she has to learn is demonstrably a slow adoption rather than an instant one,
+  and a second one arriving before the first has been taken up competes with it. That is evidence
+  about the cost side, not a preference about this frontend — plan it as single-user until she says
+  otherwise.
 - Whether viewing from outside the LAN matters. If yes, upstream bandwidth and the PubSub
   exposure decision both become live.
 

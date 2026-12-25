@@ -332,8 +332,21 @@ for a matching task and tick it off there** if one exists. Say so briefly; do no
 for each one. If nothing matches, do nothing in Yuvomi — do not create a completed task to tidy
 the record.
 
-**He completes something in Yuvomi without mentioning it.** It lands in his journal eventually, by
-a scheduled pass. Conventions, because this writes into *his* section of a day file:
+**He completes something in Yuvomi without mentioning it. — Retired 2026-12-25, Keven's decision.**
+This used to read *"it lands in his journal eventually, by a scheduled pass"*. There is no import
+pass, none ever ran, and none will be built. Offered three ways out of a backlog that had reached
+28 unimported completions — backfill the state file and run a pass, write a cut-off date into it, or
+drop the import direction — he chose to drop it. Consequences, stated rather than discovered:
+
+- **A completion he never mentions is invisible to the journal by design.** That is the accepted
+  cost of the decision, not a gap for a later lint pass or review to re-find and re-raise.
+- **The state file `~/.hermes/state/yuvomi-journalled.json` has no consumer.** It is inert rather
+  than wrong; deleting it is his call, never a tidying job. Reasoning and the verified id counts
+  are on [[Yuvomi]].
+
+**So the loop runs in one direction: he reports, the agent journals and ticks off.** The
+conventions below still govern that direction, because a completion he *does* report is still
+written into *his* section of a day file:
 
 - **It goes in his day entry as a bullet, in his voice** — the same treatment as anything he
   reports himself (see *Journaling*). It does **not** get a reserved heading or a machine-looking
@@ -341,10 +354,6 @@ a scheduled pass. Conventions, because this writes into *his* section of a day f
 - **Record only what Yuvomi actually states** — the task and that it was completed. The hour, the
   circumstances and how it felt are unknown; inventing them would be fabrication under the hard
   rules, however natural the sentence would read.
-- **Deduplication is state, not inference.** A completion already journalled — whether he
-  mentioned it or the pass imported it — must not be written twice, so the pass keeps a record of
-  which Yuvomi item IDs have reached the journal. That state lives outside the vault; it is
-  bookkeeping, not knowledge.
 - Keep it to the task itself. A day file is not a changelog of the task board.
 
 ### When Yuvomi is unreachable

@@ -2,7 +2,7 @@
 title: Expected results if the current training continues
 type: query
 created: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-25
 tags: [fitness, strength-training, hypertrophy, training-plan, tracking, prediction]
 confidence: medium
 ---
@@ -81,6 +81,11 @@ carry capacity and only the external load is new. So visible change should arriv
 shoulders and chest**, and his pulling numbers will keep flattering him relative to his pressing.
 The prediction that separates the two standing hypotheses is whether the pull loads climb
 disproportionately over months; that remains unsettled and is not re-argued here.
+
+**Confirmed 2026-12-25, and it moves the qualifier the favourable way:** it was climbing only, with
+no weight training alongside, so the legs-and-pressing side of this projection starts from
+genuinely **untrained** rather than detrained. That is the faster of the two starting points, and it
+removes the one reading under which the 2–4 kg figure would have been optimistic for those lifts.
 
 ## The three variables that actually decide the outcome
 
@@ -168,6 +173,16 @@ Written now so the claims are falsifiable rather than re-derived later:
   was added alongside, against the 78 bpm on file from
   [[Leistungsdiagnostik KIT IfSS 2025]]. Protocol and tooling: [[Fitness and health]].
   The 6-month checkpoint below is therefore now verifiable rather than merely inferable.
+- **Partly re-opened 2026-12-25: two of those three instruments are deferred, not running.** Asked
+  whether the waist and resting-HR series should start or be dropped, Keven chose neither —
+  *"aktuell nicht, fangen wir später an"* — so the tooling exists and no reading has been taken.
+  Verification currently rests on **bodyweight plus the monthly progress photos**, whose baseline
+  set was taken 2026-12-18 and which are running as designed. The photos show *where* shape changed
+  but yield no number, so the falsification test stated above — weight rising with the waist flat
+  against both rising — **cannot be evaluated at all until the waist series starts**. Four weekly
+  readings are needed before any direction prints, so the earliest verdict is four weeks after
+  whenever he picks it up. The deferral is recorded on [[Fitness and health]] and is not to be
+  re-raised until he says to start.
 - **Is this page's 2.0 sessions/week input stale, or still the right figure?** `[since: 2026-12-20]`
   Raised by the 2026-12-20 review, which reported it as a contradiction — **and that report was
   wrong, corrected here 2026-12-22.** The review said he had "run 3.0/week for two consecutive

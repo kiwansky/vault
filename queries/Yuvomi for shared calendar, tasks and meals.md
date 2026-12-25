@@ -2,7 +2,7 @@
 title: Yuvomi for shared calendar, tasks and meals
 type: query
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-25
 tags: [self-hosted, household, calendar, tasks, meal-planning, proton, yuvomi]
 confidence: high
 ---
@@ -170,12 +170,18 @@ exists.
 
 ## Open questions
 
-- Does Fabiola want a household app at all, or is a tool she has to be onboarded onto a cost rather
-  than a feature? Nothing is known about her preference here.
+- ~~Does Fabiola want a household app at all, or is a tool she has to be onboarded onto a cost
+  rather than a feature?~~ **Answered 2026-12-25: not yet, she needs time to adjust** (Keven). The
+  onboarding cost this question suspected is real, but it is a delay rather than a refusal —
+  eighteen days after deployment the planner still carries one user's traffic. Consequence and the
+  test that settles it without asking her: [[Household]], [[Yuvomi]].
 - Is the household willing to let appointments be created somewhere other than Proton — and if not,
   is a read-only calendar view inside the planner worth having?
-- Should the assistant integrate through Yuvomi's MCP endpoint, and which modules would it be
-  allowed to write to?
+- ~~Should the assistant integrate through Yuvomi's MCP endpoint, and which modules would it be
+  allowed to write to?~~ **Answered 2026-12-07 and recorded on [[Yuvomi]]:** MCP, because it is the
+  whole REST surface plus six shortcuts, with read and write on every module and the guardrail
+  moved from scope to trigger. Closed here 2026-12-25 — the answer had been sitting on the sibling
+  page for eighteen days while this page still asked the question.
 
 ## See also
 

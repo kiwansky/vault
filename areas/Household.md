@@ -2,7 +2,7 @@
 title: Household
 type: area
 created: 2026-12-06
-updated: 2026-12-20
+updated: 2026-12-25
 tags: [home, household, karlsruhe]
 confidence: high
 ---
@@ -44,8 +44,14 @@ that the shared half is not settled.
 
 ## Open questions
 
-- Does Fabiola want to use [[Yuvomi]]? It covers the chore split below if she does, and is an
-  onboarding cost rather than a feature if she does not.
+- ~~Does Fabiola want to use [[Yuvomi]]?~~ **Answered 2026-12-25: not yet — she needs time to
+  adjust to it** (Keven: *"noch nicht, sie braucht etwas Zeit um sich um zu stellen"*). That is
+  neither the refusal nor the adoption the question was framed around, but a pending change of
+  habit, so the planner stays effectively a one-user system for now. The consequence lands on the
+  question below: **a board only one of them enters work into cannot measure the chore split**,
+  because it records his half and is silent on hers — which is exactly the shape the
+  `Wäsche falten` observation has, and even there who pressed the box is unknown. Re-check by
+  looking for a record carrying a `user_name` other than Keven; do not ask again.
 - Who does what: is there a split of chores between Keven and Fabiola worth recording? **First hard
   data point, 2026-12-20:** the `Wäsche falten` task on the board was completed by **Fabiola**, not
   by Keven — so the laundry chain is split across both of them (she folded, he put part of it away,

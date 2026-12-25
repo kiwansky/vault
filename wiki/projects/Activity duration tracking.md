@@ -2,7 +2,7 @@
 title: Activity duration tracking
 type: project
 created: 2026-12-10
-updated: 2026-12-22
+updated: 2026-12-25
 tags: [household, planning, tracking, data]
 confidence: medium
 ---
@@ -103,12 +103,15 @@ itself worth knowing.
   same recollection*, which looks identical to a tight band once n reaches 3. A single clocked
   observation per activity would settle it; the alternative is to accept that these bands are
   planning hints, not measurements, and say so wherever they are printed.
-- **Which day does the paper recycling belong to?** `[since: 2026-12-12]` The vault's only open
-  contested block, in `journal/2026-12-11.md`, surfaced by the 2026-12-13 review and untouched
-  since. It is also the reason `Take out the paper recycling` can never gain its first observation
-  while the date is disputed. **Not resolved here** — a contradiction between his recounting and
-  the board's completion timestamp is his to settle, and one sentence from him closes both the
-  block and the series gap.
+- ~~**Which day does the paper recycling belong to?**~~ `[since: 2026-12-12]` **Closed undecided,
+  2026-12-25: he does not remember.** Asked directly, with the board's 10th and his own recounted
+  11th as the two options, the answer was *"Weiß ich nicht mehr"* — so the vault's only contested
+  block has no evidence left that could settle it and is retired rather than resolved. The bullet
+  stays under 2026-12-11 where his first-hand account put it, with the board's timestamp recorded
+  beside it; `journal/2026-12-11.md` now carries that closure. **Not to be re-raised.** The series
+  consequence is separate and survives: `Take out the paper recycling` holds no duration
+  observation and will not gain one retroactively, because no minutes were ever reported for
+  either candidate day.
 
 Answered since, kept as a record of what closed (both by Keven, 2026-12-10): the two dog-blanket
 jobs are **not** the same activity and were split into separate canonical names; `Laundry: wash`

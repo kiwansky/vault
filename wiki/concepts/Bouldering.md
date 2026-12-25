@@ -2,7 +2,7 @@
 title: Bouldering
 type: concept
 created: 2026-12-08
-updated: 2026-12-22
+updated: 2026-12-25
 tags: [fitness, training-history, bouldering, friends]
 confidence: medium
 ---
@@ -22,6 +22,12 @@ Reported by Keven on 2026-12-08, in full:
 - **Current status:** "Aktuell nicht mehr" — he no longer goes, and trains at the gym instead. The
   gym started around 2026-11-14, alongside quitting smoking, so the handover is roughly mid-November
   2026.
+- **Climbing only — no weight room** (Keven, 2026-12-25, answering the question this page had
+  carried since it was written). No pressing and no leg work in those three to four years. That
+  settles the one item here with a live consequence: the chest press and leg press baselines of
+  2026-12-05/07 are a **true untrained starting point, not a detrained one**, which is the faster
+  of the two for novice adaptation and is what the projection in
+  [[Expected results if the current training continues]] rests on.
 
 Nothing else is recorded: no grades, no session length, no gym or hall, and no reason for stopping.
 Those are not estimated here.
@@ -75,6 +81,11 @@ bouldering supplies a mechanism the vault previously lacked: **his back and arms
 accumulated capacity and he has no reference at all for where their limit sits under an external
 load**, while pressing is genuinely new and therefore honestly reported.
 
+**That mechanism is now a fact rather than an assumption the reading needed** (2026-12-25): he
+confirms there was no weight training alongside the climbing, so "pressing is genuinely new" is
+established and not inferred from the absence of a mention. The reading is correspondingly
+stronger; it still does not displace his own technique explanation.
+
 This is an inference drawn here on 2026-12-08, not Keven's claim and not measured. It does not
 displace his own explanation — technique uncertainty on cables is first-hand and this is not —
 and the two are compatible: unfamiliarity with a cable and a genuinely high pulling ceiling would
@@ -88,10 +99,11 @@ the loads in `data/training/sessions.csv`, not the RPE figures.
 
 ## Open questions
 
-All four of these have stood unanswered since the page was written on 2026-12-08 and were ranked
-third in the 2026-12-20 review. They are cheap — four sentences from him — and they change how the
-push/pull asymmetry in the baseline data is read, so they are worth either asking once or dropping
-as a set rather than carrying forever.
+**The fourth and most consequential of these closed on 2026-12-25** — climbing only, no weight
+room; see *What is actually known*. The three below have stood unanswered since the page was
+written on 2026-12-08 and were ranked third in the 2026-12-20 review. They are cheap — three
+sentences from him — and they change how the push/pull asymmetry in the baseline data is read, so
+they are worth either asking once or dropping as a set rather than carrying forever.
 
 - Why did he stop? `[since: 2026-12-08]` Gym instead of bouldering, bouldering stopped and gym
   filled the gap, or something about the hall or the partner — the vault has the fact and none of
@@ -102,10 +114,11 @@ as a set rather than carrying forever.
 - What grades, and how hard were the sessions really? `[since: 2026-12-08]` Three times a week of
   easy social climbing and of projecting near limit are different training histories, and the
   push/pull reading above is stronger the harder the sessions were.
-- Did he ever train pressing or legs in those years, or was it climbing only? `[since: 2026-12-08]`
-  **This is the one with a live consequence**: it decides whether the chest press and leg press
-  baselines are a true untrained starting point or a detrained one, which is what the six-month
-  projection in [[Expected results if the current training continues]] rests on.
+
+Answered since, kept as a record of what closed: **did he ever train pressing or legs in those
+years, or was it climbing only?** (`[since: 2026-12-08]`, answered 2026-12-25 — climbing only.) It
+was the one with a live consequence, because it decided whether the chest press and leg press
+baselines are a true untrained starting point or a detrained one. They are untrained.
 
 ## See also
 

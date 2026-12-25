@@ -6900,3 +6900,68 @@ two stacks re-measured, two machines occupied), so today's 65 is the better B re
 
 No Yuvomi write: no training task exists on the board and none was due. No food or drink rows — he
 reported none and was asked.
+
+
+---
+
+## 2026-12-25 — query: open-questions sweep, five answered
+
+**Kind:** gap sweep across the vault's own `## Open questions` sections, plus the write-back.
+
+46 pages carried open questions, 363 lines in total. Grouped by cost to answer and put to him as
+five: the four cheap-but-consequential ones and the two standing decisions only he could make.
+All five came back answered. What changed, page by page:
+
+- **Bouldering was climbing only, no weight room** (closing the 2026-12-08 question with the live
+  consequence). So the chest press and leg press baselines of 2026-12-05/07 are a **true untrained
+  starting point, not a detrained one** — the faster of the two for novice adaptation. Written to
+  [[Bouldering]] (*What is actually known*, and the push/pull inference now rests on a stated fact
+  rather than an absence of mention) and propagated to
+  [[Expected results if the current training continues]], whose modality qualifier moves the
+  favourable way. Three bouldering questions remain open: why he stopped, stopped-or-paused, and
+  the grades.
+- **The waist and resting-HR series are deferred, not dropped** — *"aktuell nicht, fangen wir
+  später an"*, so neither of the two options offered (fixed weekly slot, or drop) was taken and
+  there is no start date. Recorded as a status note on [[Fitness and health]] with the question
+  retired, and the heading corrected from "started 2026-12-17" to "decided". The cost is written
+  on [[Expected results if the current training continues]]: the weight-up/waist-flat
+  falsification test **cannot be evaluated at all** until the waist series exists, so verification
+  currently rests on bodyweight plus the monthly photos, which show where shape changed but yield
+  no number. Not to be re-raised until he says to start.
+- **The paper-recycling contradiction is closed undecided** — *"Weiß ich nicht mehr"*. The vault's
+  only contested block now carries a dated closure in `journal/2026-12-11.md`: the bullet stays
+  under the 11th because a first-hand account beats a tick timestamp as a record of when the bin
+  went out, with the board's 10th kept beside it, and no later pass is to "fix" the date in either
+  direction. [[Activity duration tracking]] retires the question; the series gap survives it, since
+  no minutes were ever reported for either candidate day.
+- **Fabiola is not using [[Yuvomi]] yet — she needs time to adjust.** A third reading neither
+  branch of the question covered: not a refusal, not adoption, a pending change of habit. The
+  eighteen days of single-user traffic are explained rather than damning. Closed on [[Household]],
+  [[Yuvomi]] and [[Yuvomi for shared calendar, tasks and meals]] with the same instruction —
+  **re-check by looking for a record carrying a `user_name` other than Keven, do not ask again** —
+  and it narrows (does not answer) the who-would-use-it question on
+  [[Self-hosted YouTube frontends for the home lab]].
+- **Decision: the completion-loop import half is retired.** Offered the three ways out of a backlog
+  of 28 unimported completions — backfill the dedup state and run a pass, write a cut-off date into
+  it, or drop the import direction — he chose to drop it. *He reports, the agent journals and ticks
+  off.* A completion he never mentions is now **invisible to the journal by design**, which is the
+  accepted cost rather than a gap for a later review to re-find, and
+  `~/.hermes/state/yuvomi-journalled.json` has no consumer (inert, not wrong; deleting it is his
+  call). Written to [[Yuvomi]] *Open questions*, with the 2026-12-07 design kept in its original
+  wording and marked superseded in half; to `AGENTS.md` *The task-completion loop*, whose
+  scheduled-pass paragraph is replaced and whose deduplication bullet is removed; and to the
+  `second-brain` skill. The weekly-review prompt was checked and encodes none of this, so it
+  needed no change.
+
+Two stale questions closed in passing, both answers that had been sitting on a sibling page:
+**MCP versus REST** (answered 2026-12-07 on [[Yuvomi]], still being asked by its own query page
+eighteen days later), and **the body-composition gap** on the projection page, which needed the
+deferral above rather than a fresh answer.
+
+**Not asked, deliberately:** the two [[Work]] questions and the two on [[Schwarz Digits]], parked
+until January by their own terms; the 2.0 sessions/week input, which is decided by looking when
+W52 and 2027-W01 close; and [[Gudrun]]'s make and model, a documentation gap rather than a
+question. Left open for a later round: the band roster's three identical "how long have you played
+together" questions, the bekanntenkreis "how do you know them", his mug and glass volumes, the
+gym "Fit In", the four live [[Heating defect]] items and the [[Ski trip March 2027]] group
+decisions.

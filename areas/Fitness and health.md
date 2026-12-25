@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-22
+updated: 2026-12-25
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -352,12 +352,21 @@ Two gates stop the colours from lying:
   the day undoes it. That asymmetry is why the model distinguishes floors from ceilings instead
   of running one generic range check.
 
-### Body composition: waist, resting HR and progress photos — started 2026-12-17
+### Body composition: waist, resting HR and progress photos — decided 2026-12-17
 
 Added because of a gap named on
 [[Expected results if the current training continues]]: **bodyweight alone cannot separate muscle
 from fat**, so the six-month expectation written there had no way of ever being checked. These
 three close that, cheaply and without a new device.
+
+**Status 2026-12-25: only the photos are running.** Asked whether the waist and resting-HR series
+should start or be dropped, Keven chose neither — *"aktuell nicht, fangen wir später an"* — so both
+are **deferred with no start date**. Eight days after the decision, `training.py report` still
+prints *nothing logged* for both. The tooling below stands unused and ready, and nothing about the
+protocol changes when he picks it up. This is a deliberate postponement rather than a decision
+without a habit, so **no brief, lint pass or review raises it again until he says to start.** What
+it costs is on [[Expected results if the current training continues]]: the weight-up / waist-flat
+test cannot be evaluated at all until the waist series exists.
 
 ```
 python3 -I /workspace/tools/training.py waist 94          # cm, --site navel|narrowest
@@ -481,15 +490,6 @@ beverage target with the food contribution already subtracted.
 - Is the quit-smoking anniversary something he wants noted, or left alone? `[since: 2026-12-04]`
   (He answered the 2026-12-04 journal prompt about the cessation willingly, so asking is evidently
   not unwelcome — but whether he wants the dated milestones surfaced is still unconfirmed.)
-- **Do the waist and resting-HR series start, or were they a decision without a habit?**
-  `[since: 2026-12-17]` Both were decided on 2026-12-17 and the tooling shipped the same day
-  (`training.py waist`, `training.py rhr`); five days on, `training.py report` prints *nothing
-  logged* for both. They are **weekly** measurements needing **four readings** before any direction
-  can be printed, so a first reading on the coming Sunday puts the first trend in late January and
-  every week of delay pushes that back by a week. The concrete choice: pick a fixed weekly slot and
-  take both readings in it, or drop the two series and accept that
-  [[Expected results if the current training continues]] loses the only instruments that can
-  separate muscle from fat — the exact gap whose closure that page recorded on 2026-12-17.
 - **Does the gym "Fit In" deserve a page?** `[since: 2026-12-06]` Surfaced by the first weekly
   review and untouched since. It is named on this page, on [[Training plan]] and in two day files
   but has no page of its own, so every mention is a dead name; against that, almost nothing about
@@ -500,8 +500,10 @@ beverage target with the food contribution already subtracted.
 
 Answered since, kept here only as a record of what closed: whether gym progress should be tracked
 in the vault at all (yes — tracking built 2026-12-04), whether a baseline was worth recording
-(yes — protocol in [[Training plan]], half captured 2026-12-05), and where the monthly progress
-photos are stored (Immich, not the repo — 2026-12-18).
+(yes — protocol in [[Training plan]], half captured 2026-12-05), where the monthly progress
+photos are stored (Immich, not the repo — 2026-12-18), and whether the waist and resting-HR series
+start (**not yet — deferred without a date, 2026-12-25**; the status note above has the
+consequence, and this is not to be re-raised until he says to start).
 
 ## See also
 

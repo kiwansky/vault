@@ -2,7 +2,7 @@
 title: Yuvomi
 type: project
 created: 2026-12-07
-updated: 2026-12-22
+updated: 2026-12-25
 tags: [home-lab, orga, yuvomi, household, tasks, meal-planning, calendar, sqlcipher, traefik]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -269,6 +269,12 @@ saying so, a scheduled pass folds it into his day entry as a bullet in his voice
 heading, no machine-looking block — a completed task is a fact about his day. Deduplication is a
 state file of item IDs outside the vault; conventions in `AGENTS.md`, *The task-completion loop*.
 
+**Superseded in half, 2026-12-25: the scheduled-pass clause is retired** (see *Open questions*).
+The tick-off direction stands exactly as written and is what the loop now is; nothing folds an
+unmentioned completion into a day file any more, so the deduplication state file is left without a
+consumer. The 2026-12-07 design is kept here in its original wording because it records what was
+decided then.
+
 The journal-heading problem therefore dissolved: nothing machine-shaped is appended, so the
 day-file contract needs no fourth reserved heading.
 
@@ -290,6 +296,9 @@ was deliberately *not* journalled. So the first import pass that ever runs would
 a dozen events and skip the one that genuinely needs placing — exactly the failure the 2026-12-13
 backfill fixed for ids 29–31, re-opened by nine days of hand-ticking.
 
+**No such pass will now run** (2026-12-25, *Open questions*), so this paragraph records the final
+state of that backlog rather than a defect to be repaired.
+
 ## Fragilities
 
 - **Release cadence is every two to four days** from essentially one maintainer, on a repository
@@ -307,23 +316,29 @@ backfill fixed for ids 29–31, re-opened by nine days of hand-ticking.
 
 ## Open questions
 
-- Does [[Fabiola Papke]] want a household app at all? `[since: 2026-12-07]` Nothing is known about
-  her preference, and the planner is now running before that was asked. **Fifteen days on, every
-  task, completion and shopping item this agent has read carries `user_name: Keven`** — the planner
-  has one user's traffic in it. That is not proof she is unaware of it, but deployment is still not
-  adoption, and this question decides whether the meal and shopping half of the build earned its
-  place.
+- ~~Does [[Fabiola Papke]] want a household app at all?~~ `[since: 2026-12-07]` **Answered
+  2026-12-25: not yet — she needs time to adjust to it** (Keven: *"noch nicht, sie braucht etwas
+  Zeit um sich um zu stellen"*). That is a third reading neither branch of the question covered:
+  not a refusal, not adoption, a pending change of habit. The eighteen days in which every task,
+  completion and shopping item this agent read carried `user_name: Keven` are therefore explained
+  rather than damning, and the meal and shopping half of the build is a bet on a transition he
+  expects to happen. **Re-check it, do not re-ask it** — the observable test needs nothing put to
+  her: a task, completion or shopping item carrying a `user_name` other than Keven.
 - Should appointments ever move out of Proton into the planner, or does the read-only mirror
   suffice? `[since: 2026-12-07]` Deliberately deferred; it is the only expensive-to-reverse
   decision here.
-- **Does the completion-loop import pass ever run, and starting from which completion?**
-  `[since: 2026-12-13]` Raised when the 2026-12-13 review found ids 6–27 outside the state file;
-  the gap is now ids 6–27 *and* 32–59 (see *The three decisions* above for the verified counts).
-  Three choices, and only he can make it: run a pass with the state file backfilled for everything
-  already journalled by hand; declare every completion before a cut-off date out of scope and write
-  that cut-off into the file; or retire the import half of the loop and keep only the direction that
-  works — he reports, the agent journals and ticks. The loop has produced zero imports in fifteen
-  days, which is itself an argument for the third.
+- ~~**Does the completion-loop import pass ever run, and starting from which completion?**~~
+  `[since: 2026-12-13]` **Decided 2026-12-25: the import half is retired.** Of the three options put
+  to him — backfill the state file and run a pass, write a cut-off date into it, or drop the import
+  direction — Keven chose the third: *he reports, the agent journals and ticks off in Yuvomi.* So no
+  pass will ever read ids 6–27 or 32–59; that backlog stops being a backlog and the paragraph above
+  recording it is now its final state rather than a problem awaiting a fix. Two consequences worth
+  holding on to:
+  - **`~/.hermes/state/yuvomi-journalled.json` has no consumer any more.** It is inert rather than
+    wrong, and deleting it is his call — not something a tidying pass does.
+  - **A completion he never mentions is now invisible to the journal by design.** That is the
+    accepted cost of the decision, not a gap for a later review to re-find. The direction that
+    produced every import in eighteen days was the one being retired: zero.
 - ~~Should Hermes integrate through the MCP endpoint, and which modules may it write to?~~
   **Answered 2026-12-07, on this page:** MCP, because it is the whole REST surface plus six
   shortcuts (*The MCP endpoint*), with read and write on every module and the guardrail moved
