@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-22
+updated: 2026-12-25
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -49,6 +49,202 @@ Workout B's baseline, as logged:
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
+
+### Workout B, 2026-12-25 — the fifth full B session, and the tool published a load that does not exist
+
+All seven slots, 19 sets, plus 25 min of easy cardio. **Every slot holds its load** — not one closed
+its range. That reads as a flat session and is not: four slots measured their load for the first or
+second time instead of assuming it, and the session's most consequential finding is a defect that
+would have put an unloadable number on a machine.
+
+| Slot | Result | Stop | Next B session |
+|---|---|---|---|
+| 2 Shoulder Press | 8 / **6** / **6** @ 25 kg | failure ×2 | **25 kg** — see the plate note |
+| 1 Hip Thrust | 8 / 8 / **6** @ 90 kg | failure @ 7 | hold 90 kg |
+| 4 Leg Curl | 20 / 20 / **16** @ 20 kg/leg | failure @ 17 | hold 20 kg |
+| 3 Latzug | **11** / **8** / **6** @ 60 kg | failure ×3 | hold 60 kg — **protocol changed, below** |
+| 5 Cable Curl | **12** / **10** @ 16.25 kg | failure ×2 | hold 16.25 kg |
+| 6 Face Pull | 15 / **15** @ 16.25 kg | failure @ 16 | **16.875 kg** — and see the caveat |
+| 7 Pallof Press | 15 / 15 / **12** @ 12.5 kg/side | form | hold 12.5 kg/side |
+
+Session order was his: shoulder press first, then hip thrust, then the leg curl pulled ahead of the
+Latzug. Hamstrings and lats share nothing, so the Latzug comparison is unaffected.
+
+#### The tool prescribed 15.625 kg for the face pull, and that load does not exist
+
+**`dashboard.py` computed `top + increment_kg` and published a figure the stack cannot be set to.**
+15.0 kg was pin 13.75 **plus both** 0.625 kg add-ons, so the add-ons were already spent; another
+0.625 step is not available from that position and the next settable load is the next pin, 16.25 kg
+(+1.25, +8.3 %). He loaded 16.25 at the machine, so nothing wrong was lifted.
+
+**This defect is worse than the two found on 2026-12-21, because an unsettable load does not fail.**
+A retired machine renders as an obviously stale name and a fused ramp load reads as too heavy, but
+"15.625 kg" reads as an ordinary small step — he would load the nearest thing to it and the series
+would record a load nobody chose, with nothing downstream able to tell.
+
+**And the same defect was sitting in the Pallof slot, in the prose as well as the code.** This page
+has carried *"then take 13.125 kg (pin 12.5 plus one 0.625 add-on)"* since 2026-12-17, in the open
+items, the slot note and the row notes. 12.5 kg per side is likewise pin 11.25 plus **both**
+add-ons, and 12.5 is not itself a pin, so **13.125 kg cannot be loaded at all**. The real step is a
+whole pin: **13.75 kg, +10 %, not +5 %.** It would have been loaded the session the slot finally
+closed its range. Corrected everywhere in the same pass.
+
+**Fixed structurally rather than per figure.** `increment_kg` describes the smallest step a machine
+*offers*; it does not say that step is available from every position. The three cable-tower slots
+now carry a `load_grid` (pin start, pin step, the add-on weights), and `next_settable_load()`
+returns the smallest load actually settable above the current one, naming the percentage when the
+step is a whole pin rather than an add-on. Machines without a grid are unchanged by construction,
+verified against the Latzug and hip thrust. Every load ever logged on these towers was checked to
+sit on the declared grid before the change was written.
+
+#### The Latzug answers its written prediction, and the protocol changes as a result
+
+**11 reps at 60 kg on fresh lats, failing at the twelfth.** The prediction was written on this page
+before the session: *"Set 1 at 60 kg clearing 10 means the fade was the opener; 8 or fewer puts a
+ceiling question on the table."* It cleared 10. **The steep 9 → 6 fade of 2026-12-21 was the 65 kg
+opener that failed at 8, and nothing else** — the ceiling question never arises. Not re-argued from
+the same rows: the test was specified in advance and this is its result.
+
+**It is also the first session in which this slot produced three measurements at one load** —
+11/8/6, all three at a genuine failure stop. The 2026-12-21 baseline spanned 65 and 60 kg, so no
+single load had ever been read three times.
+
+**The fade is the ordinary direction and must not be read as a problem.** Set 1 was taken to failure
+*by prescription*, so sets 2–3 started deeper into the slot than in any previous session, and their
+counts are not comparable to 2026-12-21's 9/6, which followed a 65 kg opener instead.
+
+**But taking set 1 to failure spends the range-closing condition, and that is the real decision this
+slot faced.** After a set taken to a limit, sets 2–3 cannot reach the 10 top, so double progression
+can never close however strong he gets. Put to him in the recap as a genuine choice: stop set 1 at
+10 by instruction so all three sets can close, or keep taking set 1 to failure and judge the slot on
+set 1 alone. **His call: stop at the range top, last set the AMRAP, like every other slot.** That is
+the orthodox route and it restores comparability; the cost, stated and accepted, is that sets 1–2
+become floors again and only set 3 measures anything. Today's 11 stands as the one-off fresh-muscle
+reading it was prescribed to be.
+
+**Worth separating, because it changes what 65 kg means:** that load looked too heavy on 2026-12-21
+because the session dropped off it mid-slot. With 8 reps to failure on fresh muscles it sits
+*inside* the 6–10 range, so it is a legitimate future load rather than a rejected one. The drop was
+still right at the time — sets 2–3 had to follow it.
+
+#### The face pull absorbed a second step with no rep cost, and the count is suspect
+
+**15 / 15 at 16.25 kg, the AMRAP failing at 16** — and that is *exactly* what 2026-12-21 produced at
+15.0 kg. Same rep count, same stop reason, 8.3 % more load.
+
+| Session | Load | AMRAP | Stop |
+|---|---|---|---|
+| 2026-12-17 | 12.5 kg | **21** | failure |
+| 2026-12-21 | 15.0 kg | **15** | failure |
+| 2026-12-25 | 16.25 kg | **15** | failure |
+
+The first step was correctly sized: +20 % cost six reps. **The second cost nothing**, which on this
+slot is the signature the plan has already written down — a load rise that buys no reps and no extra
+effort is what a positional or control limit looks like, not what strength looks like.
+
+**But there is a simpler explanation and it is the more likely one: 15 is the top of the prescribed
+range.** Two different loads failing at exactly rep 16 is a coincidence; a rep count anchored to the
+number he was told to reach is not. The standing instruction says the last set is a true AMRAP and
+must not stop at the range top, and it landed on the range top twice anyway. **So the 15 at 16.25 kg
+is probably a floor wearing a failure stop** — the same blind spot that made every earlier "15" on
+this slot unreadable, recurring after it was supposedly fixed.
+
+**The fix is the instruction, not the load.** Next session the AMRAP set is issued **without naming
+15 at all**: two sets, the second to a genuine limit, no target mentioned. The step to **16.875 kg**
+(pin 16.25 plus one add-on, +3.8 %) is taken anyway because it is small and harmless, but the figure
+it rests on is not trusted until an AMRAP on this slot lands somewhere other than the range top.
+
+The control caveat stays live and is not resolved by any of this: the slot is deliberately light
+because the limiter is meant to be control, and a step absorbed with no rep cost is also what a
+changed movement looks like. He reported the rear shoulder on 2026-12-21 and the pre-set lean
+criterion was issued today, which is the best available guard.
+
+#### Two slots reproduced their previous session exactly, and neither is a ceiling
+
+**Hip thrust 8/8/6, failing at 7. Cable curl 12/10, both at failure.** Both identical to 2026-12-21
+in load, settings, slot position and stop reason.
+
+**Explicitly not a three-set ceiling on either, and the reason is this page's own history.** Two
+identical sessions are consistent with a load at its ceiling *and* with a load that has simply not
+moved yet, and nothing in these rows separates them. That is precisely the inference made about the
+chest press on 2026-12-15, reproduced on 2026-12-19 and upgraded to "tested", then falsified on
+2026-12-23 when a third session at an unchanged 47 kg returned 8/8/10. **A recurrence confirms the
+measurement, not the explanation of it.** Both loads hold, and holding them is what runs the test.
+
+What *is* confirmed is the hip thrust's force limiter: failure at 7 with the position holding, for
+the second session running, against the written prediction that ~12 reps would have meant position.
+
+**The curl's open item is now one session from its test.** 2026-12-21 recorded that if the slot
+stalls for two more plan-order sessions, the choice is between accepting 12/10 and putting the curl
+back in front so the Latzug's set 1 pays instead. This is the first of those two, so the decision is
+not due yet — and 12/10 is now confirmed as the honest plan-order baseline rather than the 15/14 of
+2026-12-17, which was measured first of seven on fresh biceps.
+
+#### The shoulder press took a bigger step than prescribed, and it landed correctly
+
+**8/6/6 at 25 kg against 8/8/9 at 20 kg.** The prescription was 24 kg (+20 %, 2 kg per side); he
+could not find the 2 kg plates and loaded 2.5 kg per side instead, so the real step was **+25 %**.
+That is an availability fact about loose plates on the day, not a correction to the machine —
+`increment_kg` stays 4.0, since he confirmed the 2 kg plates exist on 2026-12-13.
+
+**The step cost three reps on the AMRAP, which is an increment landing where one should**, and the
+fall-back to roughly 5 documented since 2026-12-07 arrived as 6. Judge it against +25 % rather than
+the planned +20 %.
+
+**Set 2 is the session's real measurement on this slot:** it ran to failure at 6, an *undershoot* of
+the instructed range-top stop, on relatively fresh muscles. Set 1's 8 is a floor as usual. Next
+session 25 kg if the 2.5 kg plates are what is reliably there, 24 kg only if the 2 kg plates turn
+up — and 24 would not be a deload.
+
+#### The Pallof's numbers are identical and the session is better
+
+**15 / 15 / 12, the AMRAP at a positional limit** — the same figures as 2026-12-21. The difference is
+what the numbers are *of*: on 2026-12-21 set 2 lost the position at rep 13 and ran to the prescribed
+15 anyway, because the criterion had been issued for set 3 only. That row carried three reps of a
+movement this slot does not train. **Today the criterion was live from set 1, so a 15 is 15 clean
+reps.** Twelve clean plus three compensated against fifteen clean: identical in the series, not
+identical in substance.
+
+That is the 2026-12-21 prescription error corrected, and it is also the case for pre-set criteria
+over post-hoc questions — he was watching for the fault as it happened, which no question asked
+afterwards can reproduce.
+
+The load holds for a fourth session by this slot's own criterion: the position still fails inside
+the range on set 3.
+
+#### The leg curl's extended range is still the right call
+
+**20/20/16 at 20 kg per leg, failing at 17**, against 20/20/14 on 2026-12-21 — two reps better on the
+only set that measures anything, and 56 session reps per leg against 54. Four reps short of closing.
+
+Worth restating because the slot is approaching it: the rep-range extension is a **one-time lever**
+and it has been used here. When the range does close, the remaining move is the +25 % jump with an
+expected fall to ~10–12, and a second extension is not available — a hamstring accessory past 20
+reps stops being limited by the hamstring.
+
+#### Cardio: easy, and a step test that had already been run
+
+25 min treadmill after the lifting — 5.5 / 6.0 / 6.5 / 6.5 / 5.0 km/h at **110 / 115 / 122 / 122 /
+107 bpm**, duration-weighted mean 115.2, every segment under the 129 ceiling. W52 was already 3/2
+with both types done, so this is extra.
+
+**The session guide prescribed an LT1 step test that had run two days earlier.** It was taken from
+the open item near the foot of this page, which still read *"OPEN, and it is now the oldest
+unanswered measurement question in the plan"* — written before 2026-12-23 and never struck when the
+test ran. **Keven caught it mid-session.** The answer has been on this page since the 23rd, twenty
+sections above the item claiming it was open: 130 bpm arrives at 7.0 km/h, an 11 % pace improvement
+at the aerobic threshold.
+
+**The lesson is about where a session guide reads from.** The prep procedure says to read the prose
+page, the mirror and the series tail — and the open-items list sits at the *end* of a 2700-line page,
+so a stale item there is the most authoritative-looking wrong thing in the file. An item is not
+closed until its own entry says so; closing it in the session write-up is the step that drops,
+exactly as the mirror edit does after a retirement.
+
+Segments 3 and 4 are the fifth and sixth observation of 6.5 km/h at 122 bpm and corroborate the step
+test rather than extending it. Segment 5 is a cool-down, not an observation. **Cumulative treadmill
+clock for the seventh consecutive session** (5/10/15/20/25), converted; read as durations the five
+lines would total 75 minutes.
 
 ### Workout A, 2026-12-23 — the fifth full A session, and three readings this page carried are retired
 
@@ -2532,14 +2728,23 @@ plan for the lower half of published novice ranges.
   (no add-ons, a single oversized step). Climb all three sets to 20, then take the 5 kg and expect
   a fall back to ~10–12 — the coarse tool working as designed, not a regression. A property of
   this machine's stack, not a general change.
-- **Does the fourth consecutive LT1 observation get a retest?** `[since: 2026-12-11]` — **OPEN, and
-  it is now the oldest unanswered measurement question in the plan.** 6.5 km/h at 120–122 bpm on 2026-12-11,
-  -17, -19 and -21: above the lab's 6.3 km/h LT1 pace at ten beats below its 130 bpm LT1 heart
-  rate. The threshold end of the same test held exactly on 2026-12-20, so the honest reading is
-  that the aerobic end has moved and LT2 has not — not that the model is broken. **The cheap
-  version costs nothing: inside an easy session, raise the speed in 0.5 km/h steps until the
-  watch reads 130 and record the speed.** Offered 2026-12-21 and not needed since he stopped at
-  6.5; prescribe it explicitly next easy session rather than offering it.
+- **Does the fourth consecutive LT1 observation get a retest?** `[since: 2026-12-11]` — **ANSWERED
+  2026-12-23: the test ran, and 130 bpm arrives at 7.0 km/h**, against the lab's 6.3 — an 11 % pace
+  improvement at the aerobic threshold. Four easy sessions (6.5 km/h at 120–122 bpm on 2026-12-11,
+  -17, -19, -21) had pointed this way and the step test measured it. The threshold end is untouched:
+  8.0 km/h reproduced its predicted 155 bpm on 2026-12-20 and -22, so the aerobic end has moved while
+  LT2 has not, which is one coherent picture for someone returning to training. Caveats on the
+  figure, pulling opposite ways, are in the 2026-12-23 section: ~2-min steps mean heart rate had not
+  plateaued (biases it conservative), and the test ran on legs that had just done 18 sets.
+  **THIS ITEM STAYED OPEN FOR TWO DAYS AFTER ITS OWN ANSWER AND THAT COST A WRONG PRESCRIPTION.**
+  The 2026-12-25 session guide prescribed the step test again, reading this entry rather than the
+  write-up twenty sections above it; Keven caught it mid-session. An item is not closed until its own
+  entry says so — the open-items list sits at the end of a 2700-line page, so a stale entry here is
+  the most authoritative-looking wrong thing in the file. Close items in the session write-up that
+  answers them, in the same pass, exactly as a mirror edit follows a retirement.
+  **Still open and deliberately separate:** 6.5 km/h at 122 bpm recurred on 2026-12-25, now six
+  observations, and they corroborate the measured figure rather than extending it. No further note
+  is warranted on that pace alone.
 - **Does the Pallof press train the trunk or the arms?** — **ANSWERED 2026-12-21: the trunk**, with
   the cue applied. He reported set 1 in the **lateral trunk on the side away from the tower**,
   reversing 2026-12-17's "largely in the shoulders". The difference was giving the four-point cue
@@ -2550,11 +2755,19 @@ plan for the lower half of published novice ranges.
   2026-12-21 on: the slot re-baselines by *meaning*, not by load. And a second failure mode
   replaced the first — the **hip** now joins in before the arms do, which is the slot being limited
   by the thing it trains.
-- **Does the Pallof load step to 13.125 kg?** — **NO, for a third session, and now for a measured
-  reason.** Double progression closed formally on 2026-12-17 and the tool still prescribes the
-  step; 2026-12-21 showed the position failing **inside** the range (clean 15, then 12 of 15, then
-  12 at the limit), so the load is limiting by this slot's own criterion. Hold 12.5 kg per side
-  until all three sets reach 15 **with the position intact**, then take it.
+- **Does the Pallof load step to 13.125 kg?** — **NO, for a fourth session — and 13.125 kg is not a
+  load this stack can be set to.** Corrected 2026-12-25: 12.5 kg per side is pin 11.25 plus **both**
+  0.625 kg add-ons, and 12.5 is not itself a pin (1.25 / 3.75 / 6.25 / 8.75 / 11.25 / 13.75 / 16.25),
+  so the add-ons are spent and another 0.625 step cannot be loaded at all. **The step, when it comes,
+  is 13.75 kg — a whole pin, +10 %, not +5 %.** The wrong figure had stood here, in the slot note and
+  in the row notes since 2026-12-17 and would have been loaded the session the range closed; it was
+  found only because the identical defect produced an unsettable 15.625 kg for the face pull the same
+  day. `plan.json` now carries a `load_grid` per cable slot so the tool computes this instead of
+  assuming every multiple of `increment_kg` is available.
+  **The hold itself is unchanged and is for a measured reason.** Double progression closed formally
+  on 2026-12-17; 2026-12-21 and again 2026-12-25 showed the position failing **inside** the range
+  (15, 15, then 12 at the positional limit), so the load is limiting by this slot's own criterion.
+  Hold 12.5 kg per side until all three sets reach 15 **with the position intact**, then take 13.75.
 - **Does the face pull's 20 % jump change the exercise?** — **LOCATION ANSWERED 2026-12-21, torso
   half still open.** He reported feeling it in the **rear shoulder, on the back** — the rear delt,
   the tissue this slot exists for, and not where a torso-driven rhomboid swing would be felt most
@@ -2564,6 +2777,15 @@ plan for the lower half of published novice ranges.
   asked whether the torso stayed still. **The fix is procedural, not another question** — next
   session the lean is a *pre-set* stop criterion (stop if the torso leans back or the shoulders
   shrug), the same correction the Pallof slot took the same day.
+  **2026-12-25 sharpens this into a different question, and the load is no longer the suspect part:**
+  a second step (+8.3 %, to 16.25 kg) was absorbed with **zero** rep cost — 15 at failure, exactly as
+  at 15.0 kg. A load rise buying no reps and no extra effort is the control-limit signature, but the
+  likelier reading is simpler: **15 is the top of the prescribed range**, and two different loads
+  failing at precisely rep 16 is a coincidence where a count anchored to the instructed target is
+  not. So that 15 is probably a floor wearing a `failure` stop — the blind spot this slot already
+  had, recurring after it was thought fixed. **The fix is again the instruction: issue the AMRAP set
+  without naming 15 at all.** The step to 16.875 kg is taken because it is small and harmless, not
+  because the rep count earned it.
 - **Is the hip thrust slot position-limited like the pull-through was?** — **ANSWERED 2026-12-21:
   no, it is force-limited.** 90 kg gave 8/8/6 with the AMRAP failing at 7 and no lumbar takeover,
   against the written prediction that ~12 reps again would mean position. The hinge does not need
@@ -2579,10 +2801,21 @@ plan for the lower half of published novice ranges.
   decided purely on availability, so this is a second, independent reason to keep it — but it is a
   bare preference, not a mechanism: he named neither grip, path nor range, and none was asked for.
   Record it as the one-line verdict it is rather than reading a biomechanical claim into it.
-- **Does the Latzug's 60 kg hold on fresh muscles?** — OPEN, and next B session answers it. The
-  9 → 6 fade at an unchanged load was steep, and the obvious cause is the 65 kg opener that failed
-  at 8. Set 1 at 60 kg clearing 10 means the fade was the opener; 8 or fewer puts a ceiling
-  question on the table. **Written before the session; not to be re-argued from the same rows.**
+- **Does the Latzug's 60 kg hold on fresh muscles?** — **ANSWERED 2026-12-25: yes, 11 reps to
+  failure.** The prediction written before the session was *"Set 1 at 60 kg clearing 10 means the
+  fade was the opener; 8 or fewer puts a ceiling question on the table"* — it cleared 10, so the
+  steep 9 → 6 fade of 2026-12-21 was the 65 kg opener that failed at 8 and the ceiling question
+  never arises. Also the first session giving three measurements at one load on this slot (11/8/6,
+  all at failure). Side effect worth keeping: **65 kg is a legitimate future load**, since 8 reps to
+  failure on fresh muscles sits inside the 6–10 range — it only looked too heavy because the session
+  dropped off it mid-slot.
+- **How is the Latzug's set 1 run from here?** — **DECIDED 2026-12-25, his call: stop sets 1–2 at the
+  range top and make set 3 the only AMRAP, like every other slot.** The question arose because taking
+  set 1 to failure, which produced the measurement above, makes double progression unclosable: after
+  a set taken to a limit, sets 2–3 cannot reach the 10 top however strong he gets. The orthodox route
+  restores comparability with the rest of the plan. **The cost was stated and accepted:** sets 1–2
+  become floors again and only set 3 measures anything. Today's 11 stands as the one-off fresh-muscle
+  reading it was prescribed to be, not as a protocol.
 - **Does the cable curl earn its place after five Latzug sets?** — OPEN, raised 2026-12-21. Plan
   order moved the curl from first to fifth so the Latzug baseline would not run on pre-fatigued
   biceps, and the curl fell from 15/14 to 12/10. **That is the trade working, not a decline** — but
@@ -2659,10 +2892,14 @@ plan for the lower half of published novice ranges.
   stepless) and never settled. Retired because the machine left the plan, **not** because the
   question was answered — the same gap now sits on the successor, one item below. This item had
   been asserting "next session" in the present tense for five days after the move.
-- **Does the Gym 80 Latzug's thigh pad carry a numbered scale?** `[since: 2026-12-21]` — the live
-  successor to the item above, raised when the machine was adopted and unanswered after one
-  session. Read it off at the machine, or the setting is not reproducible and the 60 kg baseline is
-  half a setting, exactly as the MTS's was.
+- **Does the Gym 80 Latzug's thigh pad carry a numbered scale?** `[since: 2026-12-21]` — **ANSWERED
+  2026-12-25: no, there is no scale.** Asked once at the machine and closed on his answer, rather
+  than carried as a recurring prompt the way the MTS's leg pad was for three sessions. **The
+  consequence is real and is not a gap to keep reporting:** the thigh-pad setting is not
+  reproducible on this station, so it cannot be recorded as a comparability condition and the 60 kg
+  baseline rests on grip and load alone. That is a property of the machine, not an unanswered
+  question — do not re-ask it, and do not read a future rep change as a pad-position artefact
+  without independent evidence.
 - **Leg Curl (Gym 80) add-on weights** — **ANSWERED 2026-12-17: there are none.** Open since
   2026-12-07, asked three times, and the 2026-12-14 photo could not settle it because the stack
   sits behind a mesh guard — in the end he simply checked the machine. The only step is therefore

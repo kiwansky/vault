@@ -6807,3 +6807,96 @@ were researched against the 300 EUR ceiling and are irrelevant at 600 EUR - thei
 and low, and price stopped being the binding constraint. One figure from that work is worth keeping
 as calibration: the cheapest fully-sourced combination anywhere within 6 h was Laterns at 404 EUR
 pp (27 km, no spa), which is what the floor of this market actually looks like.
+
+## [2026-12-25] session | Workout B: a prescribed load that cannot be set, and a stale open item that cost a prescription
+
+Fifth full B session, all seven slots, 19 sets, 65 min, plus 25 min of easy cardio. **Every slot
+holds its load** — not one closed its range, which reads flat and is not: four slots measured their
+load rather than assuming it, and two defects were found that each would have put a wrong number on
+a machine.
+
+- **`dashboard.py` prescribed 15.625 kg for the face pull, and that load does not exist.** 15.0 kg
+  was pin 13.75 plus **both** 0.625 kg add-ons, so the add-ons were spent; the next settable load is
+  the next pin, 16.25 kg. He loaded 16.25 at the machine, so nothing wrong was lifted. **This is
+  worse than the 2026-12-19 retired-machine and 2026-12-21 fused-ramp defects, because an unsettable
+  load does not fail** — it reads as an ordinary small step, he loads the nearest thing to it, and
+  the series records a load nobody chose.
+- **The identical defect was sitting in the Pallof slot, in the prose as well as the code.** *"Then
+  take 13.125 kg"* has stood on [[Training plan]], in the slot note and in the row notes since
+  2026-12-17. 12.5 kg per side is likewise pin 11.25 plus both add-ons, and 12.5 is not itself a pin,
+  so **13.125 cannot be loaded at all** — the real step is a whole pin at **13.75 kg, +10 % rather
+  than +5 %**. It would have been loaded the session the slot finally closed its range.
+- **Fixed structurally rather than per figure.** `increment_kg` is the smallest step a machine
+  *offers*; it does not say that step is available from every position. The three cable slots now
+  carry a `load_grid` (pin start, pin step, add-on weights) and `next_settable_load()` returns the
+  smallest settable load above the current one, naming the percentage when the step is a whole pin.
+  Verified before writing: candidate JSON built in memory and asserted to add exactly three keys and
+  change nothing else, every load ever logged on these towers checked to sit on the declared grid,
+  and no-grid machines confirmed unchanged against the Latzug and hip thrust.
+- **A figure published in the session recap was wrong and the tool caught it — 17.5 kg, where the
+  answer is 16.875.** The reasoning that had just found the defect then over-applied it: 16.25 *is* a
+  bare pin, so the add-ons are not spent there and the next load is pin plus one add-on. Running the
+  tool is what separated the two.
+
+**A stale open item cost a wrong prescription, and that is the process lesson.** The session guide
+prescribed an LT1 step test **that had already run on 2026-12-23**; Keven caught it mid-session. The
+answer (130 bpm at 7.0 km/h, an 11 % pace improvement at the aerobic threshold) had been on the plan
+page since the 23rd, twenty sections above an open item still reading *"OPEN, and it is now the
+oldest unanswered measurement question in the plan"*. **An item is not closed until its own entry
+says so** — the open-items list sits at the end of a 2700-line page, so a stale entry there is the
+most authoritative-looking wrong thing in the file. Close items in the write-up that answers them,
+in the same pass, exactly as a mirror edit must follow a retirement.
+
+Results and decisions:
+
+- **The Latzug's written prediction came true and changed the protocol.** 11 reps at 60 kg on fresh
+  lats against the pre-session *"clearing 10 means the fade was the opener"* — so 2026-12-21's steep
+  9 → 6 was the failed 65 kg opener and no ceiling question arises. First session giving three
+  measurements at one load on this slot (11/8/6, all at failure). **But taking set 1 to failure makes
+  double progression unclosable**, since sets 2-3 can then never reach the 10 top. Put to him as a
+  real choice; **his call: sets 1-2 stop at the range top, set 3 is the AMRAP, like every other
+  slot.** Cost stated and accepted — sets 1-2 become floors again. Side finding: **65 kg is a
+  legitimate future load**, since 8 reps to failure on fresh muscles sits inside the 6-10 range.
+- **The face pull's rep count is now the suspect part, not its load.** A second step (+8.3 %) was
+  absorbed with **zero** rep cost: 15 at failure, exactly as at 15.0 kg. That is the control-limit
+  signature, but the likelier reading is that **15 is the top of the prescribed range** — two
+  different loads failing at precisely rep 16 is a coincidence where a count anchored to the
+  instructed target is not. So that 15 is probably a floor wearing a `failure` stop, the slot's old
+  blind spot recurring after it was thought fixed. **Fix is the instruction: next session the AMRAP
+  set is issued without naming 15 at all.**
+- **Hip thrust (8/8/6) and cable curl (12/10) reproduced their previous session exactly, and neither
+  is called a ceiling.** Two identical sessions are consistent with a ceiling *and* with a load that
+  has not moved yet. That is the inference made about the chest press on 2026-12-15, reproduced
+  2026-12-19 and upgraded to "tested", then falsified 2026-12-23 at an unchanged 47 kg. **A
+  recurrence confirms the measurement, not the explanation of it.** Both hold; holding runs the test.
+- **The shoulder press went up 25 % instead of 20 %, and it landed correctly.** He could not find the
+  2 kg plates and used 2.5 kg per side, so 25 kg rather than the prescribed 24. An availability fact
+  about loose plates, **not** a correction to the machine — `increment_kg` stays 4.0. The step cost
+  three reps on the AMRAP (8/6/6 against 8/8/9 at 20 kg), which is an increment landing where one
+  should. Set 2's failure at 6 is the session's real measurement on this slot.
+- **The Pallof's numbers are identical to 2026-12-21 and the session is better.** On the 21st set 2
+  lost the position at rep 13 and ran to the prescribed 15 anyway, because the criterion had been
+  issued for set 3 only; today it was live from set 1, so a 15 is 15 clean reps. Twelve clean plus
+  three compensated against fifteen clean — the 2026-12-21 prescription error corrected, and the case
+  for pre-set criteria over post-hoc questions.
+- **Leg curl 20/20/16 against 20/20/14**, two reps better on the only measuring set. Four short of
+  closing, after which the only move is the +25 % jump — the range extension is a one-time lever and
+  is spent.
+
+Closed: the LT1 retest (answered 2026-12-23), the Latzug's fresh-muscle question, the Latzug set-1
+protocol, and **the Gym 80 Latzug's thigh-pad scale — there is none.** That last one was asked once
+at the machine and recorded as a property of the station rather than carried as a gap, unlike the
+MTS's stepless leg pad, which was asked three times and then retired unanswered with its machine.
+The consequence stands: the pad setting is not reproducible, so the 60 kg baseline rests on grip and
+load alone.
+
+**Session length 65 min, `reported`** (16:27-17:32, message-bounded, not clocked). Start is his own
+*"legen los mit der shoulder press"*, **not** the session's first message at 16:13, which asked for
+the guide while he was still travelling. The 25 min of cardio is **deliberately excluded** — it is a
+Yuvomi record and would put the same minutes in two series. `Strength training` now has a planning
+band for the first time: **54-90 min, median 66, n=4**, with the two B sessions at the extremes;
+2026-12-17's 90 min carried one-off orientation cost (new machine from photographs, ramped from zero,
+two stacks re-measured, two machines occupied), so today's 65 is the better B reference.
+
+No Yuvomi write: no training task exists on the board and none was due. No food or drink rows — he
+reported none and was asked.
