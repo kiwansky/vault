@@ -48,6 +48,34 @@
     "fiber_g": "g"
   },
   "foods": {
+    "popp veganer ei frei salat": {
+      "name": "Popp Veganer Ei-frei-Salat (Brotaufstrich, 150 g Becher)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "ei frei salat",
+        "ei-frei-salat",
+        "eifrei salat",
+        "popp ei frei salat",
+        "mr popps ei frei salat",
+        "veganer ei frei salat",
+        "walter popps eifrei salat"
+      ],
+      "typical_serving": "150 g resealable tub (Popp Feinkost magazine announcement: all three vegan spreads ship in 150 g Becher). NO unit is declared - it is a spreadable salad, so the amount is always a spread thickness and never a piece. ~20 g PER ROLL HALF is the standing stand-in, CHOSEN BY HIM FROM OFFERED OPTIONS on 2026-12-26 (~15 / ~20 / ~30 g per half), not weighed and not volunteered: it is his figure so it need not be re-asked, but it is still not a measurement, so A ROW CONTAINING IT CAN NEVER BEAT `estimated`. Band across a two-half serving: 30-60 g = 88-176 kcal and 8.6-17.1 g fat, i.e. +-30 % on this component's energy. It is thicker than the 15 g anchored for Bresso and miree because a salad-style spread is applied in a layer rather than smeared - do not carry the cream-cheese figure across.",
+      "energy_kcal": 293,
+      "fat_g": 28.5,
+      "saturated_fat_g": 2.1,
+      "carbs_g": 7.6,
+      "sugar_g": 3.6,
+      "protein_g": 0.8,
+      "salt_g": 1.4,
+      "fiber_g": 1.1,
+      "source": "Open Food Facts EAN 4045800230680, read 2026-12-26, which mynetfair's GS1 pool entry confirms is the 150 g retail Becher ('Brotaufstrich Ei-Frei-Salat, vegan, 150 Gramm', Popp Feinkost GmbH, Carl-Benz-Strasse 3, 24568 Kaltenkirchen): per 100 g 1206 kJ / 293 kcal, 28.5 g fat of which 2.1 g saturated, 7.6 g carbohydrate of which 3.6 g sugar, 1.1 g fibre, 0.8 g protein. INTERNALLY CONSISTENT: 28.5 x 9 + 0.8 x 4 + 7.6 x 4 + 1.1 x 2 = 292.3 against a declared 293, the usual sub-one-per-cent gap where a maker derives kcal from kJ. THE SALT CELL OF THAT RECORD WAS REJECTED AND REPLACED: it reads 0.0575 g per 100 g (sodium 0.023 g), which is impossible for a product whose ingredient list names Speisesalz twice, Kala Namak Schwarzsalz and Natriumacetate - a contributor sodium/salt confusion. 1.4 g is taken from two independent sources agreeing to the decimal: codecheck.info's entry for 'Walter Popps Eifrei Salat' (FSA data: 28.8 g fat, 2.1 g saturated, 4.1 g sugar, 1.4 g salt) and the Servicebund foodservice spec for POPP article 230802 (293 kcal, 28 g fat, 2.1 g saturated, 8.2 g carbohydrate, 4.1 g sugar, 1.1 g protein, 1.4 g salt). THOSE TWO ALSO READ SUGAR AT 4.1 g AND PROTEIN AT 1.1 g against the record's 3.6 and 0.8 - the stored columns keep the exact-EAN record for everything but salt, and the 0.5 g sugar / 0.3 g protein spread is noise at any spread thickness. The maker's own site publishes no nutrition table for the product (popp-feinkost.de product pages carry copy only, checked 2026-12-26), and both rewe.de and knuspr.de render their tables client-side. Ingredients (OFF, same EAN): Veganer Ei-Ersatz auf Basis von Rapsoel und Kichererbsenerzeugnis 50 % (Wasser, Rapsoel 7,5 %, Kichererbsenmehl 2,4 %, Verdickungsmittel Carrageen/Xanthan/Konjak, modifizierte Staerke, Branntweinessig, Staerke, Speisesalz, faerbendes Karottenkonzentrat, Natriumacetate, Kichererbsenprotein 0,2 %, Paprikaextrakt), Rapsoel, Wasser, Zucker, Schnittlauch, Gewuerze, Kala Namak Schwarzsalz, Speisesalz, SENFSAAT, Staerke, Weizenstaerke, Branntweinessig, Natriumacetate, Dextrose, Guarkernmehl, Xanthan, Johannisbrotkernmehl, Kaliumsorbat, Natriumbenzoat, faerbendes Karottenkonzentrat, Aroma. Allergen: Senf.",
+      "note": "VEGAN AS A FINDING, NOT A DEFAULT: the record carries the European Vegetarian Union Vegan label and the whole point of the product is that the egg is replaced by a rapeseed-oil-and-chickpea base - there is no egg, no dairy and no gelatine in the list. IT IS A FAT ROW, NOT A PROTEIN ROW: 0.8 g protein per 100 g means a 20 g spread carries 0.16 g, i.e. nothing the series can use, while the same 20 g carries 5.7 g of fat and 59 kcal. The saturated share is LOW for a spread of this energy (2.1 g of 28.5 g fat, a 0.07 ratio) because it is built on rapeseed oil rather than a coconut or palm fat - unlike the Billie Green Baguette-Style salami on the same roll, which is 8.7 g saturated out of 10. SUGAR IS ADDED, NOT INTRINSIC: Zucker is named in its own right and there is no fruit or milk in the list, so the whole 3.6 g per 100 g is free sugar - about 1.4 g on a two-half serving, which is immaterial against the WHO 25 g/day guideline but must not be read as intrinsic. DO NOT SUBSTITUTE THE SIBLINGS launched beside it in the same 150 g format - the vegan Tomate-No-zzarella and Budapester spreads sit on neighbouring EANs (4045800230666, 4045800230673, 4045800230697) with their own figures, and Popp's separate 'Vegan Ei+Bacon-frei-Salat' (4045800230932, also 150 g) is a different product again. THE FOODSERVICE TUB IS A DIFFERENT FORMULATION, not just a bigger pack: its ingredient list leads with Wasser and Rapsoel 28 % rather than a 50 % Ei-Ersatz base and names no preservatives, so its figures corroborate this one only loosely - see the source field."
+    },
     "cinnamood speculas roll": {
       "name": "CINNAMOOD Speculas Roll (Most Wanted, vegan) - class proxy",
       "basis": "100 g",
