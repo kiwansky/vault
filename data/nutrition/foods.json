@@ -1336,6 +1336,7 @@
         "rahmsauce",
         "rahmsosse",
         "sahnesauce",
+        "sahnesosse",
         "graeddsas",
         "cream gravy"
       ],
@@ -1966,8 +1967,6 @@
         "schlagsahne",
         "rahm",
         "schlagobers",
-        "sahnesosse",
-        "sahnesauce",
         "cream"
       ],
       "typical_serving": "A restaurant cream-sauce portion runs ~120-150 ml; 125 ml assumed for one pasta plate. A standard German retail cup is 200 ml.",
@@ -1980,7 +1979,7 @@
       "salt_g": 0.1,
       "fiber_g": 0.0,
       "source": "Converging German 30 % Schlagsahne labels via Open Food Facts, checked 2026-12-13 (codes 20039547, 4311501490426, 4335619327542, 4061462357626, 4061458032452): 30 g fat, 2.3-2.5 g protein, 3.2 g carbohydrate entirely lactose, 19.7-22 g saturated fat, ~0.1 g salt. Saturated fat 20.7 g is code 4311501490426, the midpoint of that 19.7-22 spread. Energy 290 kcal is the Atwater sum of those macros and agrees with Fddb's 288 kcal for 30 % Schlagsahne.",
-      "note": "Fddb's 'Hofgut, Schlagsahne, 30% Fett' entry was REJECTED rather than averaged in: it declares 3.2 g fibre and 0 g sugar against 3.2 g carbohydrate, which is impossible for cream and identifies the row as a transcription error (the carbohydrate figure duplicated into the fibre cell) rather than a reformulation. Cream has no fibre, and its whole carbohydrate is lactose - milk sugar, NOT free sugar, so it is outside what WHO's free-sugar guideline addresses. Cooking cream (Kochsahne, 15 % fat) is a different food at roughly half the fat and energy: do not substitute this row for it."
+      "note": "Fddb's 'Hofgut, Schlagsahne, 30% Fett' entry was REJECTED rather than averaged in: it declares 3.2 g fibre and 0 g sugar against 3.2 g carbohydrate, which is impossible for cream and identifies the row as a transcription error (the carbohydrate figure duplicated into the fibre cell) rather than a reformulation. Cream has no fibre, and its whole carbohydrate is lactose - milk sugar, NOT free sugar, so it is outside what WHO's free-sugar guideline addresses. Cooking cream (Kochsahne, 15 % fat) is a different food at roughly half the fat and energy: do not substitute this row for it. THE SAUCE ALIASES WERE REMOVED FROM THIS ENTRY ON 2026-12-26 AND MOVED TO 'cream sauce', WHERE THEY BELONG: it carried \"sahnesauce\" and \"sahnesosse\" while 'cream sauce' also claimed \"sahnesauce\", so the word resolved by FILE ORDER alone - to the 75 kcal canteen sauce, silently, with the 290 kcal whipping cream sitting a factor of 3.9 away and nothing in any output marking which entry a lookup had hit. The resolution happened to be the right one, which is exactly why it survived: a report of \"Pasta in Sahnesauce\" computed correctly on 2026-12-26 by luck rather than by design. A sauce word has no business on a cream product; reach for this entry by \"sahne\", \"schlagsahne\" or \"rahm\" and for the finished sauce by its own name."
     },
     "miree meerrettich": {
       "name": "miree mit frischem Meerrettich (Frischkäsezubereitung, Doppelrahmstufe, 150 g)",
@@ -2566,6 +2565,58 @@
       "fiber_g": 2.6,
       "source": "Manufacturer declaration as transcribed by Open Food Facts, barcode 4260556632490 ('This is Food Vegan Vanilla 500 ml'), read 2026-12-18 via the v2 API: per 100 ml 418 kJ / 100 kcal, fat 5.6 g of which 0.46 g saturated, carbohydrate 5.8 g of which 0.3 g sugar, fibre 2.6 g, protein 5.6 g, salt 0.2555 g. Corroborated by yfood's own product page (yfood.com/products/drink-vegan-vanilla), which states per 500 ml bottle 28 g protein, 28 g fat, 29 g carbohydrate and 13 g fibre - exactly 5.6 / 5.6 / 5.8 / 2.6 per 100 ml - and by the Amazon.de listing title 'mit 28 g Protein'.",
       "note": "Soy-protein based, declared vegan on the pack. BEWARE A SECOND SET OF FIGURES: retailer olial.de lists 100 kcal, 4.8 g fat, 8.1 g carbs, 5.3 g protein and 0.21 g salt per 100 ml for the same name - a different (likely older) formulation. The three sources above agree with each other, so they are what this entry uses; if a bottle's front badge says anything other than 28 g protein, read the bottle instead of reusing this row. Flavours across the yfood line differ - these figures are Vegan Vanilla only. HYDRATION: logged under the registry's 'shake' factor of 1.0, same conservative plant-base reasoning as his pea-protein shakes, even though 500 kcal in 500 ml is exactly the energy density that dairy's measured 1.50 is attributed to."
+    },
+    "tortilla chips": {
+      "name": "Tortilla / nacho chips, plain salted (German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": null,
+      "aliases": [
+        "tortilla chips",
+        "tortillachips",
+        "nachochips",
+        "nacho chips",
+        "maischips",
+        "corn chips"
+      ],
+      "typical_serving": "Retail bags are 125-200 g. A CINEMA 'grosse Portion' is the size class that matters and it is NOT a bag: the chips share of a large German multiplex nacho portion is read as 110-180 g, midpoint 150 g - derived in the source field from the only operator-anchored totals that exist. 150 g = 713 kcal and 10.0 g protein. ALWAYS resolve the chips mass before computing; it multiplies the whole row.",
+      "energy_kcal": 475,
+      "fat_g": 21.5,
+      "saturated_fat_g": 2.1,
+      "carbs_g": 60.0,
+      "sugar_g": 2.0,
+      "protein_g": 6.7,
+      "salt_g": 1.4,
+      "fiber_g": 4.5,
+      "source": "Median of 237 German tortilla/nacho chip labels from Open Food Facts (categories de:nachos = de:tortilla-chips = en:corn-chips, all three tags returning the same 345-member class; country Germany), pulled 2026-12-26 across three pages. Cleaned before medianing: names matching dip/sauce/salsa/guacamole/sour/mix/popcorn/sweet were excluded as composites rather than chips, then 9 of 246 members were dropped on physical consistency (energy outside a 400-560 kcal window, saturated > total fat, salt > 5 g, or a 4/4/9+2 reconstruction more than 15 % from the declared energy). Class spread across the cleaned 237: 408-553 kcal, 8.9-35.7 g fat, 0.9-16.1 g saturated, 39-76 g carbohydrate, 3.2-33 g protein, 0-4 g salt. Fibre is declared by only 146 of the 237 and saturated fat by 234, so those two columns rest on part of the class. THE MEDIAN SET ITSELF PASSES THE CONSISTENCY TEST: 21.5 x 9 + 6.7 x 4 + 60.0 x 4 + 4.5 x 2 = 469.2 kcal against a median energy of 475, i.e. 1.2 % apart, so the four columns describe one coherent food rather than four stacked numbers. Portion anchor for a cinema portion: fddb 'Nachos, gross, Kino CinemaxX, Salsa und Kaese Dip' gives 320 g at 232 kcal/100 g = 742 kcal and 9.9 g protein, fddb 'CinemaxX Nachos gross mit 2x Kaesedip' 320 g at 234 = 749 kcal and 11.5 g protein, and fatsecret/fitatu 'Cinemaxx Nachos gross mit 2x Kaese-Dip' 375 g at 266 = 998 kcal and 12.8 g protein - all third-party estimates, CinemaxX publishes no nutrition. Those totals are chips PLUS dips; subtracting 2 dips at 75-85 g each leaves the 110-180 g chips band in typical_serving.",
+      "note": "A CLASS PROXY, to be replaced the moment a bag or an operator is named. THE BARE WORD 'nachos' IS DELIBERATELY NOT AN ALIAS HERE, and that is the whole trap this entry has to avoid: at a German cinema or restaurant 'Nachos' names a COMPOSITE - chips plus one or more dips, sold that way by the operator (Kinopolis lists 'Nachos mit 2 Saucen', IMAX Karlsruhe sells 'Nachos S', Jaroon's American Diner inside the Filmpalast am ZKM serves 'Tortilla-Chips mit Salsa, Guacamole, Kaesesosse und Sourcream') - while this entry is the CHIPS ALONE. A report of 'Nachos' must therefore be resolved into chips mass plus dips before it is computed, never routed straight here. THE THIRD-PARTY CINEMA TOTALS ARE INTERNALLY LIGHT AND THE DISAGREEMENT IS NOT RESOLVED: a plate at 232 kcal/100 g cannot be mostly tortilla chips, which are 475 on their own, so either the chips share is small (~110 g in 320 g, the rest a watery salsa) or those estimates understate the plate. They are the only operator-anchored figures available, so they set the band rather than the number. VEGETARIAN TRUE, VEGAN NULL: plain salted corn chips are maize, oil and salt, but the cleaned class still contains cheese- and sour-cream-flavoured lines, so veganness is a per-product question this median cannot answer. SATURATED FAT IS LOW FOR THE ENERGY (2.1 g of 21.5 g fat) because the class is fried in sunflower or rapeseed oil, unlike a palm-fried snack - do not carry this ratio to other crisps. PROTEIN IS THE COLUMN A ROW FROM THIS ENTRY ACTUALLY CARRIES, at ~6.7 g/100 g, and the chips mass is the only term that moves it: the 110-180 g band spans 7.3-12.0 g."
+    },
+    "pepsi original": {
+      "name": "Pepsi Original (Germany, sugar-and-sweetener recipe)",
+      "basis": "100 ml",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "pepsi",
+        "pepsi cola",
+        "pepsi original",
+        "pepsi das original"
+      ],
+      "typical_serving": "0.33 l can = 92 kcal / 23.1 g sugar. 0.5 l bottle = 140 / 35. A CINEMA '1 Liter' cup is the operator's SIZE NAME, not a measured volume - ice displaces a quarter to a third of it, so 1000 ml declared is 650-1000 ml of liquid and the row is a ceiling until he says whether there was ice. At 1000 ml: 280 kcal / 70 g sugar.",
+      "energy_kcal": 28,
+      "fat_g": 0.0,
+      "saturated_fat_g": 0.0,
+      "carbs_g": 7.0,
+      "sugar_g": 7.0,
+      "protein_g": 0.0,
+      "salt_g": 0.01,
+      "fiber_g": 0.0,
+      "source": "Manufacturer declaration, pepsi.de/produkte/pepsi-das-original, nutrition table read off the live page 2026-12-26: per 100 ml 119 kJ / 28 kcal, 0 g fat of which 0 g saturated, 7.0 g carbohydrate of which 7.0 g sugar, 0 g protein, < 0.01 g salt. TWO INTERNAL CHECKS PASS: 7.0 g carbohydrate x 4 = 28 kcal exactly, and the page's own 250 ml column (299 kJ / 70 kcal, 18 g carbohydrate, 17 g sugar, 0.01 g salt) divides back to the per-100-ml figures, so the two expressions of one declaration cross-check each other. Corroborated at 7 g sugar/100 ml by zuckerhaltig.de citing the same Pepsi Deutschland page. Salt is declared '< 0.01 g' and is stored as 0.01, the ceiling of that declaration, rather than 0.",
+      "note": "THREE LIVE GERMAN RECIPES, NOT THREE BAD RECORDS - this is a reformulation in progress and the label on the actual pack is what decides. German Pepsi is now sweetened with sugar AND sweeteners: the maker's current figure is 28 kcal / 7.0 g sugar (this entry), a newer 1.5 l pack declares only 18 kcal / 4.6 g, and older bottles carried 43 kcal / 10.7 g (Open Food Facts 4060800148926 and 4060800151360 still do). Open Food Facts therefore returns all three clusters for 'Pepsi' at once and NONE of them is a transcription error; a session that picks one by whichever record it hits first is wrong by up to a factor of 2.4 on energy and sugar. Over a litre the three read 180, 280 and 430 kcal and 46, 70 and 107 g of sugar. NEVER SUBSTITUTE Pepsi Max, Pepsi Zero or Pepsi light, all under 1 kcal and 0 g sugar per 100 ml - in German these are always named explicitly, so a bare 'Pepsi' or 'Pepsi Cola' is the sugared original, but that is an inference from his wording rather than a statement and one word settles it. A CINEMA OR RESTAURANT DISPENSER IS A FOURTH CASE this entry does not describe: postmix syrup is a foodservice article with its own recipe and dilution, nobody publishes it, and the cup is served over ice. ALL OF THE CARBOHYDRATE IS FREE SUGAR, which is what WHO's < 10 % of energy guideline addresses - the whole guideline on a 2500 kcal day is ~62 g, i.e. less than a litre of this. Counts 1:1 for hydration (registry key 'softdrink', measured by Maughan 2016), so a Pepsi is both a nutrition row and a fluid row and neither is a double count. NOT the 'coca-cola original taste' entry (42 kcal, 10.6 g sugar) - a third more energy and sugar per 100 ml; resolve which cola before computing."
     }
   },
   "recipes": {
