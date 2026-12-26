@@ -2,7 +2,7 @@
 title: Bouldering
 type: concept
 created: 2026-12-08
-updated: 2026-12-25
+updated: 2026-12-26
 tags: [fitness, training-history, bouldering, friends]
 confidence: medium
 ---
@@ -107,10 +107,16 @@ they are worth either asking once or dropping as a set rather than carrying fore
 
 - Why did he stop? `[since: 2026-12-08]` Gym instead of bouldering, bouldering stopped and gym
   filled the gap, or something about the hall or the partner — the vault has the fact and none of
-  the cause.
-- Is it stopped or paused? `[since: 2026-12-08]` This bears on whether it is worth planning around
-  at all: 3×/week climbing on top of 3×/week lifting would be a recovery problem, and climbing as an
-  occasional return would not.
+  the cause. **Sharper since 12-26, not answered:** a pause rather than an ending means the cause is
+  something that could reverse, so the question is now what would bring him back rather than what
+  drove him away.
+- ~~Is it stopped or paused?~~ `[since: 2026-12-08]` **Answered 2026-12-26: paused — it can come
+  back.** Chosen over "ended" and "depends on the gym" when the three were put to him. **The
+  planning consequence is live, which is why this was the one worth asking:** bouldering is not a
+  closed chapter to be written up in the past tense, so the recovery problem the question named is
+  real rather than hypothetical — 3x/week climbing on top of the current 3x/week lifting does not
+  fit, and a return would have to displace sessions rather than be added to them. Nothing is planned
+  around it yet; it is a standing constraint on the plan, not an item for it.
 - What grades, and how hard were the sessions really? `[since: 2026-12-08]` Three times a week of
   easy social climbing and of projecting near limit are different training histories, and the
   push/pull reading above is stronger the harder the sessions were.

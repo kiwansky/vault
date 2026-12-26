@@ -96,7 +96,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Ski trip March 2027]] — 4 nights with Jonas and Kaedy, early March 2027. Budget works; the
   Walliserhof-class spa costs 30–120 € pp more than the ceiling. Nothing booked.
 - [[Reaching 62 F]] — Keven's band: instrumental post-rock four-piece; he plays bass and bass
-  synth.
+  synth. A GbR, active since 2014, three releases, ~40 shows up to 2024 including Das Fest's main
+  stage; recording again as of December 2026. Named after the exoplanet Kepler-62f.
 - [[Activity duration tracking]] — how long chores, walks and errands actually take, so a day can
   be planned against evidence. Yuvomi has no duration field for a task, so the series lives in
   `data/chores/`; the registry exists because board titles are not stable keys.

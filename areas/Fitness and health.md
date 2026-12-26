@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-25
+updated: 2026-12-26
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -487,9 +487,14 @@ beverage target with the food contribution already subtracted.
 
 ## Open questions
 
-- Is the quit-smoking anniversary something he wants noted, or left alone? `[since: 2026-12-04]`
-  (He answered the 2026-12-04 journal prompt about the cessation willingly, so asking is evidently
-  not unwelcome — but whether he wants the dated milestones surfaced is still unconfirmed.)
+- ~~Is the quit-smoking anniversary something he wants noted, or left alone?~~ `[since: 2026-12-04]`
+  **Answered 2026-12-26: left alone. No milestones.** He chose that over monthly marks and over
+  round marks only. **This is a standing instruction, not a closed data gap, so it binds future
+  sessions:** the cessation date stays on record as a health fact and feeds the threshold caveat
+  below, but no brief, review, journal scaffold or page may surface a dated milestone from it —
+  not at six months, not at a year. The 2026-12-04 framing was that asking was "evidently not
+  unwelcome"; that was right, and the answer is still no, which is why it must not be re-asked as
+  the dates approach.
 - ~~**Does the gym "Fit In" deserve a page?**~~ `[since: 2026-12-06]` **Answered 2026-12-25 — it
   does, and it has one: [[Fit-in Daimlerstrasse]].** He gave the street (Daimlerstrasse, Karlsruhe)
   and asked for the opening hours to be looked up, which was enough to anchor the rest. The worry

@@ -7005,3 +7005,58 @@ whether the draft carried the bedroom/bathroom differential, since the mail has 
 
 Still unrecorded, and lower value now: what exactly the Bauträger asked to be tested. It lives in
 his mail client and would only matter in a dispute about completeness.
+
+## 2026-12-26 — question round: five vault items, four answered, and a band researched from its own site
+
+Asked as one form rather than serially, after he said "bereite mir eine weitere Fragerunde vor um
+offene Fragen aus dem Vault zu beantworten". Candidates were the `[since:]` items across the vault;
+**one was excluded because the system can read it** — whether the 2.0 sessions/week input on
+[[Expected results if the current training continues]] is stale is answerable from
+`data/training/sessions.csv`, so asking him would have spent his attention on a lookup — three
+complete weeks sit at 3/week (W50, W51, W52), not 2.0. Also deliberately not re-asked: the mug and
+glass volumes, which the 12-25 session concluded will not arrive by prompting.
+
+**Closed outright:**
+
+- **Rauchstopp milestones — left alone, no marks at all.** Chosen over monthly and over round marks.
+  Recorded on [[Fitness and health]] as a **standing instruction binding future sessions**, not as a
+  closed data gap: the cessation date stays as a health fact and keeps feeding the threshold caveat,
+  but nothing may surface a dated milestone from it, and it must not be re-asked as the dates come
+  round. Open since 12-04, the oldest item in the vault.
+- **Bouldering is PAUSED, not ended.** Closed on [[Bouldering]], open since 12-08. The planning
+  consequence is live rather than historical: a return would have to displace lifting sessions, not
+  stack on them. It also sharpens the sibling question — the cause is something reversible, so what
+  would bring him back is the useful form now.
+- **He is privately friends with all three bandmates.** Opened 12-25 as a group property with the
+  attribution deliberately unassigned across [[Benjamin Ashbrooks]], [[Rupert Benda]] and
+  [[Christian Zander]]; asked which, he answered all three, so each page now carries it as a fact
+  about that person. Closed one day after it was opened.
+
+**Answered by research, at his instruction** ("die Bandgeschichte kannst du auf reaching62f.com
+recherchieren"), read 2026-12-26 — note the site answers over **http only**, https does not resolve:
+
+- **[[Reaching 62 F]] rewritten.** It is a **GbR**, active **since 2014** (earliest gig 29.03.2014),
+  with **three releases** — *Inner Ocean* (2014), *Chronicles of a Dying Sun* (2018, a concept
+  album), *Exposure* (2019) — and roughly **40 shows to 2024**, peaking 2015–2019 and topping out at
+  **Das Fest's main stage, 21.07.2017**. Press in Die Rheinpfalz and musicinform. That closes "any
+  releases to date" with a number.
+- **The name is the exoplanet Kepler-62f**, stated on the band's own About page. The page had read
+  it as a temperature while explicitly flagging that as unconfirmed — the flag was right and the
+  guess was wrong.
+- **It does NOT close "how long the four have played together", and the page says so.** The site
+  gives the band's age, not the line-up's; the Impressum naming these four was last edited
+  2024-04-15, which is a floor. Narrowed on four pages, closed on none.
+- **The site is frozen at 2024-04-15** and still shows the April 2024 gig as upcoming, so it cannot
+  corroborate the 12-25 recording status and must not be read as contradicting it. Recorded as a
+  property of the source.
+- **Opened by the research:** the five-year gap between the 2019 and 2024 shows, which the site
+  records and explains nothing about.
+- Not ingested to `raw/` and given no `wiki/sources/` page — ingest is discuss-first, and this was
+  research feeding a project page with citations rather than a source capture. Offered to him.
+
+**Answered, and it made things worse rather than better:** the young-Gouda slice weight. He said
+"~2" slices are left where the audit predicted zero, which is a **hedged estimate, not a count**, so
+it settles nothing and was not treated as a measurement. Two readings now survive and they differ by
+a quarter on every Gouda figure — one pack of ~8 slices at ~22 g, or a second pack opened in the
+period leaving the declared 29 g intact. Recorded in the registry entry with the settling answer
+named: **one slice on the scale**, not another count.

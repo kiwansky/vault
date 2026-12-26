@@ -2,7 +2,7 @@
 title: Rupert Benda
 type: person
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-26
 tags: [people, music, band]
 confidence: medium
 ---
@@ -13,18 +13,22 @@ Plays **keys and synth** in Keven's band [[Reaching 62 F]] (Keven, 2026-12-06).
 
 - Named when Keven gave the band's line-up; nothing else about him is on record yet, and he has
   not appeared in the calendar under this name.
-- **Keven is privately friends with more than one of his bandmates** (Keven, 2026-12-25, asked about
-  all three at once). Which ones was not asked, so **this page must not claim it is him** — the fact
-  belongs to the group and sits identically on [[Benjamin Ashbrooks]] and [[Christian Zander]] until
-  one of the three is named. It does mean [[Reaching 62 F]] is a circle of friends rather than a
-  purely professional line-up.
+- **Keven is privately friends with him** (Keven, 2026-12-26). The day before, Keven had said only
+  that he is privately friends with *more than one* bandmate, so the fact sat on all three pages as a
+  group property with the attribution deliberately unassigned; asked which, he answered **all three**.
+  So this is now a fact about him rather than about the set, and [[Reaching 62 F]] is a circle of
+  friends in full rather than in part.
 
 ## Open questions
 
-- **Is *he* one of the bandmates Keven is privately friends with?** `[since: 2026-12-25]` The group
-  answer is known; the attribution is not. One name closes this on all three pages.
-- How long he and Keven have played together. `[since: 2026-12-06]` Asked 2026-12-25; the reply was
-  cut off mid-word and carried no year, so it stands open rather than answered.
+- ~~**Is *he* one of the bandmates Keven is privately friends with?**~~ `[since: 2026-12-25]`
+  **Answered 2026-12-26: yes — all three are.** Closed one day after it was opened; see Notes.
+- How long he and Keven have played together. `[since: 2026-12-06]` **Narrowed 2026-12-26, not closed.**
+  Asked on 12-25, but the reply came back cut off mid-word; asked again on 12-26, Keven pointed at the
+  band's own site instead of giving a year. [[Reaching 62 F]] has existed **since 2014** (earliest gig
+  29.03.2014) and its Impressum names all four together as of 2024-04-15, which is a floor rather than an
+  answer: no source speaks to line-up continuity across those twelve years, so how long *he* has been in
+  it is still his to say.
 
 ## See also
 
