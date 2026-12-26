@@ -7060,3 +7060,61 @@ it settles nothing and was not treated as a measurement. Two readings now surviv
 a quarter on every Gouda figure — one pack of ~8 slices at ~22 g, or a second pack opened in the
 period leaving the declared 29 g intact. Recorded in the registry entry with the settling answer
 named: **one slice on the scale**, not another count.
+
+## 2026-12-26 — the projection corrected: adherence closed, bodyweight flat, limiter moved
+
+He asked for [[Expected results if the current training continues]] to be corrected after this
+session reported its 2.0 sessions/week input as stale. **The correction is two-sided and is not the
+upgrade the stale input implied.**
+
+**First, my own figure from earlier in the session was sloppy and is superseded here.** I had said
+"2,0 vs 3,0"; `training.py report` prints **2.5** (W49=1, then W50/W51/W52 each at 3). The mean is
+dragged by the ramp-up week, so the number that matters for a projection is the **run** — three
+consecutive complete weeks at target — not the four-week average.
+
+**The page's own test was honoured rather than pre-empted.** It set the condition as *"if W52 and
+2027-W01 both close at 3"* with an explicit *"no silent edit to the assumption in the meantime"*.
+W52 holds three sessions with only 12-27 left to run, so that half can no longer fail; **2027-W01
+has not happened**, so the judgement stays open until 2027-01-03 and the page says so in the section
+itself. The edit is on his explicit request, which is what makes it not silent. The superseded
+2026-12-22 reasoning is kept **as a block quote with its false present-tense claims named**, rather
+than deleted.
+
+**The real finding was not adherence at all: bodyweight has gone flat.** Weekly averages over 21
+readings are 80.90 (W49), **82.20 / 82.07 / 82.22** — the three post-ramp weeks span **0.15 kg**.
+The entire printed `+0.44 kg/week` is the W49→W50 step of +1.30 kg, the water-and-glycogen jump the
+page itself predicted at two weeks. Strip it and nothing has moved. This is four weeks in, which is
+exactly the window the page nominated for bodyweight becoming readable, and **the answer is the
+opposite of the risk it flagged**: it warned about a settled rate above +0.3–0.4 kg/week meaning fat
+gain, and the settled rate is ~0.0.
+
+**Consequence for the projection, stated on the page: flat weight is maintenance, so there is no
+energy surplus**, and the 0.5–1 kg/month figure the 2–4 kg band rests on comes from novice studies
+that assume one. What survives is **recomposition**, better supported here than usual because
+2026-12-25 established his legs and pressing start untrained rather than detrained — but it is the
+slower route, so the band's **lower half (~2 kg)** is now the live reading. The band's endpoints were
+not moved; what moved is which variable decides where inside it he lands.
+
+**So the limiter has moved from adherence to intake**, and the two intake measures now disagree with
+each other less than they used to: protein closed **below, in, below** across W50–W52 (131 / 149 /
+125 g/day) rather than sitting at the floor, with the W52 dip driven by the holiday (106 g on 12-24,
+93 g on 12-25). The page's protein row for W51 had been written mid-week at n=4 and closed at n=7,
+which is why it read "at the low edge" and is in fact comfortably in band.
+
+**Three stale claims on the same page were corrected while in there**, since leaving them would have
+left it self-contradicting: the data-basis paragraph (6 sessions/114 sets/13 readings → 10/192/21),
+the "all three live measures sit below target" framing, and a falsification condition asserting the
+waist series makes fat gain "directly measurable" when that instrument has been deferred since
+12-25 and has never taken a reading. **Added one falsification condition**: bodyweight staying flat
+for another four to six weeks with protein in band and strength still climbing would make the band
+wrong at its top end — now the most likely way this page proves optimistic.
+
+**Promoted to the page's highest-value open question:** whether the protein shortfall is intake or
+reporting. 67 of 101 meals are soft. With adherence closed and weight flat, intake is what the
+projection turns on and it is the worst-measured of the three.
+
+**Also today:** he agreed to **weigh one Gouda slice** next time rather than count the pack, which is
+the settling answer for the declaration this session wrongly claimed to have corroborated. Recorded
+in the registry entry as a **pending measurement, not an open question** — not to be re-asked — with
+the two outcomes written out: near 29 g vindicates the declaration, near 22 g means every Gouda row
+since 12-17 overstates the cheese by about a quarter and they are worth amending as a batch.
