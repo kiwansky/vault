@@ -7118,3 +7118,47 @@ the settling answer for the declaration this session wrongly claimed to have cor
 in the registry entry as a **pending measurement, not an open question** — not to be re-asked — with
 the two outcomes written out: near 29 g vindicates the declaration, near 22 g means every Gouda row
 since 12-17 overstates the cheese by about a quarter and they are worth amending as a batch.
+
+
+---
+
+## 2026-12-26 — query: Bekanntenkreis round, four people pages and a retracted inference
+
+**Kind:** gap sweep, third round — the "cheap bundle" of people questions Keven picked after
+skipping the ski trip. Five put to him, all answered, and the cheap ones turned out not to be the
+harmless ones.
+
+- **[[Walther Hophan]]: works for the Zoll; Keven does not see him independently of
+  [[Daniela Hophan]].** The page had inferred from the 2026-12-09 birthday dinner that he is
+  "included in family evenings rather than merely attached to Daniela" — **retracted**, because the
+  direct answer is no. Presence at a family occasion is not evidence of contact on Keven's own
+  account. The observation is kept and the conclusion withdrawn in place, per the
+  don't-overwrite-contradictions rule. *Since when he and Daniela have been together* he does not
+  know; recorded as needing his mother rather than another prompt.
+- **[[Johannes Reus]]: a former neighbour, from the Kriegsstraße.** One sentence produced two
+  discoveries the round was not looking for — **Emma**, a person the vault had never recorded, and
+  **a former flat** it did not know about. The friendship outlasted the address (Trauzeuge, and the
+  route to [[Linus Biffar]]), which is the part "we were neighbours" could easily have meant
+  otherwise.
+- **The Kriegsstraße is corroborated by [[Reaching 62 F]]'s Impressum**, which registers the GbR on
+  that street — an independent attestation found while researching the band the day before. Held
+  deliberately short of the obvious over-read: **a registered address is not proof of which flat he
+  lived in**, and the Impressum's single-s "Kriegstraße" is a typo — 76133 is *Kriegsstraße*
+  (Innenstadt-West), while the single-s spelling resolves to Rheinstetten (OSM, checked today).
+  [[Household]] now records that Knielingen is not their first flat, dates unknown.
+- **[[Myriam Leyser]] and [[Julia Proest]] both come from the Karlsruhe circle of friends**, in
+  identical words on the same day, so Fabiola's two Trauzeuginnen are one group. Myri's contact is
+  **still regular**, which closes both halves of her question; Julia's has no date and he said so
+  outright. Her short form **"Myri"** is recorded because calendar matching is by name and would
+  have missed it. The circle's own start date is absent from the vault entirely and is now the
+  question standing behind three pages.
+- **Julia's authority was not re-asked**, deliberately: he could not name it offhand on 2026-12-06
+  and a repeat prompt for an unremembered fact is not a route to it.
+- **The band line-up question is retired as unanswerable by asking.** Put to him a second time, he
+  again pointed at reaching62f.com — the source that dates the band, not the line-up. Standing
+  figure: band since 2014, these four at least since the 2024 Impressum.
+
+**Method note worth keeping:** the two questions expected to be cheapest (a job, a "how do you know
+them") were the two that changed the vault's structure — one retracted an inference, the other added
+a person and an address. The expensive-looking ones returned redirects. Cost to answer is not a
+predictor of what an answer moves.

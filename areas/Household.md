@@ -14,6 +14,12 @@ vehicles, and the recurring chores that go with them.
 
 - Rented; the landlords are reachable and have granted written permission for work in the
   building before (see [[Cargo bike wall anchor]]).
+- **It is not their first flat together.** They previously lived in the **Kriegsstraße** in
+  Karlsruhe — mentioned in passing on 2026-12-26 while Keven was explaining how he knows
+  [[Johannes Reus]], who was a neighbour there. **Neither the dates nor the house number are
+  recorded**: the [[Reaching 62 F]] Impressum gives the band GbR's address on that street, which
+  corroborates it independently, but a partnership's registered address is not evidence of which
+  flat he lived in. The current flat is in **Knielingen**; the move between them is undated.
 - The building has an underground garage (**Tiefgarage**) in which they have their **own parking
   space**. The **e-cargo bike**, [[Gudrun]], lives there.
 - **Bob** is the building's caretaker (Hausmeister), owns tools and has offered help with mounting

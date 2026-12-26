@@ -12,8 +12,14 @@ Keven's band: an **instrumental post-rock** four-piece (Keven, 2026-12-06). He p
 bass synth**; he can also play piano.
 
 **It is a registered partnership, not an informal project.** The band's own Impressum names
-**Reaching 62 F GbR**, Karlsruhe, represented by all four members (reaching62f.com, read
-2026-12-26). That is a deliberate step a hobby band does not usually take — it is the legal shape
+**Reaching 62 F GbR** at **Kriegstraße 126, 76133 Karlsruhe**, represented by all four members
+(reaching62f.com, read 2026-12-26). That address turns out to matter beyond the band: **Keven and
+[[Fabiola Papke]] used to live in the Kriegsstraße**, which he mentioned separately the same day
+(see [[Johannes Reus]], a neighbour from those years). The postcode belongs to **Kriegsstraße** with
+a double s, so the Impressum's spelling is a typo, and the house number is the GbR's registered
+address rather than a confirmed former home.
+
+Registering a GbR is a deliberate step a hobby band does not usually take — it is the legal shape
 you adopt to invoice for gigs and handle releases.
 
 ## Line-up
@@ -122,8 +128,12 @@ unconfirmed. It was right to flag it — the temperature reading is wrong, and t
   and the frozen website cannot answer any of them.
 - **How long the *four* have played together.** `[since: 2026-12-06]` Narrowed, not closed, on
   2026-12-26: the band has existed since 2014 and the four are named together in a 2024 Impressum,
-  but no source speaks to line-up continuity across those twelve years. One sentence closes it on
-  four pages.
+  but no source speaks to line-up continuity across those twelve years. **Asked a third time on
+  2026-12-26 and he pointed at the website again** — which is the source that cannot answer it, so
+  the question has now been put to him twice and returned the same redirect. Treat it as
+  **effectively unanswerable from him by asking**: either accept "band since 2014, these four at
+  least since 2024" as the standing figure, or get it from a bandmate. Not to be re-raised in a
+  review.
 - ~~Any releases or recordings to date?~~ **Answered 2026-12-26 from the band's own site: three** —
   *Inner Ocean* (2014), *Chronicles of a Dying Sun* (2018), *Exposure* (2019). What is being
   recorded *now* is the part that remains open.

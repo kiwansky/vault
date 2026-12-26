@@ -2,7 +2,7 @@
 title: Julia Proest
 type: person
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-26
 tags: [friends, people, law, public-sector]
 confidence: high
 ---
@@ -23,10 +23,21 @@ in the calendar. One of Fabiola's **witnesses (Trauzeugin) at their wedding**.
 - The calendar's "Jule" entries are her. Before 2026-12-06 the vault held the party and nothing
   else, and the morning brief flagged the unknown name twice.
 
+- **She comes from Keven and Fabiola's circle of friends in Karlsruhe** (Keven, 2026-12-26), in the
+  same words he used for [[Myriam Leyser]] on the same day — so Fabiola's two Trauzeuginnen come
+  from one group rather than from separate parts of their life. **He could not give a date**, which
+  is recorded as the answer rather than chased: *"genaues Datum kann ich dir gerade nicht sagen"*.
+
 ## Open questions
 
-- Which authority or policy area she works in.
-- How Keven and Fabiola know her, and since when.
+- Which authority or policy area she works in. `[since: 2026-12-06]` Deliberately not re-asked on
+  2026-12-26 — he already could not name it offhand on 2026-12-06, and a second prompt for the same
+  unremembered fact is not how it will arrive.
+- ~~How Keven and Fabiola know her, and since when.~~ **Half answered 2026-12-26: the Karlsruhe
+  circle of friends, date unknown.** The *since when* survives as a question about the circle rather
+  than about her — it has no start date anywhere in the vault, and the same gap stands on
+  [[Myriam Leyser]] and now on [[Johannes Reus]], whose Kriegsstraße years may or may not be the
+  same period.
 
 ## See also
 
