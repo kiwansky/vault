@@ -23,12 +23,22 @@ One of **[[Fabiola Papke]]'s two witnesses (Trauzeuginnen)** at the [[Wedding]],
   Fabiola's two Trauzeuginnen come from one Karlsruhe group rather than from separate parts of their
   life.
 
+- **The regular contact has its first concrete instance**: Keven went to the Filmpalast with her on
+  the afternoon of 2026-12-26 to see the third Dune (journal `2026-12-26`). He said "wir" and named
+  nobody else, so whether [[Fabiola Papke]] was along is **not** recorded — the obvious reading is not
+  the stated one. It is the
+  first shared activity with her the vault records at all, hours after the contact was described as
+  regular — so the description is corroborated by an event rather than resting on his summary alone.
+  Cinema is also the first thing recorded about *what* they do together.
+
 ## Open questions
 
 - **Since when?** `[since: 2026-12-26]` He gave the circle but no date, as he also could not for
   Julia. The Karlsruhe circle has no start date anywhere in the vault.
 - Whether she has appeared in the calendar as "Myri" and been missed — now checkable, where before
-  the vault had no short form to match on.
+  the vault had no short form to match on. **Not answered by the 2026-12-26 cinema**: that plan
+  reached the vault from him in conversation and has no [[Yuvomi]] event at all, so the calendar is
+  still untested against the short form.
 
 ## See also
 
