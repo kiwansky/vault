@@ -490,13 +490,16 @@ beverage target with the food contribution already subtracted.
 - Is the quit-smoking anniversary something he wants noted, or left alone? `[since: 2026-12-04]`
   (He answered the 2026-12-04 journal prompt about the cessation willingly, so asking is evidently
   not unwelcome — but whether he wants the dated milestones surfaced is still unconfirmed.)
-- **Does the gym "Fit In" deserve a page?** `[since: 2026-12-06]` Surfaced by the first weekly
-  review and untouched since. It is named on this page, on [[Training plan]] and in two day files
-  but has no page of its own, so every mention is a dead name; against that, almost nothing about
-  it is actually known beyond "this is where he trains", and a page asserting little is worse than a
-  linked name. Either he says one sentence about it (opening hours, why that gym, what equipment it
-  is missing) and it earns a page, or this is dropped as a non-gap. The 2026-12-06 framing — "the
-  vault's first org page" — is itself stale: [[Schwarz Digits]] took that slot.
+- ~~**Does the gym "Fit In" deserve a page?**~~ `[since: 2026-12-06]` **Answered 2026-12-25 — it
+  does, and it has one: [[Fit-in Daimlerstrasse]].** He gave the street (Daimlerstrasse, Karlsruhe)
+  and asked for the opening hours to be looked up, which was enough to anchor the rest. The worry
+  that "a page asserting little is worse than a linked name" turned out to be unfounded for a
+  different reason than expected: the venue's **equipment is evidenced by 192 logged sets** in
+  `data/training/sessions.csv`, and its coarse pin steps (7 kg upper, 10 kg leg press) are already
+  load-bearing for the whole progression scheme. The operator spells it **"Fit-in"**, not "Fit In".
+
+The gym itself now has a page — [[Fit-in Daimlerstrasse]] — carrying the address, the operator's
+opening hours and the equipment inventory as the training log evidences it.
 
 Answered since, kept here only as a record of what closed: whether gym progress should be tracked
 in the vault at all (yes — tracking built 2026-12-04), whether a baseline was worth recording

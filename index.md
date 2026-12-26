@@ -51,6 +51,9 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Schwarz Digits]] — IT/digital division of the Schwarz Gruppe (Lidl, Kaufland); Keven's
   employer from January 2027, Bad Friedrichshall site, fully remote. STACKIT is its
   sovereign-cloud arm.
+- [[Fit-in Daimlerstrasse]] — the gym he trains at, Daimlerstrasse 1–5 in Karlsruhe. Opening hours,
+  and the equipment the training log actually evidences — including the coarse 7/10 kg pin steps
+  the whole progression scheme is built around.
 
 ## Concepts
 

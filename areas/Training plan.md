@@ -1626,6 +1626,8 @@ training B and reporting each machine as he goes.
 Supplied 2026-12-06:
 
 - **Gym: "Fit In"** (Karlsruhe). Machines seen so far are Hammer Strength, Gym 80 and cables.
+  **It has its own page since 2026-12-25: [[Fit-in Daimlerstrasse]]** — Daimlerstrasse 1–5, opening
+  hours, and the station list as the log actually evidences it. The operator spells it "Fit-in".
 - **No injuries, pain or limitations** at present — so exercise selection is unconstrained.
 
 Still not supplied, and not to be estimated:
@@ -2943,4 +2945,4 @@ plan for the lower half of published novice ranges.
 ## See also
 
 [[Fitness and health]] · [[Resistance training evidence for beginners]] ·
-[[Vegetarian nutrition for muscle gain]] · [[About Keven]]
+[[Vegetarian nutrition for muscle gain]] · [[Fit-in Daimlerstrasse]] · [[About Keven]]

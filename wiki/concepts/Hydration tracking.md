@@ -2,7 +2,7 @@
 title: Hydration tracking
 type: concept
 created: 2026-12-07
-updated: 2026-12-15
+updated: 2026-12-25
 tags: [hydration, nutrition, tracking, self-report, evidence]
 confidence: high
 ---
@@ -165,10 +165,16 @@ runs, which is backwards.
 
 ## Open questions
 
-- **His usual mug and glass sizes.** He said on 2026-12-07 he will measure and record them; until
-  then recurring drinks are logged as `guessed` with the assumption in the row note. This is the
-  one answer that removes most of the series' softness, so it stays open until the figures land
-  here. Other volumes he states directly, so they need no defaults.
+- **His usual mug and glass sizes.** `[since: 2026-12-07]` He said on 2026-12-07 he will measure
+  and record them; until then recurring drinks are logged as `guessed` with the assumption in the
+  row note. This is the one answer that removes most of the series' softness, so it stays open
+  until the figures land here. Other volumes he states directly, so they need no defaults.
+  **Chased 2026-12-25: still not measured** — eighteen days on, so this is not an oversight but a
+  task that keeps losing to everything else. The honest reading is that **asking again will not
+  produce it**; it needs a measuring jug in his hand, not another prompt. Two ways out if it stays
+  open: accept `guessed` permanently and say so wherever a hydration total is printed, or have him
+  measure once, next time he is in the kitchen with the jug already out. Not re-raised as a
+  question until then.
 - Does he want a hydration card on the `/vault` dashboard, or is the chat echo after each drink
   enough?
 - Whether a plant-milk BHI ever appears. The `shake` factor is held at 1.0 rather than borrowing
