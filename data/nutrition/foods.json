@@ -998,6 +998,58 @@
       "source": "Manufacturer declaration via Open Food Facts EAN 4099498000063 (70 g pack), read 2026-12-25: per 100 g 1083 kJ / 258 kcal, 10 g fat of which 8.7 g saturated, 8.5 g carbohydrate of which 3.4 g sugar, 3.0 g fibre, 32 g protein, 3.0 g salt. CORROBORATED column for column by three independent German retail listings the same day - rewe.de/shop/p/billie-green-vegane-salami-baguette-style-70g/8947946 (1.083 kJ / 258 kcal, 10 g fat, 8,7 g gesaettigte), flaschenpost.de (1083 kJ / 259 kcal, identical macros) and knuspr.de (1083 kJ / 258 kcal). INTERNALLY CONSISTENT: 10 x 9 + 32 x 4 + 8.5 x 4 + 3.0 x 2 (EU counts fibre at 2 kcal/g) = 258 kcal, exactly the declared figure. The FIBRE column rests on the Open Food Facts record alone - the retail listings omit it. billiegreen.de's own product page was fetched and carries no server-rendered nutrition table (unlike the sibling's page in 2026-12-12), so the maker's site could not be used directly. Ingredients (OFF, same EAN): Trinkwasser, 30 % Weizengluten, 10 % texturiertes Pflanzenprotein (Weizen-, Erbsenprotein), KOKOSFETT, Knoblauch, Zwiebel, faerbende Lebensmittel (Rettich-, Karotten-, karamellisiertes Karottenkonzentrat), Speisesalz, natuerliches Aroma, Zitronensaftkonzentrat, Weizenstaerke, Dextrose, Hefeextrakt, Gewuerze, Zitrusfaser, Reismehl, Buchenholzrauch; kann Spuren von Ei, Soja, Milch und Laktose enthalten. European Vegetarian Union VEGAN label on the record.",
       "note": "DO NOT SUBSTITUTE 'billie green vegane salami pfeffer', and the trap is that the column the series tracks is IDENTICAL: both declare 32 g protein per 100 g, so a protein-only reader sees no difference at all. The two separate on the fat: this one is built on KOKOSFETT and carries 8.7 g saturated fat per 100 g against the Pfeffer variant's 3.0 g on Rapsoel, i.e. nearly triple, and salt is 3.0 g against 1.2 g - so six slices here are 1.05 g of salt and 3.0 g of saturated fat where the sibling's six slices are 0.23 g and 0.58 g. The slice weights also differ (5.83 g vs 3.2 g). THE GENERIC ALIASES 'vegane salami' AND 'billie green salami' WERE DELETED FROM THE PFEFFER ENTRY in the same pass that registered this one: an alias resolver returns the first match in file order, so those bare words would have kept resolving to the Pfeffer figures - complete, plausible and silently wrong on saturated fat and salt. An ambiguous Billie Green salami name must now fail rather than pick. BILLA's Austrian listing warns that several variants of this product are in circulation, so re-read the pack's own table if the figures ever look off. VEGAN (EVU label); wheat-gluten based and emphatically not gluten-free."
     },
+    "billie green vegane salami chorizo style": {
+      "name": "Billie Green Vegane Salami Chorizo-Style (70 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "vegane salami chorizo style",
+        "salami chorizo style",
+        "chorizo style",
+        "vegane chorizo",
+        "billie green chorizo",
+        "chorizo"
+      ],
+      "typical_serving": "70 g pack. SLICE WEIGHT ~7 g, FROM A HEDGED COUNT AND NOT A MEASUREMENT: asked on 2026-12-27 how many slices the pack holds he answered '~10 Scheiben', which is an estimate rather than a count and therefore settles nothing on its own - 70 g / 10 = 7.0 g a slice, used for that day's row. TWO READINGS OF HIS ANSWER SURVIVE and nothing in the series distinguishes them: (a) ~10 is the PACK TOTAL, so a slice is 7.0 g and his 3 slices were 21 g; (b) ~10 is what REMAINED after he took those 3, so the pack held 13 and a slice is 5.4 g, making the 3 slices 16.2 g - about 1.4 g of protein and 12 kcal less. Band across 9-13 slices per pack: 5.4-7.8 g a slice. A COUNT OF A FULL UNOPENED PACK ends it; weighing one slice ends it outright. DO NOT carry the sibling counts: the Baguette-Style is 5.83 g a slice (12 per pack, his own count 2026-12-25) and the Pfeffer variant 3.2 g, so this product's calibre is its own question.",
+      "energy_kcal": 256,
+      "fat_g": 11.0,
+      "saturated_fat_g": 7.3,
+      "carbs_g": 7.5,
+      "sugar_g": 3.6,
+      "protein_g": 30.0,
+      "salt_g": 3.05,
+      "fiber_g": 3.3,
+      "source": "Manufacturer declaration, read 2026-12-27 off billie-green.com/de/produkte/vegane-salami-chorizo-style and corroborated COLUMN FOR COLUMN by four independent sources the same day: Open Food Facts EAN 4099498000162, rewe.de/shop/p/billie-green-salami-chorizo-style-vegan-70g/7625644, combi.de article 4505011789 and produkte.globus.de (same EAN) - per 100 g 1071 kJ / 256 kcal, 11.0 g fat of which 7.3 g saturated, 7.5 g carbohydrate of which 3.6 g sugar, 3.3 g fibre, 30.0 g protein, 3.1 g salt (OFF stores 3.05 from its sodium field, which is the same declaration). INTERNALLY CONSISTENT: 11.0 x 9 + 30.0 x 4 + 7.5 x 4 + 3.3 x 2 (EU counts fibre at 2 kcal/g) = 255.6 against a declared 256, i.e. within the kJ-rounding gap. Labels: European Vegetarian Union VEGAN on the OFF record; rewe.de additionally declares Laktosefrei, Vegan, Vegetarisch.",
+      "note": "TWO FORMULATIONS ARE IN CIRCULATION UNDER ONE EAN AND THE NUTRITION TABLE IS IDENTICAL ACROSS BOTH, so this is a note rather than a fork: the OFF record for 4099498000162 lists 37 % Weizengluten with 3 % texturiertes Pflanzenprotein (Weizen-, Erbsenprotein), while rewe.de, combi.de and globus.de all list 30 % WEIZENGLUTEN with 9 % texturiertes WEIZENPROTEIN. Every declared column agrees, so no figure depends on which pack he has - the same 'several variants in circulation' warning that sits on the Baguette-Style entry. DO NOT SUBSTITUTE THE SIBLINGS, and the trap is the usual one for this brand: protein is 30-32 g/100 g across all three cold cuts, so a protein-only reader sees no difference, while SALT and SATURATED FAT fork - this one and the Baguette-Style are built on KOKOSFETT (7.3 and 8.7 g saturated, 3.05 and 3.0 g salt) against the Pfeffer variant's rapeseed oil (3.0 g saturated, 1.2 g salt). The slice weights differ too: ~7 g here (hedged), 5.83 g Baguette-Style, 3.2 g Pfeffer. THE BARE ALIAS 'chorizo' IS DELIBERATE AND SAFE ONLY WHILE THIS IS THE ONLY CHORIZO IN THE REGISTRY: he is vegetarian so a pork chorizo will never be registered, but if a second vegan chorizo is ever added (Wheaty Veganer Aufschnitt Chorizo 80 g and Vemondo vegane Chorizo both exist in German retail and were the rejected candidates on 2026-12-27), delete 'chorizo' and 'vegane chorizo' from BOTH entries in the same pass - an ambiguous name must fail, not pick, and the display name would still fuzzy-match. VEGAN (EVU label), wheat-gluten based and emphatically not gluten-free; may contain traces of egg, soy, milk, lactose and mustard."
+    },
+    "alsan": {
+      "name": "Alsan Margarine (Alsan-S / Alsan-Bio, 80 % fat block)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "alsan",
+        "alsan s",
+        "alsan bio",
+        "vegane butter alsan"
+      ],
+      "typical_serving": "NO STANDING SERVING YET - he named the product on 2026-12-27 and gave no amount, so the frying quantity is still unanchored. For reference: a thin spread on a bread slice is ~5 g, generous ~10 g; pan-frying bread or an egg takes ~5-15 g, of which some stays in the pan. ASK THE AMOUNT, do not carry one.",
+      "energy_kcal": 720,
+      "fat_g": 80.0,
+      "saturated_fat_g": 40.0,
+      "carbs_g": 0.0,
+      "sugar_g": 0.0,
+      "protein_g": 0.0,
+      "salt_g": 0.1,
+      "fiber_g": 0.0,
+      "source": "Maker declarations for both 250 g blocks, read 2026-12-27. ALSAN-BIO: 720 kcal, 80 g fat of which 40 g saturated (26 g monounsaturated, 14 g polyunsaturated) - alsan.de, the REWE listing and Open Food Facts EAN 8594005790605 agree on energy and fat. Ingredients: Palmfett, Sonnenblumenoel, Kokosfett, Wasser, Emulgator Lecithine, Karottensaftkonzentrat, Zitronensaftkonzentrat, kalkgepresstes Zitronenoel. ALSAN-S: 2960 kJ / 720 kcal, 80 g fat of which 39-43 g saturated (43 g on the pack text quoted by issvernuenftig.de, 39 g on codecheck EAN 4002724000997 and ecoinform), 0 g protein, 0 g carbohydrate, 0.1 g salt. Ingredients: Rapsoel, Kokosfett, Palmfett, Wasser, Emulgatoren E471 + E472c, natuerliches Aroma, Citronensaeure, Tocopherylacetat. INTERNALLY CONSISTENT: 80 x 9 = 720, exactly the declared energy. THE SKU IS NOT RESOLVED - he said only 'Alsan' - and it does not need to be for the stored columns, which agree to within the saturated-fat rounding; the oils are ordered differently but the declarations are not.",
+      "note": "WHICH VARIANT IS UNRESOLVED and the entry is deliberately shared, because every stored column agrees: 720 kcal and 80 g fat in both, saturated fat 39-43 g, i.e. +-1.5 g per 100 g or about 0.15 g on a 10 g frying portion. Ask only if the saturated-fat column ever becomes the question. NOT THE 'margarine' CLASS ENTRY: that one is the 70 % German table-spread grade at 630 kcal and 20 g saturated fat, so using it for Alsan understates energy by 13 % and SATURATED FAT BY HALF - Alsan is palm- and coconut-based and is the fattiest spread in this registry after butter (717 kcal, 51 g saturated). The three entries are not interchangeable. THE CARBOHYDRATE, SUGAR AND PROTEIN CELLS OF THE OPEN FOOD FACTS BIO RECORD WERE REJECTED: it declares 0.5 g carbohydrate, 0.5 g sugar, 0.5 g protein and 0.4925 g salt, a 0.5 repeated across three unrelated columns, which is the duplicated-cell tell - and the 0.49 g salt contradicts the ingredient list, which names no Speisesalz at all in either variant. Alsan-S's own declaration of 0 g protein and 0 g carbohydrate is used instead, with 0.1 g salt from codecheck. IT DOES NOT MATTER FOR PROTEIN: any plausible amount contributes nil, so a row's protein figure is insensitive to both the variant and the quantity. Energy and saturated fat are the only columns it moves, and at 5-15 g those are 36-108 kcal and 2.0-6.0 g saturated - up to a third of the ~20 g day reference from a pan nobody measures. VEGAN: no milk component in either variant (alsan.de states this explicitly for Bio)."
+    },
     "billie green vegane salami pfeffer": {
       "name": "Billie Green Vegane Salami mit Pfeffer",
       "basis": "100 g",
