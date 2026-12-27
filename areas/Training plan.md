@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -2877,7 +2877,9 @@ plan for the lower half of published novice ranges.
 - **Identify the usual pushdown tower** `[since: 2026-12-05]` — the registry has said "tower not
   identified" since 2026-12-05, and 2026-12-15 used a second tower with different stack steps.
   Three sessions, three implements. Until the usual one is identified, pushdown loads only compare
-  within a session. **The oldest live item on this page, 17 days.**
+  within a session. **The oldest live item on this page** — raised with the registry on 2026-12-05
+  and unanswered since; read its age off that date rather than off a number written into the page
+  (this sentence said "17 days" from 2026-12-22 until 2026-12-27, when it had become 22).
 - **Workout B baseline** — CLOSED 2026-12-07. All seven slots have a machine, a setting and a
   logged load; `baseline_captured: true`. See Status above.
 - **Equipment registry** — CLOSED 2026-12-07, all fourteen rows filled with the measured increment

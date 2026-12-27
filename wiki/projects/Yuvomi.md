@@ -2,7 +2,7 @@
 title: Yuvomi
 type: project
 created: 2026-12-07
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [home-lab, orga, yuvomi, household, tasks, meal-planning, calendar, sqlcipher, traefik]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -279,9 +279,12 @@ The journal-heading problem therefore dissolved: nothing machine-shaped is appen
 day-file contract needs no fourth reserved heading.
 
 **State of the loop as of 2026-12-22, checked against the file and the API rather than inferred.**
-The dedup state file **exists** at `~/.hermes/state/yuvomi-journalled.json`, last written 2026-12-13
-when the weekly review backfilled completions 29–31; it holds nine completion ids (2, 3, 4, 5, 24,
-28, 29, 30, 31) and its own comment block records the keying convention and the UTC trap. Three
+The dedup state file **exists** at `~/.hermes/state/yuvomi-journalled.json` and its own comment block
+records the keying convention and the UTC trap. **Corrected 2026-12-27**, by comparing the page
+against the file rather than against the previous week's reading of it: this paragraph said "last
+written 2026-12-13 … nine completion ids (2, 3, 4, 5, 24, 28, 29, 30, 31)", and both halves are now
+false. It was **last written 2026-12-23 and holds thirteen ids** — 60, 61, 62 and 63 were appended
+that day by the tick-off direction, the half of the loop that survived the retirement below. Three
 places in the vault assert the opposite — `journal/2026-12-19.md`, `journal/2026-12-20.md` and the
 2026-12-20 review entry in `log.md` all state that no state file exists at all. **That claim is
 wrong and was never true**; the file predates all three by six days. Those are append-only records
@@ -334,8 +337,12 @@ state of that backlog rather than a defect to be repaired.
   pass will ever read ids 6–27 or 32–59; that backlog stops being a backlog and the paragraph above
   recording it is now its final state rather than a problem awaiting a fix. Two consequences worth
   holding on to:
-  - **`~/.hermes/state/yuvomi-journalled.json` has no consumer any more.** It is inert rather than
-    wrong, and deleting it is his call — not something a tidying pass does.
+  - **`~/.hermes/state/yuvomi-journalled.json` has no *reader* any more — but it is still written.**
+    **Corrected 2026-12-27:** this bullet said the file was "inert", and the file disproved it four
+    days later. The import pass was its only reader; the surviving tick-off direction appended ids
+    60–63 on 2026-12-23. What it actually is now is a **write-only ledger of how each completion
+    reached the journal** (imported, he-reported-and-ticked, or created as done), which is the one
+    argument against deleting it. Deleting it is still his call and not something a tidying pass does.
   - **A completion he never mentions is now invisible to the journal by design.** That is the
     accepted cost of the decision, not a gap for a later review to re-find. The direction that
     produced every import in eighteen days was the one being retired: zero.

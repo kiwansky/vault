@@ -2,7 +2,7 @@
 title: Heating defect
 type: project
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [home, heating, defect, karlsruhe]
 confidence: medium
 ---
@@ -151,6 +151,15 @@ Stated as inference, not as his conclusion — he reported observations, not a d
   indefinitely while the flat stays cold. A heating defect in a tenancy is time-sensitive in a way
   this case has no mechanism to express — the absence of a deadline is itself the finding, not a
   reassurance.
+- **Should a chasing item go on the board, and with what date?** `[since: 2026-12-25]` Raised by the
+  weekly review of 2026-12-27 because the absence has now survived two days of silence and is only
+  recorded under *Not recorded here*, where no brief reads it. The facts behind it: the defect was
+  reported 2026-12-09, the reply went out by 2026-12-25, **no deadline binds anyone**, the
+  counterparty has not answered, and **Yuvomi holds no open item for the case** (checked
+  2026-12-27 — the only open board rows are task 68 and three undated ones). Single-sourcing means
+  every brief's silence about the heating reads as *nothing pending*. Either put one dated item on
+  the board, or decide the case is deliberately parked and nothing is owed — the one state to avoid
+  is the current one, where neither the board nor a brief can tell the difference.
 - **How long has the bathroom been without heat, and is a Mietminderung being considered?** Opened
   2026-12-25 as the question the answers above raise: the defect was noticed 2026-12-09, the
   landlord is the obligated party, and no deadline exists on anyone. Not advice, and not something
@@ -164,11 +173,16 @@ Stated as inference, not as his conclusion — he reported observations, not a d
   Keven's counterparty and merely delegates the work) and a warranty case (Gewährleistung against
   the Bauträger on a new build, with its own deadlines). The practical question that survives is
   below.
-- **Who is Keven's counterparty for the obligation**, as opposed to for the correspondence? He now
+- ~~**Who is Keven's counterparty for the obligation**, as opposed to for the correspondence? He now
   talks to the Bauträger directly, but it does not follow that the landlord has dropped out of the
-  duty to fix it. Worth knowing before any deadline matters.
-- **What exactly did the Bauträger ask to be tested**, and does the draft answer all of it?
-- **Is there a deadline** attached to the Bauträger's request or to the warranty period?
+  duty to fix it.~~ · ~~**What exactly did the Bauträger ask to be tested**, and does the draft
+  answer all of it?~~ · ~~**Is there a deadline** attached to the Bauträger's request or to the
+  warranty period?~~ — **struck as duplicates 2026-12-27.** These are the 2026-12-22 originals. The
+  2026-12-25 pass inserted its *answered* versions at the top of this section and left these
+  standing, so the page carried each of the three questions twice, once answered and once open, both
+  reading as authoritative. Current state is above: the obligation sits with the landlord, no
+  deadline was named, and what the Bauträger asked to be tested is still unrecorded — the one
+  genuinely live item of the three. Kept struck rather than deleted so the trail survives.
 
 ## Not recorded here
 

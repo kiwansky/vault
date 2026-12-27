@@ -4220,7 +4220,7 @@ Also completed in the same pass, both previously blocked:
   fabricated `0/2 — easy, hard owed` is gone. Strength figures still render, correctly, from the
   vault CSV.
 
-## 2026-12-15 — session: Workout A coached live, 7 slots, 54 min
+## [2026-12-15] session | Workout A coached live, 7 slots, 54 min
 
 Logged slot by slot through `training.py` (16 rows, `data/training/sessions.csv`) while he
 reported from the gym. Duration logged to `data/chores/durations.csv` as the **second**
@@ -4283,7 +4283,7 @@ Three increments rose today and behaved three different ways — the same +5 kg 
 gave a 23-rep AMRAP (leg press) and a clean absorption (calf raise), while +2.5 kg produced
 failure (seated row). An increment table cannot predict that; only the AMRAP can.
 
-## 2026-12-15 — decisions: four slots settled, and the RPE instrument questioned
+## [2026-12-15] decision | Four slots settled, and the RPE instrument questioned
 
 His answers to the recap of the Workout A session above. Four decisions applied to
 [[Training plan]] and `data/training/plan.json`; one question left open deliberately.
@@ -4341,7 +4341,7 @@ guard with a synthetic satisfied-progression slot, re-rendering the HTML, and re
 page's own code path (`vaultdash.health.page` → `DASH.render_fragment`). No restart needed: the
 server re-imports on mtime change, which the runbook documents and `vault_server.py:310` confirms.
 
-## 2026-12-15 — decision: RPE is retired as the deciding input; the AMRAP and a stop reason replace it
+## [2026-12-15] decision | RPE is retired as the deciding input; the AMRAP and a stop reason replace it
 
 His instruction after the recap: *"Passe die Planregel entsprechend an."* The redesign proposed
 earlier the same evening is now applied across `plan.json`, `tools/dashboard.py`, `tools/training.py`
@@ -4433,7 +4433,7 @@ data/training/sessions.csv     one row per SET:
                                before 2026-12-15.
 ```
 
-## 2026-12-16 — capture: weigh-in, breakfast, and the porridge recipe amended at source
+## [2026-12-16] capture | Weigh-in, breakfast, and the porridge recipe amended at source
 
 Morning report: 82 kg, banana porridge "with the recipe adjusted a bit", the second half of the
 banana, and a coffee with vly Barista. Day file `journal/2026-12-16.md` created with his entry.
@@ -4474,7 +4474,7 @@ row since, rather than forking the series on an unverified number; it is ~100 ml
 time is the report time. The vly is nutrients on the meal row and fluid here — one intake, two
 measurements.
 
-## 2026-12-16 — capture: morning shake, 45 g of powder by accident
+## [2026-12-16] capture | Morning shake, 45 g of powder by accident
 
 Reported at 07:28. Logged as a meal row (Yuvomi `/health/nutrition/entries`) and a fluid row
 (`data/nutrition/hydration.csv`): **46.0 g protein / 408 kcal, `tracked`**, 500 ml water
@@ -4494,7 +4494,7 @@ reading — and counts 1:1 on the conservative unmeasured plant-drink factor.
 
 Day so far: 58 g of 132–165 g, breakfast flagged thin at 11.5 g.
 
-## 2026-12-16 — capture: KoRo Crispy Protein Bar Salted Caramel
+## [2026-12-16] capture | KoRo Crispy Protein Bar Salted Caramel
 
 Reported at 07:50. Logged as a snack row: **18.0 g protein / 222 kcal, `tracked`** — a sealed 60 g
 bar, so the amount is a package declaration and 18 g is exact arithmetic on the label rather than
@@ -4510,7 +4510,7 @@ records what he ate — the flag belongs beside it, not instead of it.
 Day so far: 76 g of 132–165 g across three occasions, two of them flagged thin (breakfast 11.5 g,
 this bar 18.0 g).
 
-## 2026-12-16 — capture: Barebells Milkshake Vanilla after grocery shopping
+## [2026-12-16] capture | Barebells Milkshake Vanilla after grocery shopping
 
 Reported at 16:43. Logged as meal row `snack 2` (Yuvomi `/health/nutrition/entries`) and a fluid
 row (`data/nutrition/hydration.csv`): **24.1 g protein / 191 kcal, `tracked`**, 330 ml at 16:40,
@@ -4530,7 +4530,7 @@ evidence, so the question stays logged against the registry entry, not against t
 Day so far: 100 g of 132–165 g; fluid 1080 ml of 2000–2500 ml, with a ~9 h gap between 07:28 and
 16:40.
 
-## 2026-12-16 — capture: Dr. Oetker High Protein Pudding Grieß
+## [2026-12-16] capture | Dr. Oetker High Protein Pudding Grieß
 
 Reported at 17:40. Logged as meal row `snack 3`: **30.0 g protein / 324 kcal, `tracked`** — a
 sealed 400 g tub, so the amount is a package declaration.
@@ -4598,7 +4598,7 @@ approves, are exactly:
 Until that lands, the schema is silent on a loop the agent is already running; this entry is the
 record.
 
-## 2026-12-16 — capture: dinner, and two new registry entries (Bürger mini Maultaschen, instant broth)
+## [2026-12-16] capture | Dinner, and two new registry entries (Bürger mini Maultaschen, instant broth)
 
 Reported at 18:45 as 14 vegan Bürger mini Maultaschen in vegetable broth. Logged at **32.1 g
 protein / 404 kcal, `estimated`**, labelled `dinner` (the row was first written as `lunch` and
@@ -4642,7 +4642,7 @@ milkshake (16:44) and the Dr. Oetker pudding (17:40), with their journal bullets
 back from Yuvomi before this row was reported on, not assumed. The day closes **in target** at
 162 g against a 132–165 g band (1.96 g/kg), across six occasions.
 
-## 2026-12-16 — capture: late bread with Billie Green salami, and a DNS outage on this VM
+## [2026-12-16] capture | Late bread with Billie Green salami, and a DNS outage on this VM
 
 Reported at 19:05: two slices of bread with a little margarine and 8 slices of Billie Green salami
 each. Logged at **24.1 g protein / 440 kcal, `estimated`**, labelled `snack` with `--force` (the
@@ -4690,7 +4690,7 @@ otherwise, and the check that separates it from a real outage is one direct quer
 Fritz!Box is second in the list, any blip on `.15` parks resolution on a server that answers
 authoritatively-wrong for the lab's own names.
 
-## 2026-12-17 — session: Workout B, third full B session
+## [2026-12-17] session | Workout B, third full B session
 
 **session** — Workout B logged live, all seven slots plus the week's easy cardio. 1 h 30 min
 lifting (chores.py, `reported`), the longest on file; the overhead was a new machine identified
@@ -4778,7 +4778,7 @@ items), `data/training/plan.json` (hinge slot exercise + increment, three cable 
 equipment settings entries), `data/training/sessions.csv` (18 rows), `data/chores/durations.csv`
 (1 row), Yuvomi `/health/activities` (5 cardio segments), `raw/assets/` (3 photos).
 
-## 2026-12-17 — recap decisions: leg curl range, hip thrust limiter, rotary torso machine
+## [2026-12-17] decision | Recap decisions: leg curl range, hip thrust limiter, rotary torso machine
 
 **decision** — **The standing leg curl's rep range is extended to 10–20 at 20 kg per leg**, his
 agreement at the recap, and applied to `plan.json`. The slot closed its old range at 15/15/16 with
@@ -5346,7 +5346,7 @@ precedent — a 2-serving recipe cooked as a double batch on 2026-12-15, where e
 unchanged because it is the same batch. The portions logged then audit the stated yield of 4 as they
 accumulate.
 
-## 2026-12-19 — session: Workout A (fourth full A), and a retired machine still being prescribed
+## [2026-12-19] session | Workout A (fourth full A), and a retired machine still being prescribed
 
 **Workout A logged live, all seven slots, plus an extra easy cardio session.** First A session run
 under the AMRAP rule adopted 2026-12-15: every one of the seven final sets carried a stop reason and
@@ -5773,7 +5773,7 @@ already reading.
 
 ---
 
-## 2026-12-20 — fix: cardio session type was classified by the session MEAN heart rate
+## [2026-12-20] fix | Cardio session type was classified by the session MEAN heart rate
 
 **Kind:** defect in assistant tooling (`/workspace/tools/dashboard.py`), found by its own output
 disagreeing with the session that had just been logged.
@@ -6026,7 +6026,7 @@ He was asked which reading of *"die harten Cardio Einheiten langsam strecken"* h
   restarted - `vaultdash/health.py` binds `dashboard.py` at module import, the same trap as this
   morning.
 
-## 2026-12-21 — session: Workout B, the vertical pull re-based, and a prescription defect that would have been loaded
+## [2026-12-21] session | Workout B, the vertical pull re-based, and a prescription defect that would have been loaded
 
 Fourth full B session, all seven slots, 21 sets, plus a 15-minute easy cardio block. Run in **plan
 order for the first time** (compounds first, cable tower last), prescribed deliberately so slot 3's
@@ -6904,7 +6904,7 @@ reported none and was asked.
 
 ---
 
-## 2026-12-25 — query: open-questions sweep, five answered
+## [2026-12-25] query | Open-questions sweep, five answered
 
 **Kind:** gap sweep across the vault's own `## Open questions` sections, plus the write-back.
 
@@ -6969,7 +6969,7 @@ decisions.
 
 ---
 
-## 2026-12-25 — query: heating defect, four open questions answered and one reversal
+## [2026-12-25] query | Heating defect, four open questions answered and one reversal
 
 **Kind:** gap sweep, second round — the four live items on [[Heating defect]] plus the status of
 the reply, put to him as five questions. All five answered. Two change the page's reasoning rather
@@ -7006,7 +7006,7 @@ whether the draft carried the bedroom/bathroom differential, since the mail has 
 Still unrecorded, and lower value now: what exactly the Bauträger asked to be tested. It lives in
 his mail client and would only matter in a dispute about completeness.
 
-## 2026-12-26 — question round: five vault items, four answered, and a band researched from its own site
+## [2026-12-26] query | Question round: five vault items, four answered, and a band researched from its own site
 
 Asked as one form rather than serially, after he said "bereite mir eine weitere Fragerunde vor um
 offene Fragen aus dem Vault zu beantworten". Candidates were the `[since:]` items across the vault;
@@ -7061,7 +7061,7 @@ a quarter on every Gouda figure — one pack of ~8 slices at ~22 g, or a second 
 period leaving the declared 29 g intact. Recorded in the registry entry with the settling answer
 named: **one slice on the scale**, not another count.
 
-## 2026-12-26 — the projection corrected: adherence closed, bodyweight flat, limiter moved
+## [2026-12-26] correction | The projection corrected: adherence closed, bodyweight flat, limiter moved
 
 He asked for [[Expected results if the current training continues]] to be corrected after this
 session reported its 2.0 sessions/week input as stale. **The correction is two-sided and is not the
@@ -7122,7 +7122,7 @@ since 12-17 overstates the cheese by about a quarter and they are worth amending
 
 ---
 
-## 2026-12-26 — query: Bekanntenkreis round, four people pages and a retracted inference
+## [2026-12-26] query | Bekanntenkreis round, four people pages and a retracted inference
 
 **Kind:** gap sweep, third round — the "cheap bundle" of people questions Keven picked after
 skipping the ski trip. Five put to him, all answered, and the cheap ones turned out not to be the
@@ -7162,3 +7162,27 @@ harmless ones.
 them") were the two that changed the vault's structure — one retracted an inference, the other added
 a person and an address. The expensive-looking ones returned redirects. Cost to answer is not a
 predictor of what an answer moves.
+
+## [2026-12-27] lint | Weekly review
+
+**Twenty log headings normalised to the schema's `## [YYYY-MM-DD] type | Title` grammar** (lines
+4223–7125, 2026-12-15 to 2026-12-26). They had been written as `## 2026-12-26 — query: …`, which the
+documented `grep '^## \['` cannot see, so a schema decision (RPE retired), three coached sessions and
+three gap sweeps were absent from every orienting read of the vault's history. Bodies untouched:
+`git diff --numstat` shows 20/20. The grammar is now stated in the `second-brain` skill, which is
+where the omission came from — the skill said "append to `log.md`" and never gave the shape.
+
+Four pages corrected, each dated in place: **[[Yuvomi]]** (the dedup state file was read against the
+page — it was last written 2026-12-23 with thirteen ids, not 2026-12-13 with nine, and "inert" is
+wrong: the surviving tick-off direction still appends to it, so it is a write-only ledger with no
+reader); **[[Heating defect]]** (three open questions existed twice, once answered by the 2026-12-25
+pass and once still open from 2026-12-22 — the originals struck, not deleted); **[[Training plan]]**
+(an open item carried the literal "17 days", which had silently become 22); and
+**[[Activity duration tracking]]** (status line refreshed from 12 to 18 observations, previous
+reading kept).
+
+Filed for his call, in the page's own `## Open questions`: **whether the heating case gets a dated
+board item** ([[Heating defect]], `[since: 2026-12-25]`) — the absence was only recorded under *Not
+recorded here*, where no brief reads it.
+
+Linter unchanged: 93 pages, 15 raw sources, one known-and-accepted finding.

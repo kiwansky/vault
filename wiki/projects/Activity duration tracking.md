@@ -2,7 +2,7 @@
 title: Activity duration tracking
 type: project
 created: 2026-12-10
-updated: 2026-12-25
+updated: 2026-12-27
 tags: [household, planning, tracking, data]
 confidence: medium
 ---
@@ -89,10 +89,12 @@ itself worth knowing.
 ## Open questions
 
 - Will the bands narrow enough to plan with? `[since: 2026-12-10]` Deliberately unanswered; revisit
-  after ~3 weeks of observations. **Status at 12 days (2026-12-22): 12 observations across 4
-  activities, 2 of them plannable** — `Strength training` (n=3) and `Dog walk` (n=6). Thirteen
-  registered activities still have **zero** observations, including `Cooking`, `Clean the kitchen`
-  and all three laundry stages, all of which he has performed repeatedly in that window. The
+  after ~3 weeks of observations. **Status at 17 days (2026-12-27): 18 observations across 5
+  activities, 2 of them plannable** — `Strength training` (n=4, 54 min–1 h 30 min) and `Dog walk`
+  (n=10, 15–35 min). *(Previous reading, 12 days / 12 observations / 4 activities, 2026-12-22.)*
+  **Twelve** registered activities still have **zero** observations — `Cooking` left that list on
+  2026-12-23 with a single 55-minute row, and `Clean the kitchen` and all three laundry stages are
+  still on it, all of which he has performed repeatedly in that window. The
   pattern is clear enough to name early: durations get logged when a *session is in progress* and
   he is asked, and never when a job is reported after the fact — so the series is sampling his
   conversations rather than his week.
