@@ -7256,3 +7256,86 @@ any single segment. It ran on legs that had just done 18 sets, so the figure is 
 is a floor on the steady state there (a 1-min rung cannot plateau), so it sharpens the 2026-12-23
 step test in the direction that test was already known to lean rather than moving LT1. Eighth
 consecutive cumulative treadmill clock, converted by the assistant and named in the row note.
+
+## 2026-12-28 — a pack label refuted by its own contents, and six rows corrected
+
+Dinner emptied two packs at once, and each one turned a slice weight from an assumption into a
+measurement. The two corrections run in **opposite** directions, which is why neither could be
+guessed from the other.
+
+| Product | Was | Now | Evidence |
+|---|---|---|---|
+| Billie Green Chorizo-Style | 7.0 g/slice (hedged count) | **10.0 g** | 70 g / 7 slices, pack empty |
+| EDEKA Herzstücke Gouda 48 % | 29 g/slice (**pack declaration**) | **15.9 g** | 175 g / 11 slices, one pack |
+
+**The Gouda pack's own label is wrong by a factor of 1.8.** It declares *"175 g: 6 Scheiben à ca.
+29 g"* and eleven slices came out of it. He confirmed it was ONE pack throughout — the answer the
+audit needed and could never supply itself. An **overrun** resolves the divisor because he cannot
+eat slices the pack never held; a shortfall would have admitted the household-ate-some reading and
+settled nothing. That asymmetry is the whole reason this is a measurement rather than a question.
+
+**The 2026-12-26 audit of this same pack was wrong in its arithmetic as well as its premise, and
+only the premise was caught at the time.** It summed six slices (12-18, -19, -25, -26), read that as
+the pack closing exactly, and offered it as corroboration of the 29 g declaration; when he said the
+pack was not empty, the one-pack assumption was withdrawn and the arithmetic was not re-checked. It
+had **missed the 12-17 row's two slices entirely** — the true count that day was already eight,
+i.e. an overrun past the declared six that would have exposed the label two days earlier. The missed
+row sat outside the recent-rows window that was checked. **An audit summing a subset of the rows
+looks identical to one summing all of them**, which is why the rule is now explicit in the registry
+entry: enumerate by reading every day's component list, never from a `show --limit` window.
+
+**Six rows amended as a batch** — 12-17, -18, -19, -25, -26, -27 — each losing 25–96 kcal and
+0.3–6.0 g of protein; the 12-27 row moved on both products at once. Written with
+`nutrition.py amend --from`, one call per row, each narrowed by `--date` and `--meal` so the
+writer's own "would write one meal's nutrients to N rows" guard stayed meaningful.
+
+**Struck from those six notes in the same pass, because the amend made them false rather than
+merely long:** every sentence asserting the 29 g declaration as fact, and each row's old
+BAND / SALT / SATURATED-FAT / PROTEIN recitations, whose figures no longer describe the row. A
+stale table row reads as an inconsistency and gets fixed; **a stale band reads as live reasoning
+and gets cited.** The SKU identification from the 12-17 pack photo was kept — it is still true and
+still useful; only the inference drawn from the declaration went.
+
+**A tooling defect of my own, found while building the amends and worth more than the amends.** The
+script rebuilding each note's component block matched `<n> g  <name>` with two spaces after the
+unit, which `foods --compute` emits for grams and **not** for millilitres — so every `ml` component
+was silently dropped from the rendered note while the TOTALS stayed correct, because those come from
+the tool rather than from the parse. The 12-17 row lost its `40 ml vly Barista` line to exactly
+this. It would have left six notes quietly contradicting their own columns, in a file nobody
+re-reads. Caught by comparing the parsed component count against the spec, which is now an assertion
+in the script; the figure-level check (recomputing every row's OLD amounts and matching the stored
+totals to the decimal) had already passed and could never have caught it.
+
+**Neither new slice weight is exact, and both say so in the registry.** Each rests on ONE emptied
+pack: 15.9 g is thin for a sliced Gouda and sits below every published per-slice figure for the
+product, and 10.0 g is the heaviest calibre in Billie Green's cold-cut line by some way — that
+line's calibres now span a factor of three (3.2 / 5.83 / 10.0 g). Re-run the arithmetic when the
+next pack empties; one pack is one observation. The slice weighing he agreed to on 2026-12-26 can
+**never** happen for this Gouda pack — it is gone — so it is offered for the next one instead,
+before eleven rows again rest on a declaration. Both packs being gone also reopens each product's
+**identity** for its next report.
+
+**Tonight's dinner: 880 kcal, 45.1 g protein**, and its one open term was settled before the write.
+The toast FORMAT, not the brand, is what decides such a row: German Dinkel toast splits into a
+sandwich format at 37.5 g a slice and a small format at 23–25 g, and three slices therefore span
+75–112.5 g — 7.6 to 11.4 g of protein. He chose the sandwich format. New registry entry
+`dinkel sandwich toast`, a class median **deduped by nutrition signature before the median was
+taken**: the 15 matching barcodes collapse to **9 distinct recipes**, because one private-label
+formulation ships under at least seven labels (Harry, REWE, REWE Beste Wahl, Penny, Grafschafter,
+Brotland, Gutes aus der Mühle), so a raw median over barcodes would have been that single recipe
+seven times over and reported as a class. Atwater reconstructs 246.04 against a declared 246. The
+class is tight (±4 % energy, ±7 % protein) where the format question is ±50 %, so the entry says
+explicitly: spend a question on the slice weight, never on the brand.
+
+**The shake is the largest single row this series has held: 54.0 g of protein**, which is what took
+the day from 45 g short of the band to inside it (140 g, 1.71 g/kg). He **named** vly High Protein
+rather than Barista, and that is the load-bearing fact rather than a detail — over 600 ml the fork
+is 30.0 g against 12.0 g of protein, more than a third of the row. Both amounts are his and both
+components are label declarations, so `tracked`; 600 ml of the drink carries more protein (30.0 g)
+than the 30 g scoop does (24.0 g), which is the opposite of how a shake is usually read.
+
+**Fluid 850 ml against a 2500–3000 ml band is a logging gap, not a dry day, and is reported as
+such.** Two drinks with a ~15 h gap between them, on a day carrying 18 sets and 25 min of cardio, is
+implausible as behaviour. Separately and independently of the reporting: the session's uncounted
+sweat loss means any verdict against that band is a **floor** rather than a figure, since the plan's
+training-day allowance is a rough 500 ml rather than a measured sweat rate.
