@@ -95,6 +95,15 @@
           8
         ],
         "increment_kg": 5.0,
+        "load_grid": {
+          "pin_start_kg": 10.0,
+          "pin_step_kg": 10.0,
+          "addons_kg": [
+            2.5,
+            2.5
+          ],
+          "_comment": "Settable loads are PIN + any subset of the two 2.5 kg add-ons, NOT every multiple of increment_kg. Added 2026-12-28. Pin step and add-ons are from the equipment registry; pin_start is inferred from the residue of every load logged on this machine (80/100/120 are pins, 75 and 125 are pin+both) and only its value modulo pin_step affects a prescription. NOTE increment_kg IS 5.0 AND THE SMALLEST REAL STEP IS 2.5 kg - one add-on, not both. The 5.0 has never produced a wrong figure because every load prescribed so far happened to land on the coarser grid (125 -> 130 is right either way), but it is not this machine's finest step. Left unchanged rather than edited mid-session, because lowering it changes prescriptions; recorded here so the next session decides deliberately."
+        },
         "muscles": "quads, glutes, core (isometric)"
       },
       {
@@ -113,6 +122,15 @@
           8
         ],
         "increment_kg": 2.5,
+        "load_grid": {
+          "pin_start_kg": 5.0,
+          "pin_step_kg": 7.0,
+          "addons_kg": [
+            2.5,
+            2.5
+          ],
+          "_comment": "Settable loads are PIN + any subset of the two 2.5 kg add-ons, NOT every multiple of increment_kg. Added 2026-12-28 alongside the seated row's, which shares this grid. No live defect here: 49.5 kg is pin 47 plus ONE add-on, so one add-on is still free and the next settable load (52 kg) happens to equal top + increment_kg. The grid is recorded anyway because the gap appears the moment both add-ons are on the rod, and an unsettable prescription does not fail - it reads as an ordinary step."
+        },
         "muscles": "chest, front delts, triceps"
       },
       {
@@ -131,6 +149,15 @@
           10
         ],
         "increment_kg": 2.5,
+        "load_grid": {
+          "pin_start_kg": 5.0,
+          "pin_step_kg": 7.0,
+          "addons_kg": [
+            2.5,
+            2.5
+          ],
+          "_comment": "Settable loads are PIN + any subset of the two 2.5 kg add-ons, NOT every multiple of increment_kg. Added 2026-12-28, the same defect class the cable slots got a grid for on 2026-12-25. Pin STEP and the add-ons are from the equipment registry (read off the machine); pin_start is inferred from the residue of every load ever logged on the 7 kg Hammer Strength machines (33, 40, 47 are all pins) and only its value modulo pin_step affects any prescription. LIVE DEFECT THIS FIXES: the seated row sits at 45 kg = pin 40 plus BOTH add-ons, so the add-ons are spent and the tool was about to publish 47.5 kg, which cannot be set - the next reachable load is pin 47."
+        },
         "muscles": "lats, mid back, rhomboids, biceps"
       },
       {
@@ -183,6 +210,15 @@
           15
         ],
         "increment_kg": 5.0,
+        "load_grid": {
+          "pin_start_kg": 10.0,
+          "pin_step_kg": 10.0,
+          "addons_kg": [
+            2.5,
+            2.5
+          ],
+          "_comment": "Same machine and grid as the Leg Press (seat 14 instead of 6). Added 2026-12-28. LIVE DEFECT THIS FIXES: at the 90 kg working load the tool published 95 kg from top + increment_kg, where the next settable figure is 92.5 kg (pin 90 plus one add-on) - increment_kg is 5.0 but the smallest real step on this stack is 2.5 kg. Largely academic on THIS slot while the load is being sized from the AMRAP rather than the table, which is the open question as of 2026-12-28, but it is the same arithmetic that was wrong on the seated row and it should not depend on which slot happens to be reading it."
+        },
         "muscles": "calves"
       },
       {

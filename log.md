@@ -7186,3 +7186,73 @@ board item** ([[Heating defect]], `[since: 2026-12-25]`) — the absence was onl
 recorded here*, where no brief reads it.
 
 Linter unchanged: 93 pages, 15 raw sources, one known-and-accepted finding.
+
+## 2026-12-28 — Workout A logged, and two unsettable loads caught before either was lifted
+
+Sixth full workout A, coached live from the chat: all seven slots, **18 sets**, plus 25 min of easy
+cardio and a 56 min session-duration row. **Eleven of the eighteen sets ended at a genuine limit,
+all `failure`**; the other seven were stopped at a range top by instruction. A mid-session reply
+claimed "17 of 18" — it counted the instructed stops as limits, and the correction is recorded in
+both the write-up and `journal/2026-12-28.md` rather than quietly fixed.
+
+Written: 18 rows to `data/training/sessions.csv` via `training.py log` (three `amend` calls for stop
+reasons the writer only sets on a batch's last set), 7 cardio segments to Yuvomi, one row to
+`data/chores/durations.csv`, a dated session section and five open-item updates on
+**[[Training plan]]**, four `load_grid` blocks in `data/training/plan.json`, and the day's bullets.
+
+**The session's finding is that a step size is judged per slot and never from the table.** One
+session, two steps, opposite results: the chest press took **+5.3 %** and lost five reps on its
+AMRAP (8/8/10 at 47 kg → 8/7/5 at 49.5 kg, all inside its range); the calf raise took **+20 %** and
+lost nothing (18 → 19 reps). Nothing about the percentages predicts that.
+
+**The calf raise's staged-approach prediction is refuted by its own standard**, and that is the
+plan's new leading open question. Three load steps have returned 17 → 18 → 19 reps across
+70 → 90 kg: the reps *rise* with the load across a 29 % increase. The working version of the same
+argument is the leg press, whose AMRAP fell 23 → 18 → 9 as the load climbed. The local-endurance
+reading — recorded in advance on 2026-12-19 and 2026-12-23, so not fitted after the fact — is now
+the leading explanation, and whether the slot stays load-progressed at all is **his decision**: a
+lower rep range is unreachable by load, so the honest alternatives are changing what a set costs
+(slower eccentric, pause) or judging the slot on reps.
+
+**This plan's first downward load step, and it was too small.** The pushdown came 18.75 → 17.5 kg on
+the 2026-12-23 finding that the load sat *above* its 10–15 range; set 2 still failed below the range
+bottom, so 17.5 kg is also above it. The tower's **grid question, open since 2026-12-05, now blocks
+the next step** rather than merely costing comparability — 17.5 kg was only quotable because it sits
+on both candidate rasters, and nothing finer does until the printed steps and the add-ons are read
+off that machine. Both were asked at the machine today, as two separate questions, since two photos
+and three asks failed on the other towers.
+
+**Two unsettable prescriptions were caught before either was lifted — the first time proactively.**
+The seated row is one rep from closing and its "obvious" next load of 47.5 kg does not exist: 45 kg
+is pin 40 plus **both** 2.5 kg add-ons, so the add-ons are spent and the next reachable figure is
+pin 47 (**47 kg, +4.4 %**). The calf raise's grid step is likewise 92.5, not 95. Four Hammer
+Strength slots now carry a `load_grid`, the same fix the cable slots received on 2026-12-25 after
+the face pull's 15.625 kg — except that one was found *after* the figure had been published to him.
+`pin_start` is **inferred** from the residue of every load ever logged on those machines, not
+measured, and is recorded as such; only its value modulo the pin step affects a prescription. The
+candidate was built in memory and parsed before any write, and `check_json_entries.py` reports no
+lost or changed entries and no duplicate keys.
+
+**A tool gap is named rather than patched.** `dashboard.py` still prints *"17.5 kg, aim for 11 reps
+on every set"* for the pushdown, because double progression as implemented only climbs: it has no
+way to represent a load sitting *above* its range and forbidding the reps it asks for. Today's
+prescription was the assistant's, against the tool — the first time the two have disagreed about
+**direction** rather than size. Left unfixed deliberately: the rule it would implement changes
+prescriptions and is his call.
+
+**Two open items closed.** *Session length* ("the next A session makes it three", since 2026-12-15)
+— workout A now reads 68 / 54 / 56 min, and the 54 and 56 are both clean runs agreeing to within two
+minutes, so ~55 min is the honest A figure; the 54–90 min band `chores.py` prints pools two rotations
+plus one-off orientation cost and must not be quoted as one figure. And *does the lateral raise take
+the +20 % jump* — **not due**: set 2 came back 16 against 18 at the same load, four short of closing,
+and the ordering cuts against a fatigue explanation because the slot ran fourth today against sixth
+on the 23rd, on fresher delts. Either the 18 was an outlier or today was a down day; a third session
+at 25 kg decides it, which is what the hold already prescribes.
+
+**Cardio: 6.7 km/h is newly established inside the easy band** — three segments, 12 min, 126 / 127 /
+126 bpm under the 129 ceiling, and reproducing three times in one session is a steadier reading than
+any single segment. It ran on legs that had just done 18 sets, so the figure is conservative. One
+1-min segment at 7.0 km/h reached 134 bpm and **breached the ceiling**; logged as performed, and it
+is a floor on the steady state there (a 1-min rung cannot plateau), so it sharpens the 2026-12-23
+step test in the direction that test was already known to lean rather than moving LT1. Eighth
+consecutive cumulative treadmill clock, converted by the assistant and named in the row note.
