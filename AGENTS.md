@@ -192,6 +192,25 @@ Rules for `data/`:
   stalls — see `training.py --help`.
 - `vault_lint.py` ignores `data/` (it only inspects `*.md`), so CSVs need no frontmatter.
 
+### `wiki/recipes/` — one page per dish he cooks
+
+**Added 2026-12-29**, when Yuvomi was retired. Its recipe module owned the *household-facing*
+record — ingredient quantities as cooked, serving count, meal types, source URL — while
+`data/nutrition/foods.json` held only the nutrient arithmetic (per-component grams, computed at
+read time, never a stored total). Switching Yuvomi off removed the owner of the first half, so
+it lives here. `vault_lint.py` accepts `type: recipe` as of the same day.
+
+- **This is not a duplicate of `foods.json`, and neither file may restate the other.** The page
+  carries `3 Zehen Knoblauch`; the registry carries `garlic raw: 12`. A page that repeats the
+  registry's grams would fork the figure the moment one changed, and the registry is the one a
+  logged meal is computed from. The page cross-references its registry key instead.
+- **A dish with no registry entry says so on its page.** It can still be cooked from the page;
+  it just cannot be logged with `--from '@key'`, and registering it needs per-100 g figures for
+  its components first. Hummus is the current example (Tahin and Kreuzkümmel are unregistered).
+- **No nutrient figure is ever written onto a recipe page.** Totals are computed from the
+  registry, so a number here would be a second, drifting answer to a question that already has
+  an owner.
+
 ### `wiki/games/` — one page per game he plays
 
 **Added 2026-12-22 at Keven's request**: gaming is a full hobby of his, not a line on
@@ -414,7 +433,7 @@ Every page in `wiki/`, `areas/`, `queries/` starts with YAML frontmatter:
 ```yaml
 ---
 title: Exact Page Title
-type: person | org | concept | project | source | area | query | game
+type: person | org | concept | project | source | area | query | game | recipe
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 tags: [lowercase-hyphenated]

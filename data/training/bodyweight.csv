@@ -1,0 +1,28 @@
+date,weight_kg,note
+2026-12-05,80.7,
+2026-12-06,81.1,
+2026-12-07,81.8,
+2026-12-08,81.4,
+2026-12-09,81.4,
+2026-12-10,82,
+2026-12-11,84.4,
+2026-12-12,82.7,
+2026-12-13,81.7,
+2026-12-14,83.1,
+2026-12-15,82.7,"Reported at 06:00, morning reading as usual. Within the series' own spread (80.7-84.4 kg over 2026-12-05..12-14), so no outlier flag; +1.0 kg on 2026-12-13 (81.7) and -0.4 kg on 2026-12-14 (83.1). Scale reading, his own report, no conditions stated beyond the hour."
+2026-12-16,82,"Reported at breakfast with the meal, morning reading. Within the series' own spread (80.7-84.4 kg over 2026-12-05..12-15); -0.7 kg on 2026-12-15 (82.7). Scale reading, his own report, no conditions stated."
+2026-12-17,82,
+2026-12-18,81.2,
+2026-12-19,81.2,
+2026-12-20,82.3,
+2026-12-21,82.3,
+2026-12-22,82,"Reported ~10 minutes after waking, 2026-12-22; morning fasted reading, same condition as the rest of the series."
+2026-12-23,82,"Morning weigh-in after getting up at 06:00, reported the same morning at 09:3x. Same routine as every earlier weigh-in in this series."
+2026-12-24,82,
+2026-12-25,82.8,
+2026-12-28,81.7,"81.7 kg, his own unprompted figure reported with breakfast on 2026-12-28 - NOT picked from options, so it is his observation rather than my anchor. Morning reading by routine: he gave no hour and no conditions, and every earlier weigh-in in this series is a morning fasted reading, so the condition is CARRIED rather than stated. That carry is the row's one soft term; it has never once been contradicted, but nothing in this report confirms it either.
+
+MINUS 1.1 kg ON THE LAST ROW (82.8 on 2026-12-25) AND THE TWO DAYS BETWEEN ARE EMPTY - 12-26 and 12-27 have no weigh-in, so this is a three-day gap being closed, not a day-on-day change, and it must not be read as a trend. WELL INSIDE THE SERIES' OWN SPREAD, which is the reason no outlier flag belongs on it: the December range runs 80.7-84.4 kg, and 81.7 is a figure this series has already carried EXACTLY ONCE BEFORE, on 2026-12-13 - which was itself followed by 83.1 the next day, a +1.4 kg bounce. That history is the argument against reading today as anything: day-to-day swings of over a kilo in both directions are normal for this series, so a single low reading carries no information about direction at all. The 14-day window is what to read, and it is flat to slightly down.
+
+THE WEEKLY AVERAGE THIS FEEDS IS A LIVE CONSUMER, not a display: the protein target is derived from it at 1.6-2.0 g/kg, so this row moves today's band. At the W52 average of 82.2 kg the band was 132-164 g; this reading pulls the W53 average down and the band with it, by roughly 2 g of protein per 0.5 kg. The target is DERIVED at read time and never stored, so nothing needs amending elsewhere."
+2026-12-29,82.6,

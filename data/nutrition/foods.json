@@ -2785,8 +2785,11 @@
       "than a re-derivation. A recipe is stored as its COMPONENTS and computed at read time - never",
       "as a frozen total, because a stored total silently goes stale the moment a quantity or a",
       "product changes. Same rule as the derived protein target.",
-      "Each recipe mirrors a Yuvomi recipe where one exists; Yuvomi owns the household-facing",
-      "record (ingredients, servings, meal types) and this holds only the nutrient arithmetic."
+      "The household-facing record (ingredient quantities as cooked, servings, meal types,",
+      "source URL) lives in wiki/recipes/ since 2026-12-29, when Yuvomi was retired; it used",
+      "to own that half. This file holds ONLY the nutrient arithmetic. Neither restates the",
+      "other: a page says \"3 Zehen Knoblauch\", this says garlic raw: 12. The yuvomi_recipe_id",
+      "fields below are now dead cross-references, kept only to trace where a recipe came from."
     ],
     "winter grain bowl": {
       "name": "Vegane Winter-Grain-Bowl mit Ingwer-Kurkuma-Dressing",

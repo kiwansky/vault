@@ -7425,3 +7425,79 @@ protein (112 meal records, 25 days). Waist and resting HR are registered but emp
 nothing. Until those two move, `training.py report`, `dashboard.py next|overview|html` and
 `nutrition.py report` still exit non-zero without Yuvomi — verified: `report` stops at the
 bodyweight section, so the migrated cardio block never prints. Cardio itself is unaffected.
+
+## [2026-12-29] schema | The rest of Yuvomi comes home; it can now be switched off
+Cardio came back this morning (entry above). Keven then decided the remainder should follow so
+Yuvomi can be retired, and cleared the scope first. What the inventory actually held — 728 API
+operations, but only ten modules with any data at all:
+
+| | rows | decision |
+|---|---|---|
+| protein | 112 | migrated to `data/nutrition/protein.csv` |
+| cardio | 60 | migrated earlier today |
+| task completions | 50 | **discarded** — his call: `durations.csv` is the honester record |
+| tasks | 46 | only **4 actually open**; those four went to `inbox.md` |
+| bodyweight | 23 | migrated to `data/training/bodyweight.csv` |
+| pantry | 22 | **discarded** — stock, not a record; stale the moment it stops |
+| calendar | 18 | **discarded** — synced bookings, auto-birthdays, and a duplicate of `sessions.csv` |
+| recipes | 8 | household-facing half to `wiki/recipes/` |
+| contacts / birthdays / family | 4 / 2 / 2 | **discarded** — he knows them |
+| shopping | 1 | **discarded** |
+
+Waist and resting HR were registered but empty; they got header-only CSVs so the tools work.
+Documents, budget, waste, inventory, notes, medications, labs, fasting, rewards and split-expenses
+were all empty.
+
+**I got a number wrong and he should know which.** The scoping question said "46 offene Tasks".
+42 of those are `status: done` — `GET /tasks` returns the lot. Only four were open, one of them
+("Termin mit Bob ausmachen", the Wandanker fitting) a week overdue. Had he answered "discard" on
+the strength of 46 being open, the wrong thing would have been thrown away for the wrong reason.
+
+**Verification, same shape as cardio and for the same reason — the source disappears:**
+
+- **135 rows (23 bodyweight + 112 protein), every field identical to Yuvomi, 0 mismatches.**
+- The 26 rows predating Yuvomi were also checked against the pre-migration CSVs in git
+  (`1a9a146~1`). Two protein rows legitimately differ and the script **classifies rather than
+  reports** them: both were amended after the move and each documents its own cause and date
+  (2026-12-08 confidence lifted after the yield was confirmed; 2026-12-09 corrected 23 g → 32 g
+  after Keven counted the platter). Five `items` fields differ only by the English translation
+  the 2026-12-09 move applied.
+- **Consumer parity**: `cardio_sessions`, `cardio_due`, `time_in_zone`, `day_macros`,
+  `protein_state`, the weekly bodyweight averages, the per-day totals and the weakest-confidence
+  rule all computed from both stores and diffed. Identical — including the 161 undeclared
+  nutrient cells staying `None` against 15 cells that are a real zero.
+
+**Protein came back with nine columns MORE than it left with**: the clock time, that time's
+provenance (`reported` / `logged` / `nominal` — the tag the old loader wrote but never read back),
+and the seven other nutrients. Coverage is honestly partial: 69 rows carry all seven, 20 some, 23
+protein only (2026-12-05..11, which predate the nutrient work). Waist's `site` and rhr's `source`
+became real columns for the same reason.
+
+**What this removed, deliberately:** the whole "UNKNOWN" apparatus. A remote store has three
+states (a figure, zero, unreachable) and the code had grown banners, an exit code 4 and a
+`yuvomi_error` key for the third. A local file has two. Keeping those branches would invert the
+bug they were built for — reporting a series as unreadable while the file on disk answers the
+question. Gone from `dashboard.py`, `vaultdash/health.py` and the `/train` page.
+
+**One real bug found while testing, not a migration artefact:** `training.py amend --series
+weight` rejected `--index`, but a day can hold two weigh-ins via `--force`. An amend on such a day
+silently rewrote BOTH rows and reported success — two independent measurements collapsed into one
+repeated figure. `--index` now means the 1-based position within the day for the series with no
+index column, and an index-less amend on a multi-row day is refused outright.
+
+`chores.py board` lost its input (it priced Yuvomi's open tasks). The pricing logic was the
+valuable half, so it now takes activity names as arguments.
+
+Scripts kept: `tools/tests/migrate_health_to_vault.py`, `verify_health_consumers.py`,
+`test_health_writers.py`, `migrate_recipes_to_vault.py`. The two verify scripts only run while
+Yuvomi still answers.
+
+**Yuvomi is now unused by every tool** — no module imports `yuvomi_health.py`, and all of
+`training.py report|show`, `dashboard.py next|overview|html`, `nutrition.py report|day` and
+`chores.py` exit 0 with `YUVOMI_BASE` pointed at a dead address. `yuvomi_health.py` itself is kept
+for now: it is the only thing that can still read the records, which matters until he confirms the
+instance is gone for good.
+
+**Still open:** the household modules (tasks, appointments, birthdays, shopping) were his to
+decide and he chose to drop them, but Yuvomi currently pushes family reminders to the `lab-family`
+ntfy topic. Switching it off ends those, and Hermes has no push channel to replace them.

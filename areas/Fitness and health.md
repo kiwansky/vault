@@ -296,10 +296,18 @@ python3 -I /workspace/tools/nutrition.py foods --show haferflocken  # one food's
 python3 -I /workspace/tools/nutrition.py meal breakfast --from "@bananen porridge, vly:40"
 ```
 
-This also fills **all eight of Yuvomi's nutrient columns** rather than protein alone — energy,
-fat, saturated fat, carbs, sugar, protein, salt, fibre. Yuvomi stores those only per *consumed
-meal*; its recipe schema has no nutrient fields at all, which is why the reusable figures sit in
-the vault and are not a second copy of a household record.
+This also fills **all eight nutrient columns** rather than protein alone — energy, fat, saturated
+fat, carbs, sugar, protein, salt, fibre.
+
+**Since 2026-12-29 the dishes themselves have pages.** Yuvomi used to own the household-facing
+record — the quantities as cooked, the serving count, the source — while `foods.json` held only
+the arithmetic. Retiring it moved that half into `wiki/recipes/`, one page per dish, each one
+pointing at its registry key rather than repeating a figure from it:
+[[Bananen Porridge]], [[Guacamole]], [[Hummus]], [[Indisches Butter Chicken]],
+[[Limetten-Koriander-Reis]], [[Vegane Fajitas mit Gemüse]],
+[[Vegane Winter-Grain-Bowl mit Ingwer-Kurkuma-Dressing]],
+[[Veganes Cordon Bleu mit Spätzle in Champignon-Rahmsauce]]. Hummus is the one dish that cannot
+be logged with `--from '@...'`: Tahin and Kreuzkümmel have no registry entry yet.
 
 Two properties worth keeping straight, because they are easy to collapse into one:
 
