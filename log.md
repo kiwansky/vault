@@ -7725,3 +7725,34 @@ checks, renders every panel set without a server), `test_train_http.py` (extende
 new routes and the redirect), `test_train_write.py`, `test_cardio_writer.py` - all green. Every
 view walked in a browser at 390 dp: overflow 0, 48 dp touch targets, the sub-nav on one row.
 The real vault kept 0 rows for the date and an unchanged HEAD throughout.
+
+## [2026-12-29] tooling | The next session becomes a table; retired exercises get their own section
+Two requests after clicking through the restructured dashboard.
+
+**The next session's cards became a table**, with the same columns as the Plan view so both are
+read the same way. One column Plan does not carry is kept here - *why* a load moved - because
+this is the view read in the gym.
+
+**The naive version was worse than the cards on the device it is for.** Eight columns at 390 dp
+put "Do next" - the one figure the page is opened for - behind a horizontal scroll, and the
+prose in *why* pushed rows to 259 px. Fixed by dropping the REFERENCE columns on narrow
+viewports (pattern, muscles trained, step size, last session, and the why-line): none of them
+changes what to do with the next set. Four columns remain on a phone - slot, exercise, sets x
+reps, do next - and all eight return at 700 px. Narrow-first, matching `.exr-sets` in shell.css,
+so a new viewport is never wider than the rule assumed.
+
+**Exercises that have left the plan now sit in their own section, last on the page.** Four of
+them: Captain's Chair Leg Raise, MTS Latzug (Hammer Strength), Pull Through (Cable), Suitcase
+Carry. They keep their table and their charts - deleting them would erase evidence of training
+that happened - but interleaved alphabetically among the current work they read as current slots.
+The split is computed from `plan.json`, so a slot swap moves an exercise between the sections on
+its own and nothing in the renderer needs editing.
+
+It is a panel of its own rather than a trailing block of the strength panel, ordered last in
+`TABS`: otherwise it rendered before Cardio, which is the end of the strength section but not the
+end of the page.
+
+Verified on a copy of the vault: 4 test files green (`test_nav_restructure.py` extended with the
+retired split and the table shape, now 56 checks), every view walked at 390 dp and 1100 px,
+overflow 0 on both. Live on both addresses, 0 exceptions since the restart. The real vault kept
+0 rows for the date and an unchanged HEAD throughout.
