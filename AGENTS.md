@@ -75,6 +75,15 @@ data/training/cardio.csv       one row per SEGMENT of a cardio session:
                                came back here 2026-12-29, when Keven decided to retire
                                Yuvomi; all 60 rows were verified field-by-field against
                                it before the switch (log.md entry of that day).
+data/training/bodyweight.csv   date,weight_kg,note — one weigh-in per row. A single
+                               reading swings 1-2 kg, so every target derived from this
+                               uses WEEKLY AVERAGES, never one reading. A day may hold
+                               two readings (`weight --force`), which is why `amend`
+                               needs `--index` there.
+data/training/waist.csv        date,waist_cm,site,note — `site` is navel|narrowest.
+data/training/rhr.csv          date,resting_hr_bpm,source,note — `source` is
+                               watch|manual. Both files may be header-only: that means
+                               nothing is logged yet, not that the series is unknown.
 data/training/plan.json        the machine-readable plan, mirrored from the prose on
                                [[Training plan]]: schedule, progression rule, both
                                workouts' slots with rep ranges and per-machine
@@ -89,6 +98,23 @@ data/training/plan.json        the machine-readable plan, mirrored from the pros
                                published a "40.0 kg e1RM" for a 20 kg x 30 m carry).
                                Keyed by exercise, not by slot: the lifts carrying an odd
                                unit are typically substitutes that occupy no slot.
+data/nutrition/protein.csv     one row per MEAL, never per day: date,meal,slot,time,
+                               time_kind,grams,confidence,items, the seven other
+                               nutrients (energy_kcal,fat_g,saturated_fat_g,carbs_g,
+                               sugar_g,fiber_g,salt_g), note.
+                               `time_kind` is reported|logged|nominal and says whether
+                               the clock time was observed, taken from the wall clock at
+                               logging, or a stand-in for a backfilled meal — never pass
+                               a nominal time off as an observed one.
+                               An EMPTY nutrient cell means NOT DECLARED, never 0: 23
+                               early rows (2026-12-05..11) carry protein alone, and a
+                               part-summed column presented as a total is the error that
+                               distinction exists to prevent.
+                               The day total is summed on READ. Lived in Yuvomi
+                               `/health/nutrition/entries` from 2026-12-09 and came back
+                               2026-12-29 with nine columns MORE than it left with: the
+                               time, its provenance, and the seven nutrients, all grown
+                               while Yuvomi held it.
 data/nutrition/hydration.csv   one row per DRINK:
                                date,time,time_end,drink,slot,volume_ml,
                                factor_override,confidence,items,note
@@ -101,10 +127,12 @@ data/nutrition/foods.json      per-100-g/ml nutrients for recurring products and
                                each with `source_class` (label|reference), its source and
                                the date checked; plus component lists for repeated meals.
                                Read by nutrition.py `foods`, `meal --from`, `amend --from`
-                               to fill all eight Yuvomi nutrient columns. A row inherits
-                               its weakest component's class. NOT a copy of a Yuvomi
-                               record: Yuvomi stores nutrients only per consumed meal and
-                               its recipe schema has no nutrient fields (OpenAPI 2.98.0).
+                               to fill all eight nutrient columns. A row inherits its
+                               weakest component's class. A recipe is stored as its
+                               COMPONENTS and computed at read time, never as a frozen
+                               total. Pairs with `wiki/recipes/<Title>.md`, which holds
+                               the cooking view (quantities as cooked, servings, source);
+                               neither file restates the other's figures.
 data/chores/durations.csv      one row per PERFORMANCE of a recurring activity:
                                date,activity,start,end,minutes,confidence,scope,note
                                start/end empty = a duration he recalled rather than a
@@ -113,54 +141,61 @@ data/chores/durations.csv      one row per PERFORMANCE of a recurring activity:
                                `scope` records what the job actually covered that time,
                                so a wide spread reads as information rather than noise.
 data/chores/activities.json    canonical activity names, their aliases and a scope note.
-                               Exists because Yuvomi task titles are NOT stable keys: the
-                               board holds one job under two titles (ids 13 and 33) and two
+                               Originally needed because Yuvomi task titles were NOT stable
+                               keys: the board held one job under two titles and two
                                different jobs under near-identical ones (`Küche aufräumen`
-                               vs `Küche putzen`), so keying on the title would both split
-                               and merge series. Aliases match umlaut-folded.
+                               vs `Küche putzen`), so keying on the title both split and
+                               merged series. That store is gone (2026-12-29) but the
+                               registry is not redundant — the same two failure modes apply
+                               to how HE names a job in chat, which is now the only input.
+                               Aliases match umlaut-folded.
 ```
 
-**Bodyweight and protein live in Yuvomi** (moved there 2026-12-09, log.md entry of that day):
-bodyweight is `/health/vitals` (type=weight), protein `/health/nutrition/entries` (one record
-per MEAL). Fields Yuvomi has no column for — confidence, slot, meal labels outside its enum —
-ride as `[key: value]` tags at the front of the record's note. The same tools remain the only
-sanctioned writers; they go through `/workspace/tools/yuvomi_health.py`, whose loaders
-return rows in the exact old CSV shapes. Every rule below (confidence, derived targets,
-amend-not-edit, segmentation) still applies to those series, just with Yuvomi as the store.
-If Yuvomi is unreachable, those series are UNKNOWN — report that, never a stale or guessed
-number. Strength sets, cardio and hydration are vault CSVs and are unaffected by an outage.
+**EVERY SERIES ABOVE IS A VAULT CSV, AS OF 2026-12-29.** Yuvomi is retired — Keven's decision,
+because the household modules went unused. Cardio, bodyweight, protein, waist and resting HR came
+home that day; strength sets, hydration and activity durations never left. **No tool imports
+`yuvomi_health.py` any more, and there is no API in any read or write path.** The adapter file is
+kept only because it is the one thing that can still read the records while the instance exists.
 
-**CARDIO CAME BACK TO THE VAULT ON 2026-12-29 and Yuvomi is being retired** (Keven's decision:
-the household modules went unused). `data/training/cardio.csv` is the store again, written by
-`training.py cardio` and amended by `training.py amend --series cardio` — no API in the path.
-The move was verified field-by-field against Yuvomi **before** anything was switched off, and
-that audit is recorded in `log.md` because it can never be re-run: unlike the 2026-12-09 move,
-this one makes the SOURCE disappear, so "is it all really there?" has no live answer afterwards.
-**Bodyweight and protein are still in Yuvomi and have to move before it can actually go off**;
-until they do, treat an outage as making those two unknown and nothing else.
+Each move was verified field-by-field against Yuvomi **before** anything was switched off, and
+those audits live in `log.md` because they can never be re-run: unlike the 2026-12-09 move, this
+one makes the SOURCE disappear, so "is it all really there?" has no live answer afterwards. The
+audits covered the CONSUMERS as well as the rows — every derived read-out was computed from both
+stores and diffed.
 
-**Waist circumference and resting heart rate were added 2026-12-17**, both in
-`/health/vitals` under a free-text `type` (`waist`, cm; `resting_hr`, bpm — the field takes any
-string up to 50 chars, verified against the live spec, so neither needed a schema change).
-Written by `training.py waist` and `training.py rhr`, amended through
-`training.py amend --series waist|rhr`. **Neither carries a `confidence` column**, deliberately
-and unlike protein: each is one instrument reading, which is the same choice bodyweight already
-makes. What does vary is *how* the reading was taken, and that rides as a note tag — `[site: …]`
-for the waist (navel vs. narrowest differ by centimetres) and `[source: …]` for resting HR (a
-watch's overnight minimum is not a hand-counted pulse). **A series holding more than one value
-for that tag gets no trend printed at all**, on every surface, because readings taken differently
-are separate segments. A direction also needs **4 readings** (these are weekly measurements, so
+**There is therefore no "unknown" state for these series, and inventing one would be a bug.**
+While the store was a remote API an outage meant a series could not be read at all, and the tools
+said so rather than printing a confident zero. A local file has two states, not three: it holds
+rows or it does not. Reporting a series as unreadable while the file on disk answers the question
+is the mirror image of the fabricated-zero bug those branches existed to prevent. An empty series
+renders as empty and never as a zero carrying a verdict — and a header-only CSV is an empty
+series, not a broken one.
+
+Fields that rode as `[key: value]` note tags because Yuvomi had no column for them are real
+columns now: protein's `time_kind`, waist's `site`, rhr's `source`. Every rule below (confidence,
+derived targets, amend-not-edit, segmentation) applies unchanged — the store moved and nothing
+else did.
+
+**Waist circumference and resting heart rate were added 2026-12-17** and came back to
+`waist.csv` / `rhr.csv` on 2026-12-29. Written by `training.py waist` and `training.py rhr`,
+amended through `training.py amend --series waist|rhr`. **Neither carries a `confidence`
+column**, deliberately and unlike protein: each is one instrument reading, which is the same
+choice bodyweight already makes. What does vary is *how* the reading was taken, and that is a
+real column now rather than a note tag — `site` for the waist (navel vs. narrowest differ by
+centimetres) and `source` for resting HR (a watch's overnight minimum is not a hand-counted
+pulse). **A series holding more than one value for that column gets no trend printed at all**,
+on every surface, because readings taken differently are separate segments. A direction also
+needs **4 readings** (these are weekly measurements, so
 `charts.py`'s 5-observations-over-6-days gate does not transfer). Why they exist: bodyweight alone
 cannot separate muscle from fat, and the two together can.
 
 Rules for `data/`:
 
 - **Only this agent writes these files**, always through
-  `python3 -I /workspace/tools/training.py` (training, bodyweight, cardio),
+  `python3 -I /workspace/tools/training.py` (sets, cardio, bodyweight, waist, rhr),
   `python3 -I /workspace/tools/nutrition.py` (protein, hydration) or
   `python3 -I /workspace/tools/chores.py` (activity durations) — never by hand-editing CSV,
-  and never
-  from a phone-side clone. That is what keeps the files conflict-free (Keven's design,
+  and never from a phone-side clone. That is what keeps the files conflict-free (Keven's design,
   2026-12-04: he messages his sets from the gym and the server appends them).
 - **Record how a number was obtained when self-report is the source.** The protein series has a
   mandatory `confidence` field (guessed / estimated / tracked / weighed) because a guessed
@@ -221,10 +256,11 @@ rules below); `vault_lint.py` accepts `type: game` as of the same day.
 - **A game earns a page when he plays it, not when he owns it.** He owns many games and several
   consoles; the collection is **deliberately not catalogued** (his decision). An absent game page is
   therefore never a vault gap, and no lint pass or brief may report one.
-- **This is not a Yuvomi record.** Its inventory module is built for durable goods with service
-  logs, odometers and purchase prices, and has no field for publisher, release date, genre or a
-  rating (checked against the live API, 2026-12-22). The *Single source of truth* rule below does
-  not reach these pages.
+- **A games collection was never a household record either.** Yuvomi's inventory module was built
+  for durable goods with service logs, odometers and purchase prices, with no field for publisher,
+  release date, genre or a rating (checked against the live API, 2026-12-22) — so these pages were
+  outside the single-source rule even then, and that store is gone as of 2026-12-29. The
+  *Records versus reasoning* rule below does not reach these pages.
 - **Every page carries a facts table**: developer, publisher, release date, genre, mode, the
   platforms the game exists on, the platform **he** played it on, and his rating. Externally
   sourced rows cite where they were read and when, like any other claim.
@@ -265,147 +301,171 @@ fires:
 When nesting: move the files, update this directory map, and change no links. Keep one page per
 cluster as the hub (`[[Home lab]]`-style) regardless of layout.
 
-## Single source of truth: Yuvomi owns the records, the vault owns the reasoning
+## Records versus reasoning — and the household records that now have NO owner
 
-**Decided 2026-12-07, and it replaces the Proton-contacts rule entirely.** [[Yuvomi]] on the orga
-VM is the system of record for the household's **structured, editable records**: tasks,
-appointments, birthdays and other contact fields, meals, shopping, pantry. The vault **does not
-hold a second copy of any of them.**
+**Yuvomi was retired on 2026-12-29** (Keven's decision: the household modules went unused). From
+2026-12-07 it had been the system of record for the household's structured, editable records —
+tasks, appointments, birthdays and other contact fields, meals, shopping, pantry — and the vault
+was forbidden to hold a second copy of any of them. **That store is going away, and the health
+series were the only part brought home.** He chose to discard the household records rather than
+migrate them: 50 task completions, 22 pantry items, 18 calendar entries, 4 contacts, 2 birthdays,
+the shopping list. Only the 4 genuinely open tasks were kept, as prose in `inbox.md`.
 
-**Proton is out of scope for this agent from here on.** Not deprecated, not contested — simply
-irrelevant to how data reaches the vault. Do not reason about Proton Contacts, do not record
-fields "from Proton", and do not treat it as a conflicting source. If Keven keeps using Proton
-Calendar as his own front end, that is his business and Yuvomi is still where this system reads
-from.
+**So those record classes currently have no store at all, and that is an open question, not a
+settled policy.** The prohibition below existed *because* an authoritative copy was readable;
+remove the copy and the prohibition has nothing left to protect. Do not silently re-introduce a
+field list on a person page, and do not treat the absence as a gap to be filled on your own
+initiative — but equally, do **not** go on refusing to record or to ask, because that combination
+means the information exists nowhere and may never be mentioned. Raise it with him when it next
+bites, and record whatever he decides here.
 
-### Why the earlier rule flipped, so nobody flips it back by accident
+**Proton remains out of scope as a data source.** Not deprecated, not contested — simply
+irrelevant to how data reaches the vault. Do not reason about Proton Contacts and do not record
+fields "from Proton". If Keven keeps using Proton Calendar as his own front end, that is his
+business.
 
-The vault used to duplicate contact fields **on purpose**, because the authoritative copy was
+### Why the rule flipped twice, so nobody flips it back by accident
+
+The vault originally duplicated contact fields **on purpose**, because the authoritative copy was
 Proton Contacts, which uses zero-access encryption and has no API — "an authoritative copy the
-agent cannot read is useless at the moment a question is asked" (2026-12-06). The duplication was
-the lesser evil, and drift was the accepted cost.
+agent cannot read is useless at the moment a question is asked" (2026-12-06). Duplication was the
+lesser evil and drift the accepted cost.
 
-**That premise is gone.** Yuvomi is readable by this agent through its API. A single source now
-actually delivers what single-sourcing is supposed to deliver, so the reason to duplicate has
-disappeared rather than been overruled. This is not a change of taste; it is the same principle
-applied to a world where the authoritative copy can be read.
+**2026-12-07 removed that premise**: Yuvomi was readable through its API, so single-sourcing
+actually delivered what it promises. **2026-12-29 removed the single source itself.** Neither
+flip was a change of taste; each applied the same principle — *put the record where it can be
+read when the question is asked* — to a different world. The principle is what survives, and it
+no longer points at Yuvomi.
 
-### The sync is unidirectional: Yuvomi → vault, never the reverse
+### What survives regardless of where records live
 
-Yuvomi data is **read at the moment it is needed** and used in the answer. It is not copied into
-pages, not mirrored into `data/`, and not committed to git. Nothing in the vault is ever pushed
-*back* into Yuvomi as a sync — see *Writing to Yuvomi* below for the one narrow exception, which
-is an action on request, not a sync.
+Two things from the 2026-12-07 rule are worth keeping whatever he decides:
 
-A useful side effect: household records stop landing in a git repo that clones onto phones.
+- **The records-versus-narrative boundary** (below). It is about copies of records, not about
+  mentioning things, and it was never really about Yuvomi.
+- **Nothing is ever pushed into an external store as a background reconciliation.** No job walks
+  the vault and "fixes" anything to match it.
+
+A side effect worth remembering if a household store ever returns: keeping records out of the
+vault also kept them out of a git repo that clones onto phones.
 
 ### The boundary: a record versus a narrative
 
 This rule is about **copies of records**, not about mentioning things. Getting this wrong in
 either direction breaks the vault, so the line is drawn explicitly:
 
-**Do not write into the vault** — a field you would otherwise go to Yuvomi to edit:
+**Still not vault material, because it is live state rather than a record** — a value that is
+wrong the moment it changes and that nothing in the vault can keep current:
 
-- a birthday, address or phone number as a page fact
-- a task, its due date or its status
-- an appointment's date, time or title as a standing record
-- a shopping or pantry item
+- a shopping or pantry item, or any current stock level
+- a task's status
+- an appointment as a standing record (the *event*, once lived, belongs in the journal)
 
-**Do write into the vault** — everything Yuvomi cannot hold:
+These were the clearest cases when Yuvomi held them and they remain so without it: a stale stock
+list that reads as a fact is worse than no list. **Birthdays, addresses and phone numbers are a
+different case** — they are stable facts, not state, and they were excluded only because a
+readable store held them. With that store gone the exclusion has no argument behind it; see the
+open question at the top of this section rather than assuming either answer.
+
+**Do write into the vault** — the things no record format holds:
 
 - **Inference and consequence.** "[[Sam]] is entering the senior half of a Golden Retriever's
-  span, so vet care matters more from here" is vault material; his date of birth is Yuvomi's.
-  Write the conclusion, not the field it came from.
+  span, so vet care matters more from here" is vault material. Write the conclusion, and cite the
+  fact it rests on rather than silently depending on a store that no longer exists.
 - **Relationships, character, history, context** — who someone is, how they know each other, what
-  matters about them. Yuvomi holds a contact row; the vault holds the person.
+  matters about them. A contact row is not a person; the vault holds the person.
 - **Journal entries.** A day's record of what happened is not duplication, it is the point of the
-  journal. "Went to the vet with Sam" belongs in the day file even though the appointment came
-  from Yuvomi. Record the event as it was lived, not a copy of the calendar entry.
+  journal. "Went to the vet with Sam" belongs in the day file whatever calendar the appointment
+  sat in. Record the event as it was lived, not a copy of the entry.
 - **Decisions, reasoning and open questions**, as always.
 
-So a person page keeps its substance and loses its field list. If a birthday is genuinely needed
-in an answer, read it from Yuvomi then.
+### Asking for a field — the rule that changed with the store
 
-### Do not ask for what Yuvomi holds
+**Retired 2026-12-29**: *"Fields that live in Yuvomi are never to be asked for in a brief, a
+scaffold or a lint finding, and 'unknown birthday' is not an open question any more — it is a
+lookup."* That was correct while the lookup existed. Without it, the rule forbids asking for
+something nothing can answer — and combined with the prohibition on recording it, the information
+would exist nowhere and never be mentioned. It therefore does **not** apply to the discarded
+record classes.
 
-Fields that live in Yuvomi are **never** to be asked for in a brief, a scaffold or a lint
-finding, and "unknown birthday" is not an open question any more — it is a lookup. Asking Keven
-for data the system can read is exactly the friction this change removes. Equally: an absent
-Yuvomi record is not a gap in the vault and must not be reported as one.
+What replaces it is narrower and still holds: **never ask Keven for something this system can
+read.** The test is whether a source exists, not which class the field belongs to. Check the vault
+and the CSVs in `data/` first; if a figure is there, read it. And an absent record is still not
+automatically a vault gap — no lint pass or brief should manufacture open questions out of fields
+nobody has asked for.
 
-### What stays in the vault, and is not duplication
+### What the vault owns outright
 
-Yuvomi does not hold these, so the rule does not touch them:
+No external store holds these, so no duplication question arises:
 
-- **Strength sets (`data/training/sessions.csv`), cardio (`data/training/cardio.csv`) and
-  hydration (`data/nutrition/hydration.csv`).** Sets and hydration stay in the vault because
-  Yuvomi's schemas cannot hold their columns: a per-set exercise/weight/reps/RPE row, or a
-  per-drink hydration factor with its registry. Cardio *could* live there and did, from
-  2026-12-09 to 2026-12-29; it came back because Yuvomi is being retired, not because the
-  schema failed. All three are written only through `training.py` / `nutrition.py`.
+- **Every health and activity series**: strength sets (`sessions.csv`), cardio (`cardio.csv`),
+  bodyweight (`bodyweight.csv`), waist (`waist.csv`), resting HR (`rhr.csv`), protein
+  (`protein.csv`), hydration (`hydration.csv`) and activity durations (`durations.csv`). Written
+  only through `training.py` / `nutrition.py` / `chores.py`.
 
-  **Bodyweight and protein are NOT in this list — they are still in Yuvomi** (see the note under
-  the directory map), and they are the remaining blockers on switching it off. An earlier version
-  of this bullet said the migrated series were "not to be migrated without a separate decision —
-  the confidence semantics and the `amend` workflow would be lost"; that decision was taken and
-  the fear proved unfounded in both directions: confidence and the other absent columns rode as
-  `[key: value]` note tags, `amend` kept working through the same tools, and cardio's round trip
-  back out was verified lossless on all 60 rows. Corrected 2026-12-15, updated 2026-12-29.
+  Sets and hydration never left, because no household schema could hold their columns — a per-set
+  exercise/weight/reps/RPE row, or a per-drink hydration factor with its registry. The other five
+  lived in Yuvomi from 2026-12-09 and came back on 2026-12-29 because it is being retired, **not**
+  because anything failed there. An earlier version of this bullet warned they were "not to be
+  migrated without a separate decision — the confidence semantics and the `amend` workflow would
+  be lost". That decision was taken, and the fear proved unfounded in **both** directions:
+  confidence and the other absent columns rode as `[key: value]` note tags on the way out, `amend`
+  kept working through the same tools throughout, and the round trip back was verified lossless on
+  all 195 rows. Corrected 2026-12-15, settled 2026-12-29.
+- **Recipes**, as of 2026-12-29: `wiki/recipes/` for the cooking view, `foods.json` for the
+  arithmetic. See the `wiki/recipes/` section above for why those are two files and not one.
 - Everything in `wiki/`, `areas/` and `queries/` that is reasoning rather than a record.
 
-### Writing to Yuvomi — allowed on all modules, but only as an action
+### Writing to an external store — the rule, now with nothing to apply it to
 
-The API token carries **read and write on every module** (Keven's decision, 2026-12-07). That does
-**not** make the sync bidirectional. The rule is about what triggers a write:
+**Retired 2026-12-29 along with Yuvomi**, kept because the shape will matter if a household store
+ever returns. The API token carried read and write on every module (Keven's decision,
+2026-12-07), and that deliberately did **not** make the sync bidirectional. What triggered a
+write was the whole rule:
 
 - **Write when he asks**, explicitly or by standing instruction — "add milk to the list", "put
-  that on the board", or the task-completion loop below.
-- **Never write as a background reconciliation**, and never push a vault page's content into
-  Yuvomi. No job walks the vault and "fixes" Yuvomi to match. The vault is downstream, always.
-- **Finance and health modules are in scope but are not casual.** Write there only on an
-  unmistakable, specific request — never as a side effect of tidying something else.
+  that on the board".
+- **Never write as a background reconciliation**, and never push a vault page's content outward.
+  No job walks the vault and "fixes" an external system to match it.
+- **Finance and health modules are in scope but are not casual.** Write only on an unmistakable,
+  specific request — never as a side effect of tidying something else.
 
-### The task-completion loop (Keven's design, 2026-12-07)
+**There is no external store to write to now.** Do not attempt a Yuvomi write; do not treat the
+adapter's write functions as live. `yuvomi_health.py` is kept only because it is the one thing
+that can still read the records while the instance exists — it is not a sanctioned writer for
+anything.
 
-This is the one place writing happens routinely, and it runs in both directions **without** making
-the vault a source:
+### The task-completion loop — gone, both directions
 
-**He tells a session he did something.** Journal it as usual, in his voice. Then **check Yuvomi
-for a matching task and tick it off there** if one exists. Say so briefly; do not ask permission
-for each one. If nothing matches, do nothing in Yuvomi — do not create a completed task to tidy
-the record.
+**He tells a session he did something.** Journal it as usual, in his voice. There is no longer a
+board to tick off, so that half of the loop (Keven's design, 2026-12-07) simply ends: journal it
+and stop. **Do not invent a replacement** — no task list in the vault, no status field on a page.
+A task's status is live state, which the boundary above keeps out of the vault on purpose.
 
-**He completes something in Yuvomi without mentioning it. — Retired 2026-12-25, Keven's decision.**
-This used to read *"it lands in his journal eventually, by a scheduled pass"*. There is no import
-pass, none ever ran, and none will be built. Offered three ways out of a backlog that had reached
-28 unimported completions — backfill the state file and run a pass, write a cut-off date into it, or
-drop the import direction — he chose to drop it. Consequences, stated rather than discovered:
+The import direction was already retired on 2026-12-25 by his decision, after a backlog of 28
+unimported completions: offered a backfill, a cut-off date, or dropping it, he dropped it. So
+nothing is lost by the store going away that was not already accepted as lost.
 
-- **A completion he never mentions is invisible to the journal by design.** That is the accepted
-  cost of the decision, not a gap for a later lint pass or review to re-find and re-raise.
-- **The state file `~/.hermes/state/yuvomi-journalled.json` has no consumer.** It is inert rather
-  than wrong; deleting it is his call, never a tidying job. Reasoning and the verified id counts
-  are on [[Yuvomi]].
+- **The state file `~/.hermes/state/yuvomi-journalled.json` has no consumer.** Inert rather than
+  wrong; deleting it is his call, never a tidying job. Reasoning and verified id counts are on
+  [[Yuvomi]].
+- **A chore he reports still goes in his day entry as a bullet, in his voice** — the same
+  treatment as anything else he reports (see *Journaling*), never a reserved heading or a
+  machine-looking block. Its *duration* is a different matter and does have a store:
+  `data/chores/durations.csv`, via `chores.py`, with its confidence gate.
+- **Never invent the circumstances.** When he reports only that something was done, the hour and
+  how it felt are unknown; writing them would be fabrication under the hard rules, however natural
+  the sentence reads.
 
-**So the loop runs in one direction: he reports, the agent journals and ticks off.** The
-conventions below still govern that direction, because a completion he *does* report is still
-written into *his* section of a day file:
+### When a source is unavailable
 
-- **It goes in his day entry as a bullet, in his voice** — the same treatment as anything he
-  reports himself (see *Journaling*). It does **not** get a reserved heading or a machine-looking
-  block: a completed task is a fact about his day, not an assistant note.
-- **Record only what Yuvomi actually states** — the task and that it was completed. The hour, the
-  circumstances and how it felt are unknown; inventing them would be fabrication under the hard
-  rules, however natural the sentence would read.
-- Keep it to the task itself. A day file is not a changelog of the task board.
+The old warning here was about Yuvomi being down. The general rule outlives it: **say the source
+is unavailable.** Never fall back on a half-remembered value from conversation, never present a
+cached figure as current, and never re-introduce a copy "just in case".
 
-### When Yuvomi is unreachable
-
-Single-sourcing has one real cost and it should be stated rather than discovered: **if Yuvomi is
-down, the agent does not know the household's tasks, appointments or birthdays at all.** Under
-the old duplicated scheme a stale copy was still in the vault. The correct behaviour is to say
-the source is unavailable — never to fall back on a half-remembered value from conversation, and
-never to re-introduce a copy "just in case".
+One thing that does **not** belong under this rule any more: the health series. They are local
+files, so they have no unreachable state — see the note under the directory map. Treating an
+empty CSV as "unknown" would be the inverse error.
 
 ## Language
 
@@ -554,9 +614,9 @@ side feature. Daily notes live in `journal/YYYY-MM-DD.md`.
   UTC timestamps in the `second-brain` skill's `references/journaling.md`.
 - Pull durable material out of journal entries into the wiki (a decision, a person, a project
   update) and link it. The journal is the capture surface; the wiki is where it compounds.
-- **Completed [[Yuvomi]] tasks become bullets in his entry too**, in his voice, whether he reported
-  them or a scheduled pass found them — see *The task-completion loop* above for the conventions
-  and the deduplication rule.
+- **A chore or task he reports as done becomes a bullet in his entry**, in his voice — see *The
+  task-completion loop* above, which is now one-directional: he reports, it gets journalled, and
+  there is no board to reconcile against. A completion nobody mentions is simply not recorded.
 - Don't moralise, don't cheerlead, and don't push him to journal on a day he doesn't want to.
 
 ### Day file format
@@ -581,11 +641,12 @@ left is the weekly review, which writes to `log.md`. Nothing writes a day file u
 
   **`## Morning brief` is no longer written, and stays reserved anyway.** The brief became an
   on-demand chat answer on 2026-12-08 (`daily-brief-and-recap` skill) and writes nothing to the
-  vault: it is made of Yuvomi records, which *Single source of truth* forbids the vault to copy,
-  and it is a view of live state that is wrong minutes later. The heading keeps its reserved
-  status so the day files from 2026-12-04 to 2026-12-08 still parse and their sections are never
-  mistaken for his entries. **Never write a new one** — if a brief is wanted in writing, it is
-  spoken in chat instead.
+  vault: it is a view of live state that is wrong minutes later. It was also made largely of
+  household records the vault was forbidden to copy — that store is gone as of 2026-12-29, but
+  the live-state argument stands on its own and is the one that still decides this. The heading
+  keeps its reserved status so the day files from 2026-12-04 to 2026-12-08 still parse and their
+  sections are never mistaken for his entries. **Never write a new one** — if a brief is wanted in
+  writing, it is spoken in chat instead.
 
 - **Every other level-2 section is Keven's entry.** Never put his words under a reserved
   heading, and never give one of his sections a reserved name.

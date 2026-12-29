@@ -2,7 +2,7 @@
 title: Myriam Leyser
 type: person
 created: 2026-12-06
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [friends, people]
 confidence: medium
 ---
@@ -35,10 +35,11 @@ One of **[[Fabiola Papke]]'s two witnesses (Trauzeuginnen)** at the [[Wedding]],
 
 - **Since when?** `[since: 2026-12-26]` He gave the circle but no date, as he also could not for
   Julia. The Karlsruhe circle has no start date anywhere in the vault.
-- Whether she has appeared in the calendar as "Myri" and been missed — now checkable, where before
-  the vault had no short form to match on. **Not answered by the 2026-12-26 cinema**: that plan
-  reached the vault from him in conversation and has no [[Yuvomi]] event at all, so the calendar is
-  still untested against the short form.
+- Whether she has appeared in the calendar as "Myri" and been missed — this is now unanswerable
+  rather than merely open: the calendar path ran through [[Yuvomi]], which was retired on
+  2026-12-29, so there is no event store to match a short form against. **Not answered by the
+  2026-12-26 cinema** either: that plan reached the vault from him in conversation and had no
+  calendar event at all.
 
 ## See also
 

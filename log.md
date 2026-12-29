@@ -7501,3 +7501,43 @@ instance is gone for good.
 **Still open:** the household modules (tasks, appointments, birthdays, shopping) were his to
 decide and he chose to drop them, but Yuvomi currently pushes family reminders to the `lab-family`
 ntfy topic. Switching it off ends those, and Hermes has no push channel to replace them.
+
+## [2026-12-29] schema | The schema and every live page stop describing Yuvomi as a store
+Follow-up to the two migrations above, on his instruction. `AGENTS.md` still said bodyweight and
+protein "live in Yuvomi", still carried *Single source of truth: Yuvomi owns the records*, and
+still told sessions to tick off tasks on a board that is going away. Ten files changed; `log.md`
+and `journal/` were deliberately left alone — they are append-only records of what was true then.
+
+**The rule that had to be withdrawn rather than edited.** `AGENTS.md` said: *"Fields that live in
+Yuvomi are never to be asked for in a brief, a scaffold or a lint finding, and 'unknown birthday'
+is not an open question any more — it is a lookup."* Correct while the lookup existed. Without it,
+that rule forbids asking for something nothing can answer, and combined with the standing
+prohibition on recording those fields it would mean the information exists nowhere and never gets
+mentioned. Replaced by the narrower rule that survives: never ask Keven for something this system
+can read — the test is whether a source exists, not which class the field belongs to.
+
+**The honest gap, written into the schema rather than papered over.** The prohibition on vault
+copies of birthdays, appointments and contacts existed *because* a readable store held them. That
+store is gone and those records were discarded, so the record classes now have **no owner at all**.
+The schema says so and calls it an open question, not a settled policy. Live state — stock levels,
+task status, an appointment as a standing record — stays out of the vault on its own merits, which
+is a separate argument that still holds.
+
+**Capabilities that disappear with the instance, named so they are not discovered later:**
+
+- **Task and appointment reminders to his phone stop.** They went through Yuvomi's `lab-family`
+  ntfy channel since 2026-12-11; Hermes has no push channel and, more to the point, no record to
+  fire from. [[Hermes VM]] and [[Email, calendar and tasks]] now say this.
+- **The calendar chain Proton → Yuvomi → Hermes is cut at the middle link.** Verified that
+  `agenda.py` never stopped reading Proton's published `.ics` feed directly and still works
+  (`Calendar (Tue 29 Dec 2026) — no events`, exit 0), so the *reading* survives; what is gone is
+  the mirror and the household view.
+- **`chores.py board` lost its automatic "what is on today"**, keeping the pricing half.
+
+**Read out of Yuvomi while it still answers, NOT written to the vault** — he chose to discard
+contacts and birthdays ("ich kenne sie ohnehin"), and that decision stands, but these are the
+specifics so the choice is informed rather than abstract: Fabiola's birthday **1993-06-27** (the
+vault holds only "June 1993", so the day becomes unresolvable — her page now says so), Dr.
+Christoph Ziegler, ophthalmologist, Mathystraße 35, +49 721 816550, and Bob Bopp the Hausmeister —
+who is the subject of the overdue open task now sitting in `inbox.md`. Reversing any of this is one
+sentence from him; after the instance is gone it is not.

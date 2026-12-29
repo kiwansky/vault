@@ -2,7 +2,7 @@
 title: Hermes VM
 type: project
 created: 2026-12-04
-updated: 2026-12-18
+updated: 2026-12-29
 tags: [home-lab, hermes, agent, proxmox-backup, pet, capacity]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
@@ -179,13 +179,21 @@ the alert chain on 2026-12-11 and the message reached his phone, so the receivin
 hypothetical Hermes push is already known to work. Nothing about this is Ansible-managed on this VM
 — like the Traefik route above, any sender would live only in the image and the runbook.
 
-### Reminders are [[Yuvomi]]'s job, not this agent's
+### Reminders were [[Yuvomi]]'s job — and that leaves a hole on 2026-12-29
 
-Also on 2026-12-11, Yuvomi gained a notification channel to `lab-family`, so **task and
-appointment reminders now reach his phone from the system that owns those records.** That settles a
-boundary rather than merely adding a feature: this agent reads those records and must not also
-remind him about them, or one reminder arrives twice from two sources — exactly the duplication the
-single-source rule exists to remove (schema, *Single source of truth*).
+On 2026-12-11 Yuvomi gained a notification channel to `lab-family`, so task and appointment
+reminders reached his phone from the system that owned those records. That settled a boundary
+rather than merely adding a feature: this agent read those records and must not also remind him
+about them, or one reminder arrives twice from two sources — exactly the duplication the
+single-source rule existed to remove (schema, *Records versus reasoning*).
+
+**Yuvomi is retired as of 2026-12-29, so those reminders stop, and nothing replaces them.** The
+household records themselves were discarded on his decision (only the four open tasks were kept,
+as prose in `inbox.md`). Stated plainly because it is a capability that silently disappears: there
+is no task or appointment reminder reaching his phone any more, from any system. Hermes cannot
+step in — the argument below still holds, and a reminder needs a record to fire from, which no
+longer exists. If he wants that back it is a new decision about where household records live, not
+a notification setting.
 
 So the useful remainder for a Hermes topic is narrow, and it is **failure states of things only
 this VM knows about**: a cron job that errored, a vault push that stopped working. Not briefs, not

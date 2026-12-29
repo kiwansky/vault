@@ -2,7 +2,7 @@
 title: Activity duration tracking
 type: project
 created: 2026-12-10
-updated: 2026-12-27
+updated: 2026-12-29
 tags: [household, planning, tracking, data]
 confidence: medium
 ---
@@ -17,8 +17,9 @@ Data: `data/chores/durations.csv` (one row per performance) and `data/chores/act
 
 ## Why this is a vault series and not a Yuvomi field
 
-[[Yuvomi]] is the system of record for tasks, so that was the first place to look. Checked against
-its OpenAPI 2.98.0 on 2026-12-10: **a task cannot hold a duration.** `TaskCreateInput` carries
+[[Yuvomi]] was the system of record for tasks when this was designed, so that was the first place
+to look. Checked against its OpenAPI 2.98.0 on 2026-12-10: **a task could not hold a duration.**
+`TaskCreateInput` carried
 title, description, category, priority, dates, assignee, tags, recurrence, points, visibility,
 countdown, lock, rotation, sync target, status and parent — and no duration. `GET
 /tasks/completions` records *who* finished a task and *when*, never how long it took.
@@ -68,10 +69,15 @@ by `data/nutrition/foods.json`.
 
 ## The payoff, and the honest doubt about it
 
-`chores.py board` reads the open Yuvomi tasks due today and prices them through the registry, so
-an overbooked day becomes visible before it is attempted. Crucially it **separates what it priced
-from what it could not**, and states that the true total is higher by an unknown amount — a
-partial sum presented as a total would be worse than no estimate.
+`chores.py board` prices a list of intended activities through the registry, so an overbooked day
+becomes visible before it is attempted. Crucially it **separates what it priced from what it could
+not**, and states that the true total is higher by an unknown amount — a partial sum presented as
+a total would be worse than no estimate.
+
+**Until 2026-12-29 it read the open tasks due today out of Yuvomi.** Retiring that store removed
+the input, not the value: the pricing was always the useful half, so the names now arrive as
+arguments (`chores.py board 'Bad putzen' 'Wäsche einräumen'`). What is genuinely lost is the
+automatic "what is on for today" — he has to name the jobs.
 
 First run, 2026-12-10, with one observation in the series: ten open items, four decodable but
 unpriced, six titles unmapped. Most of those six (`Bei Bauhaus wegen Wandanker nachfragen`,

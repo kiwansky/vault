@@ -2,11 +2,27 @@
 title: Yuvomi
 type: project
 created: 2026-12-07
-updated: 2026-12-27
+updated: 2026-12-29
 tags: [home-lab, orga, yuvomi, household, tasks, meal-planning, calendar, sqlcipher, traefik]
 sources: [raw/clippings/2026-12-04-home-lab-repo.md]
 confidence: high
 ---
+
+> **BEING RETIRED — decided 2026-12-29.** The household modules went unused, so Keven is switching
+> it off. Everything below describes the system as it ran and stays accurate for that purpose; it
+> is **no longer a description of how this vault gets data.** All five health series (cardio,
+> bodyweight, protein, waist, resting HR) were migrated back into vault CSVs on 2026-12-29 and
+> verified field-by-field first — 195 rows, 0 mismatches, see `log.md`. The household records were
+> discarded on his decision: 50 task completions, 22 pantry items, 18 calendar entries, 4 contacts,
+> 2 birthdays, the shopping list; only the 4 genuinely open tasks were kept, as prose in
+> `inbox.md`. The 8 recipes' household-facing half went to `wiki/recipes/`.
+>
+> **No tool reads or writes this instance.** `yuvomi_health.py` is kept solely because it is the
+> one thing that can still read the records while the instance exists. Two consequences worth
+> naming: the `lab-family` reminder channel stops with it and nothing replaces it (see
+> [[Hermes VM]]), and the record classes it owned — birthdays, appointments, contacts — now have
+> no store at all, which is an open question rather than a settled policy (schema,
+> *Records versus reasoning*).
 
 The household's family planner — tasks, meal and shopping planning, pantry, and a read-only view
 of appointments — and the second of the "organisation services" on the **orga VM** (VM 130,

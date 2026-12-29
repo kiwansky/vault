@@ -2,7 +2,7 @@
 title: Fitness and health
 type: area
 created: 2026-12-03
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [health, fitness, gym, smoking-cessation, vegetarian]
 confidence: high
 ---
@@ -44,9 +44,11 @@ Decided approach: structured data in CSV, narrative in the wiki.
   `python3 -I /workspace/tools/training.py log …`. Only the server writes the files, so a
   phone-side clone can never cause a git conflict. His idea, and a better one than logging into
   markdown by hand.
-- **Data:** `data/training/sessions.csv` (one row per set) in the vault; bodyweight and cardio
-  (one record per segment, added 2026-12-05) live in Yuvomi's health modules since 2026-12-09,
-  written through the same tools via `/workspace/tools/yuvomi_health.py`. Core metrics only, by
+- **Data:** all in the vault under `data/training/` — `sessions.csv` (one row per set),
+  `cardio.csv` (one row per segment, added 2026-12-05), `bodyweight.csv`, `waist.csv`, `rhr.csv`,
+  plus `data/nutrition/` for protein and hydration. Bodyweight, cardio and protein lived in
+  Yuvomi's health modules from 2026-12-09 and came back on 2026-12-29 when it was retired. Core
+  metrics only, by
   his choice: weight × reps × RPE per set, plus bodyweight. No sleep/soreness/photo tracking —
   deliberately excluded to keep the habit cheap.
 - **Analysis:** `training.py report` gives estimated 1RM per lift over time, adherence against
@@ -242,8 +244,10 @@ python3 -I /workspace/tools/nutrition.py meal breakfast 33 --items "…"
 python3 -I /workspace/tools/nutrition.py day          # running total against target
 ```
 
-writes one record per meal to Yuvomi (`/health/nutrition/entries`, since 2026-12-09; previously
-`data/nutrition/protein.csv`) and sums the day on read. A day total
+writes one row per meal to `data/nutrition/protein.csv` and sums the day on read. It lived in
+Yuvomi (`/health/nutrition/entries`) from 2026-12-09 and came back on 2026-12-29 with nine columns
+more than it left with: the clock time, that time's provenance, and the seven other nutrients.
+A day total
 could only be written once the day was over, which meant either waiting until bedtime or filing a
 number the next meal made wrong. Every report is now saved the moment it arrives, and the running
 total against target comes back after each one. Shown on the dashboard alongside training.
@@ -382,10 +386,11 @@ python3 -I /workspace/tools/training.py rhr 62            # bpm, --source watch|
 python3 -I /workspace/tools/training.py amend --series waist --value 93.5
 ```
 
-Both live in [[Yuvomi]] `/health/vitals` under a free-text `type`, so neither needed a schema
-change (the field takes any string up to 50 characters — checked against the live API spec, not
-assumed). Rows are `private`, which is the server's default and what every bodyweight row already
-carries; a body measurement is not published to the household.
+Both live in `data/training/waist.csv` and `data/training/rhr.csv`. They sat in Yuvomi
+`/health/vitals` under a free-text `type` from 2026-12-17 and came back on 2026-12-29 with it;
+both files were still empty at that point, so nothing was at stake in the move. The method tag is
+a real column now rather than a note tag — `site` for the waist, `source` for the resting HR —
+which is the field that decides whether two readings are comparable at all.
 
 | | Cadence | Why it earns its place |
 |---|---|---|
@@ -427,9 +432,9 @@ this is where a photo series normally fails:
 
 **The files live in Immich on the [[Media VM]], and the vault holds no copy** (Keven, 2026-12-18, closing the
 question opened the day before). His phone syncs the camera roll there automatically, so the
-series needs no new habit and no new storage decision each month. This is the same split the
-vault already runs with [[Yuvomi]]: the external system owns the artefact, the vault owns the
-reasoning about it. It also settles what the storage question was really about — `raw/` is
+series needs no new habit and no new storage decision each month. The split — external system owns
+the artefact, vault owns the reasoning — is the one Yuvomi used to demonstrate; Immich is now the
+only place it still applies. It also settles what the storage question was really about — `raw/` is
 immutable by rule and git history cannot be pruned after a push, so a recurring, permanent body
 series committed to the repo would have been irreversible and would land on every clone.
 

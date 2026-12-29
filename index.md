@@ -1,7 +1,7 @@
 ---
 title: Index
 type: index
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # Index
@@ -15,11 +15,13 @@ every ingest. Read this first when answering a question, then drill into the pag
 - `AGENTS.md` is the schema — the conventions the agent follows.
 - `inbox.md` is untriaged capture. `journal/` is daily notes. `raw/` is immutable sources.
 - `data/` holds the numeric series written only through the tools in `/workspace/tools/`: strength
-  sets (`training/sessions.csv`), hydration (`nutrition/hydration.csv` + its factor registry), the
-  per-food nutrient registry (`nutrition/foods.json`) and activity durations (`chores/`). As of
-  2026-12-09 **bodyweight, cardio and protein no longer live here** — they are Yuvomi records,
-  read through the same tools (see [[Yuvomi]]). The pages below hold the narrative; the series hold
-  the numbers.
+  sets (`training/sessions.csv`), cardio (`training/cardio.csv`), bodyweight
+  (`training/bodyweight.csv`), waist and resting HR (`training/waist.csv`, `training/rhr.csv`),
+  protein (`nutrition/protein.csv`), hydration (`nutrition/hydration.csv` + its factor registry),
+  the per-food nutrient registry (`nutrition/foods.json`) and activity durations (`chores/`).
+  Bodyweight, cardio and protein lived in Yuvomi from 2026-12-09 and **came back on 2026-12-29**
+  when it was retired (see [[Yuvomi]]); every series is a local file again. The pages below hold
+  the narrative; the series hold the numbers.
 
 ## People
 
@@ -86,9 +88,10 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Hermes VM]] — the VM this assistant runs on; the lab's only pet.
 - [[Media VM]] — Jellyfin/*arr/Immich stack, SMB storage, gluetun VPN.
 - [[Deck Lotus]] — the household card collection on the orga VM.
-- [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry, and since
-  2026-12-09 the store for bodyweight, cardio and protein. Deployed 2026-12-07; household adoption
-  beyond Keven himself still unproven.
+- [[Yuvomi]] — the family planner on the orga VM: tasks, meals, shopping, pantry. **Being retired
+  as of 2026-12-29** — the household modules went unused, so the health series it held came back
+  to the vault and the household records were discarded. Deployed 2026-12-07; adoption beyond
+  Keven himself never happened, which is what settled it.
 - [[ntfy]] — the lab's own push server on the orga VM; every alert goes to it.
   Deployed, healthy and delivery-tested to his phone 2026-12-11.
 - [[DNS VM]] — unbound; serves *.iwansky.dev from the lab registry.
@@ -99,8 +102,8 @@ every ingest. Read this first when answering a question, then drill into the pag
   synth. A GbR, active since 2014, three releases, ~40 shows up to 2024 including Das Fest's main
   stage; recording again as of December 2026. Named after the exoplanet Kepler-62f.
 - [[Activity duration tracking]] — how long chores, walks and errands actually take, so a day can
-  be planned against evidence. Yuvomi has no duration field for a task, so the series lives in
-  `data/chores/`; the registry exists because board titles are not stable keys.
+  be planned against evidence. The series lives in `data/chores/`; the registry exists because the
+  names a job is reported under are not stable keys.
 - [[Local wearable data capture]] — getting resting HR, HRV and sleep off a wrist device without a
   vendor cloud. Researched 2026-12-10, nothing bought: his Pixel Watch cannot do it, Garmin plus
   Gadgetbridge can. Holds the selection criteria and why wrist calorie figures stay unused.
@@ -127,8 +130,8 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Household]] — the flat, Tiefgarage space, appliances (Roborock S8 Max V Ultra "Rocky"),
   recurring chores.
 - [[Email, calendar and tasks]] — Proton Mail (migrated from Gmail, unfinished), the read-only
-  calendar feed and why it looks thin, and the task integration (live since 2026-12-07/08 through
-  [[Yuvomi]]).
+  calendar feed and why it looks thin, and the task integration that ran through [[Yuvomi]] from
+  2026-12-07 until it was retired on 2026-12-29.
 - [[Gaming]] — platforms (ten, Sony and Nintendo plus a PC), Retro Games e.V., and the hub for the
   per-game pages. A game gets a page when he plays it; the collection itself is deliberately not
   catalogued.

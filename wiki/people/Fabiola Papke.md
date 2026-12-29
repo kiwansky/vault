@@ -2,13 +2,17 @@
 title: Fabiola Papke
 type: person
 created: 2026-12-03
-updated: 2026-12-20
+updated: 2026-12-29
 tags: [family, people]
 confidence: high
 ---
 
-Keven's **wife** (born June 1993 — the date is a [[Yuvomi]] record, read from there). Appears in
-the calendar as "Fabi". Works as a **physiotherapist**.
+Keven's **wife** (born June 1993). Appears in the calendar as "Fabi". Works as a
+**physiotherapist**.
+
+*The exact date was a [[Yuvomi]] record and that store was retired on 2026-12-29 without the
+birthdays being migrated (Keven's decision — he knows them). So this page now holds the month and
+year only, and nothing can resolve the day.*
 
 ## Work
 

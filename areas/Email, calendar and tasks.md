@@ -2,7 +2,7 @@
 title: Email, calendar and tasks
 type: area
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-29
 tags: [email, calendar, tasks, yuvomi, tooling]
 confidence: high
 ---
@@ -22,7 +22,20 @@ The assistant cannot read his mail at all: Proton offers no public API, no IMAP 
 bridge, and the bridge is desktop-only. Mail is therefore a surface Keven reads and relays, not
 one any session can consult.
 
-## Calendar: moving to Yuvomi as the only inbound path — decided 2026-12-07
+## Calendar: moving to Yuvomi as the only inbound path — decided 2026-12-07, broken 2026-12-29
+
+> **SUPERSEDED — the chain below no longer exists.** Yuvomi was retired on 2026-12-29 (the
+> household modules went unused), so **Proton → Yuvomi → Hermes is cut at the middle link and this
+> system has no inbound path for appointments at all.** The 18 calendar entries it held were
+> discarded on Keven's decision; `agenda.py` never stopped reading Proton's published `.ics` feed
+> directly, so that — not the mirror — is what still works. Everything below is kept as the
+> reasoning that was true from 2026-12-07, including the staleness analysis, because it will be
+> the starting point if a calendar path is rebuilt. Do not act on it as current design.
+>
+> **What this costs, stated rather than discovered:** no task or appointment reminders reach his
+> phone any more (they went through Yuvomi's `lab-family` channel, see [[Hermes VM]]), and the
+> record classes Yuvomi owned — appointments, birthdays, contacts — now have no store. That is an
+> open question, not a settled policy (`AGENTS.md`, *Records versus reasoning*).
 
 **The decision:** appointments reach this system **only through [[Yuvomi]]** from now on. Keven's
 call, 2026-12-07, alongside making Yuvomi the single source for household records (`AGENTS.md`).
