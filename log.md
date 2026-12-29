@@ -7991,3 +7991,53 @@ failing the hour the week closed 2/2 while the code it tests was correct — a t
 calendar as a regression. It now drives that check from a synthetic owed state and additionally
 asserts the no-owed case renders without one. All five suites pass; `vault-dashboard` restarted,
 since it binds `dashboard.py` at module import.
+
+## [2026-12-29] decision | No stop_reason column for cardio - the proposal is withdrawn, not deferred
+
+Asked him directly what was to be done about the open item, having laid out the three decisions it
+contained (the values, which row carries it, where it gets asked). His answer: *"Lass den stop reason
+für cardio einfach komplett weg, das ergibt keinen Sinn."*
+
+**He is right, and the case against was already inside the case for.** The argument for the column
+always rested on a count - "this ambiguity has now decided something four times" - and the thing it
+counted was never a prescription changing. The progression step is a **fixed +2 min to a 25 min
+ceiling**, his own decision of 2026-12-20, explicitly *not* "add what he had left". So whether a
+block ended at a limit or at its prescribed top moves nothing the rule reads. The column would only
+ever have adjusted the confidence in a figure, and confidence is what a row note already carries.
+
+**The strength series was not the precedent it looked like.** There the stop reason decides the next
+load: the rep count IS the measurement, and `choice` turns it into a floor. In cardio the prescribed
+length is the instruction and the block ends when it is met, so the honest value would read
+`prescription` on nearly every qualifying row. A column that is a constant is not evidence, and a
+constant that looks like evidence is worse than no column at all - it would have made four sessions
+of row-note reasoning look like data.
+
+**The counter itself was the error, and that is the lesson worth keeping.** Tallying a recurrence
+manufactured urgency the evidence did not carry. The rule it came from - three observations pointing
+one way is a retest signal rather than a fourth note - is about *measurements that would move a
+number*; applied to an ambiguity with no downstream consumer it just generates a louder note. Where
+the question ever does bite, it bites as a RULE change (the fixed step ceasing to be fixed), and
+that is the thing to raise instead.
+
+**Swept everywhere the proposal was still stated as the fix**, because a stale argument reads as
+live reasoning and gets cited - and five places said it:
+
+- `areas/Training plan.md`: the open item now records the decision and its reasoning in full, plus
+  an explicit *do not propose this column again*. The 12-22 write-up paragraph ("the fix is a
+  stop_reason on the cardio series") and the *Lengthen the hard block* section's gap paragraph each
+  got an answered-in-place note rather than being deleted - they are the reasoning that led to the
+  question and are worth keeping as that.
+- `data/training/plan.json`: `progression.evidence_gap` and `advanced[0].not_a_ceiling` both
+  asserted a pending schema change. Rewritten to say the column was rejected and why. Patched as
+  text with the candidate validated in memory first; `check_json_entries.py` reports clean, no
+  duplicate keys, and the on-disk file is byte-identical to the validated candidate. The rule values
+  (`step_min` 2, `ceiling_min` 25, window 14-19) were asserted untouched.
+- The 2026-12-29 cardio row note, through `training.py amend` across all 13 rows: its closing
+  paragraph read as a live request. Now records the ambiguity as a permanent property of the series.
+  Verified afterwards that durations, distances and heart rates were untouched.
+- The `strength-training` skill's cardio reference: the rule that said to *count the occurrences and
+  propose the column* is replaced by one that says not to propose it, with the reason, so a future
+  session cannot rediscover the idea and present it as new.
+
+Nothing in the series, the writer or the dashboard changes - there was no column to remove. What
+changes is that the question stops being carried.

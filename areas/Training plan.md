@@ -813,6 +813,10 @@ the answer came from asking him afterwards. **The fix is a `stop_reason` on the 
 instead of inferring it from a duration that only records what was asked for. Not added yet: it is
 a schema change to a Yuvomi-backed series and needs his word.
 
+> **Answered 2026-12-29: no column, and the proposal is withdrawn.** His decision, and the reason
+> is in this paragraph's own terms: the progression step is a fixed +2 min, so nothing the rule
+> reads would change. See the closed open item at the end of this page; do not re-propose it.
+
 #### No new zone evidence at either end, deliberately
 
 The 7.5 km/h bridge averaging 155 bpm sits **above** the lab's TDL band (142–154 at 7.1–8.0 km/h)
@@ -2640,6 +2644,12 @@ floor should have opened at 17 is settled by a single session rather than by an 
 `stop_reason` gap is **not** closed by this: 17 min was the prescribed top, so what ended the block
 is still a prescription and not a limit, and the series still cannot say whether he had more.
 
+> **And it never will, by decision — 2026-12-29.** Keven's call: no `stop_reason` column on the
+> cardio series. The gap described above is real and stays open as a *description of what the
+> series knows*; what is settled is that it will not be closed with a column, because the
+> progression step is a fixed +2 min and no value of that column would move a single prescription.
+> The paragraphs above are kept as the reasoning that led to the question, not as a live request.
+
 ### The prescription and the classification are now separate fields — 2026-12-20
 
 A consequence of a moving window, found before it could bite. `cardio_due` read its "was this a hard
@@ -3037,14 +3047,26 @@ plan for the lower half of published novice ranges.
   through is also closed:** `test_train_write.py` said "cardio is NOT written at all - its store is
   Yuvomi", true when written and stale the same day, so the form shipped untested; it now covers
   both bases and the guard.
-- **Does the cardio series get a `stop_reason` column?** `[since: 2026-12-20]` — **OPEN, awaiting his
-  word, and it has now decided something four times.** The window's floor was read off delivery on
-  2026-12-20; the 12-22 advance rested on a block that ended at its prescription rather than at a
-  limit, which he had to answer in conversation; the same evening he said 17 min *"wäre noch etwas
-  gegangen"*, making it a floor on capacity; and on 2026-12-29 three blocks ending at 5/6/5 min are
-  again indistinguishable from blocks he chose to end. The strength series got exactly this column on
-  2026-12-15 for exactly this ambiguity. It is a **schema change**, so it is his decision and not a
-  tidy-up — but it has stopped being a note worth rewriting each session.
+- **Does the cardio series get a `stop_reason` column?** `[since: 2026-12-20]` — **CLOSED
+  2026-12-29: NO, and the question is retired rather than deferred.** His decision, asked directly
+  after the fourth time its absence had decided something: *"Lass den stop reason für cardio einfach
+  komplett weg, das ergibt keinen Sinn."*
+  **The case against it was already in the argument for it**, and it is the half worth keeping: the
+  column would change **no prescription at all**. The progression step is a fixed +2 min to a 25 min
+  ceiling by his own decision of 2026-12-20 — explicitly *not* "add what he had left" — so knowing
+  whether a block ended at a limit or at its prescribed top moves nothing the rule reads. It would
+  only ever have adjusted the *confidence* in a figure, and confidence is what a row note already
+  carries.
+  **The strength series is not the precedent it looks like.** There, the stop reason decides the
+  next load, because the rep count is the measurement and `choice` turns it into a floor. Here the
+  prescribed length *is* the instruction and the block ends when it is met, so the honest value
+  would be `prescription` on nearly every qualifying row — a column that is a constant is not
+  evidence, and a constant that looks like evidence is worse than no column.
+  **What replaces it: nothing, deliberately.** Where a session leaves the question open, it goes in
+  the row note and in the write-up, as it has four times. **Do not propose this column again** — the
+  "it has decided something N times" counter is retired with it, since the thing it was counting was
+  never a prescription changing. If the question ever does bite, it will bite as a *rule* change
+  (the step size stopping being fixed), and that is the thing to raise instead.
 - **Does the calf raise stay a load-progressed slot at all?** `[since: 2026-12-28]` — **OPEN, and
   it is the plan's most consequential open question.** Three load steps have now returned
   17 → 18 → 19 reps at 70 → 75 → 90 kg: the reps **rise** with the load, across a 29 % increase, so
