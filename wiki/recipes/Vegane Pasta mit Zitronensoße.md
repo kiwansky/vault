@@ -33,6 +33,7 @@ For the Semmelbrösel topping:
 ## How it is cooked here
 
 - **Keven cooks it as a double batch, 4 portions**, which is what he did on 2026-12-28: 500 g of dry pasta with every other quantity doubled to match.
+- **That yield is his figure and the first batch did not reconcile with it.** The portions eaten out of the 2026-12-28 pot summed to **3.5**: at least one on 12-28 by the household, one at lunch on 12-29, and 1.5 reported as "the rest" that evening. Either a plate was larger than its nominal quarter — which leaves every logged row correct — or the pot divided into 3.5 plates rather than 4, which would make every row from it ~14 % low. The pot is empty, so it can never be measured again. Until a later batch closes cleanly, treat 4 as a stated yield rather than a settled divisor, and expect a remainder row from this dish to carry the weaker confidence.
 - **Spaghetti rather than Fettuccine.** The recipe allows any sort, and plain durum pasta is one food whatever its shape.
 - **Mandelmus, not Cashewmus** (his choice, 2026-12-29). Cashew runs lower in protein, so the two are not interchangeable in the arithmetic.
 - **A vegan steak is served alongside**, not in the dish. It is an addition to the plate rather than a component, so a portion eaten without it is still the recipe as published and nothing is subtracted from it.
