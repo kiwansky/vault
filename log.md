@@ -7672,3 +7672,56 @@ Also fixed: three stale Yuvomi references in `vaultdash/train.py` (the `/train` 
 him the cardio count came from Yuvomi). The two parity verifiers in `tools/tests/` now fail with a
 traceback because their comparison side is gone — expected, their own docstrings say the check
 becomes impossible, but a clean "spent" message would read better than a stack trace. Left as is.
+
+## [2026-12-29] decision | The dashboard gets one Training destination; Health keeps only health
+His observation: "Aktuell sind die Trainings Themen sehr verteilt" - `/train` to log, `/health`
+for the statistics, the next session and the plan, `/sessions` for the history. Reading the code
+rather than the memory of it turned "spread out" into four concrete duplications: the next
+session's prescription was on both `/train` and `/health`; cardio appeared on both; the plan was
+on `/health` and in the prose page; adherence sat with the charts while the sessions it summarises
+were a destination away. And "Health" was two subjects - four of its six tabs were training.
+
+He chose the full restructure, with **four tabs per page as the cap** rather than a scrolling tab
+row. The cut is by TIME, not by topic, which is the axis that actually separated cleanly:
+
+| | |
+|---|---|
+| **Training** | Now (`/train`) · History · Progress · Plan |
+| **Health** | Body · Nutrition |
+
+Navigation is Overview · Training · Health · Journal. `/sessions` is no longer a destination.
+
+**Real routes, not CSS tabs - and that was the deciding constraint.** The existing tab bar is
+radio inputs with a `:checked` stylesheet: it cannot be bookmarked, deep-linked or REDIRECTED to,
+and `/sessions` needed exactly that. The split also stopped sending the phone ~70 KB of HTML with
+five panels hidden by CSS; a narrowed view is 1-15 KB. `/sessions` answers **302**, not 308: a
+permanent redirect would sit in Firefox's cache until cleared by hand, and this encodes a layout
+decision he may want back, not a fact about addressing.
+
+**What I did NOT remove, having checked rather than assumed.** The per-exercise 1RM charts on
+Progress look like a duplicate of the ones I put on `/train/x/<slot>` this morning - but that page
+only exists while a session is open, so deleting them would have made them unreachable outside the
+gym. Kept in both places, deliberately.
+
+**Three bugs found by looking at the result on a 390 dp viewport**, none visible in the markup:
+
+- **Wide tables pushed the whole page sideways** - 240 px of horizontal scroll on Progress, 382 on
+  Plan, 584 on Health. Every `<table>` elsewhere in the app sits in a `.tablewrap`
+  (`overflow-x:auto`); `dashboard.py`'s six were the exception. This predates the restructure and
+  was live on `/health` the whole time. All six wrapped; overflow is now 0 on every view.
+- **The cardio "owed" block was still duplicated** onto Progress, where it is prescription rather
+  than progress. It renders only when the whole dashboard is assembled - the standalone HTML file
+  has no Now view, the served pages do.
+- **`/train/plan` printed "The plan" as both `<h1>` and `<h2>`**, which reads as a rendering fault
+  rather than as structure. The section heading is now emitted only for the standalone file.
+
+Also fixed: `/health` was shipping tokens and base CSS twice and the chart CSS three times, by
+handing the page `page_css()` when `app.css` already carries all of it. New `embedded_css()` sends
+only the dashboard's own rules - 16 KB instead of 36. `page_css()` stays correct for the
+standalone file, which links no stylesheet at all.
+
+Verified against a copy of the vault, never the real one: `test_nav_restructure.py` (new, 38
+checks, renders every panel set without a server), `test_train_http.py` (extended with the three
+new routes and the redirect), `test_train_write.py`, `test_cardio_writer.py` - all green. Every
+view walked in a browser at 390 dp: overflow 0, 48 dp touch targets, the sub-nav on one row.
+The real vault kept 0 rows for the date and an unchanged HEAD throughout.
