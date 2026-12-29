@@ -7620,3 +7620,55 @@ Also noted there: contact data on a page is in a git repo that clones onto phone
 the original arguments for keeping household records out of the vault and it still holds — it is
 simply outweighed now, because the alternative is the information existing nowhere. Credentials
 still never go in the vault.
+
+## [2026-12-29] tooling | Progression charts on the exercise and cardio pages; a card-spacing bug
+His request, while testing the dashboard: a graph on each exercise's detail page showing the last
+sessions, and the same for cardio. Also "between the cards there is no gap, this looks bad."
+
+**The gap was real and the cause was structural.** `.card` carries no margin; the 12px comes from
+`.grid`, and the detail pages stack cards straight into `<main class='wrap'>`, which owns no gap.
+Two cards therefore butted at exactly the same y and read as one mis-drawn box. Fixed in
+`base.css` with `.wrap > .card { margin-bottom: 12px }` rather than per-page markup, so a card is
+spaced the same wherever it is used; cards inside a grid are children of the grid and cannot
+double-space. Measured after: 12px, horizontal overflow 0.
+
+**The charts refuse more often than they draw, which is the design.** Five distinct days and six
+days of span is the floor. Of 18 exercises on file, **5 draw and 13 state why they cannot** —
+reported as the result, not as a shortfall.
+
+**What each chart plots, and the two traps avoided:**
+
+- **Lifts: estimated 1RM (Epley) per session**, with the heaviest load actually lifted dashed
+  beneath it. Plotting kg alone would call a 90x5 → 90x8 week flat, which is exactly the kind of
+  progress this plan is built to produce. Sets over 12 reps are excluded: Epley is a straight-line
+  fit and stops estimating a 1RM up there.
+- **Metres, seconds and bodyweight lifts get their own metric** rather than an empty chart — the
+  reps column is the signal when there is no load, and an e1RM on a suitcase carry is arithmetic
+  on the wrong unit.
+- **Cardio: fastest pace held ≥3 min with the heart rate inside the easy band (≤129 bpm).**
+  **A session mean heart rate must never be plotted here** — this series mixes easy and hard
+  intents, so a mean moves when the workout changes rather than when fitness does. That is not
+  hypothetical: this vault already shipped that bug once, classifying a 45-min session containing
+  10 min at 155-164 bpm as easy off its mean. Holding bpm constant and letting speed move is the
+  one cardio reading that can carry a trend.
+
+**The chart reproduced a finding independently.** The cardio line ends at 6.7 km/h on 2026-12-28 —
+the same "new pace for this series" the session note argues for in prose, arrived at from the rows
+without reading the note.
+
+**An honesty bug found while testing.** The gate counts the points that SURVIVED the metric's
+exclusions, so Leg Curl (5 sessions, mostly 20-rep sets) refused with "2 days on record" directly
+above a table showing five. The refusal now appends both counts and the reason, because "young
+series" and "series whose sets are mostly outside the formula" are different facts about his
+training. Lesson recorded in the `series-visualisation` skill.
+
+**A near-miss worth recording.** While checking the sandbox copy I read `wc -l` on the migrated
+CSVs and got 327 cardio rows against the 60 this log claims, and started writing up a discrepancy.
+`wc -l` counts newlines inside quoted note fields, and these notes are long. Parsed properly:
+cardio 60, bodyweight 23, protein 112 — **195, exactly as recorded.** Count CSV rows with a CSV
+reader, never with `wc -l`.
+
+Also fixed: three stale Yuvomi references in `vaultdash/train.py` (the `/train` footer still told
+him the cardio count came from Yuvomi). The two parity verifiers in `tools/tests/` now fail with a
+traceback because their comparison side is gone — expected, their own docstrings say the check
+becomes impossible, but a clean "spent" message would read better than a stack trace. Left as is.
