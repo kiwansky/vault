@@ -127,6 +127,12 @@ saw them — the guard has never been in the tooling. `_log_segment` in `vaultda
 field straight to `training.py cardio`, so the new entry surface bypasses the only control this
 failure mode has ever had. See the open item below.
 
+> **Fixed the same evening, on his instruction that the error is systematic and belongs in the
+> code.** The form now asks whether the minutes are the segment's own length or the clock reading at
+> its end, `training.py cardio --clock` does the conversion against the session's logged minutes,
+> and without that flag the writer refuses clock-shaped figures outright. `/train` also shows the
+> running clock and the session total now. Details and what was verified: the closed open item below.
+
 ### Workout A, 2026-12-28 — the sixth full A session, and one step size per slot told the whole story
 
 All seven slots, 18 sets, plus 25 min of easy cardio. **Eleven of the eighteen sets ended at a
@@ -3007,19 +3013,30 @@ plan for the lower half of published novice ranges.
 ## Open items
 
 - **Should the `/train` cardio form guard against the cumulative treadmill clock?**
-  `[since: 2026-12-29]` — **OPEN, and it is a tooling decision rather than a plan one.** Nine
-  consecutive cardio sessions have been reported as elapsed-time readings rather than per-segment
-  durations, and for eight of them the conversion happened in conversation before the writer ever saw
-  a figure. On 2026-12-29 he entered them on `/train` instead and the raw clock reached
-  `cardio.csv` — **323 min and 35.2 km for a 45 min session**, corrected by `amend` the same evening.
-  `_log_segment` in `vaultdash/train.py` passes the minutes field straight through and `training.py
-  cardio` has no arithmetic check either, so **the only control this failure mode has ever had does
-  not exist on the surface he now logs from**. The cheap version is a per-session check in the form:
-  a segment whose minutes exceed the session's running total is almost certainly a clock reading.
-  The tools are the assistant's to fix, but what a save should *do* when the check fires — refuse,
-  warn and let him confirm, or convert — changes what he can log and is his call. **Silent conversion
-  is the one option worth arguing against**: a stated reading he can correct beats a corrected one he
-  never sees, which is the same reason the chat path says the conversion out loud.
+  `[since: 2026-12-29]` — **CLOSED 2026-12-29, fixed in three places rather than guarded in one.**
+  His call: the error is systematic and belongs in the code, not in a habit. What shipped:
+  1. **The form asks what the minutes mean** — *this segment's own length* or *the clock reading at
+     its end* — and the basis sticks for the session. The instrument's own output is now a
+     first-class input instead of something he has to convert in his head.
+  2. **`training.py cardio --clock` does the conversion**, against the session's already-logged
+     minutes, so it works one segment at a time from the form and in a batch from chat. It prints
+     the conversion it made and refuses a reading that does not rise. The chat path stops doing the
+     arithmetic by hand — that was the only control for nine sessions and it was never the
+     writer's, which is precisely why the form bypassed it.
+  3. **Without `--clock` the writer refuses clock-shaped figures**: strictly rising, three or more
+     segments, and a total beyond twice the longest session on file. It names the naive total, the
+     longest on file, and the conversion it would have made. `--no-clock-check` logs them anyway.
+  **Why not a silent conversion:** a stated reading he can correct beats a corrected one he never
+  sees. The refusal is also deliberately session-scoped rather than call-scoped — the per-call
+  check the form would have had fires on nothing, because one segment per call is one figure.
+  **And `/train` now shows the running clock per segment plus the session total**, which is the
+  cheap half: the page used to echo exactly what he typed, so nothing on screen ever contradicted a
+  323-minute session. Verified against the real 13-figure report (refused as durations, converted
+  correctly with `--clock`, and refused mid-session at figure 7 of 13 when entered one at a time),
+  and six real sessions from the series still log unchanged. **The test exclusion that let this
+  through is also closed:** `test_train_write.py` said "cardio is NOT written at all - its store is
+  Yuvomi", true when written and stale the same day, so the form shipped untested; it now covers
+  both bases and the guard.
 - **Does the cardio series get a `stop_reason` column?** `[since: 2026-12-20]` — **OPEN, awaiting his
   word, and it has now decided something four times.** The window's floor was read off delivery on
   2026-12-20; the 12-22 advance rested on a block that ended at its prescription rather than at a

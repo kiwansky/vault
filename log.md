@@ -7933,3 +7933,61 @@ session. The gate failed anyway, so there was no advance for the check to gate.
 the day-without-leg-work rule is satisfied without stretching. **Also raised:** the cardio series'
 missing `stop_reason` column, now the fourth time its absence has decided something, as an open item
 awaiting his word rather than a fifth row note.
+
+## [2026-12-29] tooling | The cumulative treadmill clock is fixed in the code, not in a habit
+
+His call after the recap: *"Der Fehler bzgl. der Zeiten ist systematisch und liegt im Code bzw. der
+Integration mit der Oberfläche."* Correct, and sharper than what the recap had concluded. The recap
+said the writer had "no arithmetic guard", which was only half of it.
+
+**What the investigation actually found: the guard existed and the form removed it.** `cmd_cardio`
+computes and prints a session total, and that printed figure is what caught the previous eight
+cumulative clocks — in the chat path all segments arrive in one `--segments` string, so the total
+covers the whole session and gets read. `_log_segment` calls the writer **once per segment**, so
+every call's total is that single segment and the line degenerates to a restatement of the input.
+The control was not missing; it was structurally defeated by the call pattern. Three further layers:
+
+- `parse_segments` bounded each duration at 0-600 min **individually**, so 45 and 323 both passed and
+  no code anywhere computed the sum across segments.
+- The form asked for bare **"Minutes"** with no basis, next to a treadmill that displays elapsed
+  time, and the *Segments today* list echoed back exactly what he typed with **no running total** —
+  so nothing on screen ever contradicted a 323-minute session.
+- `test_train_write.py` excluded cardio entirely: *"Cardio is NOT written at all - its store is
+  Yuvomi, which no amount of root redirection isolates."* True when written, stale within the same
+  day, and never revisited when cardio came home to a vault CSV — so the form shipped against an
+  untested write path. An exclusion that outlived its reason.
+
+**The fix, in three places rather than one guard:**
+
+1. **The form asks what the minutes mean** — *this segment's own length* or *the clock reading at its
+   end* — and the basis sticks for the session. The instrument's own output becomes a first-class
+   input rather than something he converts in his head.
+2. **`training.py cardio --clock` converts**, against the session's already-logged minutes, so it
+   works one reading at a time from the form and batched from chat. It prints the conversion and
+   refuses a reading that does not rise. The chat path stops doing the arithmetic by hand.
+3. **Without `--clock`, the writer refuses clock-shaped figures**: strictly rising, three or more
+   segments, total beyond twice the longest session on file. The refusal names the naive total, the
+   longest on file, and the conversion it would have made. `--no-clock-check` is the override.
+
+Plus the cheap half: `/train` now shows the **running clock per segment and the session total**, with
+a line saying that a total the machine disagrees with means the basis was wrong.
+
+**Deliberately not a silent conversion.** A stated reading he can correct beats a corrected one he
+never sees. The detection is also session-scoped rather than call-scoped on purpose — a per-call
+check fires on nothing when a call carries one figure, which is the exact shape of the original bug.
+
+**Verified, not asserted.** Against the real 13-figure report: refused as durations (naming 323 min
+against 45 on file, and printing the correct 5/3/2/5/2/6/2/5/2/3/3/2/5), converted correctly with
+`--clock` on both the batch and the one-at-a-time path, speeds round-tripping to the same clean
+half-steps, and refused at figure **7 of 13** when entered one at a time on the segment basis — in
+the gym he would see it mid-session. Six real sessions from the series (12-28 easy, 12-20 hard,
+12-11 easy, a short ascending three, a two-segment session and a flat 60 min) all still log
+unchanged, which is the false-positive check that matters. `test_train_write.py` now exercises the
+cardio write path for real, both bases, the non-rising refusal and the guard.
+
+**One pre-existing test failure found and fixed in passing**, unrelated to this bug:
+`test_nav_restructure.py` asserted `"Owed:" in render_fragment(d)` against the live week, so it began
+failing the hour the week closed 2/2 while the code it tests was correct — a test reporting the
+calendar as a regression. It now drives that check from a synthetic owed state and additionally
+asserts the no-owed case renders without one. All five suites pass; `vault-dashboard` restarted,
+since it binds `dashboard.py` at module import.
