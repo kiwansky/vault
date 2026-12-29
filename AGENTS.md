@@ -60,6 +60,21 @@ data/training/sessions.csv     one row per SET:
                                from it (an RPE 8 called at 5 reps against an AMRAP of
                                12). Empty on working sets by design, and on every row
                                before 2026-12-15.
+data/training/cardio.csv       one row per SEGMENT of a cardio session:
+                               date,modality,segment,duration_min,distance_km,
+                               avg_hr,note
+                               Per segment, never per session: a mean heart rate over
+                               30 minutes cannot tell an easy run from 20 minutes near
+                               max with a walk either side, and the week's owed-session
+                               count is evaluated per segment against the plan's
+                               `hr_floor_bpm` + `qualifies_min` for exactly that reason.
+                               `distance_km` is DERIVED from duration and pace (stored
+                               to 4 dp so the pace round-trips back out of it), never
+                               typed in. Empty `avg_hr` means not reported, not zero.
+                               Lived in Yuvomi `/health/activities` from 2026-12-09 and
+                               came back here 2026-12-29, when Keven decided to retire
+                               Yuvomi; all 60 rows were verified field-by-field against
+                               it before the switch (log.md entry of that day).
 data/training/plan.json        the machine-readable plan, mirrored from the prose on
                                [[Training plan]]: schedule, progression rule, both
                                workouts' slots with rep ranges and per-machine
@@ -105,17 +120,24 @@ data/chores/activities.json    canonical activity names, their aliases and a sco
                                and merge series. Aliases match umlaut-folded.
 ```
 
-**Bodyweight, cardio and protein moved to Yuvomi on 2026-12-09** (log.md entry of that day):
-bodyweight is `/health/vitals` (type=weight), cardio `/health/activities` (one record per
-SEGMENT), protein `/health/nutrition/entries` (one record per MEAL). Fields Yuvomi has no
-column for — confidence, slot, segment, avg_hr, meal labels outside its enum — ride as
-`[key: value]` tags at the front of the record's note. The same tools remain the only
+**Bodyweight and protein live in Yuvomi** (moved there 2026-12-09, log.md entry of that day):
+bodyweight is `/health/vitals` (type=weight), protein `/health/nutrition/entries` (one record
+per MEAL). Fields Yuvomi has no column for — confidence, slot, meal labels outside its enum —
+ride as `[key: value]` tags at the front of the record's note. The same tools remain the only
 sanctioned writers; they go through `/workspace/tools/yuvomi_health.py`, whose loaders
 return rows in the exact old CSV shapes. Every rule below (confidence, derived targets,
 amend-not-edit, segmentation) still applies to those series, just with Yuvomi as the store.
 If Yuvomi is unreachable, those series are UNKNOWN — report that, never a stale or guessed
-number. Strength sets and hydration stay in the CSVs above because Yuvomi's schemas cannot
-hold their fields.
+number. Strength sets, cardio and hydration are vault CSVs and are unaffected by an outage.
+
+**CARDIO CAME BACK TO THE VAULT ON 2026-12-29 and Yuvomi is being retired** (Keven's decision:
+the household modules went unused). `data/training/cardio.csv` is the store again, written by
+`training.py cardio` and amended by `training.py amend --series cardio` — no API in the path.
+The move was verified field-by-field against Yuvomi **before** anything was switched off, and
+that audit is recorded in `log.md` because it can never be re-run: unlike the 2026-12-09 move,
+this one makes the SOURCE disappear, so "is it all really there?" has no live answer afterwards.
+**Bodyweight and protein are still in Yuvomi and have to move before it can actually go off**;
+until they do, treat an outage as making those two unknown and nothing else.
 
 **Waist circumference and resting heart rate were added 2026-12-17**, both in
 `/health/vitals` under a free-text `type` (`waist`, cm; `resting_hr`, bpm — the field takes any
@@ -296,18 +318,20 @@ Yuvomi record is not a gap in the vault and must not be reported as one.
 
 Yuvomi does not hold these, so the rule does not touch them:
 
-- **Strength sets (`data/training/sessions.csv`) and hydration (`data/nutrition/hydration.csv`).**
-  These stay in the vault because Yuvomi's schemas cannot hold their columns: a per-set
-  exercise/weight/reps/RPE row, or a per-drink hydration factor with its registry. They are
-  written only through `training.py` / `nutrition.py`.
+- **Strength sets (`data/training/sessions.csv`), cardio (`data/training/cardio.csv`) and
+  hydration (`data/nutrition/hydration.csv`).** Sets and hydration stay in the vault because
+  Yuvomi's schemas cannot hold their columns: a per-set exercise/weight/reps/RPE row, or a
+  per-drink hydration factor with its registry. Cardio *could* live there and did, from
+  2026-12-09 to 2026-12-29; it came back because Yuvomi is being retired, not because the
+  schema failed. All three are written only through `training.py` / `nutrition.py`.
 
-  **Bodyweight, cardio and protein are NOT in this list — they moved to Yuvomi on 2026-12-09**
-  (see the note under the directory map). An earlier version of this bullet said the series were
-  "not to be migrated without a separate decision — the confidence semantics and the `amend`
-  workflow would be lost"; that decision was taken, and the fear proved unfounded: confidence and
-  the other absent columns ride as `[key: value]` note tags, `amend` still works through the same
-  tools, and the loaders return the old CSV row shapes. Corrected 2026-12-15 — the bullet had
-  been contradicting a decision recorded seventy lines above it in this same file.
+  **Bodyweight and protein are NOT in this list — they are still in Yuvomi** (see the note under
+  the directory map), and they are the remaining blockers on switching it off. An earlier version
+  of this bullet said the migrated series were "not to be migrated without a separate decision —
+  the confidence semantics and the `amend` workflow would be lost"; that decision was taken and
+  the fear proved unfounded in both directions: confidence and the other absent columns rode as
+  `[key: value]` note tags, `amend` kept working through the same tools, and cardio's round trip
+  back out was verified lossless on all 60 rows. Corrected 2026-12-15, updated 2026-12-29.
 - Everything in `wiki/`, `areas/` and `queries/` that is reasoning rather than a record.
 
 ### Writing to Yuvomi — allowed on all modules, but only as an action

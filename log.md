@@ -7387,3 +7387,41 @@ sandboxed and passes regardless.
 One thing the dashboard can measure that a chat session cannot: it knows when Start was pressed,
 so the session's duration is written as **clocked** rather than reconstructed from message
 timestamps, which was only ever `reported`.
+
+## [2026-12-29] schema | Cardio moved back from Yuvomi into the vault
+Keven is retiring Yuvomi — the household modules went unused — so the health series have to come
+home. Cardio went first: `data/training/cardio.csv` is the store again, in the exact pre-2026-12-09
+shape (`date,modality,segment,duration_min,distance_km,avg_hr,note`). Written by `training.py
+cardio`, amended by `training.py amend --series cardio`; no API in the path.
+
+**This migration runs the opposite way to the one on 2026-12-09, and that changes what verification
+means.** The documented procedure assumes the source survives, so "is it all really in the new
+store?" can be re-answered later from version control. Here the SOURCE disappears. The audit was
+therefore run while Yuvomi was still reachable, and its result is recorded here because it can
+never be reproduced:
+
+- **60 segment rows over 12 sessions, 2026-12-05 → 2026-12-28. Every field of every row matches
+  Yuvomi exactly — 0 mismatches.** No duplicate `(date, modality, segment)` keys.
+- The 4 rows that predate Yuvomi were additionally compared against the pre-migration CSV read out
+  of git (`1a9a146~1`). Clean — which also means the 2026-12-09 move round-tripped losslessly, a
+  thing nobody had checked in the twenty days since.
+- **Consumer parity, not just row parity:** `cardio_sessions`, `cardio_due`, `time_in_zone`,
+  `cardio_weekly`, `minutes_at_or_above` and `collect` were each computed from both stores and
+  compared. Identical, including the per-segment hard/easy verdict that a session mean once got
+  wrong (hard sessions: 2026-12-05, -07, -20, -22).
+
+Scripts kept: `tools/tests/migrate_cardio_to_vault.py`, `tools/tests/verify_cardio_consumers.py`
+(only runnable until Yuvomi goes off), `tools/tests/test_cardio_writer.py` (duplicate guard,
+`--force` numbering, derived-distance round trip, per-row `amend --pace`, range refusals).
+
+**A consequence worth naming:** cardio no longer has an "unknown" state. While the store was a
+remote API, an outage meant the week's count could not be read, and the code said so rather than
+printing a confident `0/2 owed`. That branch is now gone from `dashboard.py` and the `/train` page
+— a local file either exists or the series is empty. Keeping it would have been the mirror of the
+original bug: reporting a series as unknown while the file on disk answers the question.
+
+**Still in Yuvomi, and the actual blockers on switching it off:** bodyweight (23 rows, 23 days) and
+protein (112 meal records, 25 days). Waist and resting HR are registered but empty, so they cost
+nothing. Until those two move, `training.py report`, `dashboard.py next|overview|html` and
+`nutrition.py report` still exit non-zero without Yuvomi — verified: `report` stops at the
+bodyweight section, so the migrated cardio block never prints. Cardio itself is unaffected.
