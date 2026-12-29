@@ -149,6 +149,28 @@ optional 1–10 rating, and a dated play journal in his voice. New section as of
   2026-12-21, *"war es definitiv wert"*, still playing. Played on the PlayStation 5, by elimination
   from his platform list.
 
+## Recipes
+
+One page per dish he cooks: the cooking view (quantities as cooked, servings, source URL). The
+nutrient arithmetic lives separately in `data/nutrition/foods.json` and neither file restates the
+other. Eight pages came out of the household planner on 2026-12-29, when Yuvomi was retired.
+
+- [[Bananen Porridge]] — 1 serving, breakfast. The standing breakfast; logged most days, often
+  without the banana.
+- [[Guacamole]] — 2 servings. Registered, so a portion computes.
+- [[Hummus]] — **no registry entry**: Tahin and Kreuzkümmel are unregistered, so it can be cooked
+  from the page but not logged with `--from`.
+- [[Indisches Butter Chicken]] — 4 servings, vegan despite the name (tofu and coconut milk), after
+  Bianca Zapatka. Cooked 2026-12-23 with 350 g of rice instead of 250.
+- [[Limetten-Koriander-Reis]] — side dish.
+- [[Vegane Fajitas mit Gemüse]] — the Like-Chicken version.
+- [[Vegane Pasta mit Zitronensoße]] — 2 servings, Zucker&Jagdwurst. **The one recipe that was never
+  in the planner**: added 2026-12-29 from the URL he supplied, a day after he cooked it. He runs it
+  as a double batch for 4, with spaghetti and Mandelmus, and a vegan steak alongside.
+- [[Vegane Winter-Grain-Bowl mit Ingwer-Kurkuma-Dressing]] — 2 servings.
+- [[Veganes Cordon Bleu mit Spätzle in Champignon-Rahmsauce]] — 2 servings, cooked as a double
+  batch on 2026-12-15.
+
 ## Sources
 
 - [[Ski trip price harvest March 2027]] — priced options for a 4-night ski-and-wellness break,

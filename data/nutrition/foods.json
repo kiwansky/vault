@@ -2020,7 +2020,10 @@
         "nudeln",
         "nudeln roh",
         "pasta",
-        "pasta trocken"
+        "pasta trocken",
+        "spaghetti",
+        "spaghetti roh",
+        "fettuccine"
       ],
       "typical_serving": "DRY weight. Restaurant main course 100-125 g dry; 125 g assumed for a baked al forno plate. Dry pasta takes up roughly its own weight again in water, so 125 g dry finishes at ~275 g cooked.",
       "energy_kcal": 359,
@@ -2777,6 +2780,108 @@
       "fiber_g": 0.0,
       "source": "Median of 89 German Sauerrahm labels from Open Food Facts (category de:sauerrahm = en:sour-cream, 213 members for Germany), pulled 2026-12-26, screened for physical consistency and then SPLIT ON FAT CONTENT - see the note. This entry is the sub-10-to-18 g fat population, n=89: spread 113.6-172 kcal, 8.3-16 g fat, 0.9-10.4 g saturated, 2.6-7.4 g carbohydrate, 2.8-9.3 g protein, 0-2.0 g salt. Saturated fat is declared by 88 of the 89 and salt by 86. Fibre is 0.0 by composition rather than by declaration - soured dairy has none. INTERNAL CONSISTENCY: 10.0 x 9 + 3.1 x 4 + 3.5 x 4 = 116.4 kcal against a median energy of 121, 3.8 % apart, the usual gap where makers derive kcal from kJ.",
       "note": "THE RAW CATEGORY IS BIMODAL AND THE POOLED MEDIAN DESCRIBES NEITHER POPULATION - splitting it was mandatory, not tidying. All 158 cleaned members gave a pooled median of 163 kcal while the energy deciles ran 114 / 120 / 163 / 240 / 242, i.e. two clusters with almost nothing in between, and 163 is a figure no product on the shelf carries. The cut is the German dairy convention rather than an eyeballed gap in the histogram: SAUERRAHM is at least 10 % fat (this entry, n=89, median 121 kcal / 10 g fat / 6.8 g saturated), SCHMAND is 20-29 % (n=69, median 241 kcal / 24 g fat / 16 g saturated / 2.8 g protein), and Creme fraiche is 30 %+. A reported 'Sour Cream' that was really Schmand doubles the energy and more than doubles the saturated fat while leaving protein unchanged - so the protein column is safe across the whole fork and the energy column is not. US-STYLE SOUR CREAM IS A THIRD READING, at roughly 20 % fat and ~198 kcal, which is what an American-diner menu most plausibly serves - it sits between the two German populations and is covered by neither. A 60 g dip pot therefore spans ~73 kcal (this entry) to ~145 (Schmand), and that is the band to quote rather than a point. VEGETARIAN NULL: soured cream is culture-set and needs no coagulant, which makes it very likely suitable, but no member's label was read for this and the registry's standing rule is that an unverified dairy flag is null rather than true. A CLASS PROXY; name the brand and replace it."
+    },
+    "nutritional yeast": {
+      "name": "Nutritional yeast flakes (Hefeflocken, German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "hefeflocken",
+        "naehrhefe",
+        "nährhefe",
+        "edelhefe",
+        "nutritional yeast",
+        "yeast flakes"
+      ],
+      "typical_serving": "1 EL ~5 g, 1 TL ~2 g. The 5 g figure is corroborated across the German sources (BLS-derived tables, ANSES-CIQUAL-derived tables) but is not uniform: Yazio gives 6 g per EL for the Rapunzel pack and zentrum-der-gesundheit ~4 g, so read it as 4-6 g. A seasoning dose is 1-2 EL per plate.",
+      "energy_kcal": 340,
+      "fat_g": 5.0,
+      "saturated_fat_g": 1.8,
+      "carbs_g": 14.5,
+      "sugar_g": 7.5,
+      "protein_g": 49.0,
+      "salt_g": 0.5,
+      "fiber_g": 20.0,
+      "source": "CLASS MEDIAN of the 6 plain Hefeflocken products in Open Food Facts category en:nutritional-yeast, country Germany, whose protein declaration is consistent with the food (>=40 g/100 g), all read 2026-12-29: codes 4016512050002 (327 kcal), 4260430651838 (380), 4013200256715 (345), 4024297152163 (335), 4260438349898 (435), 4024297001409 (335). Fibre rests on 5 of the 6. CROSS-CHECKS on energy and protein: Max Rubner-Institut Bundeslebensmittelschluessel 4.0, code K762400, gives 305 kcal and 48.7 g protein; ANSES-CIQUAL food 11009 gives 334 kcal and 40.4 g protein.",
+      "note": "THE CATEGORY IS BIMODAL ON PROTEIN AND THIS ENTRY DESCRIBES THE PLAIN-FLAKE POPULATION ONLY: three further German records (4066447375701, 4006040271468, 4006040272953) sit at 26-27 g protein with 38-42 g carbohydrate and are a different formulation, and one (4046006016634) declares 0 g protein, which is a data error. A fourth (4005514107616) declares 49.3 g protein against 33 kcal, impossible by a factor of ten, so it was excluded from the energy column. CARBOHYDRATE IS THE WEAK COLUMN: the kept members span 9 to 35 g and the three authorities disagree (BLS 6.2 g, CIQUAL 21.8 g, this median 14.5 g), so energy is good to roughly +-15 % while carbohydrate is not transferable. None of that matters at culinary doses - 1 EL is ~17 kcal and ~2.5 g of protein - but naming the pack would collapse all of it."
+    },
+    "almond butter": {
+      "name": "Almond butter (Mandelmus, 100 % almond, German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "mandelmus",
+        "almond butter",
+        "mandelbutter",
+        "weisses mandelmus",
+        "nussmus mandel"
+      ],
+      "typical_serving": "1 EL = 16 g, from the USDA foodPortion for 'Nuts, almond butter, plain, without salt added' (fdc 168588); a German EL is ~15 ml, the same measure. So a recipe's 3 EL is 48 g.",
+      "energy_kcal": 639,
+      "fat_g": 55.0,
+      "saturated_fat_g": 4.8,
+      "carbs_g": 5.9,
+      "sugar_g": 4.6,
+      "protein_g": 23.0,
+      "salt_g": 0.01,
+      "fiber_g": 9.3,
+      "source": "Median of the 145 German Mandelmus labels in Open Food Facts (category de:mandelmus, country Germany, read 2026-12-29) falling in the 550-700 kcal/100 g band, i.e. the pure-almond population out of 173 members. Class spread 553-688 kcal, 3.7-29 g protein, 34-63 g fat; salt is declared by 122 of them and fibre by 88, so those two columns rest on a subset. CROSS-CHECK, USDA FoodData Central SR Legacy 'Nuts, almond butter, plain, without salt added' (fdc 168588): 614 kcal, 20.96 g protein, 55.5 g fat, 4.152 g saturated, 4.43 g sugar, 10.3 g fibre, 7 mg sodium - agreeing column for column once USDA's carbohydrate (18.82 g, fibre included) is restated on the EU basis as 18.82 - 10.3 = 8.5 g.",
+      "note": "A CLASS FIGURE, not a product, but the class is genuinely tight because the food is one ingredient: pure Mandelmus is ground almonds and nothing else. THIS ENTRY IS FOR 100 % ALMOND - a sweetened, cocoa- or oil-extended almond spread is a different food and must not reuse it; those are most of the 28 members outside the energy band, and they are what pulls the class maximum for saturated fat to 47 g. CASHEWMUS IS NOT THIS ENTRY: it runs ~580-600 kcal and ~18 g protein, so substituting it costs about 3 g of protein over a 48 g dose. Keven confirmed Mandelmus for the 2026-12-28 lemon pasta."
+    },
+    "panko": {
+      "name": "Panko breadcrumbs (Panko Paniermehl, German retail class median)",
+      "basis": "100 g",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "panko",
+        "panko paniermehl",
+        "panko brotkrumen",
+        "japanisches paniermehl"
+      ],
+      "typical_serving": "Retail packs 120-200 g. 50 g is the crisp topping for two portions in Zucker&Jagdwurst's lemon-pasta recipe.",
+      "energy_kcal": 373,
+      "fat_g": 1.8,
+      "saturated_fat_g": 0.6,
+      "carbs_g": 73.6,
+      "sugar_g": 2.6,
+      "protein_g": 13.1,
+      "salt_g": 0.78,
+      "fiber_g": null,
+      "source": "Median of 9 of the 10 German Panko products in Open Food Facts (categories de:panko / en:panko, country Germany, read 2026-12-29); code 5060194792414 was dropped for declaring 0.9 g protein against 84 g carbohydrate, which no breadcrumb matches. Class spread 353-381 kcal, 9.0-15.0 g protein, 0.37-1.40 g salt. CROSS-CHECK against the wider Paniermehl class (de:paniermehl, the 119 of 171 members inside a 250-450 kcal band, same read): 357 kcal, 12.0 g protein, 1.5 g fat, 70.2 g carbohydrate, 3.9 g sugar, 1.05 g salt - so panko is slightly lighter in salt and fat than ordinary Semmelbroesel and otherwise the same food.",
+      "note": "FIBRE IS NULL, NOT ZERO: only 2 of the 9 kept members declare it (0.8 and 3.5 g), which is far too thin for a class figure, so ANY row containing panko leaves the fibre column empty and has to state its floor from the other components. SALT IS THE COLUMN THAT MOVES: 0.37-1.40 g per 100 g across the class, i.e. +-0.13 g on a 50 g topping. DRY WEIGHT AS SOLD - panko toasted in oil carries that oil as its own component and it is never folded in here."
+    },
+    "lemon juice raw": {
+      "name": "Lemon juice, raw",
+      "basis": "100 ml",
+      "source_class": "reference",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "zitronensaft",
+        "lemon juice",
+        "saft einer zitrone"
+      ],
+      "typical_serving": "juice of one lemon ~48 ml, 1 EL ~15 ml (USDA foodPortions on fdc 167747)",
+      "energy_kcal": 22,
+      "fat_g": 0.24,
+      "saturated_fat_g": 0.04,
+      "carbs_g": 6.9,
+      "sugar_g": 2.52,
+      "protein_g": 0.35,
+      "salt_g": 0.0025,
+      "fiber_g": 0.3,
+      "source": "USDA FoodData Central, SR Legacy 'Lemon juice, raw' (fdc 167747), per 100 g, retrieved 2026-12-29, treated as per 100 ml (density ~1.0). Salt derived from sodium 1 mg. Sugars from that record's 'Total Sugars' field, 2.52 g.",
+      "note": "THE JUICE, not the whole fruit and not the zest. LEMON ZEST HAS NO ENTRY HERE AT ALL, so a recipe calling for both juice and Abrieb must say on the row that the zest was omitted rather than silently dropping it. Sits beside the registry's 'Lime juice, raw': 22 kcal and 0.35 g protein against lime's 25 and 0.42, so they are interchangeable at culinary doses - but use the one the recipe names. Negligible in every column at culinary doses; entered so a component list is complete rather than silently part-summed."
     }
   },
   "recipes": {
@@ -3160,6 +3265,49 @@
         }
       ],
       "note": "A DELIVERED RESTAURANT DISH, no Yuvomi recipe id. Ordered 2026-12-13 from Die Zwiebel, Karlsruhe (12.30 EUR), listed as 'Italienischer Veggie Salat - mit Käse, Ei und Tomaten' and BADGED `vegetarisch` BY THE RESTAURANT ITSELF, which is the authority for its own kitchen and is why this entry is modelled with the vegetarian-flagged leaf and tomato plus a cheese whose flag is only a conservative default. It is a DIFFERENT DISH from the plain 'Italienischer Salat' one line above it on the same menu, which contains Schinken - do not conflate the two. THE CHEESE IS THE OPEN TERM: Keven reported it as 'Gouda oder Emmentaler'; Gouda is modelled, and Emmentaler would add ~3.5 g protein and ~16 kcal at 50 g, so the row is uncertain by about that much and no more. THE BAGUETTE IS DELIBERATELY ABSENT. The menu serves every salad 'mit frischen Kräutern und hausgemachtem Essig-Öl-Dressing ... und mit Baguette', but he confirmed on 2026-12-13 that he did not eat it; adding it back would be worth roughly 190 kcal and 6 g protein. The herbs and the vinegar are negligible in every column; only the dressing's oil is modelled, at 12 g, and the oil type is assumed rapeseed because that is the German default for a house Essig-Öl dressing. THE PORTION IS THE DOMINANT UNCERTAINTY: 150 g of leaf, 80 g of tomato, 50 g of cheese and one 55 g egg is a plausible main-course salad at ~347 g, but nothing was weighed, so a row from this recipe is GUESSED."
+    },
+    "vegane pasta mit zitronensosse": {
+      "name": "Vegane Pasta mit Zitronensoße (Zucker&Jagdwurst)",
+      "servings": 2,
+      "components": [
+        {
+          "food": "penne dry",
+          "amount": 250
+        },
+        {
+          "food": "lemon juice raw",
+          "amount": 48
+        },
+        {
+          "food": "vegetable broth instant prepared",
+          "amount": 200
+        },
+        {
+          "food": "plant cooking cream",
+          "amount": 250
+        },
+        {
+          "food": "nutritional yeast",
+          "amount": 10
+        },
+        {
+          "food": "almond butter",
+          "amount": 48
+        },
+        {
+          "food": "garlic raw",
+          "amount": 6
+        },
+        {
+          "food": "olive oil",
+          "amount": 26
+        },
+        {
+          "food": "panko",
+          "amount": 50
+        }
+      ],
+      "note": "Mirrors the published recipe at zuckerjagdwurst.com/de/rezepte/vegane-pasta-mit-zitronensosse (Julia Justus, 2 Personen, 20 Minuten), read 2026-12-29. NOT a Yuvomi recipe - it was never in that store, which is why no page or registry key existed when Keven first reported eating it. ONE PORTION OF THE RECIPE AS PUBLISHED IS x0.5 OF THIS ENTRY. THE PASTA LINE USES THE GENERIC DRY-DURUM ENTRY 'penne dry' and the amount is a DRY weight: the recipe says Fettuccine and explicitly allows any sort, and plain durum pasta is one food whatever its shape - egg pasta is not and must not reuse it. UNIT CONVERSIONS, taken from the components' own typical_serving fields rather than guessed: 2 EL Hefeflocken = 10 g at 5 g/EL, 3 EL Mandelmus = 48 g at 16 g/EL (USDA tbsp), 2 EL Olivenoel = 26 g at 13 g/EL, 2 Zehen Knoblauch = 6 g at 3 g/clove, and the juice of one lemon = 48 ml (USDA). OMITTED, DELIBERATELY: the lemon ZEST (no registry entry exists for zest at all), the parsley and the pepper (the recipe states no amount for any of the three), the salt in the pasta water and the pasta water itself. Those omissions are worth a few kcal and under 0.5 g of protein per portion; the zest is the one that carries flavour rather than nutrients. THE DOMINANT ERROR IS THE PLANT-CREAM CARTON, not the portioning: that entry is a class median spanning 121-225 kcal/100 ml, i.e. +-65 kcal on a portion's 125 ml, and its saturated-fat figure assumes a coconut-fat base - naming the carton collapses both. THREE REFERENCE-CLASS COMPONENTS (the pasta, the cream and the nut butter), so a row built from this recipe can never be better than `estimated` however exactly it is weighed."
     }
   }
 }

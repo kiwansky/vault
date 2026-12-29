@@ -7802,3 +7802,79 @@ call whether History should show both.
 
 Verified on a copy: 4 test files green (183 checks), both viewports, overflow 0, standalone HTML
 still renders 8 panels and 9/9 wrapped tables. Live on both addresses, 0 exceptions.
+
+## [2026-12-29] data | A lemon pasta that was never in Yuvomi, and 2026-12-28's missing 1.8 litres
+Two reports in one message: a lunch eaten today, and two drinks from yesterday. The drinks were
+settled in one pass; the meal took four questions and a URL.
+
+**The drinks closed a gap 12-28's own notes had already called.** That day stood at 850 ml from two
+drinks logged 15 h apart, and the entry read it as under-reporting rather than a dry day. Both rows
+are now in: 900 ml of Holy Energy over 07:10–18:42 (`measured`, the standing one-scoop bottle) and
+900 ml of water from 18:42 (`estimated`, same reasoning as 2026-12-22 — a round 900 ml of plain
+water is not the vessel he mixes into). **2650 ml, inside the 2500–3000 ml training-day band.** The
+*end* bound he gave is the better-evidenced one for once: "bis zum Beginn meines Cardio Trainings"
+resolves against `durations.csv` (strength 17:46–18:42) plus that day's cardio note, while the
+07:10 start is mine off the breakfast coffee row. The tool then flagged the water row at over
+1000 ml/h, which is itself evidence the water ran past the treadmill rather than ending with it.
+
+**The meal: he placed the dish as one I had migrated out of Yuvomi the day before, and that premise
+was simply false.** `wiki/recipes/` held eight pages, none a pasta; `foods.json` had no such recipe
+key; the whole vault contained no mention of a lemon pasta; and the migration (this morning, not
+yesterday) read exactly 8 recipes and wrote all 8 — git confirms eight files ever created there. So
+nothing was dropped; there was never a ninth.
+
+**And the source can no longer be asked, which is the first real cost of the retirement.**
+`YUVOMI_API_TOKEN` is gone from the env, so `yuvomi_health.py` refuses before it reaches the
+network. The adapter was kept as the last reader of those records and it now reads nothing. Not
+lost rows — a lookup that used to be free and is now a question to him.
+
+**He sent the URL instead**, so the dish went from unloggable to computed:
+<https://www.zuckerjagdwurst.com/de/rezepte/vegane-pasta-mit-zitronensosse> (Julia Justus, 2
+Personen). New page `wiki/recipes/Vegane Pasta mit Zitronensoße.md`, new registry key `vegane pasta
+mit zitronensosse`, and **four new reference foods the registry had never carried**: `nutritional
+yeast`, `almond butter`, `panko`, `lemon juice raw`. 107 → 111 foods, 10 → 11 recipes, nothing lost,
+no duplicate keys, every new alias driven through the resolver. `penne dry` gained `spaghetti`,
+`spaghetti roh` and `fettuccine` — it was already the generic dry-durum entry by its aliases, just
+not by its name.
+
+**Sourcing, all read 2026-12-29:** Hefeflocken is a class median over the 6 German
+`en:nutritional-yeast` records whose protein is consistent with the food, cross-checked against BLS
+4.0 (K762400) and ANSES-CIQUAL 11009 — **the category is bimodal on protein** (three records at
+26–27 g are a different formulation, one declares 0 g, one declares 49.3 g against 33 kcal) and
+carbohydrate is the column that does not transfer, 9–35 g across the kept members against three
+authorities giving 6.2, 14.5 and 21.8. Mandelmus is the median of the 145 German `de:mandelmus`
+labels inside a 550–700 kcal band, agreeing with USDA 168588 column for column once USDA's
+fibre-inclusive carbohydrate is restated on the EU basis. Panko is 9 of the 10 German records, with
+the wider Paniermehl class (119 members) as the cross-check; **its fibre is null, not zero**, on 2
+declarations out of 9. Lemon juice is USDA SR Legacy 167747, and **lemon zest has no entry anywhere**
+— the recipe calls for both, so the row says the zest was omitted.
+
+**The row: 1070 kcal, 29.2 g protein, `estimated`, band 988–1125 kcal and 26.7–32.2 g.** Four
+questions settled it: the pasta and the yield ("spaghetti 500g", "4 Portionen"), whether the sauce
+was doubled too ("alles verdoppelt"), and Mandelmus over Cashewmus (~1.2 g of protein on this
+portion). **The divisor is unusually clean for a batch row** — 500 g dry is exactly twice the
+recipe's 250 g, so the plate is his stated batch weight over his stated yield and the pasta, the
+dominant 449 kcal, is not a soft term at all. The band comes from the plant-cream class
+(121–225 kcal/100 ml) and the 4–6 g spread on an EL of Hefeflocken.
+
+**Saturated fat, not energy, is the column to distrust: 20.4 g of the row's 24.2 g is the 125 ml of
+plant cream, whose class median assumes a coconut-fat base.** An oat- or soy-based cuisine cream
+reaches the same energy with a fraction of that, so naming the carton could halve the column while
+barely moving the others. Fibre is empty with a **7.74 g floor** (the broth and the panko declare
+none).
+
+**The steak he left off is not a subtraction and the row says so.** The published recipe has no
+steak, so the vegan one served with it on 12-28 was an addition to the plate rather than a
+component — his portion is the dish as published and nothing is owed back to it. `juicy marbles
+thick-cut filet` already carries the aliases `veganes steak` and `steak ersatz`, so a reported steak
+would compute; he did not eat one.
+
+**Two things left open, both named on the rows.** The pot held 4 portions, at least one was eaten on
+12-28 and this is the second, so at most two remain — and no one else appears in this series, so an
+absence of rows is not evidence of an untouched pot. More sharply: **if the 12-28 portion was HIS,
+that day is missing a meal row** and its stored total is short by roughly 29 g. His 12-28 entry
+records a toast dinner and no pasta, so it was presumably Fabi's, but the series cannot say.
+
+**Also fixed, a gap from this morning's migration:** `index.md` had no Recipes section at all, so
+all eight migrated pages were uncatalogued. Added with the ninth, each with its one-line summary
+and Hummus flagged as unloggable.
