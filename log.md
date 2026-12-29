@@ -7339,3 +7339,51 @@ such.** Two drinks with a ~15 h gap between them, on a day carrying 18 sets and 
 implausible as behaviour. Separately and independently of the reporting: the session's uncounted
 sweat loss means any verdict against that band is a **floor** rather than a figure, since the plan's
 training-day allowance is a rough 500 ml rather than a measured sweat rate.
+
+## [2026-12-29] decision | The dashboard logs the session; the recap is on request
+
+Keven asked for the vault dashboard to become the surface he trains against: start the next
+strength or cardio session on it, see the prescribed exercises and heart-rate zones, and enter
+reps, times and pulse there. **The recap is written only when he asks for it** — finishing a
+session commits the data and summons nothing.
+
+New section at `/train` (`tools/vaultdash/train.py`). It replaces nothing: chat coaching still
+works and is still the right surface when he wants a second opinion mid-set.
+
+**The service was read-only by design and is not any more**, which is the part worth recording
+because it is the property every future change to it has to preserve deliberately:
+
+- **It is still not a writer.** Every row goes out through `training.py` / `chores.py` as a
+  subprocess, so there is exactly one writer per series — the rule this file's schema states, and
+  the thing a web form appending CSV itself would quietly break. The web layer cannot invent a row
+  shape.
+- **A POST needs a token derived from the stored password hash.** Basic auth proves the browser
+  HAS the password, not that he asked for the write; the browser attaches it to a cross-site form
+  post just as willingly. The token survives a restart (so a form open on his phone mid-session is
+  not invalidated by a deploy) and rotates when the password changes.
+- **Progress is derived, never stored.** What is already logged is re-read from `sessions.csv` and
+  Yuvomi on every request, so the gym view and a chat session cannot disagree and a closed tab
+  loses nothing. The only thing on disk is which session is open, and it lives outside the vault —
+  ephemeral UI state has no business in a repo that gets cloned onto phones.
+
+**Two defects found by testing rather than by reading, both of which would have failed in the
+gym.** `--root` is a top-level option on both writers, before the subcommand; passing it after one
+is an `unrecognized arguments` refusal, so the first set would have silently not logged. And the
+set-entry grid overflowed a 390 px phone — grid items default to `min-width:auto` and an `<input>`
+carries an intrinsic minimum wider than half the screen, so the reps field sat off the right edge
+and the session could not be typed at all. Regression suites kept at `tools/tests/`; the sandbox
+probe must be run under `systemd-run --user` with the unit's own directives, since a shell is not
+sandboxed and passes regardless.
+
+**Two design decisions were his, not derived:**
+
+- **Cardio is not prescribed here.** The page shows the owed type, its duration window, the HR
+  bound and the lab zone table; the block structure — warm-up, bridge, the owed block at its
+  prescribed length, easy remainder, cool-down — stays judgement in the `strength-training` skill.
+  Encoding it would put a second, drifting prescriber in the system.
+- **One commit per finished session**, over the data paths only, and nothing is pushed: a network
+  timeout has no business sitting between him and a logged set.
+
+One thing the dashboard can measure that a chat session cannot: it knows when Start was pressed,
+so the session's duration is written as **clocked** rather than reconstructed from message
+timestamps, which was only ever `reported`.
