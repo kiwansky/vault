@@ -2,7 +2,7 @@
 title: About Keven
 type: area
 created: 2026-12-03
-updated: 2026-12-22
+updated: 2026-12-29
 tags: [profile, meta]
 confidence: high
 ---
@@ -13,12 +13,13 @@ Who Keven is and how he wants this system to work. Feeds every interaction, so k
 
 - Keven Iwansky; goes by Keven.
 - German speaker, `Europe/Berlin`. English is fine for technical work.
-- **Born December 1989** — he turns 37 on 2026-12-09. The exact date is a [[Yuvomi]] record and
-  is read from there; it is noted as a month here only because several pages reason about his age
-  and one of them had it wrong ("~38", corrected 2026-12-07).
+- **Born 9 December 1989** — turned 37 on 2026-12-09. The date was also a [[Yuvomi]] record, but it
+  was never only there: [[Yuvomi]]'s own page and `index.md` have carried both his and Fabiola's
+  full dates since early December. Contact fields moved onto the pages themselves on 2026-12-29. It
+  is spelled out here because several pages reason about his age and one of them had it wrong
+  ("~38", corrected 2026-12-07).
 - Married to [[Fabiola Papke]] (physiotherapist). Dog: [[Sam]] (Golden Retriever). See
-  [[Wedding]] — civil ceremony 2022-10-01, celebration 2023-09-03. Their birth dates live in
-  Yuvomi, not here.
+  [[Wedding]] — civil ceremony 2022-10-01, celebration 2023-09-03.
 - In-laws: [[Heike Pradth]] and [[Hartmuth Pradth]] (Fabiola's parents), in Altwarp (Vorpommern,
   868 km away; they visit roughly once a year).
 - Mother: [[Daniela Hophan]], in Lingenfeld (Pfalz, 38 km) with her husband [[Walther Hophan]].

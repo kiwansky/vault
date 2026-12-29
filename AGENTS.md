@@ -311,13 +311,28 @@ series were the only part brought home.** He chose to discard the household reco
 migrate them: 50 task completions, 22 pantry items, 18 calendar entries, 4 contacts, 2 birthdays,
 the shopping list. Only the 4 genuinely open tasks were kept, as prose in `inbox.md`.
 
-**So those record classes currently have no store at all, and that is an open question, not a
-settled policy.** The prohibition below existed *because* an authoritative copy was readable;
-remove the copy and the prohibition has nothing left to protect. Do not silently re-introduce a
-field list on a person page, and do not treat the absence as a gap to be filled on your own
-initiative — but equally, do **not** go on refusing to record or to ask, because that combination
-means the information exists nowhere and may never be mentioned. Raise it with him when it next
-bites, and record whatever he decides here.
+**So those record classes currently have no store at all.** The prohibition below existed *because*
+an authoritative copy was readable; remove the copy and the prohibition has nothing left to protect.
+
+**Contact fields were settled the same day: they go on the person's own page** (Keven, 2026-12-29,
+answering exactly this question). A `## Contact` section near the top, as a small table — birthday,
+phone, address, practice, whatever the person actually warrants. Three pages were written that way
+first and set the shape: [[Christoph Ziegler]], [[Bob Bopp]], [[Fabiola Papke]]. Rules that came
+out of writing them:
+
+- **Say where a field came from and when it was verified.** A phone number read out of a dying
+  store is worth less than one confirmed against the practice's own site; both are better than a
+  number with no provenance at all.
+- **An absent field is stated, not left blank.** Bob's page says outright that no phone number or
+  e-mail exists anywhere — which is the useful fact, because an overdue task depends on reaching
+  him. A silent gap reads as "not looked up yet".
+- **Appointments and tasks are still NOT person-page material.** They are live state (below), not
+  facts about a person. The event, once lived, belongs in the journal.
+
+**Appointments and the task board remain unowned** — see the calendar note in
+[[Email, calendar and tasks]]. Do not treat that absence as a gap to fill on your own initiative,
+but equally do not refuse to record or to ask, because that combination means the information
+exists nowhere. Raise it when it next bites.
 
 **Proton remains out of scope as a data source.** Not deprecated, not contested — simply
 irrelevant to how data reaches the vault. Do not reason about Proton Contacts and do not record
@@ -363,9 +378,9 @@ wrong the moment it changes and that nothing in the vault can keep current:
 
 These were the clearest cases when Yuvomi held them and they remain so without it: a stale stock
 list that reads as a fact is worse than no list. **Birthdays, addresses and phone numbers are a
-different case** — they are stable facts, not state, and they were excluded only because a
-readable store held them. With that store gone the exclusion has no argument behind it; see the
-open question at the top of this section rather than assuming either answer.
+different case** — they are stable facts, not state, and they were excluded only because a readable
+store held them. **Settled 2026-12-29: they go on the person's page** (see the `## Contact`
+convention at the top of this section).
 
 **Do write into the vault** — the things no record format holds:
 

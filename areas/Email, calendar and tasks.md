@@ -89,10 +89,16 @@ Two consequences that already hold and survive the cutover:
 - **Sanity-check the parse, but quietly.** Worth doing, not worth narrating unless something
   disagrees.
 
-Birthdays are **no longer a calendar problem**: they live in Yuvomi as records and are read
-directly, so they need neither a vault page nor a recurring yearly event to be visible.
+Birthdays live **on the people's own pages** since 2026-12-29 ([[Fabiola Papke]], [[About Keven]]),
+and are not a calendar problem either way — they need no recurring yearly event to be visible. They
+were Yuvomi records from 2026-12-07 until it was retired, though never only there: `index.md` has
+carried both full dates since 2026-12-06.
 
-## Tasks: Yuvomi, integrated
+## Tasks: Yuvomi, integrated — until 2026-12-29
+
+> **Retired with the store.** There is no task system any more; the four genuinely open items went
+> to `inbox.md` as prose. The API token in `$HERMES_HOME/.env` is dead — the host stopped resolving
+> on 2026-12-29. What follows describes the integration as it ran.
 
 [[Yuvomi]] is the task system as of 2026-12-07 and Keven has already created and completed items
 there. **The integration is live as of 2026-12-07/08** (superseding this page's earlier "not built

@@ -7,12 +7,23 @@ tags: [family, people]
 confidence: high
 ---
 
-Keven's **wife** (born June 1993). Appears in the calendar as "Fabi". Works as a
+Keven's **wife**, born **27 June 1993**. Appears in the calendar as "Fabi". Works as a
 **physiotherapist**.
 
-*The exact date was a [[Yuvomi]] record and that store was retired on 2026-12-29 without the
-birthdays being migrated (Keven's decision — he knows them). So this page now holds the month and
-year only, and nothing can resolve the day.*
+## Contact
+
+| | |
+|---|---|
+| Birthday | 1993-06-27 |
+
+*Keven settled on 2026-12-29 that contact fields belong on the person's own page rather than in a
+household store, so the date is here now. **It was never actually at risk** — `index.md` has
+carried `Born 1993-06-27` since 2026-12-06 and [[Yuvomi]]'s own page records both birthdays, so
+the 2026-12-07 single-source rule was never fully applied to them. This corrects a claim I made
+earlier that day, that retiring Yuvomi would leave only "June 1993" and make the day unresolvable.
+Her phone number and e-mail address were in the same contact record and are in `log.md` for
+2026-12-29; those were genuinely only there. They are not written here because he asked for the
+birthday specifically.*
 
 ## Work
 

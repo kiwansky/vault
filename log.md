@@ -7541,3 +7541,50 @@ vault holds only "June 1993", so the day becomes unresolvable — her page now s
 Christoph Ziegler, ophthalmologist, Mathystraße 35, +49 721 816550, and Bob Bopp the Hausmeister —
 who is the subject of the overdue open task now sitting in `inbox.md`. Reversing any of this is one
 sentence from him; after the instance is gone it is not.
+
+## [2026-12-29] decision | Contact fields go on the person's page; three contacts written
+He answered the gap the entry above left open: **contact fields belong on the person's own wiki
+page**, not in a household store. Written into `AGENTS.md` as a `## Contact` convention — a small
+table near the top of the page — and applied to three pages that set the shape:
+
+- **[[Fabiola Papke]]** — birthday `1993-06-27`, as he asked.
+- **[[Christoph Ziegler]]** (new) — Dr. med., Facharzt für Augenheilkunde, Mathystraße 35,
+  76133 Karlsruhe, +49 721 816550, info@augenheilkunde-karlsruhe.de. Name, phone and address came
+  from the Yuvomi record and were **confirmed independently** against the practice's own site and
+  two directories; the specialty and the opening hours come from there, because the Yuvomi record
+  carried only the category `doctor`. Appointments are phone-only — the practice says so itself.
+- **[[Bob Bopp]]** (new) — the Hausmeister. **No phone, e-mail or address exists anywhere**, which
+  is the page's useful content rather than a gap: the overdue "Termin mit Bob ausmachen" item has
+  no recorded channel to use.
+
+**Bob's page was deliberately withheld for twenty-two days** because a person page is named with
+its full canonical name on first write and his first name is unconfirmed — "Bob Bopp" might be
+"Oliver Bopp" (Keven's own uncertain memory, 2026-12-07). He asked for it anyway, so the risk was
+accepted rather than disproved: the page carries the uncertainty in its second paragraph and the
+rename is one edit. [[Cargo bike wall anchor]], which held that reasoning, now says so.
+
+**I was wrong this morning and the record needs to say which claim.** The previous entry states
+that retiring Yuvomi left only "June 1993" for Fabiola and made the exact day unresolvable. False:
+`index.md` has carried `Born 1993-06-27` since 2026-12-06 (commit `6e012e6`) and
+`wiki/projects/Yuvomi.md` records both birthdays. The 2026-12-07 single-source rule was never
+fully applied to them, so **the birthdays were never at risk at all** — I overstated the stakes of
+his own decision to discard them. What genuinely existed only in Yuvomi, and would have been lost
+without this morning's read-out: Fabiola's phone and e-mail, and Dr. Ziegler's contact details.
+
+**Yuvomi went off between the two entries.** `yuvomi.iwansky.dev` stopped resolving while this work
+was running (other lab hosts resolve fine, so it is the DNS entry, not the resolver). The contact
+records are therefore no longer readable — reading them out this morning was what made this entry
+possible, which is the whole argument for doing the audit before the source disappears.
+
+### Calendar access — nothing to deposit, it was never gone
+He offered to re-share the calendar link. It turns out `PROTON_CALENDAR_ICS_URL` was still in
+`~/.hermes/.env` and still works: `agenda.py --days 14` fetched the live feed and returned a real
+appointment for 2027-01-11. **What broke on 2026-12-29 was the Yuvomi mirror, not the feed** —
+`agenda.py` always read Proton directly, which is why the earlier entry's claim that the chain is
+"cut at the middle link" is correct about the mirror and irrelevant to reading.
+
+Documented the location properly in `/workspace/native-deployment.md` (new *Secrets and tokens*
+section), since nothing recorded it before and the question will recur: one `KEY=value` per line in
+`~/.hermes/.env`, mode 0600, outside `/workspace` so it cannot be pushed to the vault remote.
+Noted there that `agenda.py` reads **exactly one** feed — a second calendar is a code change, not
+another line — and that `YUVOMI_API_TOKEN` is now dead.

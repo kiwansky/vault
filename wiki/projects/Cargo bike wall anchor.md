@@ -2,7 +2,7 @@
 title: Cargo bike wall anchor
 type: project
 created: 2026-12-06
-updated: 2026-12-22
+updated: 2026-12-29
 tags: [home, cargo-bike, security, karlsruhe]
 confidence: high
 ---
@@ -21,11 +21,11 @@ otherwise liftable.
   anchor in the wall, so the substrate takes one and the approach is proven in this exact garage.
 - **Fixings are included.** The Wandanker ships with the required security bolts/dowels
   (Sicherheitsdübel), so no separate anchor-hardware decision is needed.
-- **Installation help offered.** The caretaker, Bob, offered to help with the mounting and owns
-  the necessary machines — so no hammer drill needs buying or renting either.
+- **Installation help offered.** The caretaker, [[Bob Bopp]], offered to help with the mounting and
+  owns the necessary machines — so no hammer drill needs buying or renting either.
   - **Contacted 2026-12-22 to arrange a time; a reply is awaited** (Keven, that afternoon). The
-    mounting slot therefore still has no date. Chasing it stays task 68 in [[Yuvomi]] rather than
-    a line here, same as the Bauhaus callback below — the board is what a brief reads.
+    mounting slot therefore still has no date. This was Yuvomi task 68; with that board retired on
+    2026-12-29 the chase moved to `inbox.md`, where it sits **overdue since 2026-12-22**.
 - Phoned **Bauhaus** on 2026-12-05; a callback was expected Monday 2026-12-07, morning.
   **It never came** (Keven, 2026-12-07 evening). Chasing it is now a dated task in [[Yuvomi]]
   (task 12, due 2026-12-08, assigned to him) rather than a line on this page — the board is what a
@@ -110,21 +110,26 @@ of what this page spent two weeks waiting on survives.
   model. Nothing depends on it and he is not being asked for it; worth noting only so a later reader
   does not mistake the silence for an unrecorded decision.
 - **Bob's first name** — possibly Oliver, from Keven's memory on 2026-12-07 and explicitly
-  uncertain, so it is not written down as fact anywhere. Unrelated to the mounting job; it blocks
-  only the caretaker's own page.
+  uncertain, so it is not written down as fact anywhere. Unrelated to the mounting job. It no
+  longer *blocks* [[Bob Bopp]]'s page, which now exists and carries the uncertainty — it decides
+  only whether that page keeps its title.
+- **How Bob is actually contacted.** No number or address is recorded anywhere, which is a problem
+  for the overdue "arrange a time" item rather than a gap in the record.
 
 ## People
 
-- **Bob Bopp** — the building's caretaker (Hausmeister); offered to help mount the anchor and has
-  the tools and a drill. **Surname confirmed 2026-12-07** (Keven remembered it: Bopp, called Bob),
-  which closes the blocker that previously stood here.
-  - **He is a [[Yuvomi]] contact** as of 2026-12-07, in the `craftsman` category with the role in
-    the record. That is where his details belong now; this page holds the relationship, not the
-    fields.
-  - **Still no vault page, deliberately.** A person page is named with its full canonical name on
-    first write, and the first name is unconfirmed — "Bob Bopp" might turn out to be "Oliver
-    Bopp". Creating it now risks a retirement-and-relink for no gain, while waiting costs one
-    answer. The moment the first name is confirmed, the page can be written once and correctly.
+- **[[Bob Bopp]]** — the building's caretaker (Hausmeister); offered to help mount the anchor and
+  has the tools and a drill. **Surname confirmed 2026-12-07** (Keven remembered it: Bopp, called
+  Bob), which closes the blocker that previously stood here.
+  - **He now has a vault page**, created 2026-12-29 at Keven's request when [[Yuvomi]] was retired
+    and his contact record went with it. This bullet previously said *"still no vault page,
+    deliberately"* — because a person page is named with its full canonical name on first write and
+    the first name is unconfirmed ("Bob Bopp" might be "Oliver Bopp"), so creating it risked a
+    retirement-and-relink. That risk was accepted rather than disproved: the page carries the
+    uncertainty, and the rename is one edit if the answer comes back Oliver.
+  - **No phone number or e-mail exists anywhere** — the Yuvomi record held only his name and role,
+    verified on the day it was read out. So the overdue "arrange a time" item has no recorded
+    channel to use; see his page.
 
 ## See also
 

@@ -45,6 +45,10 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Max Gunzinam]] — friend; appears in the stadtmobil bookings. Connection unconfirmed.
 - [[Linus Biffar]] — friend; Verfahrenstechnik doctorate at the KIT, and Keven's bouldering
   partner of three to four years. Met through [[Johannes Reus]].
+- [[Christoph Ziegler]] — Dr. med., Facharzt für Augenheilkunde in Karlsruhe (Mathystraße 35). A
+  contact, not an acquaintance; whose doctor he is was never recorded.
+- [[Bob Bopp]] — the building's Hausmeister; offered to help mount the cargo-bike Wandanker. First
+  name unconfirmed (possibly Oliver), and no way to contact him is recorded anywhere.
 - [[Michael Wolber]] — Keven's Engineering Manager at [[Schwarz Digits]] from January 2027.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
