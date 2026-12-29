@@ -7756,3 +7756,49 @@ Verified on a copy of the vault: 4 test files green (`test_nav_restructure.py` e
 retired split and the table shape, now 56 checks), every view walked at 390 dp and 1100 px,
 overflow 0 on both. Live on both addresses, 0 exceptions since the restart. The real vault kept
 0 rows for the date and an unchanged HEAD throughout.
+
+## [2026-12-29] tooling | Progress reworked: fewer columns, folded detail, and a sparkline that lied
+He called the page crowded - "ein paar Informationen zu viel und die interessanten Infos nicht
+schoen aufbereitet". It was carrying, all open: a 14-row six-column table, five full-width charts
+with the same three-line caption under each, a zone bar, a twelve-row cardio log, a segment
+breakdown of the last three sessions, a mean-HR chart and a dashed box of zone provenance.
+
+**What was cut from the exercise table, and why each column did not earn its width:**
+
+- **Sessions** - that is adherence, and the History view already owns the question.
+- **Sets** - a lifetime tally. It grows whatever happens, so it cannot answer "is this going up",
+  which is the only question the page exists for.
+- **Best e1RM** - an *estimate*, printed as a headline achievement.
+
+What is left is logged fact - the working load he last actually lifted, when, and the shape.
+
+**A per-week "change" column was the obvious next move and would have been a lie.** Computing it
+honestly first is what killed it: leg press returns +71.7 kg in 3.4 weeks (+21.8/wk) against chest
+press at +1.6 kg. That is not two different rates of adaptation, it is load discovery against a
+grind - the leg-press rows say so themselves, with a set of 80 kg x 23 on 2026-12-15 meaning the
+weight was far too light. A column like that would make the honest exercise look like failure.
+Replaced by one sentence of prose under the table, stated once.
+
+**The sparkline was laundering the charts' own caveat.** It was computed from unfiltered Epley
+values while the chart below filtered sets over 12 reps - so Calf Raise, whose every set is 15-19
+reps and whose chart refuses to draw at all, showed a confident seven-bar climb in the table. The
+table now draws from the same filtered series and prints an em-dash where the chart would refuse.
+Three exercises change from a rising bar to "-": Calf Raise, Face Pull, Lateral Raise.
+
+**Cardio: pace at a capped heart rate is now the primary reading**, as argued when it was built
+this morning; the mean-HR chart moves into the fold. A third of its points were already drawn
+hollow because their segments straddle a zone boundary - a chart whose own caption says the figure
+"describes no part of that session well" should not be the one leading the section.
+
+**Detail folds rather than being deleted.** The five 1RM charts, the cardio session log, the
+segment breakdown and the zone provenance are all one tap away in `<details>`, reusing the
+journal's existing `details.auto` styling. Folded the page is 2925 px on a 390 dp screen; fully
+expanded it is 5595 px, which is what it used to be.
+
+**Found while doing it, not fixed:** the History view calls itself "every logged session, newest
+first" and lists **strength sessions only** - all 12 cardio sessions are missing from it. That is
+why the cardio log is folded into Progress rather than moved to where a session log belongs. His
+call whether History should show both.
+
+Verified on a copy: 4 test files green (183 checks), both viewports, overflow 0, standalone HTML
+still renders 8 panels and 9/9 wrapped tables. Live on both addresses, 0 exceptions.
