@@ -323,9 +323,24 @@ out of writing them:
 - **Say where a field came from and when it was verified.** A phone number read out of a dying
   store is worth less than one confirmed against the practice's own site; both are better than a
   number with no provenance at all.
+- **A field whose source no longer exists says so, in those words.** Keven's and Fabiola's phone,
+  e-mail and address came out of the Yuvomi contact records on the day the instance went off, so
+  they can never be re-read or re-checked against anything. That is not the same confidence as a
+  figure with a live source behind it: mark it **last-known-good** and say to confirm before
+  relying on it. The alternative — a bare number that looks as settled as a verified one — is the
+  quiet version of a fabricated fact.
+- **Never claim a value is recorded somewhere without checking.** An earlier version of
+  [[Fabiola Papke]] said her number and e-mail "are in `log.md`"; they were not — they had only
+  ever been reported in chat, and by the time that was noticed the source was gone. Grep for a
+  value before citing its location.
 - **An absent field is stated, not left blank.** Bob's page says outright that no phone number or
   e-mail exists anywhere — which is the useful fact, because an overdue task depends on reaching
   him. A silent gap reads as "not looked up yet".
+- **Contact data on a page is in the git repo, which clones onto phones.** That was one of the
+  arguments for keeping household records out of the vault, and it still applies — it is simply
+  outweighed now, because the alternative is that the information exists nowhere. Worth knowing
+  before adding a field nobody asked for; the repo is private, but it is not a vault in the
+  password-manager sense. Credentials still never go here.
 - **Appointments and tasks are still NOT person-page material.** They are live state (below), not
   facts about a person. The event, once lived, belongs in the journal.
 

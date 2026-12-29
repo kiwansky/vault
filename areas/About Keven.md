@@ -9,6 +9,24 @@ confidence: high
 
 Who Keven is and how he wants this system to work. Feeds every interaction, so keep it current.
 
+## Contact
+
+| | |
+|---|---|
+| Birthday | 1989-12-09 |
+| Phone | +49 170 4052506 |
+| E-mail | keven@iwansky.dev |
+| Address | Maxauer Str. 10 B, 76187 Karlsruhe |
+
+*Added 2026-12-29 under the `## Contact` convention, from the same [[Yuvomi]] contact record as
+[[Fabiola Papke]]'s. **The phone number, e-mail and address were nowhere in the vault before this**
+and came out of that record on the day it was read; the instance went off hours later, so they
+cannot be re-verified — treat them as last-known-good and check before relying on them. The
+birthday is solid: it was recorded independently well before the migration.*
+
+*The flat is in Knielingen, which the Maxauer Straße stadtmobil station in the calendar bookings
+also sits on — consistent, and noted so the two are not mistaken for different places.*
+
 ## Basics
 
 - Keven Iwansky; goes by Keven.

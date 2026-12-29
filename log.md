@@ -7588,3 +7588,35 @@ section), since nothing recorded it before and the question will recur: one `KEY
 `~/.hermes/.env`, mode 0600, outside `/workspace` so it cannot be pushed to the vault remote.
 Noted there that `agenda.py` reads **exactly one** feed — a second calendar is a code change, not
 another line — and that `YUVOMI_API_TOKEN` is now dead.
+
+## [2026-12-29] decision | Phone, e-mail and address onto the profile pages — and a claim I had to retract
+He asked for the remaining contact fields to go on the profile pages too. Written:
+
+- **[[Fabiola Papke]]** — phone `+49 1512 8879776`, e-mail `fabiolapapke@gmail.com`.
+- **[[About Keven]]** — a `## Contact` section: birthday `1989-12-09`, phone `+49 170 4052506`,
+  e-mail `keven@iwansky.dev`, address `Maxauer Str. 10 B, 76187 Karlsruhe`. **None of those four
+  had ever been in the vault**, which I only noticed while looking for them.
+- **[[Household]]** — the flat's address, which the page had carried only as "Knielingen". Same
+  street as the Maxauer Straße stadtmobil station in the calendar bookings; noted so a later reader
+  does not read them as two places.
+
+**A claim on Fabiola's page was false and is retracted.** It said her number and e-mail "are in
+`log.md` for 2026-12-29". They were not. The 2026-12-29 entry records her *birthday*, Dr. Ziegler's
+details and Bob's name — I reported the phone and e-mail in chat and never wrote them down. By the
+time I checked, `yuvomi.iwansky.dev` had stopped resolving, so the record could not be re-read: the
+values written today come from the API read-out held in that session's transcript and **cannot be
+re-verified against anything**. Both pages say so and mark them last-known-good.
+
+Two rules into `AGENTS.md` from this, because the near-miss was avoidable:
+
+- **A field whose source no longer exists says so in those words**, and is marked last-known-good
+  rather than presented with the same confidence as a live figure. A bare number that looks as
+  settled as a verified one is the quiet version of a fabricated fact.
+- **Never claim a value is recorded somewhere without grepping for it first.** Writing "it's in
+  log.md" cost nothing at the time and would have cost the data if the question had come a day
+  later.
+
+Also noted there: contact data on a page is in a git repo that clones onto phones. That was one of
+the original arguments for keeping household records out of the vault and it still holds — it is
+simply outweighed now, because the alternative is the information existing nowhere. Credentials
+still never go in the vault.

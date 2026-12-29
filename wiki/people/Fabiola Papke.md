@@ -15,15 +15,23 @@ Keven's **wife**, born **27 June 1993**. Appears in the calendar as "Fabi". Work
 | | |
 |---|---|
 | Birthday | 1993-06-27 |
+| Phone | +49 1512 8879776 |
+| E-mail | fabiolapapke@gmail.com |
 
-*Keven settled on 2026-12-29 that contact fields belong on the person's own page rather than in a
-household store, so the date is here now. **It was never actually at risk** — `index.md` has
-carried `Born 1993-06-27` since 2026-12-06 and [[Yuvomi]]'s own page records both birthdays, so
-the 2026-12-07 single-source rule was never fully applied to them. This corrects a claim I made
-earlier that day, that retiring Yuvomi would leave only "June 1993" and make the day unresolvable.
-Her phone number and e-mail address were in the same contact record and are in `log.md` for
-2026-12-29; those were genuinely only there. They are not written here because he asked for the
-birthday specifically.*
+*Contact fields belong on the person's page as of 2026-12-29 (Keven's decision); the phone number
+and e-mail followed the birthday onto this page later the same day, at his request.*
+
+**Provenance, stated because it is unusually thin: these two came out of the [[Yuvomi]] contact
+record when it was read on 2026-12-29, and that instance went off hours later** — the host stopped
+resolving mid-task, so they cannot be re-read or re-verified against anything. They were never
+written into `log.md` either: an earlier version of this page claimed they were, which was wrong,
+and this paragraph replaces that claim. **Treat them as last-known-good rather than confirmed**, and
+check with Keven or against his phone before using either in anything that matters.
+
+*The birthday is different and does not need that caveat — `index.md` has carried `1993-06-27`
+since 2026-12-06 and [[Yuvomi]]'s own page records it too, so it was never at risk. An earlier entry
+in `log.md` overstated what retiring Yuvomi would cost here; the correction is in the 2026-12-29
+log.*
 
 ## Work
 
