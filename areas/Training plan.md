@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-28
+updated: 2026-12-29
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -49,6 +49,83 @@ Workout B's baseline, as logged:
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
+
+### Cardio-only, 2026-12-29 — intervals at 8.5 km/h, and the cumulative clock reached the file
+
+The week's owed hard session, run as **intervals rather than the prescribed held block**. No lifting
+today, so the day-without-leg-work rule is satisfied without stretching, as on 2026-12-20; yesterday
+was Workout A, a leg session, at roughly 24 h, which this page records as a watch item rather than a
+constraint. **13 segments, 45 min, 5.17 km, duration-weighted mean 143.8 bpm.** W53 closes **2/2**
+(easy on 12-28, hard today).
+
+| Block | Segments | Speed | HR |
+|---|---|---|---|
+| Warm-up | 5 min | 5.5 km/h | 98 |
+| Bridge | 3 + 2 min | 6.5 → 7.5 km/h | 136, 146 |
+| **Work** | **5 + 6 + 5 min** | **8.5 km/h** | **158 / 161 / 163** |
+| Recoveries | 2 + 2 + 2 min | 5.0 km/h | 133 / 130 / 138 |
+| Descent | 3 + 3 + 2 min | 8.0 → 7.0 → 6.0 km/h | 171 / 162 / 144 |
+| Cool-down | 5 min | 5.0 km/h | 124 |
+
+#### The window does not advance, and 171 bpm is what decides it
+
+**22 min sat at or above the 155 bpm floor** — past the top of the 14–19 window — and the window
+nevertheless **stays at 14–19 min**. The rule is a conjunction and three of its clauses fail:
+
+- **Segment 10 read 171 bpm**, three beats over the 168 cap (top of the lab's ETL band).
+- **The prescribed hold speed is 8.0 km/h**; all three work blocks ran at 8.5.
+- **Mid-block step-downs are the session's design** — 8.5 → 5.0 three times, then a closing descent
+  of 8.0 → 7.0 → 6.0.
+
+The 168 breach alone settles it, which matters: it means the verdict does not depend on how an
+interval session is read against a clause written for a continuous block. Nothing in the mirror
+changes, and `progression.advanced` gets no new entry.
+
+#### 8.5 km/h is the session's real finding, and it answers this page's own argument
+
+See *Why duration and not pace is the lever* below, which this session partly refutes: three blocks
+totalling **16 min at 8.5 km/h returned 158 / 161 / 163 bpm**, every one under the 168 cap and every
+one **cooler than the single 12-20 block** (164 bpm) that the argument rests on. Reproduced three
+times inside one session, that is a steadier reading than the one it contradicts.
+
+**What it does not establish is 8.5 as a continuous threshold pace.** Every block was entered off a
+2 min walk recovery, so this is interval work, and the clause the progression rule actually states is
+about a *held* block. The honest reading is that the premise "8.5 sits above the sustainable end" is
+now doubtful rather than refuted — a continuous block at 8.5 is the measurement that would settle it,
+and nothing on file has run one.
+
+#### Segment 10 is not a zone observation
+
+8.0 km/h at **171 bpm**, against 153/158 on 2026-12-20 and 155/163 on 2026-12-22 — the session's
+highest heart rate at a *lower* speed than the three blocks before it, entered directly out of them.
+That is cumulative drift, not the cost of 8.0 km/h. **Do not re-anchor LT2 on it**, and do not read
+it as a decline against either earlier session.
+
+#### The 2026-12-22 caveat is still unchecked, because today swaps one confounder for the other
+
+That advance asked for the next qualifying session to be run **without caffeine on board and inside
+the fluid band**. Caffeine is clear — one 250 ml coffee at 06:33, roughly 14.5 h before the session.
+Fluid is not: **750 ml logged for the whole day** (250 ml coffee, 500 ml shake) and nothing at the
+session, so he started well under the baseline band plus the training-day allowance. The gate failed
+anyway, so there is no advance for the check to gate; the caveat carries forward unresolved.
+
+#### The cumulative clock reached the series for the first time — ninth consecutive session
+
+He logged the segments on the dashboard's `/train` at 21:17, and the minutes field took the
+treadmill's **elapsed-time display verbatim**: 5/8/10/15/17/23/25/30/32/35/38/40/45. Stored as
+durations, the day read **323 min and 35.2 km** — seven times the longest session on file. Amended to
+per-segment durations **5/3/2/5/2/6/2/5/2/3/3/2/5 = 45 min**, each segment's pace preserved so
+`distance_km` was rewritten from the corrected duration.
+
+**The reading is certain rather than probable**, because the speeds round-trip exactly: every one is
+a clean half-step (5.5/6.5/7.5/8.5/5.0/8.5/5.0/8.5/5.0/8.0/7.0/6.0/5.0), which an arbitrary
+misreading would not produce.
+
+**What is new is not the misreading but where it landed.** Eight previous sessions arrived on a
+cumulative clock and all eight were converted *in the chat path*, by the assistant, before the writer
+saw them — the guard has never been in the tooling. `_log_segment` in `vaultdash/train.py` passes the
+field straight to `training.py cardio`, so the new entry surface bypasses the only control this
+failure mode has ever had. See the open item below.
 
 ### Workout A, 2026-12-28 — the sixth full A session, and one step size per slot told the whole story
 
@@ -2527,6 +2604,16 @@ then stepped back to 8.0, where 158 held. 8.0 km/h is the lab's LT2 pace and is 
 8.5 put him 9 bpm over LT2 and he came off it. So the pace already sits at the top of what is
 sustainable, and minutes are the only dimension with headroom.
 
+> **Partly answered 2026-12-29, and this paragraph is the weaker half of the argument now.** That
+> session ran **three blocks totalling 16 min at 8.5 km/h at 158 / 161 / 163 bpm** — all under the
+> 168 cap and all cooler than the single 12-20 block this reasoning rests on, reproduced three times
+> in one session. "8.5 put him 9 bpm over LT2 and he came off it" is therefore one observation that
+> has not replicated. **The rule is unchanged**, because those blocks were each entered off a 2 min
+> walk recovery and the clause is about a *held* block — interval work at a pace says nothing
+> directly about holding it. What has changed is the confidence: treat "the pace is at the top of
+> what is sustainable" as unsettled rather than established, and settle it with one continuous block
+> at 8.5 km/h when a hard session is due. Nothing on file has ever run one.
+
 **Why the floor moved to 12 and not to 15.** The two hard sessions on file disagree: 2026-12-07
 delivered **15 min at 162 bpm**, 2026-12-20 only **10 min at 155+** (12 counting the 153 bpm ramp).
 The new floor is read off what he *delivered* most recently, not off the better of the two.
@@ -2919,6 +3006,28 @@ plan for the lower half of published novice ranges.
 
 ## Open items
 
+- **Should the `/train` cardio form guard against the cumulative treadmill clock?**
+  `[since: 2026-12-29]` — **OPEN, and it is a tooling decision rather than a plan one.** Nine
+  consecutive cardio sessions have been reported as elapsed-time readings rather than per-segment
+  durations, and for eight of them the conversion happened in conversation before the writer ever saw
+  a figure. On 2026-12-29 he entered them on `/train` instead and the raw clock reached
+  `cardio.csv` — **323 min and 35.2 km for a 45 min session**, corrected by `amend` the same evening.
+  `_log_segment` in `vaultdash/train.py` passes the minutes field straight through and `training.py
+  cardio` has no arithmetic check either, so **the only control this failure mode has ever had does
+  not exist on the surface he now logs from**. The cheap version is a per-session check in the form:
+  a segment whose minutes exceed the session's running total is almost certainly a clock reading.
+  The tools are the assistant's to fix, but what a save should *do* when the check fires — refuse,
+  warn and let him confirm, or convert — changes what he can log and is his call. **Silent conversion
+  is the one option worth arguing against**: a stated reading he can correct beats a corrected one he
+  never sees, which is the same reason the chat path says the conversion out loud.
+- **Does the cardio series get a `stop_reason` column?** `[since: 2026-12-20]` — **OPEN, awaiting his
+  word, and it has now decided something four times.** The window's floor was read off delivery on
+  2026-12-20; the 12-22 advance rested on a block that ended at its prescription rather than at a
+  limit, which he had to answer in conversation; the same evening he said 17 min *"wäre noch etwas
+  gegangen"*, making it a floor on capacity; and on 2026-12-29 three blocks ending at 5/6/5 min are
+  again indistinguishable from blocks he chose to end. The strength series got exactly this column on
+  2026-12-15 for exactly this ambiguity. It is a **schema change**, so it is his decision and not a
+  tidy-up — but it has stopped being a note worth rewriting each session.
 - **Does the calf raise stay a load-progressed slot at all?** `[since: 2026-12-28]` — **OPEN, and
   it is the plan's most consequential open question.** Three load steps have now returned
   17 → 18 → 19 reps at 70 → 75 → 90 kg: the reps **rise** with the load, across a 29 % increase, so

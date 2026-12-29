@@ -7878,3 +7878,58 @@ records a toast dinner and no pasta, so it was presumably Fabi's, but the series
 **Also fixed, a gap from this morning's migration:** `index.md` had no Recipes section at all, so
 all eight migrated pages were uncatalogued. Added with the ninth, each with its one-line summary
 and Hummus flagged as unloggable.
+
+## [2026-12-29] training | Hard cardio recap: intervals at 8.5 km/h, and the first cumulative clock to reach the series
+
+Recap on request for the cardio session he logged on `/train` at 21:17. Built by reading the day's
+rows back, not from conversation — there was none; the session was entered entirely on the dashboard.
+
+**The rows were wrong on arrival, and the arithmetic is what caught it.** The thirteen segments
+carried the treadmill's elapsed-time display as `duration_min` — 5/8/10/15/17/23/25/30/32/35/38/40/45
+— which stored as durations read **323 min and 35.2 km**, seven times the longest session on file.
+Converted to per-segment durations **5/3/2/5/2/6/2/5/2/3/3/2/5 = 45 min** and amended segment by
+segment through `training.py amend --series cardio`, each pace passed in so `distance_km` was
+rewritten from the corrected duration. The reading is certain rather than probable: the speeds
+round-trip to clean half-steps (5.5/6.5/7.5/8.5/5.0/8.5/5.0/8.5/5.0/8.0/7.0/6.0/5.0), which an
+arbitrary misreading would not produce. Corrected session: **45 min, 5.17 km, duration-weighted mean
+143.8 bpm.**
+
+**This is the ninth consecutive session reported on a cumulative clock and the first where the raw
+figures landed in the series.** The other eight were converted in the chat path before the writer saw
+them, so the guard has never existed in the tooling — `_log_segment` in `vaultdash/train.py` passes
+the minutes field straight to `training.py cardio`, and neither end checks the arithmetic. The new
+entry surface therefore bypasses the only control this failure mode has ever had. Raised as an open
+item on [[Training plan]] rather than fixed, because what a save should *do* when such a check fires
+is his call; silent conversion is the option argued against, since a stated reading can be corrected
+and a silent one cannot.
+
+**The progression window does not advance and stays 14–19 min.** 22 min sat at or above the 155 bpm
+floor, past the window's top, but the rule is a conjunction and three clauses fail: segment 10 read
+**171 bpm**, three over the 168 cap; the prescribed hold speed is 8.0 km/h and all three work blocks
+ran at 8.5; and the session is built on mid-block step-downs by design. The 168 breach decides it on
+its own, which matters — the verdict does not depend on how an interval session is read against a
+clause written for a continuous block. No new entry in `progression.advanced`; the mirror is
+untouched.
+
+**The session's real finding is 8.5 km/h, and it answers an argument this plan page makes.** Three
+blocks totalling 16 min at 8.5 returned **158 / 161 / 163 bpm**, all under the 168 cap and all cooler
+than the single 12-20 block at 164 bpm that `why_not_faster` rests on. Reproduced three times in one
+session, that is the steadier reading of the two. It does **not** establish 8.5 as a continuous
+threshold pace — every block was entered off a 2 min walk recovery — so the rule is unchanged and
+only the confidence moves: the *Why duration and not pace is the lever* paragraph was answered in
+place, marking "the pace is at the top of what is sustainable" as unsettled rather than established,
+with one continuous block at 8.5 named as the measurement that would settle it.
+
+**Segment 10 is not a zone observation.** 8.0 km/h at 171 bpm against 153/158 on 12-20 and 155/163 on
+12-22 — the session's highest heart rate at a lower speed than the blocks before it, entered directly
+out of them. Cumulative drift, not the cost of 8.0 km/h, and not grounds to re-anchor LT2.
+
+**The 2026-12-22 caveat stays unchecked, because today swapped one confounder for the other.** It
+asked for a qualifying session without caffeine on board and inside the fluid band. Caffeine is clear
+(one 250 ml coffee at 06:33, ~14.5 h before). Fluid is not: 750 ml logged all day and nothing at the
+session. The gate failed anyway, so there was no advance for the check to gate.
+
+**Week 2026-W53 closes 2/2** (easy 12-28, hard today), placement clean — no lifting on file today, so
+the day-without-leg-work rule is satisfied without stretching. **Also raised:** the cardio series'
+missing `stop_reason` column, now the fourth time its absence has decided something, as an open item
+awaiting his word rather than a fifth row note.
