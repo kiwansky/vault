@@ -100,3 +100,10 @@ VOLUME IS THE STANDING MUG AND IS CARRIED, NOT STATED: he said 'Kaffee mit Vly B
 TIME 06:33 IS THE REPORTING INSTANT, noted while reading the message rather than reconstructed afterwards, and it is not his own clock: he gave no hour. Read it as +-30 min and not as an observation. The same sentence is on the meal row, deliberately - the two halves of one intake must not disagree about whether the time was observed.
 
 FACTOR 1.0 from the registry and it is MEASURED, not assumed: Maughan 2016 found coffee not different from still water over 4 h, and Killer 2014 found no dehydration against water at 4 x 200 ml/day in habitual drinkers."
+2026-12-29,08:08,,shake,2,500,,measured,30 g Rocka Pro Protein Vanilla in 500 ml vly High Protein,"FLUID HALF of the 08:08 protein shake; the nutrient half is its own meal row (49.0 g protein, 332 kcal) - one intake, two measurements, do not deduplicate either away.
+
+VOLUME IS HIS OWN STATED POUR of a named product, so it describes the glass rather than a recalled total: logged measured, not estimated. The powder adds negligible volume and is not counted here.
+
+TIME 08:08 is his 'eben' against the arrival of the message, so it is close to observed - read it as +-10 min rather than the +-30 that a reconstructed hour carries.
+
+FACTOR 1.0 IS THE REGISTRY DEFAULT AND IS EXPLICITLY NOT MEASURED: no beverage-hydration-index study covers a plant-drink base, and dairy milk's measured 1.50 is deliberately NOT borrowed even though the mechanism (electrolytes, energy density, slower gastric emptying) plausibly carries over. The premise holds for this row - vly High Protein is a pea-and-faba-bean drink, so the registry's 'plant drink base' justification covers it rather than being stretched. 1.0 under-counts rather than over-counts, the safe direction for an intake tracker. At the dairy figure this glass would count 750 ml instead of 500."
