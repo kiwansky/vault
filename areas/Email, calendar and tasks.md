@@ -24,18 +24,21 @@ one any session can consult.
 
 ## Calendar: moving to Yuvomi as the only inbound path — decided 2026-12-07, broken 2026-12-29
 
-> **SUPERSEDED — the chain below no longer exists.** Yuvomi was retired on 2026-12-29 (the
-> household modules went unused), so **Proton → Yuvomi → Hermes is cut at the middle link and this
-> system has no inbound path for appointments at all.** The 18 calendar entries it held were
-> discarded on Keven's decision; `agenda.py` never stopped reading Proton's published `.ics` feed
-> directly, so that — not the mirror — is what still works. Everything below is kept as the
-> reasoning that was true from 2026-12-07, including the staleness analysis, because it will be
-> the starting point if a calendar path is rebuilt. Do not act on it as current design.
+> **SUPERSEDED — the chain below no longer exists, but reading the calendar does.** Yuvomi was
+> retired on 2026-12-29 (the household modules went unused), so **Proton → Yuvomi → Hermes is cut at
+> the middle link.** What that removed is the *mirror* and the household-facing view, not access:
+> `agenda.py` never stopped reading Proton's published `.ics` feed directly and still does —
+> verified 2026-12-29 against the live feed, 35 events, all 35 rendered. The 18 entries Yuvomi held
+> were a subset of that same feed plus its own auto-generated birthdays, and were discarded on
+> Keven's decision. Everything below is kept as the reasoning that was true from 2026-12-07,
+> including the staleness analysis, because it will be the starting point if a mirror is rebuilt.
+> Do not act on it as current design.
 >
-> **What this costs, stated rather than discovered:** no task or appointment reminders reach his
-> phone any more (they went through Yuvomi's `lab-family` channel, see [[Hermes VM]]), and the
-> record classes Yuvomi owned — appointments, birthdays, contacts — now have no store. That is an
-> open question, not a settled policy (`AGENTS.md`, *Records versus reasoning*).
+> **What is actually gone:** the staleness problem (there is no mirror to lag any more), and task
+> and appointment *reminders* to his phone, which went through Yuvomi's `lab-family` channel — see
+> [[Hermes VM]]. **What reading cannot do is write**: an ICS feed is read-only, so appointments can
+> be shown but never created from here. The record classes Yuvomi owned are covered by the
+> `## Contact` convention for people (`AGENTS.md`); appointments themselves remain unowned.
 
 **The decision:** appointments reach this system **only through [[Yuvomi]]** from now on. Keven's
 call, 2026-12-07, alongside making Yuvomi the single source for household records (`AGENTS.md`).
