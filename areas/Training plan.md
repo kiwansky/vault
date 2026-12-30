@@ -165,6 +165,76 @@ threshold shift, corroborating the step-tested figure rather than extending it. 
 consequence: only a hard session moves the 14–19 min window. Heart rates sit on legs that had just
 done 19 sets, which biases them conservative — the honest direction.
 
+#### The `hold` field, and what a tooling audit found underneath it
+
+Built the same evening, from the open item the Latzug's 65 kg raised. **A `hold` on a slot
+suppresses the progression rule's load figure** and says why; it never publishes a number of its
+own. The rejected alternative was a `next_load_override` carrying a load the tool would prefer,
+and it fails the way this system actually fails: a stale override is a confident wrong load he
+lifts at the machine, where a stale hold is *no* load at all and is noticed on the spot. Same
+reasoning as emptying the mirror's `exercise` field on a retirement rather than annotating it —
+and it also survives the case where the **page** is the wrong half, which has happened: the face
+pull's prose once carried an unsettable 15.625 kg, and an override would have made that figure win.
+The suppressed prescription is kept on `would_have`, so every surface can show what the rule
+wanted; a hold whose condition has resolved is only spottable that way.
+
+**Two slots needed one immediately, and both were slots the tool had a confidently wrong opinion
+on.** The cable pushdown, where the load is measured *above* its rep range and double progression
+only ever climbs, so the tool asked for reps the weight does not permit; and the calf raise, where
+reps rise with the load. Both open items already said the tool had no usable opinion and that this
+had to be *said* rather than worked around each session — the hold is the mechanism that says it.
+Verified end-to-end: `/train` and `/train/plan` both render *"held, do not step the load"* for both
+slots, and all fourteen live prescriptions are otherwise unchanged.
+
+**Then the tooling was audited more broadly, and the largest finding is one the plan had already
+reasoned its way to while the tool contradicted it in public.** `e1rm()` carried the rep cap in its
+*docstring* and not in its code, and only two of five callers applied it. The three that did not
+were the headline surfaces:
+
+| Surface | What it published | What the capped figure is |
+|---|---|---|
+| `dashboard overview` | calf raise "best e1RM ~147.0 kg" | 91.0 kg (from a 90 kg × 19 set) |
+| `training.py report` | calf raise "91.0 → 147.0 kg e1RM **[+]**" | no trend at all |
+| `training.py log` | a **PR / matched / below-best verdict** | undefined above 12 reps |
+| face pull | "best e1RM ~25.9 kg" | 15.7 kg — a 65 % overstatement |
+
+Seven of eighteen exercises had a "best" driven by a set over twelve reps. The report's
+*"91.0 → 147.0 kg [+]"* is the sharpest case: a 62 % gain announced on the **one slot whose own
+open item says it is not progressing by load at all**, where rising reps at rising load is the
+evidence for that. The tool was contradicting the plan's own analysis, as a headline, in the
+flattering direction. The cap now lives **inside** `e1rm()` and defaults on, because "every caller
+remembers" has now failed twice in this codebase for two different reasons — the `rep_units` bug
+was the same shape, one guard on the chart and three unguarded read paths.
+
+**Fixing it exposed three further defects, each invisible until the first was repaired:**
+
+- A loaded lift with no surviving estimate fell through to **"bodyweight only"** — a 90 kg calf
+  raise reported as a bodyweight lift, a different and false claim. Now reports the load and the
+  reps and says Epley is what does not apply.
+- The report drew a **trend arrow from a single point**: the calf raise rendered as
+  "(1 sessions) 91.0 → 91.0 [=]" where six sessions exist and five were excluded. A trend now needs
+  two points, and the excluded count is printed — otherwise the session count reads as the number
+  he trained.
+- A trend built from surviving points can be **entirely stale**: the standing leg curl trends off
+  2026-12-07 and -13 while its four most recent sessions are high-rep and invisible there. The last
+  point is now dated whenever anything was excluded.
+
+**Two smaller findings.** `protein_weekly()` silently falls back to an *earlier* week's bodyweight
+when a week has no weigh-in and then publishes a full in/under/over verdict from it — which
+contradicts `brain/AGENTS.md`'s explicit "no bodyweight for a week means no target shown, not a
+guessed one". It has never fired, because every protein week on file carries a weigh-in, which is
+exactly why an unmarked stale verdict could have sat there for weeks. The provenance is now marked
+and the rule conflict is his to settle. And two test fixtures hardcoded `DAY = "2026-12-30"` with
+the comment *"a day the series does not hold"* — true when written, false today, so twenty-three
+assertions failed at once in tests whose subject is the duplicate guard. Both fixtures now derive
+the date from the data they must avoid.
+
+**What the audit did NOT change, deliberately:** `training.py report`'s stall detector classifies
+a slot by e1RM movement, where the plan's progression rule reads the AMRAP's rep count and its stop
+reason. Those are different criteria and the detector currently calls the cable curl and pushdown
+"stalled" on a basis the plan does not use. Changing it would change what gets prescribed, which is
+a plan decision rather than a repair — raised as an open item instead.
+
 ### Cardio-only, 2026-12-29 — intervals at 8.5 km/h, and the cumulative clock reached the file
 
 The week's owed hard session, run as **intervals rather than the prescribed held block**. No lifting
@@ -3312,17 +3382,28 @@ plan for the lower half of published novice ranges.
   load, 17.5 kg, spends this slot's **second and last** 0.625 kg add-on; after that the next settable
   figure is a whole pin at 18.75 kg, +7.1 %, with no finer option available.
 - **Does the page's "next session" column reach him, or does the dashboard overrule it?** —
-  **RAISED 2026-12-30, and it has already cost one wrong load.** The 12-25 note wrote *hold 60* for
-  the Latzug; `dashboard.prescribe()` independently computed *65 kg, up from 60* from the same rows;
-  he read the dashboard at the machine and lifted 65. The code defect behind that figure is fixed,
-  but the **structural** point survives the fix: a reasoned call written only in prose has no path
-  into the tool, the tool recomputes from the numbers every time, and **the tool is the surface he
-  actually reads.** The prose column is therefore not a prescription — it is a note to whoever next
-  reads the page. Two candidate answers, neither taken: teach the mirror a per-slot
-  `next_load_override` the tool prefers when present, or accept that the page documents reasoning
-  only and that every forward decision must land in `plan.json` to count. **His call**; until it is
-  made, any session note writing a load that differs from what the tool computes has to say so
-  explicitly, because the disagreement is otherwise invisible until he is standing at the machine.
+  **ANSWERED 2026-12-30: it does not, and the fix is the `hold` field.** The 12-25 note wrote
+  *hold 60* for the Latzug; `dashboard.prescribe()` independently computed *65 kg, up from 60* from
+  the same rows; he read the dashboard at the machine and lifted 65. The code defect behind that
+  figure is fixed, but the **structural** point survived it: a reasoned call written only in prose
+  has no path into the tool, which recomputes from the numbers every session, and **the tool is the
+  surface he actually reads.** A per-slot `hold` now suppresses the rule's figure and says why,
+  carrying the suppressed prescription on `would_have` so a resolved hold is spottable. A
+  suppression rather than an override on purpose: a stale override publishes a confident wrong load
+  he lifts, a stale hold publishes none and is noticed. Live on the cable pushdown and the calf
+  raise. **What stays his:** some forward decisions are not numbers at all — *"25 kg if the 2.5 kg
+  plates are there, 24 only if the 2 kg ones turn up"* is an availability condition no field holds —
+  so the prose column keeps that job and only the *load must not move* half moved into the mirror.
+- **Should the report's stall detector read e1RM or the AMRAP?** `[since: 2026-12-30]` — **OPEN,
+  and it is a plan decision rather than a repair.** `training.py report` classifies a slot as
+  stalled when its best e1RM has not risen over the last three sessions against everything before,
+  while the plan's own progression rule reads the final set's rep count and its stop reason and
+  never computes an e1RM at all. The two criteria disagree: the cable curl is currently called
+  stalled on an unchanged e1RM while its AMRAP went 12 → 13 at a held load, which under the written
+  rule is the currency moving exactly as intended. Left unchanged in the 2026-12-30 audit because
+  altering it changes what the tool recommends, which is his call and not a tidy-up — the same line
+  that kept the "come down a grid step" rule out of the code. Until it is settled, a stall report
+  on an accessory is not evidence against that slot.
 - **Is the hip thrust slot position-limited like the pull-through was?** — **ANSWERED 2026-12-21:
   no, it is force-limited.** 90 kg gave 8/8/6 with the AMRAP failing at 7 and no lumbar takeover,
   against the written prediction that ~12 reps again would mean position. The hinge does not need

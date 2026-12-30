@@ -8178,3 +8178,77 @@ Written to: 19 row notes + 5 cardio row notes via `training.py amend`, the 2026-
 three open items on [[Training plan]] (`updated:` bumped), the day file's `## The day` bullets and
 an `### Evening: Workout B` block under *Assistant notes*, and `dashboard.py`.
 `check_patch_seams.py`: clean.
+
+---
+
+## 2026-12-30 — the `hold` field, and a tooling audit that found the tool contradicting the plan
+
+**The `hold` field, built from the open item the Latzug's 65 kg raised.** A `hold` on a slot
+suppresses the progression rule's load figure and says why; it never publishes a number of its own.
+The rejected alternative was a `next_load_override`, and it fails the way this system fails: a
+stale override is a confident wrong load he lifts at the machine, a stale hold is no load at all
+and is noticed on the spot. Same reasoning as emptying the mirror's `exercise` field on a
+retirement. It also survives the case where the PAGE is the wrong half — the face pull's prose once
+carried an unsettable 15.625 kg, and an override would have made that figure win. The suppressed
+prescription rides on `would_have`, which is the only way a hold whose condition has resolved is
+spottable.
+
+**Live on two slots, both of which the tool had a confidently wrong opinion on**: the cable pushdown
+(load measured ABOVE its rep range, and double progression only ever climbs, so it asked for reps
+the weight does not permit) and the calf raise (reps rise with the load). Both open items already
+said the tool had no usable opinion and that this had to be *said* rather than worked around each
+session; the hold is the mechanism that says it. Verified end-to-end through a throwaway-credential
+server against the real data: `/train` and `/train/plan` both render "held, do not step the load"
+for both slots at HTTP 200, and all fourteen live prescriptions are otherwise byte-identical.
+
+### The audit, and its largest finding
+
+**`e1rm()` carried its rep cap in the DOCSTRING and not in the code, and three of five callers were
+the headline surfaces.** `E1RM_MAX_REPS = 12` existed and was applied in the chart and the HTML
+progress series only. Unguarded: `exercise_state()`'s `best_e1rm` (what `dashboard overview`
+prints), `training.py log`'s PR / matched / below-best VERDICT, and `training.py report`'s per-lift
+progress. Seven of eighteen exercises published a "best" driven by a set over twelve reps — the face
+pull at 25.9 kg against a capped 15.7, a 65 % overstatement.
+
+**The sharpest case is the one worth keeping.** `report` read the calf raise as
+**"91.0 -> 147.0 kg e1RM [+]"** — a 62 % gain — on the ONE slot whose own open item says it is not
+progressing by load at all, where rising reps at rising load is the evidence for that. The tool was
+contradicting the plan's own analysis, as a headline, in the flattering direction, and had been
+since the slot's third load step. The cap now lives INSIDE `e1rm()` and defaults on, in both
+`dashboard.py` and `training.py`: "every caller remembers" has now failed twice here for two
+different reasons, the `rep_units` bug being the same shape (one guard on the chart, three
+unguarded read paths publishing a carry's "40 kg e1RM").
+
+**Repairing it exposed three further defects, each invisible until the first was fixed.** A loaded
+lift with no surviving estimate fell through to "bodyweight only" — a 90 kg calf raise reported as a
+bodyweight lift. The report then drew a trend arrow from a SINGLE point ("(1 sessions) 91.0 -> 91.0
+[=]" where six sessions exist and five were excluded), so a trend now needs two points and the
+excluded count is printed. And a trend built from the surviving points can be entirely stale: the
+standing leg curl trends off 2026-12-07 and -13 while its four most recent sessions are high-rep
+and invisible there, so the last point is now dated whenever anything was excluded.
+
+**Two smaller findings.** `protein_weekly()` falls back to an EARLIER week's bodyweight when a week
+has no weigh-in and then publishes a full in/under/over verdict from it, contradicting AGENTS.md's
+explicit "no bodyweight for a week means no target shown, not a guessed one". It has never fired —
+every protein week on file carries a weigh-in — which is exactly why an unmarked stale verdict could
+have sat there for weeks; the provenance is now marked and the rule conflict is his. And two test
+fixtures hardcoded `DAY = "2026-12-30"` with the comment "a day the series does not hold", true when
+written and false today: twenty-three assertions failed at once in tests whose own subject is the
+duplicate guard. Both now derive the fixture date from the data they must avoid.
+
+**Deliberately NOT changed, and raised as an open item instead:** `report`'s stall detector
+classifies a slot by e1RM movement where the plan's rule reads the AMRAP's rep count and stop
+reason. It currently calls the cable curl stalled while its AMRAP went 12 -> 13 at a held load,
+which under the written rule is the currency moving as intended. Altering it changes what the tool
+recommends, which is a plan decision rather than a repair.
+
+**Verification:** six test suites green (including a new `tests/test_hold_field.py`, 23 checks
+covering the suppression invariant, the `would_have` audit trail, the phone-length `why`, degenerate
+holds, and a regression that no live slot moved); `next`, `overview`, `report`, `show` and `html`
+all exit 0; `vault-dashboard` restarted and serving, since the running process held the pre-fix code
+in memory. `check_json_entries.py` clean, no duplicate keys, on-disk `plan.json` identical to the
+verified in-memory candidate.
+
+A separate evidence review of the programme itself — volume and frequency, proximity to failure and
+rest intervals, rep ranges and the coarse-increment problem, and the concurrent-training and deload
+arrangement — was commissioned the same evening and is reported separately.
