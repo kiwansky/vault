@@ -131,3 +131,10 @@ CONFIDENCE ESTIMATED RATHER THAN MEASURED, on exactly the 2026-12-22 and 2026-12
 WITH THIS ROW THE DAY REACHES 2550 ml across four drinks (250 coffee, 500 shake, 900 Holy Energy, 900 water), inside the 2500-3000 ml band that applies on a day with a logged session.
 
 FACTOR 1.0 measured: water is the reference drink of the beverage hydration index."
+2026-12-30,06:59,,coffee,1,250,,estimated,One mug of filter coffee with the ~40 ml vly Barista splash (nutrient half on the breakfast protein row),"One mug of filter coffee, breakfast's drink. THE NUTRIENT HALF - the ~40 ml vly Barista splash - SITS ON THE BREAKFAST PROTEIN ROW of the same morning: one intake, two measurements, not a double count.
+
+VOLUME IS THE STANDING 250 ml MUG STAND-IN, WHICH IS MINE AND NOT HIS. He has never given the mug's volume, and this is the 28th coffee row carrying it - all 27 earlier ones are 250 ml and `estimated`, so the figure is a floor under the whole history rather than a doubt about today. MEASURING THE MUG ONCE LIFTS ~28 ROWS, and that is the single highest-leverage measurement open anywhere in this series.
+
+REGISTRY GAP WORTH CLOSING: the stand-in belongs to the SERIES rather than to a product, so it has no `typical_serving` to live in, and hydration_plan.json's `coffee` entry holds only the factor (1.0, Maughan 2016 / Killer 2014) with no serving note. It is therefore re-derived from row notes every time instead of being read from the file a later session actually checks.
+
+THE CLOCK IS THE REPORT TIME of the breakfast this coffee belonged to, not an hour he gave."
