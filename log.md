@@ -8041,3 +8041,59 @@ live reasoning and gets cited - and five places said it:
 
 Nothing in the series, the writer or the dashboard changes - there was no column to remove. What
 changes is that the question stops being carried.
+
+
+## [2026-12-30] data | The vegan steak was never Juicy Marbles: a second filet enters the registry and a generic alias is removed
+
+Keven photographed the pack in hand and said it is "das Hähnchen Filet / Steak der letzten 2 Tage".
+It is **The Green Mountain Plant-based Filet (Hähnchen-Art)**, 240 g, 2 Stück, Hilcona, barcode
+7610227954937 — **not** Juicy Marbles. That matters because of a landmine this log named on 12-29
+and did not disarm: `juicy marbles thick-cut filet` carried the aliases `veganes steak` and
+`steak ersatz`, and the 12-29 entry recorded that "a reported steak would compute; he did not eat
+one". He had been calling a *different brand* by that word the whole time.
+
+**The alias was the defect, not the missing entry.** `canon_food()` matches the key, then exact
+aliases, then raises with near-matches — it never fuzzy-resolves — so the words were not ambiguous
+to the resolver at all: they resolved, silently and confidently, to the wrong product. Had a steak
+been reported against the lemon pasta, the row would have been **+4.7 g protein, −27 kcal and
+−1.3 g salt** per piece, with nothing downstream able to detect it.
+
+**Registry changes, both verified before they touched disk** (candidate built in memory, parsed,
+key-set asserted against the sibling entry):
+
+- **Added `green mountain filet haehnchen art`**, label-class, from the pack itself: per 100 g
+  166 kcal, 13 g protein, 9,0 g fat, 0,8 g saturated, 5,0 g carbs, 0,8 g sugar, 5,4 g fibre,
+  1,8 g salt. One piece = 120 g → 199 kcal and 15.6 g protein computed, against the label's own
+  per-portion column of 203 kcal and 16 g; the ~2 % gap is the per-100 g column being rounded to
+  two significant figures (every ratio in the table runs ~1.22, not 1.20), and the entry says which
+  basis to cite for a piece-reported row.
+- **Removed `veganes steak` and `steak ersatz` from `juicy marbles thick-cut filet`**, with the
+  reasoning on both entries in both directions. Same precedent as the `vly` alias deletion of
+  2026-12-23: an ambiguous name must fail rather than pick. Driven over the resolver afterwards —
+  both words now raise, while `juicy marbles`, `filetsteak` and `thick-cut filet` still reach the
+  Juicy Marbles entry and the new aliases reach the Green Mountain one.
+- **Umlaut aliases added after the ASCII assumption turned out to be false.** The keys are all
+  ASCII-folded, so `hähnchen filet` was initially left out — but the registry already carries
+  `spätzle`, `rapsöl`, `jalapeño`, `brötchen` and `nährhefe` as aliases, and `canon_food()` does
+  **not** fold umlauts. He writes German with umlauts, so the ASCII-only spelling would simply have
+  failed. `hähnchen filet` and `hähnchenfilet` added.
+
+**The label was read off a photograph, so the row-to-label alignment was proved rather than
+eyeballed:** all seven RI percentages were recomputed against the EU reference intakes and all
+seven reproduce, and the macro sum reproduces the declared energy to 2 kcal. That is what rules out
+a misread row in a table whose labels and figures sit on slightly different baselines.
+
+**Two findings worth carrying.** The product is **marinated** ("mariniert, zum Braten"), so unlike
+Juicy Marbles — sold unseasoned — the salt is *inside* the figure: **2,2 g in one 120 g piece, 37 %
+of the 6 g daily reference** before anything is salted in the pan. And it is **V-Label vegan**,
+wheat- and soy-based; the 5,4 g of fibre is largely added inulin rather than intrinsic.
+
+**No row was written, and one question is open.** The pack is empty and two pieces are gone, but
+the series holds no filet row at all: 12-29 lunch says explicitly "without the vegan steak", and
+12-28 has a toast dinner and no pasta. So this either changes nothing, or 12-28 is missing a meal —
+which is the *same* question this log left open on 12-29 ("if the 12-28 portion was HIS, that day is
+missing a meal row"). Asked; nothing logged until he answers, because a filet nobody can place is
+not a row.
+
+`check_json_entries.py`: 111 → 112 entries, LOST none, CHANGED only the Juicy Marbles entry, no
+duplicate keys. `check_alias_collisions.py`: no collisions.

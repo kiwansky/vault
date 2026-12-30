@@ -114,9 +114,7 @@
         "juicy marbles",
         "juicy marbles filetsteak",
         "filetsteak",
-        "thick-cut filet",
-        "veganes steak",
-        "steak ersatz"
+        "thick-cut filet"
       ],
       "typical_serving": "one filet = 113 g (pack 'JUICY MARBLES 2x FILETSTEAK', Nettogewicht 2 x 113 g): 176 kcal and 20.3 g protein per piece. The piece weight is a pack declaration divided by a declared count, not an estimate.",
       "energy_kcal": 156,
@@ -128,7 +126,37 @@
       "salt_g": 0.78,
       "fiber_g": 5.9,
       "source": "Juicy Marbles' own EU site, page 'Ingredients & Nutrition', section 'Thick-Cut Filet', per 100 g, read 2026-12-15. Corroborated column for column by Sainsbury's product page and by Open Food Facts EAN 3830074230365. The brand's wholesale page and the ES distributor give sugar 0,9 g where the EU consumer page gives 1,3 g; the consumer page is used and the 0,4 g spread touches nothing.",
-      "note": "Ingredients: water, soy protein concentrate (27 %), sunflower oil, natural flavours, red beet juice concentrate, thickeners (carrageenan, methylcellulose), vitamin B12. Vegan; the pack declares 'REICH AN B12 & EISEN' (1,25 µg B12, 4,8 mg iron per 100 g) and Nutri-Score A. SIBLING SKUs, DO NOT SUBSTITUTE: 'Whole-Cut Loin' carries identical figures but is a single ~400 g piece, so a report of 'a filet' means this 2 x 113 g pack and the form must be implied out loud; 'Baby Ribs' is 212 kcal / 21 g protein, 'Meaty Meat Pork-ish' 173 kcal / 21 g, 'Butcher-Minced Bangers' 245 kcal / 12.3 g. Sold unseasoned ('ungewürzt'), so oil, salt or marinade added in the pan is a separate component and is never inside this figure."
+      "note": "Ingredients: water, soy protein concentrate (27 %), sunflower oil, natural flavours, red beet juice concentrate, thickeners (carrageenan, methylcellulose), vitamin B12. Vegan; the pack declares 'REICH AN B12 & EISEN' (1,25 µg B12, 4,8 mg iron per 100 g) and Nutri-Score A. SIBLING SKUs, DO NOT SUBSTITUTE: 'Whole-Cut Loin' carries identical figures but is a single ~400 g piece, so a report of 'a filet' means this 2 x 113 g pack and the form must be implied out loud; 'Baby Ribs' is 212 kcal / 21 g protein, 'Meaty Meat Pork-ish' 173 kcal / 21 g, 'Butcher-Minced Bangers' 245 kcal / 12.3 g. Sold unseasoned ('ungewürzt'), so oil, salt or marinade added in the pan is a separate component and is never inside this figure. GENERIC STEAK ALIASES REMOVED 2026-12-30 AND MUST NOT BE RESTORED: this entry used to claim 'veganes steak' and 'steak ersatz'. On 2026-12-30 Keven identified the vegan steak of 2026-12-28 as The Green Mountain Filet (Haehnchen-Art) - a different brand he also calls 'Steak' - so those words name two products in this household and an exact-match resolver returns whichever entry comes first in file order. The substitution is worth +4.7 g protein, -27 kcal and -1.3 g salt per piece in the direction nothing downstream can detect. canon_food() raises with near-matches rather than guessing, so a bare 'veganes steak' now fails and prints both candidates, which is the intended behaviour. Same reasoning as the 'vly' alias deletion of 2026-12-23. DO NOT SUBSTITUTE 'green mountain filet haehnchen art'; the reciprocal warning is on that entry."
+    },
+    "green mountain filet haehnchen art": {
+      "name": "The Green Mountain Plant-based Filet (Hähnchen-Art)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": true,
+      "aliases": [
+        "green mountain filet",
+        "the green mountain filet",
+        "green mountain haehnchen filet",
+        "haehnchen filet",
+        "haehnchenfilet",
+        "hähnchen filet",
+        "hähnchenfilet",
+        "filet haehnchen art",
+        "plant-based filet"
+      ],
+      "typical_serving": "one filet = 120 g (pack 'Plant-based FILET (HÄHNCHEN-ART)', 240 g e, '2 Stück', and the label's own footnote '1 Packung = 2 Portionen'): the piece weight is a pack declaration divided by a declared count, not an estimate. The label's per-portion column declares 203 kcal and 16 g protein for that 120 g, which is ~2 % ABOVE per-100 g x 1.2 (199 kcal, 15.6 g) because the per-100 g column is rounded to two significant figures - every ratio in the table runs ~1.22 rather than 1.20. Compute from the per-100 g figures below and the row is at most 0.4 g of protein light; cite the per-portion column instead if a row is reported strictly in pieces.",
+      "energy_kcal": 166,
+      "fat_g": 9.0,
+      "saturated_fat_g": 0.8,
+      "carbs_g": 5.0,
+      "sugar_g": 0.8,
+      "protein_g": 13.0,
+      "salt_g": 1.8,
+      "fiber_g": 5.4,
+      "source": "The pack itself, photographed in hand by Keven on 2026-12-30 - the binding Nährwertdeklaration, not a retailer listing. Per 100 g: 691 kJ / 166 kcal, 9,0 g fat, 0,8 g saturated, 5,0 g carbohydrate, 0,8 g sugar, 5,4 g fibre, 13 g protein, 1,8 g salt. The table's seven RI percentages were each recomputed against the EU reference intakes as an internal consistency check and all seven reproduce (fat 11/70 = 16 %, saturated 1,0/20 = 5 %, carbohydrate 6,0/260 = 2 %, sugar 1,0/90 = 1 %, protein 16/50 = 32 %, salt 2,2/6 = 37 %, energy 845/8400 = 10 %), which is what settles the row-to-label alignment in a photographed table; the macro sum also reproduces the energy (9,0x9 + 5,0x4 + 13x4 + 5,4x2 = 164 kcal against 166 declared). Barcode 7610227954937. Vertrieb: Hilcona Feinkost GmbH, Am Park 15-17, DE-70771 Leinfelden-Echterdingen; brand The Green Mountain (CH).",
+      "note": "Ingredients: Wasser, Rapsöl, texturiertes Weizenprotein 6 %, texturiertes Sojaprotein 6 %, Zwiebelextrakt fermentiert, texturiertes Weizenprotein 4,5 % (Weizenprotein, Weizenmehl), Verdickungsmittel (Methylcellulose, Xanthan), Erbsenprotein 3 %, natürliches Aroma, Inulin, Branntweinessig, Zitronensaftkonzentrat, Gewürze, Ketchup (Tomatenmarkkonzentrat, Wasser, Glukosesirup, Weißweinessig, Rohrohrzucker, Maisstärke, Speisesalz jodiert), Curry, Speisesalz, färbendes Rote Bete Saftkonzentrat. VEGAN, carrying the V-Label International vegan mark on the front of the pack, and the back states 'Veganes Erzeugnis auf Basis von Weizen-, Soja- und Erbsenprotein'. Contains WHEAT (gluten) and SOY. The 5,4 g of fibre is largely the added inulin, not an intrinsic figure. MARINATED, AND THAT IS THE DIFFERENCE THAT MATTERS AGAINST JUICY MARBLES: the pack says 'mariniert, zum Braten' and carries 1,8 g salt per 100 g against Juicy Marbles' 0,78 g, so one 120 g piece is 2,2 g of salt - 37 % of the 6 g daily reference in a single component, before anything is salted in the pan. The marinade is INSIDE this figure; a frying oil is not, so 'etwas Pflanzenöl' per the pack's own pan instruction (Pfanne 7 Min., Grill 11 Min.) is a separate component. DO NOT SUBSTITUTE 'juicy marbles thick-cut filet', which Keven also calls a Filet and which is a 2 x 113 g pack: 18,0 g protein and 156 kcal per 100 g against 13 g and 166 kcal here, i.e. 20,3 g protein per piece against 16 g. The generic aliases 'veganes steak' and 'steak ersatz' were removed from that entry on 2026-12-30 so a bare steak word fails instead of picking; do not add them here either, for the same reason. Chilled product: max. +7 °C, 'Nach dem Öffnen innerhalb von 1 Tag verbrauchen', not suitable for freezing, 'Nur durchgegart verzehren'."
     },
     "patros pflanzlich natur": {
       "name": "Patros Pflanzlich Natur (vegan feta alternative)",
