@@ -8097,3 +8097,84 @@ not a row.
 
 `check_json_entries.py`: 111 → 112 entries, LOST none, CHANGED only the Juicy Marbles entry, no
 duplicate keys. `check_alias_collisions.py`: no collisions.
+
+---
+
+## 2026-12-30 — Workout B recap on request: four ranges close, and the dashboard published a load the page had ruled out
+
+**The recap he asked for**, built by reading the day's rows back rather than from the conversation
+— the session was logged entirely through `/train`, so there was no conversation to build it from.
+19 sets across seven slots, 18:23–19:32 (69 min, clocked by the dashboard at Finish), plus 25 min
+of easy treadmill work. **8 of the 19 sets ended at a genuine limit** — counted off the
+`stop_reason` column after the amends landed, not from recall.
+
+**Four slots closed their range at once** (hip thrust, standing leg curl, face pull, Pallof press),
+the most this plan has produced in one session. Next B: hip thrust **95 kg**, leg curl **25 kg/leg**
+(+25 %), face pull **17.5 kg**, Pallof **13.75 kg/side** (+10 %, a whole pin). Shoulder press,
+Latzug and cable curl hold.
+
+**The hip thrust answered a test written before the session.** The 12-25 note had named the
+refutation condition — *a third session at 90 kg returning 7 or 8 on set 3* — and it returned 8. So
+the three-set ceiling reading is retired: two identical sessions were **one observation of a stable
+state repeated, not two of a cause**, the same error the chest press page made on 12-15 and had
+falsified on 12-23. Written in advance, so this is its result rather than the same rows re-argued.
+The slot also ran *third* today against *second* in both comparable sessions, so the gain is
+under-read.
+
+**The leg curl is the mirror image, and the confound flatters it.** 20/20/20 per leg closes the
+extended range, but it ran *first* on fresh hamstrings where it ran third and fourth before. Logged
+as a candidate, not a measurement; the +25 % step is taken because the rep-range lever is already
+spent on that machine, with a fall to 10–12 reps named in advance.
+
+**THE DASHBOARD PRESCRIBED THE LATZUG'S 65 kg AND HE DID NOT MISREAD IT — he said he had, and the
+record does not carry his account.** Asked about the off-pattern load, he answered
+*"Fehlinterpretation von mir des dashboards"*. Replaying the 12-25 state through
+`dashboard.prescribe()` shows it genuinely returned `65 kg × 6-10 (up from 60 kg)`, reason *"the
+best set went 1 past the top of the range (10), so the load is too light even though set 1 was
+short"* — while this page's own 12-25 note had written the correct call, **hold 60**. The page and
+the tool disagreed and **the tool is the surface he reads at the machine.**
+
+**Root cause, fixed the same evening in `dashboard.py`.** `overshoot` was measured on `max(reps)`
+across the session instead of on the AMRAP, so set 1's 11 — taken to failure *by prescription* as a
+one-off, a protocol his own 12-25 decision had already retired — satisfied the progression
+condition while the AMRAP ended at 6, *below* the range. The tell was that the message called set 1
+short when 11 was the longest set. The max was chosen to catch a ramp leaving set 1 short while
+later sets sail past the range, but **in both motivating cases the overshoot sat on the AMRAP**, so
+it was always wider than its own stated purpose; what it also matched is the opposite shape, an
+early set past the top with the AMRAP failing below the range, which is a monotonic fatigue curve
+at a calibrated load. Now `reps[-1]`. Verified: the 11/8/6 state replays as *hold 60*, both
+motivating cases (8/8/23, 8/12/14) still behave, and **all 14 live slots are unchanged** — the fix
+changes no prescription today and would have prevented this one.
+
+**The rows stand and 65 kg is now measured rather than assumed**: set 1 stopped at the 10 top by
+instruction, sets 2–3 found genuine failure at 8 and 6, both inside the 6–10 range. **Not deloaded
+to 60** — that would read as a deload against evidence.
+
+**New open item raised, and it is his call:** a reasoned forward load written only in prose has no
+path into the tool, which recomputes from the numbers every session. Either the mirror gains a
+per-slot override the tool prefers, or the page is accepted as documenting reasoning only and every
+forward decision must land in `plan.json` to count.
+
+**Two process findings, both from a session logged with no chat turn between him and the writer.**
+The `Seat: 4` on the shoulder press was a **typo** (confirmed in the recap), which is what keeps
+five sessions comparable as one segment rather than splitting them at 25 kg. And the cable curl's
+set 1 has **no stop reason and never will get one** — the dashboard writes the field onto the last
+set of a batch only, and he could not recall it afterwards, so it stays blank rather than guessed.
+Both are the chat path's judgement checks going missing on a second caller, as predicted; neither
+changes a prescription, which is what keeps them non-blocking.
+
+**Cardio: 25 min easy, extra rather than owed** — W53 was already 2/2 (easy 12-28, hard 12-29).
+5 × 5 min at 6.0/6.5/6.5/6.0/5.0 km/h, 117/126/129/124/116 bpm, 2.50 km, weighted mean 122.4 bpm.
+Segment 3 *is* the 129 bpm ceiling rather than over it. **The clock arithmetic was checked rather
+than assumed** — flat 5-minute blocks, total inside the easy window, speeds recovering to clean
+half-steps — because 12-29 was the first session where a cumulative clock reached the file through
+that same form, which still carries no guard of its own. No progression consequence: only a hard
+session moves the 14–19 min window.
+
+**Also committed:** the easy session's five cardio rows, which the dashboard had left uncommitted
+(found by `git status`, not by looking for it).
+
+Written to: 19 row notes + 5 cardio row notes via `training.py amend`, the 2026-12-30 section and
+three open items on [[Training plan]] (`updated:` bumped), the day file's `## The day` bullets and
+an `### Evening: Workout B` block under *Assistant notes*, and `dashboard.py`.
+`check_patch_seams.py`: clean.
