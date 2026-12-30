@@ -546,3 +546,8 @@ THE 2026-12-22 CAVEAT IS STILL UNCHECKED, because today swaps one confounder for
 PLACEMENT IS CLEAN: no lifting today, so the hard session's day-without-leg-work rule is satisfied without stretching, as on 2026-12-20. Yesterday was workout A, a leg session, at roughly 24 h - the plan records that as a watch item, not a constraint.
 
 WHAT THE SERIES CANNOT SAY, PERMANENTLY: 22 min at or above the floor is what he DELIVERED, not what he could hold, and three blocks ending at 5/6/5 min are indistinguishable from blocks he chose to end. A stop_reason column was proposed as the fix and REJECTED by Keven the same evening - the progression step is a fixed +2 min, so no value of the column would move a prescription. Not a pending gap; do not re-propose it. Heart rates are his watch's per-block averages. The min/km figures are derived from the stored speeds and are the tool's, not his."
+2026-12-30,Treadmill,1,5,0.5000,117,
+2026-12-30,Treadmill,2,5,0.5417,126,
+2026-12-30,Treadmill,3,5,0.5417,129,
+2026-12-30,Treadmill,4,5,0.5000,124,
+2026-12-30,Treadmill,5,5,0.4167,116,
