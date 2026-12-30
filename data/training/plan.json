@@ -193,7 +193,13 @@
           15
         ],
         "increment_kg": 1.25,
-        "muscles": "triceps"
+        "muscles": "triceps",
+        "hold": {
+          "since": "2026-12-28",
+          "reason": "the load is measured ABOVE this rep range, not below it. 18.75 kg had both sets failing under the 10-rep bottom (2026-12-23) and the first downward step, to 17.5 kg, bought one rep on set 1 and nothing on set 2, which still failed below the bottom. Double progression as implemented only ever CLIMBS, so the tool reads 'the range is not closed' and asks for more reps - reps the weight does not permit. The direction is vindicated and the size was a guess.",
+          "blocked_on": "the printed pin steps AND the add-on inventory of this specific cable tower, both of which were asked at the machine on 2026-12-28 and are still unread. No further downward step can be quoted until they are, because 17.5 kg was chosen only for being reachable on either candidate raster.",
+          "decision": "his"
+        }
       },
       {
         "slot": 6,
@@ -210,6 +216,12 @@
           15
         ],
         "increment_kg": 5.0,
+        "hold": {
+          "since": "2026-12-28",
+          "reason": "reps RISE with the load on this slot, so it is not approaching its rep range from below and load is not the lever. Three steps returned 17 -> 18 -> 19 reps at 70 -> 75 -> 90 kg, a 29 % load increase that cost nothing - the staged-approach prediction of 2026-12-23 is refuted by its own standard (the leg press's working version fell 23 -> 18 -> 9). The local-endurance reading, recorded in advance on 2026-12-19 and -23, is the leading explanation. A fourth step would be a fourth test of a premise that has failed three times.",
+          "blocked_on": "his choice between changing what a set COSTS at a given load (slower eccentric, pause at the bottom) and accepting the slot as high-rep work judged on reps rather than load. The options are not symmetric: a lower rep range is unreachable by load on this machine. Stepping to 110 kg (+22 %) remains available but tests nothing new.",
+          "decision": "his"
+        },
         "load_grid": {
           "pin_start_kg": 10.0,
           "pin_step_kg": 10.0,
