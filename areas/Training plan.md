@@ -2694,16 +2694,54 @@ no accessory. The core did need one — see above.
 
 ## Volume check
 
-Counting **fractionally** (1 set for the prime mover, 0.5 for meaningfully-worked synergists, per
-Pelland et al. 2025), this template delivers roughly **10–16 hard fractional sets per major muscle
-per week** — the intended starting band. Arms land around 6–12 including indirect work from presses
-and rows.
+**CORRECTED 2026-12-30 — every figure in this section was overstated by about a third, and the
+error was an accounting one rather than a programming failure.** The old text claimed *"roughly
+10–16 hard fractional sets per major muscle per week — the intended starting band"*, which assumed
+each workout runs **twice** weekly. It does not: strict A-B-A / B-A-B at 3×/week means each letter
+runs three times per fortnight, i.e. **1.5×/week**. Workout A holds 18 sets and B holds 19, so a
+rotation pair is 37 and the real weekly total is **55.5 hard sets**. Spread across ~12 muscle
+groups with fractional credit, the per-muscle ceiling is structurally ~10 — so **not one muscle
+reaches 16, and only back/lats enters the claimed band at all.** Recomputed with the same
+convention, this template delivers:
 
-**Back:** 6–8 direct sets per week from horizontal + vertical pull, plus erectors isometrically
-from the hinge and 0.5 per pulling set for biceps. **Core:** 3 direct sets per session, so ~9 per
-week, plus the isometric load from squats, deadlifts and overhead pressing — ample for a beginner.
+| Muscle | Fractional sets/week | Pelland tier |
+|---|---|---|
+| Back / lats | **10.5** | intermediate |
+| Core | **9.0** | highest efficiency |
+| Biceps · triceps · rear delt | **7.5** each | highest efficiency |
+| Front delt · glutes | **6.75** | highest efficiency |
+| **Hamstrings** | **6.75**, or **4.5** crediting the hip thrust honestly | at the minimum effective dose |
+| Side delts | **5.25** | highest efficiency |
+| Quads · chest | **4.5** | at the minimum effective dose |
+| Calves | **3.0** | **below** the minimum effective dose |
 
-Warm-up sets do not count. Sets taken more than ~4 reps from failure do not count.
+**Back was understated by the same conflation running the other way:** direct back sets are
+1.5×3 (row) + 1.5×3 (pulldown) = **9 per week**, not the "6–8" this section used to claim. **Core
+at 9.0** is right as it stood. **Arms at 7.5 each** — the old "6–12 including indirect" was the one
+figure here that was accurate.
+
+Why it matters beyond tidiness: every volume decision on this page was anchored to a number ~33 %
+too high, including the standing argument that the accessories are not optional. They are *more*
+load-bearing than that argument assumed, not less.
+
+**Attribution, corrected in the same pass.** Fractional counting was proposed by **Schoenfeld et
+al. 2019** (doi:10.3390/sports7070177); Pelland et al. 2025 (doi:10.1007/s40279-025-02344-w, 67
+studies, 2 058 participants) *tested* it and found it the best-supported of the three methods. Both
+papers' authors explicitly disown the 0.5 weight as empirical — *"the counting of indirect sets as
+0.5 is not empirically derived"* (Remmert 2026) — so it is a defensible modelling convention, not a
+measured exchange rate. Pelland's own efficiency tiers are **4 = minimum effective dose, 5–10 =
+highest efficiency, 11–18 = intermediate**, so the old 10–16 target was never the band he endorses:
+it sits at the top of the efficient tier, where more volume still means more growth but buys
+diminishing returns (marginal slope **+0.24 % muscle size per added set**, CrI 0.15–0.33).
+
+Warm-up sets do not count. **"Sets taken more than ~4 reps from failure do not count" was folklore
+and is retired** — Robinson et al. 2024 (doi:10.1007/s40279-024-02069-2) found hypertrophy rises
+*continuously* as sets end closer to failure, with no threshold at 4 RIR. A 4-RIR set is worth
+less, not nothing. The replacement rule is to count the set and target 0–2 RIR on the highest-value
+slots.
+
+Full review, the muscles this leaves under-served, and what is his to decide:
+[[Is the training programme sound against current evidence]].
 
 ## Progression: double progression
 
@@ -2779,6 +2817,34 @@ clearly degraded sleep and recovery. Then take one week at ~60% of normal load o
 Two easy sessions per week for the general-fitness goal and cardiovascular health — one 15–30 min
 low-intensity, one **14–19 min** harder. **Do not put a hard run *before* leg work; the same day
 after lifting is fine.**
+
+**QUALIFIED 2026-12-30 by the evidence review, and the qualification splits the two session types
+apart.** "Same day after lifting is fine" holds for the **easy** session and should stay — at 46 %
+heart-rate reserve it is active recovery rather than a second stressor, there is no interference
+signal at this dose (Schumann 2022: hypertrophy SMD −0.01, strength −0.06, both null), and lifting
+first is independently the better order (+3.96 kg lower-body 1RM, Murlasits 2018). It does **not**
+hold for the **hard** session, for a reason that is about measurement rather than adaptation: its
+progression gate reads *heart rate at a fixed 8.0 km/h*, and residual resistance-training fatigue
+raises the energy cost of a fixed speed for hours to days (Doma 2017), so the gate **under-triggers
+on post-lift days and over-triggers on fresh ones**. The window is then advanced or held by
+whatever happened in the gym twenty minutes earlier. Moving it to a non-lifting day costs nothing —
+three lifting days leave four free — and it is decision 5 in the open item, so it is his.
+
+**And the mirror's own `cardio.note` is the unsatisfiable version of this rule:** *"Keep off
+leg-session days where practical"* cannot be partially satisfied in a full-body programme where
+every lifting day is a leg day. The prose above is the more precise statement and is the one to
+trust; the mirror line is left in place pending that same decision rather than edited out from
+under it.
+
+**Weekly volume is the gap this section does not name.** ~25 min easy + ~19 min hard ≈ **44
+min/week** is roughly 40 % of the WHO moderate-equivalent floor and ~25 % of the vigorous one, for a
+goal that is explicitly half cardiovascular. Mitigations are real but partial: the dose-response
+curve is steepest at the low end and WHO states benefits occur below the recommended levels, 3×/week
+lifting already exceeds the muscle-strengthening recommendation (worth 10–17 % lower all-cause
+mortality on its own, Momma 2022) without substituting for the aerobic target, and at a measured
+41.1 ml/kg/min he is not in a high-risk fitness bracket. Raising the **easy** volume is the cheap
+fix — no interference signal, no eccentric cost, and it can sit on lifting days. The hard block
+should not be touched to achieve it.
 
 ### Lengthen the hard block, don't speed it up — decided 2026-12-20
 
@@ -3207,6 +3273,42 @@ plan for the lower half of published novice ranges.
 
 ## Open items
 
+- **Seven programme decisions from the 2026-12-30 evidence review** `[since: 2026-12-30]` —
+  **OPEN, all his, and listed together because they were raised in one pass rather than discovered
+  one at a time.** Full reasoning and citations:
+  [[Is the training programme sound against current evidence]]. None was acted on, because each
+  changes what he does in the gym rather than repairing something.
+  1. **A seated leg curl**, replacing the standing one or added to Workout A. Best-evidenced single
+     change available: standing is the hip-extended short-hamstring position and the losing arm of
+     Maeo 2021 (+9 % vs seated +14 %, the gap in exactly the biarticular heads the slot exists for),
+     and hamstrings sit at 4.5 fractional sets/week crediting the hip thrust honestly — barely over
+     the minimum effective dose. It would also resolve this slot's +25 % grid problem.
+  2. **Direct quad and chest work in Workout B**, both currently at 4.5 sets/week.
+  3. **An overhead triceps extension** instead of the pushdown — Maeo 2023's winning position
+     (+19.9 % vs +13.9 %), and it inherits the measured 0.625 kg grid, so it would also lift the
+     hold now sitting on that slot.
+  4. **Raising easy cardio to 40–50 min and/or a third easy session.** ~44 min/week is ~40 % of the
+     WHO floor for his stated cardiovascular goal. Low-intensity volume has no interference signal
+     and can sit on lifting days.
+  5. **Moving the hard cardio session off lifting days — free, and the only finding with no
+     trade-off.** Its progression gate reads heart rate at a fixed 8.0 km/h, and lifting 19 sets
+     twenty minutes earlier inflates that, so the rule under-triggers on post-lift days and
+     over-triggers on fresh ones. With three lifting days there are four free ones.
+  6. **Per-slot rest periods** (2:30–3:00 compounds, 2:00 isolation, 60–90 s core, longest before
+     the AMRAP), replacing the 2-minute UI default. Two minutes is adequate for growth; the problem
+     is that rest moves the AMRAP count, which is the only progression input there is.
+  7. **Whether sets 1–2 stay instructed floors.** With no effort scale, nothing records whether a
+     capped set was 1 RIR or 6, and this plan's own 5-reps-vs-12-reps episode proves it can be 5+.
+     The AMRAP-minus-cap gap is computable and currently is not computed.
+
+  **One rule on this page was retired outright and one is flagged pending his decision.** Retired:
+  the "~4 reps from failure do not count" cutoff, folklore against Robinson 2024 — that is a
+  counting convention and a factual matter, so the Volume check section carries the correction along
+  with the recomputed arithmetic. Flagged but **not** removed: *"cardio belongs on a day without a
+  leg session"*, which is **unsatisfiable by construction** in a full-body programme where every
+  lifting day is a leg day, and is already ignored in practice. Its replacement is decision 5 above
+  and therefore his, so the rule stays on the page with the defect named beside it rather than being
+  deleted out from under a decision that has not been taken.
 - **Should the `/train` cardio form guard against the cumulative treadmill clock?**
   `[since: 2026-12-29]` — **CLOSED 2026-12-29, fixed in three places rather than guarded in one.**
   His call: the error is systematic and belongs in the code, not in a habit. What shipped:

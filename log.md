@@ -8252,3 +8252,98 @@ verified in-memory candidate.
 A separate evidence review of the programme itself — volume and frequency, proximity to failure and
 rest intervals, rep ranges and the coarse-increment problem, and the concurrent-training and deload
 arrangement — was commissioned the same evening and is reported separately.
+
+---
+
+## 2026-12-30 — evidence review of the programme itself: the volume figure was overstated by a third
+
+Four parallel searches, each reading the live `plan.json` and the per-set series rather than a
+description, commissioned alongside the tooling audit. Filed as
+[[Is the training programme sound against current evidence]] with the full citation ledger and
+**five explicit non-findings**, so neither gets re-searched. Every citation was retrieved and read;
+where nothing existed, that is recorded as a gap rather than filled in.
+
+**The structure holds and the equipment is not a weakness** - ACSM's 2026 position stand (137
+reviews, >30,000 participants) finds equipment type, set structure and periodisation do not
+consistently affect hypertrophy, and frequency at equated volume is a non-effect, so the 1.5
+sessions per muscle per week this rotation delivers costs nothing for his stated goal. Double
+progression is the best-evidenced scheme for this equipment, and keeping RPE retired is correct.
+
+**THE VOLUME CLAIM WAS WRONG AND I CHECKED IT LOCALLY BEFORE REPORTING IT.** The page claimed
+"roughly 10-16 hard fractional sets per major muscle per week". A is 18 sets and B is 19, so a
+rotation pair is 37; strict A-B-A / B-A-B at 3x/week runs each letter three times per fortnight,
+i.e. 1.5x/week, giving 55.5 weekly sets and a structural per-muscle ceiling near 10. Not one muscle
+reaches 16; only back/lats (10.5) enters the band at all, and the median sits at 6.75. The claim
+assumed each workout runs TWICE weekly and was additionally optimistic by ~20 %. Corrected in the
+Volume check section with the recomputed per-muscle table. "Back: 6-8 direct sets" was the same
+conflation running the other way - it is 9.
+
+**Two claims on the page turned out to be folklore.** The "~4 reps from failure do not count"
+cutoff: Robinson 2024 finds hypertrophy rises CONTINUOUSLY toward failure with no threshold, so a
+4-RIR set is worth less rather than nothing - retired, since it is a counting convention and a
+factual matter. And "past ~20 reps a set stops being limited by the target muscle": the boundary in
+the literature is a LOAD boundary (~30 % 1RM), not a rep count, and Lasevicius 2022 shows 30 % 1RM
+taken to failure matching 80 % for CSA. The refusal to extend the range to 10-25 stays; its stated
+reason is rewritten.
+
+**The attribution was also off**: fractional counting was proposed by Schoenfeld 2019, not Pelland
+2025, and both papers' authors explicitly disown the 0.5 weight as non-empirical. Pelland's own
+efficiency tiers put 5-10 sets at highest efficiency and 11-18 at intermediate, so the old 10-16
+target was never the band he endorses.
+
+### The findings that are his to decide, and the one that is free
+
+Seven decisions, filed as one open item because they arrived in one pass. **None was acted on** -
+each changes what he does in the gym rather than repairing something, and that line has held all
+month.
+
+The **hamstring slot is the worst in the programme and two of the four searches found it
+independently**, both landing on Maeo 2021: the standing leg curl is the hip-extended,
+short-hamstring position (+9 % against seated +14 %, with the gap in exactly the biarticular heads
+the slot exists for), and hamstrings sit at 4.5 fractional sets/week once the hip thrust is credited
+honestly - Plotkin 2023 measured 0.1 +/- 0.6 cm2 of hamstring change from nine weeks of hip
+thrusting. A seated curl would fix the position AND the +25 % grid problem in one move. Same shape,
+smaller: the cable pushdown is Maeo 2023's losing neutral position, and the overhead version
+inherits the already-measured 0.625 kg grid, so it would lift that slot's hold too.
+
+**The free one is the hard cardio session's placement.** Its progression gate reads heart rate at a
+fixed 8.0 km/h, and lifting 19 sets twenty minutes earlier inflates that (Doma 2017), so the gate
+under-triggers on post-lift days and over-triggers on fresh ones - the window is advanced or held by
+what happened in the gym. Three lifting days leave four free, so moving it costs nothing. The EASY
+session after lifting is fine and should stay: at 46 % heart-rate reserve it is active recovery, and
+lifting-first is independently the better order.
+
+**Weekly cardio volume is the clearest gap**: ~44 min/week against a 150 min WHO floor, ~40 %, for a
+goal that is explicitly half cardiovascular. Raising the easy volume is the cheap fix; the hard
+block should not be stretched to achieve it.
+
+**The mirror's `cardio.note` ("keep off leg-session days where practical") is unsatisfiable by
+construction** in a full-body programme where every lifting day is a leg day - which is why it has
+been ignored in practice. Flagged beside the rule rather than deleted, because its replacement is one
+of the seven decisions and removing it now would pre-empt him.
+
+### Where the reviewers over-reached, said plainly
+
+One criticism does not land as stated. The review argues that reading "6.5 km/h at 120-129 bpm beats
+the predicted aerobic threshold" as a threshold shift confuses HR-at-fixed-speed with a threshold
+measurement. That is a fair general point, and **the page already handles it better than the critique
+assumes**: it distinguishes the four easy-session observations that *pointed* that way from the step
+test that *measured* it, and it already records both of that test's caveats (~2-min rungs, fatigued
+legs) pulling in opposite directions. The part that does land is narrower - resting HR of 78 bpm was
+measured as a smoker, so every %HRR figure derived from that test has shifted, and `plan.json`
+already says the thresholds are a floor for exactly that reason.
+
+Also recorded as a non-finding rather than reasoned around: **no study quantifies VO2max or threshold
+change attributable to smoking cessation itself** in recreationally active adults, so the floor
+assumption is justified by direction and not magnitude - and the dominant confounder is not cessation
+at all but that he detrained and retrained across those 15 months. Retest at ~12-16 weeks of
+uninterrupted training (late Feb / March 2027), aligned with the 10-week reassessment so one
+collection serves both.
+
+**And "muscle memory" does not license a different prescription:** Psilander 2019 found a previously
+trained leg responded no better than a naive one, and Snijders 2022 (147 studies) found myonuclear
+retention in rodents but not humans. He is a trainee in his first months.
+
+Working material: the two long per-topic reports are at `/workspace/training-audit-2026-12-30.md`
+and `/workspace/training-failure-rest-audit-2026-12-30.md`. They are NOT in the vault - the query
+page carries the citations, and duplicating the figures would fork them.

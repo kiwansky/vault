@@ -209,3 +209,9 @@ other. Eight pages came out of the household planner on 2026-12-29, when Yuvomi 
   months if adherence reaches 3×/week. Records the expectation **before** the data, with dated
   checkpoints and falsifiers; adherence (2.0/week) and protein (band floor) dominate, and the
   bodyweight trend is still noise rather than signal.
+- [[Is the training programme sound against current evidence]] — 2026-12-30; structure and machines
+  check out, four things do not: the plan's own volume figure was **overstated by a third** (it
+  assumed each workout runs 2×/week where the rotation gives 1.5), the standing leg curl is the
+  wrong machine in the short-hamstring position, weekly cardio is ~40 % of the floor for his
+  cardiovascular goal, and the hard session is run on days that confound its own progression rule.
+  Carries the full citation ledger and the five non-findings, so neither gets re-searched.
