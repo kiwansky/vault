@@ -138,3 +138,20 @@ VOLUME IS THE STANDING 250 ml MUG STAND-IN, WHICH IS MINE AND NOT HIS. He has ne
 REGISTRY GAP WORTH CLOSING: the stand-in belongs to the SERIES rather than to a product, so it has no `typical_serving` to live in, and hydration_plan.json's `coffee` entry holds only the factor (1.0, Maughan 2016 / Killer 2014) with no serving note. It is therefore re-derived from row notes every time instead of being read from the file a later session actually checks.
 
 THE CLOCK IS THE REPORT TIME of the breakfast this coffee belonged to, not an hour he gave."
+2026-12-30,09:00,19:07,energydrink,2,1200,,estimated,"Holy Energy powder in water, 1.2 l as a running total since 09:00","PERIOD ROW, running total: ""von 9 Uhr bis jetzt"". The START 09:00 IS HIS, stated flatly; the END 19:07 is the clock read at the start of this turn, which is what ""bis jetzt"" names. Spread evenly at read time, never stored - at 1200 ml over 10.1 h the modelled rate is ~119 ml/h, nowhere near the >1000 ml/h single-serving flag, so no rate reading here is an artefact worth disowning.
+
+RUNNING TOTAL, SO THE START BOUND IS HIS 09:00 AND NOT THE DAY'S FIRST DRINK. The 06:59 filter coffee sits BEFORE this window and is a separate intake on its own row - no overlap, no double count.
+
+CONFIDENCE ESTIMATED, AND THIS IS THE ROW'S ONE OPEN QUESTION. 1200 ml is NOT a vessel capacity in this series: the registry's recorded serving is one scoop of Holy Energy in ~900 ml (2026-12-07), so the rule that makes a reported 900 ml `measured` - it describes the bottle rather than his memory - does not reach 1200. But it is not a bare recalled day total either, the way 2026-12-15's 1200 ml was (logged `guessed`, both bounds mine, no window stated): he gave the window, and 1200 decomposes cleanly into containers this series already knows - 900 + a ~300 ml refill, or two 600 ml fills, 600 having been logged twice on 2026-12-20 as his own bottle figure. So it sits one class above a recollection and one below a container reading. ONE WORD LIFTS IT: ""one bottle plus a refill"" or ""two 600s"" makes it `measured` with the millilitres unmoved.
+
+VOLUME HISTORY: this is only the SECOND 1200 ml Holy row of 21 on file. Every row since 2026-12-19 has been 600 or 900 ml, and the only other 1200 is 2026-12-15. So this is a third again above his recent norm, not a typo-shaped outlier.
+
+SCOOP COUNT IS UNKNOWN AND DOES NOT TOUCH THIS ROW. Hydration is counted by volume and the registry factor is volume-based, so the row is complete whatever the powder dose was. At the registry's one-scoop-per-900-ml serving, 1200 ml is 1-1.33 scoops - i.e. the caffeine is at or above one standard serving - but nothing in this series records a dose, so that is an inference about the mix and not a figure anywhere.
+
+FACTOR 1.0, NOT MEASURED AS SUCH: a flavoured caffeinated powder in water is by volume almost entirely water, and every caffeinated or sweetened drink in Maughan 2016 - coffee, cola, diet cola, iced tea, a sports drink - came out not different from still water over 4 h; Killer 2014 showed the same for habitual caffeine across three days. Discounting for caffeine would manufacture a deficit that is not there.
+
+NO NUTRITION ROW, as on all 21 earlier Holy Energy rows: the product carries no foods.json entry and no protein.
+
+WITH THIS ROW THE DAY REACHES 1450 ml across two drinks (250 coffee, 1200 Holy Energy) against a 2500-3000 ml band - raised by 500 ml because a Workout B session (12 sets) is logged today. 1050 ml short, and the day is not over.
+
+THE SESSION CANNOT BE PLACED IN TIME: sessions.csv has no clock column and no durations.csv row exists for today, so nothing relates this window to the training. The window is his own report and needs no activity anchor."
