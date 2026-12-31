@@ -2,7 +2,7 @@
 title: About Keven
 type: area
 created: 2026-12-03
-updated: 2026-12-29
+updated: 2026-12-31
 tags: [profile, meta]
 confidence: high
 ---
@@ -48,11 +48,12 @@ also sits on — consistent, and noted so the two are not mistaken for different
 
 ## Work
 
-Software engineer. **Changing employer in January 2027**: joining [[Schwarz Digits]] as
-**Senior Professional Software Engineer, Data / AI Platform**, under
-[[Michael Wolber]] — employed at Bad Friedrichshall but **fully remote, five days a week from
-home**. Until then at a European cloud provider on an **AI inference platform**.
-Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See [[Work]].
+Software engineer. **Starts at [[Schwarz Digits]] on Monday 2027-01-04** as a **Software Engineer
+at career level Senior Professional** in the [[Data & AI II]] team, under [[Michael Wolber]] —
+employed at Bad Friedrichshall but **fully remote, five days a week from home**. Previously at a
+European cloud provider on an **AI inference platform**. Day-to-day stack: **Kubernetes** and
+**Go**, which carries across the move. His stated goal in the new job is
+[[Path to Lead Engineer]]. See [[Work]].
 
 ## Life
 
@@ -78,7 +79,8 @@ Day-to-day stack: **Kubernetes** and **Go**, which carries across the move. See 
 - **Ingest style:** discuss takeaways before mass-editing the vault.
 - **Journaling:** a wanted use — help actively, write in his voice.
 - **Code:** he writes it. Read, research and discuss his projects; don't implement for him.
-- **Work:** he decides what to share; don't interrogate.
+- **Work:** he decides what to share; don't interrogate. **As of 2026-12-31 work content belongs in
+  the vault** and he wants active help reaching his goals there — see [[Work]].
 - **Privacy:** vault is a private repo; sensitive content is allowed in full. Credentials never.
 - **Communication style:** concise and to the point. No section preambles, no restating the
   request, no hedging that changes nothing. **Settled 2026-12-08**, replacing "will be tuned as we

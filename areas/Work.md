@@ -2,70 +2,92 @@
 title: Work
 type: area
 created: 2026-12-03
-updated: 2026-12-22
-tags: [work, kubernetes, go, ai-infrastructure, schwarz-digits]
+updated: 2026-12-31
+tags: [work, kubernetes, go, ai-infrastructure, schwarz-digits, data-ai, career]
 confidence: high
 ---
 
-Keven's job. **He changes employer in January 2027**, which is now the governing fact for this
-page: the current role is ending, the new one has not started.
+Keven's job. **He starts at [[Schwarz Digits]] on Monday 2027-01-04** — so from this page's point
+of view the new role is the current one and the old employer is history.
 
-## From January 2027: Schwarz Digits
+## The role
 
-- **Senior Professional Software Engineer**, in the **Data / AI Platform** area of
-  [[Schwarz Digits]] (Keven, 2026-12-06).
-- **Engineering Manager: [[Michael Wolber]].**
-- **Employed at the Bad Friedrichshall site, but working fully remote — five days a week from
-  home** (Keven, 2026-12-06). It is 93 km / ~1 h from Karlsruhe, so this is a remote job with a
-  nominal office rather than a commute.
-- Starts **January 2027**; the exact date is not recorded.
+| | |
+|---|---|
+| Employer | [[Schwarz Digits]] (STACKIT is its cloud arm) |
+| Position | Software Engineer |
+| Career level | **Senior Professional** |
+| Team | [[Data & AI II]] |
+| Engineering Manager | [[Michael Wolber]] |
+| Start | 2027-01-04 |
+| Location | employed at Bad Friedrichshall, **fully remote, five days a week from home** |
+
+*Position, level and team are Keven's own statement (2026-12-31); the manager and the remote
+arrangement were recorded on 2026-12-06. The start date is derived from "I start on Monday", said
+on 2026-12-31 — he did not give the calendar date.*
+
+**Senior Professional is a grade, not a job title**, and the two are tracked separately here
+because his goal depends on the difference — see [[Path to Lead Engineer]], which also holds what
+was said in the interview about a lead role.
 
 Two practical consequences of full remote worth remembering: his working day happens in the same
 flat the [[Household]] page describes and on the same LAN as the [[Home lab]], and scheduling is
 not constrained by travel — so calendar entries during work hours are at home unless they say
 otherwise.
 
-## Current role, deliberately not documented
+## Recording work in the vault — allowed as of 2026-12-31
 
-Until then he is a software engineer at a European cloud provider working on an **AI inference
-platform**, with **Kubernetes** and **Go** day to day.
+**Keven lifted the restriction on 2026-12-31**, in the same message that announced the start date:
+information about his work may go into the vault, and he wants active help reaching his goals and
+getting his work done. This reverses nothing about the *old* job — that decision (2026-12-06) was
+specific to a role he was leaving and it simply expired with it.
 
-**No further detail about this role is being recorded, by his explicit decision (2026-12-06):**
-he does not want the vault filled with information he will not need in four weeks. The four
-questions this page used to carry — team shape, which recurring work to support, who the platform
-serves, which inference stack — are therefore **withdrawn rather than left open**, because
-answering them would produce exactly the pages he does not want. If something from the current job
-turns out to matter later (a reference, a handover, a lesson worth keeping), he will say so.
+What that permits, concretely: team and colleague pages, project and architecture notes, decisions
+and their reasoning, the impact log on [[Path to Lead Engineer]], and work items in the journal.
+The limits are the vault's usual ones and they bite harder here than elsewhere — **no credentials,
+no internal source code, and other people's confidences handled with care**; the repo is private
+but it clones onto phones and laptops.
+
+## The previous role
+
+Until the end of 2026 he was a software engineer at a European cloud provider working on an **AI
+inference platform**, with **Kubernetes** and **Go** day to day. By his decision of 2026-12-06 it
+was deliberately never documented, and there is no reason to backfill it now — the permission
+granted on 2026-12-31 is about the job he is starting. If a reference, a handover or a lesson from
+it turns out to matter, he will say so.
 
 ## Why this matters for the assistant
 
-Technical help should default to **Go and Kubernetes** idioms — that carries across the move, and
-his [[Home lab]] and personal projects use the same stack.
+Technical help defaults to **Go and Kubernetes** idioms — that carried across the move, and his
+[[Home lab]] and personal projects use the same stack.
 
-**Data / AI platform** concerns are the relevant ones to track from January: data pipelines and
-storage formats, feature and model stores, the training/inference split, GPU scheduling and node
-pools, multi-tenancy and isolation, and cost attribution. [[Schwarz Digits]] is a sovereign-cloud
-organisation whose first customer is its own parent group, so data residency, GDPR and KRITIS-grade
-requirements shape design decisions there even more than at a general public cloud.
+**Data and AI platform concerns are the ones to follow from January**: data pipelines and storage
+formats, lakehouse and ingestion, the training/inference split, GPU scheduling and node pools,
+multi-tenancy and isolation, and cost attribution. [[Schwarz Digits]] is a sovereign-cloud
+organisation whose first customer is its own parent group, so data residency, GDPR and
+KRITIS-grade requirements shape design decisions there more than at a general public cloud —
+[[Data & AI II]] records what its area publicly sells and on what architectural promises.
 
-The inference-platform experience from the current role is not wasted — it is the adjacent half of
-the same problem, and worth drawing on when discussing the new one.
+The inference-platform experience from the previous role is the adjacent half of the same problem
+and worth drawing on, not least because serving is one slice of a portfolio that also spans
+lakehouse, ingestion and ML lifecycle.
 
 ## Open questions
 
-**Both of these are parked until January by their own terms, not by neglect.** The 2026-12-06
-review surfaced five questions here and flagged that one of them blocked the other four; the
-restructure that day answered three and left these two, both of which can only be answered once the
-new job is real. They are therefore **not tracked weekly** from 2026-12-22 — a review that re-raises
-a question whose answer arrives on a known future date is just noise. Revisit when the start date
-passes.
+- **Resolved (2026-12-31):** *the start date in January* — Monday **2027-01-04**. Nothing before
+  then turned out to need tracking; no notice-period, handover or leave item was ever raised.
+- **Resolved (2026-12-31):** *whether he wants work knowledge recorded once the new job starts* —
+  **yes**, see the section above. The question was parked on 2026-12-06 precisely because the
+  answer for the old job was not expected to carry over, and it did not.
 
-- Start date in January, and whether anything before then needs tracking (notice period, handover,
-  leave). `[since: 2026-12-06]`
-- Whether he wants work knowledge recorded here **once the new job starts**. `[since: 2026-12-06]`
-  The answer for the old job was no, and that does not automatically carry over — worth asking again
-  in January rather than assuming either way.
+Live questions now sit on the pages that own them: the team's remit and shape on
+[[Data & AI II]], and the career mechanism on [[Path to Lead Engineer]]. Two that belong here:
+
+- Whether a probation period applies, and how long.
+- What his contractual working hours and arrangements are (core hours, on-call compensation,
+  equipment) — unrecorded, and only worth filling in where it affects planning.
 
 ## See also
 
-[[Schwarz Digits]] · [[Michael Wolber]] · [[About Keven]] · [[Home lab]]
+[[Schwarz Digits]] · [[Data & AI II]] · [[Path to Lead Engineer]] · [[Michael Wolber]] ·
+[[About Keven]] · [[Home lab]]

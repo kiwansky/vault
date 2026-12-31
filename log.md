@@ -8347,3 +8347,38 @@ retention in rodents but not humans. He is a trainee in his first months.
 Working material: the two long per-topic reports are at `/workspace/training-audit-2026-12-30.md`
 and `/workspace/training-failure-rest-audit-2026-12-30.md`. They are NOT in the vault - the query
 page carries the citations, and duplicating the figures would fork them.
+
+## [2026-12-31] decision | Work may be recorded; the new job starts Monday, and the goal is Lead Engineer
+
+Keven announced three things in one message: he **starts at [[Schwarz Digits]] on Monday
+2027-01-04** as a **Software Engineer at career level Senior Professional** in the team
+**[[Data & AI II]]**; during the interview it was said he is **seen rather in the position of a
+Lead Engineer**, and he wants to lay the groundwork for that from day one; and **information about
+his work may go into the vault from now on**, with active help expected on his work goals.
+
+**Both open questions on [[Work]] closed with this, which is why they were parked rather than
+dropped on 2026-12-22.** The 2026-12-06 decision not to document the *old* role stands untouched —
+it was specific to a job he was leaving and expired with it, so nothing is backfilled. The new
+permission is recorded on [[Work]] with its limits: no credentials, no internal source code, and
+third-party confidences handled with care, because the repo is private but clones onto phones.
+
+Pages touched: [[Work]] restructured around the incoming role (the outgoing one demoted to a
+closing paragraph, per the role-change rule); **[[Data & AI II]]** created, holding what is
+actually known, the publicly readable product portfolio of its area (STACKIT Dremio, Intake,
+Workflows, AI Model Experiments, AI Model Serving — stackit.com/de/produkte/data-ai, read
+2026-12-31) explicitly labelled as *not* evidence of the team's own remit, and five week-one
+questions nothing outside the company can answer; **[[Path to Lead Engineer]]** created with the
+interview signal, the three unknowns about the promotion mechanism, a phased first-weeks plan and
+an empty impact log. Also updated: [[Schwarz Digits]], [[Michael Wolber]], [[About Keven]],
+`index.md`.
+
+Two things deliberately written as uncertainty rather than fact. **Who voiced the Lead Engineer
+remark is not recorded** — a recruiter's framing and the hiring manager's judgement carry
+different weight, and the pages say so instead of assuming Michael Wolber. And the start date is
+**derived** from "Monday" plus the date of the message; he never gave 2027-01-04 himself, which is
+stated on the page.
+
+The one judgement put on the record against his framing: **"as quickly as possible" is usually not
+bounded by performance**, but by whether a lead slot exists in that team and when the review cycle
+opens. Both are week-one facts to establish, not things to out-work. Writing it down now so it is
+not discovered in March.

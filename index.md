@@ -49,14 +49,17 @@ every ingest. Read this first when answering a question, then drill into the pag
   contact, not an acquaintance; whose doctor he is was never recorded.
 - [[Bob Bopp]] — the building's Hausmeister; offered to help mount the cargo-bike Wandanker. First
   name unconfirmed (possibly Oliver), and no way to contact him is recorded anywhere.
-- [[Michael Wolber]] — Keven's Engineering Manager at [[Schwarz Digits]] from January 2027.
+- [[Michael Wolber]] — Keven's Engineering Manager at [[Schwarz Digits]], team [[Data & AI II]],
+  from 2027-01-04.
 - [[Andrej Karpathy]] — AI researcher; originated the [[LLM Wiki]] pattern this vault uses.
 
 ## Organizations
 
 - [[Schwarz Digits]] — IT/digital division of the Schwarz Gruppe (Lidl, Kaufland); Keven's
-  employer from January 2027, Bad Friedrichshall site, fully remote. STACKIT is its
+  employer from 2027-01-04, Bad Friedrichshall site, fully remote. STACKIT is its
   sovereign-cloud arm.
+- [[Data & AI II]] — Keven's team there from 2027-01-04, under [[Michael Wolber]]. What is known,
+  what its area publicly sells, and the week-one questions nothing outside the company can answer.
 - [[Fit-in Daimlerstrasse]] — the gym he trains at, Daimlerstrasse 1–5 in Karlsruhe. Opening hours,
   and the equipment the training log actually evidences — including the coarse 7/10 kg pin steps
   the whole progression scheme is built around.
@@ -122,12 +125,15 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[Vault dashboard]] — read-only web view of this vault at `vault.iwansky.dev`: overview,
   health, journal and sessions (the training recaps, since 2026-12-20); Material Design 3,
   password-protected. Relies on the day-file format in `AGENTS.md`.
+- [[Path to Lead Engineer]] — Keven's goal at [[Schwarz Digits]]: reaching a Lead Engineer position
+  from career level Senior Professional. Holds the interview signal, the unknown promotion
+  mechanism, the first-weeks plan and the impact log.
 
 ## Areas
 
 - [[About Keven]] — who Keven is and how he wants this system to work. Start here.
-- [[Work]] — **changing employer January 2027**: [[Schwarz Digits]], Senior Professional Software
-  Engineer, Data / AI Platform. Current role deliberately not documented.
+- [[Work]] — **starts at [[Schwarz Digits]] 2027-01-04**: Software Engineer, career level Senior
+  Professional, team [[Data & AI II]]. Work content may be recorded in the vault as of 2026-12-31.
 - [[Training plan]] — full-body A/B template, 3x/week; progression, tracking, dashboard
 - [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
