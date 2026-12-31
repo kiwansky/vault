@@ -27,9 +27,9 @@ externally sold products in cloud, information security, AI and digital workplac
 
 ## Keven's role
 
-**Employed by Schwarz Digits in Bad Friedrichshall** — the headquarters — but **working mainly from
-home** in Karlsruhe (Keven, 2026-12-31, refining the "fully remote, five days a week" of
-2026-12-06; see [[Work]] for why the softer wording is now the governing one).
+**Employed by Schwarz Digits in Bad Friedrichshall** — the headquarters — but **working from home
+five days a week**, with occasional appointments on site (Keven, 2026-12-06, restated and clarified
+2026-12-31). See [[Work]] for why an intermediate "mainly from home" reading was withdrawn.
 
 **The campus address is `Am Campus 1, 74177 Bad Friedrichshall`** (Schwarz Digits imprint and
 privacy notice, read 2026-12-31; the same address is the registered seat of Schwarz Digits KG and
@@ -59,12 +59,13 @@ Keven was hired into. See [[Path to Lead Engineer]].
 ## Open questions
 
 - **Partially answered (2026-12-31):** *how often on-site presence is expected despite the remote
-  arrangement.* He works **mainly from home** (his wording that day), and he has a **permanently
-  assigned desk** — Home Zone building C, 3rd floor, workstation `BT C 3.OG, AP 32`, shared with his
-  colleagues. So the company allocates him a fixed seat rather than a hot desk, which is a fact
-  about the arrangement and not merely about onboarding. **What it does not answer is the recurring
-  cadence** — whether team events, quarterly planning or anything else pull him in after January.
-  That half stays open, and "mainly" rather than "entirely" is precisely why it matters.
+  arrangement.* His baseline is **home office five days a week**, with on-site presence attached to
+  **occasional specific appointments** rather than to a weekly quota — so there is no standing
+  office day to record. He nonetheless has a **permanently assigned desk**: Home Zone building C,
+  3rd floor, workstation `BT C 3.OG, AP 32`, shared with his colleagues. A named seat rather than a
+  hot desk is a fact about the arrangement and not merely about onboarding. **What stays open is
+  the rate** — how often such appointments actually arise beyond the January induction, and whether
+  team events or quarterly planning generate them on a rhythm.
 - Whether the internal career framework is documented and obtainable — the question that governs
   [[Path to Lead Engineer]].
 

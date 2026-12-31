@@ -8488,3 +8488,36 @@ activity at all it moves it down, and the page's conclusion is already a band de
 across two DGE classes. Recorded here as examined-and-unchanged so a later lint does not read the
 stale phrase as an oversight; `log.md` entries above that use the old wording stay untouched as
 append-only history of what was true when written.
+
+## [2026-12-31] correction | "Mainly" meant five days a week: the softening was mine, and it is withdrawn
+
+Keven: *"Mit Hauptsächlich meinte ich 5 Tage die Woche. Es wird aber manchmal Termine geben bei
+denen ich vor Ort bin."* So the 2026-12-06 record — **fully remote, five days a week from home** —
+was accurate, and the entry above it, which read "mainly" as a deliberate retreat from it and
+rewrote [[Work]] around the weaker claim, was an **overcorrection by this agent**. Both of his
+statements always said the same thing.
+
+Reverted across every page the softening reached: [[Work]] (the location row and the whole *How
+remote it actually is* section), [[Schwarz Digits]], [[Data & AI II]], [[About Keven]] and
+`index.md`. All now read **home office five days a week, with occasional appointments on site**, and
+the inference that was withdrawn with it — **a calendar entry during working hours is at home unless
+it says otherwise** — is reinstated, because the exceptions are named appointments that announce
+themselves.
+
+**What genuinely survives from the exchange** is a sharper shape than either wording: on-site
+presence attaches to **specific appointments, not to a weekly quota**, so there is no standing
+office day and the open question on [[Schwarz Digits]] is the *rate* at which such appointments
+arise — not which days of the week he is in. The desk in building C sits beside that unchanged: a
+named seat he will rarely occupy.
+
+**The premise of [[Grundumsatz measurement KIT 2025]] is intact.** The previous entry recorded it as
+examined-and-deliberately-unchanged under the softened reading; with the correction its "five days a
+week, no commute" basis is simply correct again, and the PAL band needs no revisiting at all.
+
+**The lesson, since this is the second premise-shift handled today and the only one that was
+wrong:** a hedge in his phrasing is not evidence that a recorded fact has changed. "Mainly" was read
+as new information about the arrangement when it was a loose restatement of it, and five pages were
+rewritten before anyone asked whether the two versions actually disagreed. The schema's rule about
+recording both sides of a contradiction assumes there *is* one; the cheaper move when his own words
+appear to contradict his own earlier words is one question, because the usual answer — as here — is
+that they do not.

@@ -20,7 +20,7 @@ of view the new role is the current one and the old employer is history.
 | Team | [[Data & AI II]] |
 | Engineering Manager | [[Michael Wolber]] |
 | Start | 2027-01-04 |
-| Location | employed at Bad Friedrichshall, **working mainly from home** (see below) |
+| Location | employed at Bad Friedrichshall, **home office five days a week**, occasional appointments on site |
 
 *Position, level and team are Keven's own statement (2026-12-31); the manager and the remote
 arrangement were recorded on 2026-12-06. The start date is derived from "I start on Monday", said
@@ -39,20 +39,25 @@ was said in the interview about a lead role.
 
 ### How remote it actually is
 
-**"I will mainly work from the home office"** (Keven, 2026-12-31). That is now the governing
-description, and it is deliberately *softer* than what this page carried before. On 2026-12-06 it
-was recorded as "fully remote, five days a week from home"; his own phrasing three weeks later is
-"mainly", and the January induction puts him on the campus on at least two dates. **Both statements
-are his, so this is a refinement rather than a contradiction** — the arrangement is
-remote-by-default with on-site days that exist, and nothing yet says how many.
+**Five days a week from the home office, with occasional appointments on site** (Keven, 2026-12-31,
+clarifying what he meant by "mainly"). The working arrangement is the **default**, not a quota: the
+baseline is a full week at home, and on-site days are exceptions attached to specific appointments
+— the January induction is the first and currently the only known set of them.
 
-What has not changed is the inference the page draws from it: his working day happens in the same
-flat the [[Household]] page describes and on the same LAN as the [[Home lab]], and scheduling is
-mostly not constrained by travel. What *does* change is the old absolute — **a calendar entry
-during work hours can no longer be assumed to be at home**, and an on-site day costs ~2 h of
-driving on top of the day (see [[Schwarz Digits]] for the measured route).
+This restores the 2026-12-06 record rather than replacing it. An earlier version of this section
+read "mainly" as a softening and treated the five-day description as superseded; that was an
+overcorrection on this agent's part, corrected the same day on his word. The two statements say the
+same thing.
 
-The recurring cadence of on-site days is still unanswered; it sits on [[Schwarz Digits]].
+So the inferences the page has always drawn from it stand: his working day happens in the same flat
+the [[Household]] page describes and on the same LAN as the [[Home lab]], scheduling is not
+constrained by a commute, and **a calendar entry during working hours is at home unless it says
+otherwise** — that default is sound, and the exceptions announce themselves as named appointments.
+When one does occur it costs ~2 h of driving on top of the day (see [[Schwarz Digits]] for the
+measured route).
+
+What is still genuinely unknown is **how often such appointments arise**; that question sits on
+[[Schwarz Digits]].
 
 ## Onboarding, January 2027
 
