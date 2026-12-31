@@ -50,7 +50,7 @@ also sits on — consistent, and noted so the two are not mistaken for different
 
 Software engineer. **Starts at [[Schwarz Digits]] on Monday 2027-01-04** as a **Software Engineer
 at career level Senior Professional** in the [[Data & AI II]] team, under [[Michael Wolber]] —
-employed at Bad Friedrichshall but **fully remote, five days a week from home**. Previously at a
+employed at Bad Friedrichshall but **working mainly from home**. Previously at a
 European cloud provider on an **AI inference platform**. Day-to-day stack: **Kubernetes** and
 **Go**, which carries across the move. His stated goal in the new job is
 [[Path to Lead Engineer]]. See [[Work]].

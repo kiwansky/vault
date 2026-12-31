@@ -8451,3 +8451,40 @@ revisions of one — including a continuous 38-hour block on the Suzuki from 04.
 **flagged, never fixed**: which of them is intentional is his knowledge, the feed is read-only, and
 cancelling the wrong one costs a car on his first morning. Conversely **nothing is booked for
 2027-01-11**, when he must be at the campus at 09:00 and has `Paartherapie` at 17:00–19:00.
+
+## [2026-12-31] decision | "Mainly from the home office" replaces "fully remote", and the booking flag resolved
+
+Three things came back from Keven, all of which changed pages rather than merely confirming them.
+
+**The stadtmobil flag resolved in the good direction.** He deleted the cancelled bookings, and the
+feed now holds exactly one event for those days: UID `8_8531378`, `SEQUENCE: 3`, running
+2027-01-04 06:00 → 2027-01-05 20:00 CET. The 38-hour block was the deliberate booking and it
+**covers both Welcome Days** — the car is held overnight instead of being booked twice. The
+reason this is worth a log line rather than a shrug: `agenda.py` lists an event under its start
+date only, so the day view for Tuesday shows no transport although Tuesday is covered. A future
+session reading that view would re-raise a solved problem. Flagging rather than fixing was the
+right call — the pair looked like a double booking and was a deliberate one.
+
+**Two dated follow-ups to `inbox.md`.** Whether the 2027-01-11 STACKIT onboarding must be attended
+on site is **unresolved and blocks the car booking** — he books once he knows; and the
+`Paartherapie` of that evening (17:00–19:00) is to be moved. Both are his to action. They went to
+the inbox rather than staying in the journal narrative because nothing ever scans journal prose for
+commitments, and the induction table on [[Work]] now carries the on-site caveat beside that date.
+
+**"I will mainly work from the home office" (2026-12-31) supersedes "fully remote, five days a week
+from home" (2026-12-06) — as a refinement, not a contradiction.** Both are his own words, three
+weeks apart, and the newer one is weaker; the January induction independently puts him on campus on
+at least two dates. [[Work]] now states the softer claim in a dedicated section with both datings,
+and the absolute the old wording licensed was **withdrawn**: *a calendar entry during work hours is
+at home unless it says otherwise* is no longer a safe reading, which matters because briefs and
+scheduling answers were entitled to assume it. Propagated to [[Schwarz Digits]] (where it also
+sharpens the half-open on-site question — "mainly" is exactly why the cadence still needs asking),
+[[Data & AI II]], [[About Keven]] and `index.md`.
+
+**One page that reasons from the old wording was checked and deliberately not changed.**
+[[Grundumsatz measurement KIT 2025]] derives its PAL band from "fully remote, five days a week,
+with no commute". An occasional on-site day is a day spent sitting in a car, so if it moves
+activity at all it moves it down, and the page's conclusion is already a band deliberately taken
+across two DGE classes. Recorded here as examined-and-unchanged so a later lint does not read the
+stale phrase as an oversight; `log.md` entries above that use the old wording stay untouched as
+append-only history of what was true when written.

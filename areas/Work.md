@@ -20,7 +20,7 @@ of view the new role is the current one and the old employer is history.
 | Team | [[Data & AI II]] |
 | Engineering Manager | [[Michael Wolber]] |
 | Start | 2027-01-04 |
-| Location | employed at Bad Friedrichshall, **fully remote, five days a week from home** |
+| Location | employed at Bad Friedrichshall, **working mainly from home** (see below) |
 
 *Position, level and team are Keven's own statement (2026-12-31); the manager and the remote
 arrangement were recorded on 2026-12-06. The start date is derived from "I start on Monday", said
@@ -37,10 +37,22 @@ collective arrangements and which internal career framework apply to him.
 because his goal depends on the difference — see [[Path to Lead Engineer]], which also holds what
 was said in the interview about a lead role.
 
-Two practical consequences of full remote worth remembering: his working day happens in the same
+### How remote it actually is
+
+**"I will mainly work from the home office"** (Keven, 2026-12-31). That is now the governing
+description, and it is deliberately *softer* than what this page carried before. On 2026-12-06 it
+was recorded as "fully remote, five days a week from home"; his own phrasing three weeks later is
+"mainly", and the January induction puts him on the campus on at least two dates. **Both statements
+are his, so this is a refinement rather than a contradiction** — the arrangement is
+remote-by-default with on-site days that exist, and nothing yet says how many.
+
+What has not changed is the inference the page draws from it: his working day happens in the same
 flat the [[Household]] page describes and on the same LAN as the [[Home lab]], and scheduling is
-not constrained by travel — so calendar entries during work hours are at home unless they say
-otherwise.
+mostly not constrained by travel. What *does* change is the old absolute — **a calendar entry
+during work hours can no longer be assumed to be at home**, and an on-site day costs ~2 h of
+driving on top of the day (see [[Schwarz Digits]] for the measured route).
+
+The recurring cadence of on-site days is still unanswered; it sits on [[Schwarz Digits]].
 
 ## Onboarding, January 2027
 
@@ -52,7 +64,7 @@ source, and nothing in this system can send him a reminder.
 |---|---|---|---|
 | Mon **2027-01-04** | 08:15 – ca. 16:00 (closing 15:15, end 15:30) | Mediensaal | Schwarz Digits Welcome Day 1 |
 | Tue **2027-01-05** | 09:15 – 11:00 | Mediensaal | Welcome Day 2, then Digits Welcome Days end |
-| Mon **2027-01-11** | 09:00 – 10:00 | Am Campus 1, Empfang (D & E), EG, Seminarraum 51 | **STACKIT onboarding** |
+| Mon **2027-01-11** | 09:00 – 10:00 | Am Campus 1, Empfang (D & E), EG, Seminarraum 51 | **STACKIT onboarding** — *whether attendance must be on site was still being clarified on 2026-12-31* |
 
 Day 1 runs: check-in and snack, Schwarz Gruppe & Schwarz Digits, organisational matters and HR,
 then two group phases (campus tour, hardware handover, access management) around lunch at 12:45.

@@ -56,7 +56,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 ## Organizations
 
 - [[Schwarz Digits]] — IT/digital division of the Schwarz Gruppe (Lidl, Kaufland); Keven's
-  employer from 2027-01-04, Bad Friedrichshall site, fully remote. STACKIT is its
+  employer from 2027-01-04, Bad Friedrichshall site, works mainly from home. STACKIT is its
   sovereign-cloud arm.
 - [[Data & AI II]] — Keven's team there from 2027-01-04, under [[Michael Wolber]]. What is known,
   what its area publicly sells, the Home Zone in building C, and the week-one questions nothing
