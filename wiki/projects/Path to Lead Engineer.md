@@ -15,10 +15,12 @@ rather than after a first review cycle (Keven, 2026-12-31).
 
 - He is hired as **Software Engineer at career level Senior Professional** in [[Data & AI II]].
 - **During the interview it was said that he is seen rather in the position of a Lead Engineer**
-  (his words, 2026-12-31). That is the whole of the evidence: it is a stated impression from the
-  hiring process, not an offer, a timeline or a commitment, and **who said it is not recorded** —
-  which matters, because a recruiter's framing and the hiring manager's judgement carry very
-  different weight.
+  (his words, 2026-12-31). **[[Michael Wolber]] said it** — his own Engineering Manager, confirmed
+  when asked on 2026-12-31. That is the strongest source the remark could have had: not a
+  recruiter's framing but the judgement of the person who will assess him, and the one who would
+  put a case forward. It is still an impression from a hiring conversation rather than an offer, a
+  timeline or a commitment — but it means the first one-to-one can refer back to something *he*
+  said, which is a far better opening than raising the ambition cold.
 - **`Lead Engineer` is a real title in Schwarz Digits' job architecture**, not an informal label:
   the company advertises `(Senior) Lead Engineer` roles publicly (Schwarz Digits postings seen via
   job aggregators, 2026-12-31). The requirement texts themselves were not readable — the two
@@ -55,7 +57,9 @@ phase is **questions, not proposals**.
 
 - Get the three mechanism questions above answered — the career framework from HR or in the first
   one-to-one with [[Michael Wolber]], asked plainly as a development question rather than as a
-  demand.
+  demand. Because the lead remark came from Michael himself, the natural form is to **quote it back
+  and ask what the step would require**, which costs nothing and starts the conversation on his
+  own words.
 - Ask Michael directly **what success at 3, 6 and 12 months looks like for this role**, and write
   the answer down verbatim. It is the rubric he will actually be measured against.
 - Map the team: who owns what, who is consulted before a decision sticks, where the undocumented
@@ -78,14 +82,31 @@ one this vault keeps a **dated impact log** on this page: what changed, who it a
 evidence exists. Entries go in as they happen; reconstructing them in six months loses exactly the
 specifics a case needs.
 
+## How the assistant supports this
+
+Asked on 2026-12-31 which forms of support he wanted, Keven answered **"everything that is
+necessary and helpful"**, so all four are in scope and none needs re-proposing:
+
+- **Sparring on architecture and technical decisions** — data/AI platform, Kubernetes, Go. The
+  standing boundary holds: discuss and research, never write his code.
+- **The impact log below**, kept dated and as things happen.
+- **One-to-one preparation** before each conversation with [[Michael Wolber]] — questions and
+  topics, drawn from the open questions on this page and [[Data & AI II]].
+- **The working week in the journal**: decisions, contacts, blockers, as part of his day files.
+
+**What this system cannot see is his work systems.** No repository, ticket board, document or
+calendar from Schwarz Digits is reachable from here, and none should be connected without a
+deliberate decision — everything above runs on what he reports.
+
 ## Impact log
 
 Nothing yet — the job starts 2027-01-04.
 
 ## Open questions
 
-- Who in the hiring process voiced the Lead Engineer expectation, and whether it was repeated in
-  the offer or the contract.
+- **Resolved (2026-12-31):** who voiced the Lead Engineer expectation — **[[Michael Wolber]]**, the
+  Engineering Manager, i.e. the person who would assess and propose it. Whether it was repeated in
+  the offer or the contract is still unrecorded.
 - Whether a career framework document exists and whether he can obtain it.
 - Whether [[Data & AI II]] already has a Lead Engineer.
 - Whether a probation period (`Probezeit`) applies and how long it runs — it bounds everything

@@ -14,9 +14,12 @@ Keven's **Engineering Manager** at [[Schwarz Digits]] from **2027-01-04** (Keven
 
 - Nothing is recorded about him beyond the role. They have presumably met during the hiring
   process, but nothing about that is on record and nothing is being assumed.
-- **He is the most likely source of the answers [[Path to Lead Engineer]] depends on** — the career
-  framework, who assesses it, and on what cycle. Whether the lead-role remark in the interview came
-  from him is not known, and the difference is material.
+- **He is the one who said, during the hiring process, that he sees Keven rather in the position of
+  a Lead Engineer** (Keven, confirmed 2026-12-31). That makes him both the origin of the
+  expectation and the person who would assess and propose the step, which is why
+  [[Path to Lead Engineer]] treats the remark as a strong signal rather than recruiter framing.
+- **He is therefore the source of the answers that page depends on** — the career framework, who
+  assesses it, and on what cycle.
 
 ## Open questions
 

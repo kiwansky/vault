@@ -8382,3 +8382,27 @@ The one judgement put on the record against his framing: **"as quickly as possib
 bounded by performance**, but by whether a lead slot exists in that team and when the review cycle
 opens. Both are week-one facts to establish, not things to out-work. Writing it down now so it is
 not discovered in March.
+
+## [2026-12-31] decision | The lead-role remark came from the hiring manager, and every support mode is in scope
+
+Asked the two questions the pages above had left open, and both answers changed what the pages say.
+
+**[[Michael Wolber]] himself voiced the Lead Engineer expectation** — the Engineering Manager, not
+recruiting. That is the strongest source the remark could have had, because the person who formed
+the impression is also the person who assesses the step and would put a case forward, so the first
+one-to-one can quote it back rather than raising the ambition cold. The open question was written
+on the page an hour earlier precisely because a recruiter's framing and a hiring manager's
+judgement are not the same evidence; it resolved to the stronger reading, and
+[[Path to Lead Engineer]], [[Michael Wolber]] and the day file were corrected rather than left
+carrying the uncertainty.
+
+**On how work should be supported he answered "everything that is necessary and helpful"**, so all
+four proposed modes are active and none is to be re-proposed: architecture sparring, the dated
+impact log, one-to-one preparation, and the working week in the journal. Written onto
+[[Path to Lead Engineer]] together with the limit that bounds all of them — **no work system of his
+employer is reachable from here**, so every one of those modes runs on what he reports, and
+connecting anything would be a separate, deliberate decision.
+
+Two one-shot jobs scheduled, both filed to the inbox: the week-one question list on 2027-01-03
+19:00, and a first-week debrief on 2027-01-08 18:00 that reads the vault first so it only asks
+about what is still open.
