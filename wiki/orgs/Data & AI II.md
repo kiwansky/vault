@@ -19,6 +19,10 @@ Manager.
 - It sits in what the [[Work]] page recorded on 2026-12-06 as the **Data / AI Platform** area. The
   two descriptions are consistent: the area is the org unit, `Data & AI II` is the team inside it.
 - **Fully remote**, five days a week from Karlsruhe; the team's nominal site is Bad Friedrichshall.
+- **The team sits physically in building C, 3rd floor** — his assigned workstation is
+  `BT C 3.OG, AP 32`, and the invitation describes it as the Home Zone he shares with his
+  colleagues (Keven, 2026-12-31). That is the first concrete fact about the team's shape: it has a
+  fixed floor allocation, and he has a named seat in it despite working remote.
 
 ## The portfolio this team's area sells
 

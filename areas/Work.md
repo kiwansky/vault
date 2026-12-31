@@ -14,7 +14,7 @@ of view the new role is the current one and the old employer is history.
 
 | | |
 |---|---|
-| Employer | [[Schwarz Digits]] (STACKIT is its cloud arm) |
+| Employer | [[Schwarz Digits]] — most likely the **Schwarz Digits Cloud KG** entity, i.e. STACKIT itself |
 | Position | Software Engineer |
 | Career level | **Senior Professional** |
 | Team | [[Data & AI II]] |
@@ -26,6 +26,13 @@ of view the new role is the current one and the old employer is history.
 arrangement were recorded on 2026-12-06. The start date is derived from "I start on Monday", said
 on 2026-12-31 — he did not give the calendar date.*
 
+**The employing entity is an inference, flagged rather than asserted.** The STACKIT onboarding on
+2027-01-11 is described as applying "exklusiv für Mitarbeiter der Schwarz Digits Cloud KG", and he
+is invited to it — which points at that entity being his employer rather than the Schwarz Digits KG
+umbrella. It is strong but indirect: the invitation is the only evidence, and his contract would
+settle it in one look. The distinction is not cosmetic — it decides which works council, which
+collective arrangements and which internal career framework apply to him.
+
 **Senior Professional is a grade, not a job title**, and the two are tracked separately here
 because his goal depends on the difference — see [[Path to Lead Engineer]], which also holds what
 was said in the interview about a lead role.
@@ -34,6 +41,34 @@ Two practical consequences of full remote worth remembering: his working day hap
 flat the [[Household]] page describes and on the same LAN as the [[Home lab]], and scheduling is
 not constrained by travel — so calendar entries during work hours are at home unless they say
 otherwise.
+
+## Onboarding, January 2027
+
+**Three fixed on-site dates** (Keven forwarded the programme on 2026-12-31). Recorded here as a
+**one-off induction programme**, not as a standing calendar mirror — his own calendar stays the live
+source, and nothing in this system can send him a reminder.
+
+| Date | Time | Where | What |
+|---|---|---|---|
+| Mon **2027-01-04** | 08:15 – ca. 16:00 (closing 15:15, end 15:30) | Mediensaal | Schwarz Digits Welcome Day 1 |
+| Tue **2027-01-05** | 09:15 – 11:00 | Mediensaal | Welcome Day 2, then Digits Welcome Days end |
+| Mon **2027-01-11** | 09:00 – 10:00 | Am Campus 1, Empfang (D & E), EG, Seminarraum 51 | **STACKIT onboarding** |
+
+Day 1 runs: check-in and snack, Schwarz Gruppe & Schwarz Digits, organisational matters and HR,
+then two group phases (campus tour, hardware handover, access management) around lunch at 12:45.
+Day 2: networking, the Schwarz Digits brand and its core services, then an expo on core services,
+benefits and services.
+
+**The one thing with a hard consequence: his Personalausweis must come along on day one.** It is
+required to receive the company badge *and* the hardware, which IT sets up together with him. The
+badge then carries building and car-park access plus a payment function in the group's restaurants.
+
+**Mittwoch 2027-01-06 is Heilige Drei Könige, a public holiday in Baden-Württemberg**
+(feiertage.de and feiertag.info, read 2026-12-31) — so his first week is Mon, Tue, holiday, Thu,
+Fri. Worth knowing before planning anything into that week.
+
+**The induction is on site, which is not a contradiction of the remote arrangement but is the
+first real evidence about it** — see [[Schwarz Digits]] for what it answers and what it does not.
 
 ## Recording work in the vault — allowed as of 2026-12-31
 

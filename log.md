@@ -8406,3 +8406,48 @@ connecting anything would be a separate, deliberate decision.
 Two one-shot jobs scheduled, both filed to the inbox: the week-one question list on 2027-01-03
 19:00, and a first-week debrief on 2027-01-08 18:00 that reads the vault first so it only asks
 about what is still open.
+
+## [2026-12-31] decision | The induction programme is recorded on Work.md, and the unowned-appointment gap just bit
+
+Keven forwarded the Schwarz Digits onboarding programme: **three fixed on-site dates** (2027-01-04
+Welcome Day 1, 08:15–ca. 16:00, Mediensaal; 2027-01-05 Welcome Day 2, 09:15–11:00, Mediensaal;
+2027-01-11 STACKIT onboarding, 09:00–10:00, Am Campus 1, Empfang D & E, EG, Seminarraum 51), the
+requirement to bring his **Personalausweis** on day one for the badge and the hardware handover, the
+badge's access and restaurant-payment functions, and his **Home Zone: building C, 3rd floor,
+workstation `BT C 3.OG, AP 32`**.
+
+**Why a schedule was written into the vault at all, since appointments are live state.** The schema
+says appointments remain unowned, that the absence must not be treated as a gap to fill
+unprompted, but equally that recording must not be refused "because that combination means the
+information exists nowhere — raise it when it next bites". It bit here: these three dates existed
+only in an e-mail this system cannot read, and two of them govern a 99 km journey. They are
+recorded on [[Work]] **explicitly as a one-off induction programme, not a standing calendar
+mirror**, with his own calendar named as the live source. A recurring meeting series would not have
+been written; a closed, dated induction with a hard prerequisite is reference material.
+
+Facts propagated: the campus address `Am Campus 1, 74177 Bad Friedrichshall` with the measured
+**99.0 km / 63 min** door-to-door route (OSRM, 2026-12-31), superseding the vaguer 93 km / ~1 h
+from "Karlsruhe" of 2026-12-06, onto [[Schwarz Digits]]; the desk allocation onto
+[[Data & AI II]], which is the first concrete fact about the team's shape; and the entity question
+onto [[Work]]. The desk also **partially answered** the on-site open question on [[Schwarz Digits]]
+— a named seat is a fact about the arrangement, while the recurring cadence stays open; both halves
+are labelled rather than the question being closed wholesale.
+
+**The employing entity is now a flagged inference rather than an assumption.** The 2027-01-11 day
+applies "exklusiv für Mitarbeiter der Schwarz Digits Cloud KG" and he is invited, which points at
+STACKIT as the contracting entity rather than the Schwarz Digits KG umbrella — strong but indirect,
+on a single piece of evidence, and the contract settles it. Worth resolving because it decides which
+works council and which internal career framework reach him, i.e. the mechanism
+[[Path to Lead Engineer]] depends on. The group's own records support the split: Schwarz Digits KG
+and Schwarz Digits IT KG are registered at Am Campus 1, while STACKIT GmbH & Co. KG, Schwarz IT KG
+and XM Cyber are listed at Stiftsbergstraße 1 in Neckarsulm (privacy notice, read 2026-12-31).
+
+**Also found, and reported rather than acted on.** 2027-01-06 is **Heilige Drei Könige**, a
+Baden-Württemberg public holiday falling on the Wednesday of his first week. The calendar feed
+already carries **four** stadtmobil bookings for 04. and 05.01 across two vehicles — four distinct
+UIDs, all `CONFIRMED`, checked against the cached feed so they are separate reservations and not
+revisions of one — including a continuous 38-hour block on the Suzuki from 04.01 06:00 to 05.01
+20:00 that overlaps a second booking of the same vehicle. Per the near-duplicate rule that is
+**flagged, never fixed**: which of them is intentional is his knowledge, the feed is read-only, and
+cancelling the wrong one costs a car on his first morning. Conversely **nothing is booked for
+2027-01-11**, when he must be at the campus at 09:00 and has `Paartherapie` at 17:00–19:00.

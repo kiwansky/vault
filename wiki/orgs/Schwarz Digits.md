@@ -28,9 +28,21 @@ externally sold products in cloud, information security, AI and digital workplac
 ## Keven's role
 
 **Employed by Schwarz Digits in Bad Friedrichshall** — the headquarters — but **working fully
-remote, five days a week from home** in Karlsruhe (Keven, 2026-12-06). The site is **93 km /
-~1 h by car** from Karlsruhe (OSRM, checked 2026-12-06), so remote is the arrangement that makes
-the job viable without moving; an on-site day is a deliberate two-hour round trip, not a routine.
+remote, five days a week from home** in Karlsruhe (Keven, 2026-12-06).
+
+**The campus address is `Am Campus 1, 74177 Bad Friedrichshall`** (Schwarz Digits imprint and
+privacy notice, read 2026-12-31; the same address is the registered seat of Schwarz Digits KG and
+Schwarz Digits IT KG). Door to door from his flat it is **99.0 km / 63 min by road** (OSRM, measured
+2026-12-31, Maxauer Str. → Am Campus 1). An earlier, vaguer figure of 93 km / ~1 h from "Karlsruhe"
+was recorded on 2026-12-06; the measured door-to-door route supersedes it, and the conclusion is
+unchanged — an on-site day is a deliberate two-hour round trip, not a routine.
+
+**The group's entities sit at two different addresses, which matters for who actually employs
+him:** Schwarz Digits KG and Schwarz Digits IT KG are registered at Am Campus 1 in Bad
+Friedrichshall, while STACKIT GmbH & Co. KG, Schwarz IT KG and XM Cyber are listed at
+Stiftsbergstraße 1, 74172 Neckarsulm (Schwarz Digits privacy notice, read 2026-12-31). The
+onboarding he was invited to is "exklusiv für Mitarbeiter der Schwarz Digits Cloud KG" — see
+[[Work]] for why his employing entity is recorded as an inference rather than a fact.
 
 He joins the [[Data & AI II]] team as a Software Engineer at career level Senior Professional. See
 [[Work]] for the position, the manager and the start date, and [[Data & AI II]] for the team's
@@ -45,8 +57,13 @@ Keven was hired into. See [[Path to Lead Engineer]].
 
 ## Open questions
 
-- How often on-site presence is actually expected despite the remote arrangement (onboarding week,
-  team events, quarterly planning).
+- **Partially answered (2026-12-31):** *how often on-site presence is expected despite the remote
+  arrangement.* The induction is on site on three dates (see [[Work]]), and he has a **permanently
+  assigned desk** — Home Zone building C, 3rd floor, workstation `BT C 3.OG, AP 32`, shared with his
+  colleagues. So the company allocates him a fixed seat rather than a hot desk, which is a fact
+  about the arrangement and not merely about onboarding. **What it does not answer is the recurring
+  cadence** — whether team events, quarterly planning or anything else pull him in after January.
+  That half stays open.
 - Whether the internal career framework is documented and obtainable — the question that governs
   [[Path to Lead Engineer]].
 

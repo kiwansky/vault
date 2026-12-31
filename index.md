@@ -59,7 +59,8 @@ every ingest. Read this first when answering a question, then drill into the pag
   employer from 2027-01-04, Bad Friedrichshall site, fully remote. STACKIT is its
   sovereign-cloud arm.
 - [[Data & AI II]] — Keven's team there from 2027-01-04, under [[Michael Wolber]]. What is known,
-  what its area publicly sells, and the week-one questions nothing outside the company can answer.
+  what its area publicly sells, the Home Zone in building C, and the week-one questions nothing
+  outside the company can answer.
 - [[Fit-in Daimlerstrasse]] — the gym he trains at, Daimlerstrasse 1–5 in Karlsruhe. Opening hours,
   and the equipment the training log actually evidences — including the coarse 7/10 kg pin steps
   the whole progression scheme is built around.
@@ -134,6 +135,7 @@ every ingest. Read this first when answering a question, then drill into the pag
 - [[About Keven]] — who Keven is and how he wants this system to work. Start here.
 - [[Work]] — **starts at [[Schwarz Digits]] 2027-01-04**: Software Engineer, career level Senior
   Professional, team [[Data & AI II]]. Work content may be recorded in the vault as of 2026-12-31.
+  Holds the January induction programme and what to bring to day one.
 - [[Training plan]] — full-body A/B template, 3x/week; progression, tracking, dashboard
 - [[Fitness and health]] — gym, quit-smoking, diet; training log in `data/training/` — quit smoking 2026-11-14, gym 3x/week, vegetarian.
 - [[3D printing]] — Bambu Lab H2C; possible prototype work with Sven.
