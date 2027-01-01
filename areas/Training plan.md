@@ -2,7 +2,7 @@
 title: Training plan
 type: area
 created: 2026-12-04
-updated: 2026-12-30
+updated: 2027-01-01
 tags: [fitness, strength-training, hypertrophy, training-plan]
 sources: [raw/clippings/2026-12-04-research-resistance-training.json]
 confidence: high
@@ -49,6 +49,88 @@ Workout B's baseline, as logged:
 | Biceps | Cable Curl, rope | 16.25 kg | 10 / 9 | hold until 2 × 15 |
 | Rear delt | Face Pull (Cable), rope | 11.25 kg | 12 / 12 | hold until 2 × 15 |
 | Core (anti-rotation) | Pallof Press (Cable), chest height | 11.25 kg **per side** | 15 / 15 / 15 | **12.5 kg** per side |
+
+### Workout A, 2027-01-01 — two ranges close, and the calf raise moves for the first time without a load step
+
+The seventh full A session: **18 sets across seven slots, 13:46–14:41 (55 min, clocked)**, logged
+entirely on `/train`. Third session of 2026-W53, two rest days after Workout B. Tonnage 10,592 kg
+against 10,810 on 2026-12-28 — **not a signal**, because reps rose over the same span (203 vs 196);
+at shifting loads tonnage mostly reports which slot happens to be heavy.
+
+| Slot | Load | Today | 2026-12-28 | Next |
+|---|---|---|---|---|
+| Leg Press | 130 kg | 8/8/**6** | 8/8/10 @ 125 | hold 130 |
+| Chest Press | 49.5 kg | 8/8/**9** | 8/7/5 | **52 kg** |
+| Seated Row | 45 kg | 10/10/**10** | 10/10/9 | **47 kg** |
+| Lateral Raise | 25 kg | 20/**17** | 20/16 | hold 25 |
+| Cable Pushdown | 17.5 kg | 10/**10** | 10/8 | held |
+| Calf Raise | 90 kg | 15/**15** | 15/19 | held |
+| Ab Crunch | 30 kg | 15/13/**11** | 12/12/9 | hold 30 |
+
+**The chest press is the session.** 8/8/9 against 8/7/5 at an *identical* 49.5 kg: on 2026-12-28 two
+of three sets failed below the 8-rep top, today all three reached it and the AMRAP went one past.
+The range closes → 52 kg, which is settable as pin 47 plus both add-ons. The step after it is 2 kg
+rather than 2.5, because the add-ons are spent again at 52.
+
+**The seated row is where the load grid stopped being theoretical.** The range closes on
+10/10/10, and double progression computes 45 + 2.5 = **47.5 kg, which cannot be set on this
+machine** — the add-ons are already spent at 45 kg. The next reachable figure is a whole pin at
+**47 kg** (+2.0 kg, +4.4 %). The machine's raster was reconstructed from `pin_start 5 / pin_step 7 /
+add-ons 2.5 + 2.5` independently of the tool and compared against what the dashboard publishes: they
+agree, and the published text spells the grid reasoning out. Without the grid he would have been
+sent to the machine with an unsettable number, which **does not fail loudly** — it reads as an
+ordinary step.
+
+**The leg press's 6 is not a regression, and the e1RM that fell says so.** At 125 kg on 2026-12-28
+the AMRAP returned ten reps, two clear of the range top: the load was too light. 130 kg is the first
+honest reading of the slot in weeks, and the −1.2 % e1RM delta describes the *previous* row's
+mis-loading rather than today's work.
+
+**The ab crunch gained the most and its statistic fell the furthest.** 12/12/9 → 15/13/11 at an
+unchanged 30 kg. Set 1 reached the 15-rep cap with no stop reason, which is correct rather than a
+missing field — the top of the range is where a non-AMRAP set stops. The e1RM fell 2.4 % *because*
+his best set reached 15 reps, which Epley excludes above 12, so the comparison fell back to the
+11-rep set. On this slot, read reps and never the e1RM.
+
+#### The calf raise finally responded — to tempo, not to load
+
+Set 2 fell **19 → 15 reps at an unchanged 90 kg**, with his own set-1 note reporting strong burning
+on the last 3–4 reps. Asked at recap time, he confirmed he had **deliberately slowed the eccentric
+and paused at the bottom**.
+
+That is the first of the two options this slot has been held on since 2026-12-28, and it worked on
+the first attempt. It is also the first time *anything* has moved this slot's reps downward: three
+load steps across a 29 % increase (70 → 75 → 90 kg) returned 17 → 18 → 19. **The local-endurance
+reading recorded in advance on 2026-12-19 and 2026-12-23 is supported rather than refuted** — the
+slot was never load-limited, it was limited by how cheap each repetition was.
+
+**Tempo is now a load-bearing variable and `sessions.csv` has no column for it.** The series stores
+date, workout, exercise, set, weight_kg, reps, rpe, stop_reason and note, and nothing else — so the
+standing instruction went into `plan.json` under this slot's hold as `tempo_is_now_load_bearing`,
+and the per-session confirmation into the row note. Without it, a future 19 reps at 90 kg reads as
+progress when it is a return to the cheaper execution, and a session run at the old tempo silently
+reopens the exact pattern the slot was held for. **The rows at the old tempo are a closed segment**
+and must not be compared against these.
+
+**The hold stays on the load, for a new and narrower reason.** 15/15 formally closes the 10–15 range
+and the rule already wants 95 kg — but that figure rests on one session under a brand-new execution
+standard, and stepping now would confound the tempo change with a load change so that neither could
+be read afterwards. Next session repeats 90 kg at the same deliberate tempo; if it reproduces, the
+step is **92.5 kg** (pin 90 plus one add-on), **not** the 95 kg the rule computes, because
+`increment_kg` is 5.0 while this stack's smallest real step is 2.5 kg.
+
+#### The pushdown's hold has outlived its stated reason
+
+17.5 kg was held from 2026-12-28 because the load was measured **above** the rep range — set 2
+failed at 8, below the 10-rep bottom. Today both sets reached 10, the range floor, with no load
+change. The stated reason therefore no longer describes the data.
+
+The hold nevertheless stands, because what it is *blocked on* is untouched: the printed pin steps
+and the add-on inventory of this specific cable tower were asked at the machine on 2026-12-28 and
+are still unread, and 17.5 kg was only ever chosen for being reachable on either candidate raster.
+One photo of the tower's plate and its add-on pins closes it — and on today's evidence a further
+step **down** may no longer be wanted at all, which makes reading the stack the cheaper question
+rather than a formality.
 
 ### Workout B, 2026-12-30 — four ranges close at once, and the dashboard published a load the page had ruled out
 
@@ -3354,8 +3436,20 @@ plan for the lower half of published novice ranges.
   "it has decided something N times" counter is retired with it, since the thing it was counting was
   never a prescription changing. If the question ever does bite, it will bite as a *rule* change
   (the step size stopping being fixed), and that is the thing to raise instead.
-- **Does the calf raise stay a load-progressed slot at all?** `[since: 2026-12-28]` — **OPEN, and
-  it is the plan's most consequential open question.** Three load steps have now returned
+- **Does the calf raise stay a load-progressed slot at all?** `[since: 2026-12-28]` — **ANSWERED
+  2027-01-01, and the answer is that tempo rather than load is this slot's lever.** He chose the
+  first of the two options below and it worked on the first attempt: at an unchanged 90 kg, with a
+  deliberately slowed eccentric and a pause at the bottom, set 2 fell **19 → 15 reps** and he
+  reported strong burning on the last 3–4. Three load steps across a 29 % increase could not move
+  this slot downward; one tempo change did, which *supports* the local-endurance reading rather than
+  refuting it. **Two consequences, both recorded:** tempo is now load-bearing with no column in
+  `sessions.csv`, so it lives in `plan.json` under the slot's hold as `tempo_is_now_load_bearing`
+  and the old-tempo rows are a closed segment; and the hold stays on the **load** for a narrower
+  reason — 15/15 closes the range and the rule wants 95 kg, but that rests on one session under a
+  new execution standard, so the next session repeats 90 kg and only then steps, to **92.5 kg**
+  (pin 90 + one add-on) rather than the 95 the rule computes. The original reasoning is kept below
+  because it records what was known and why the slot was held at all.
+  Three load steps have now returned
   17 → 18 → 19 reps at 70 → 75 → 90 kg: the reps **rise** with the load, across a 29 % increase, so
   the slot is not approaching its 10–15 range from below and a fourth step would be a fourth test of
   a premise that has failed three times. The staged-approach prediction written on 2026-12-23 is
@@ -3366,7 +3460,15 @@ plan for the lower half of published novice ranges.
   bottom), or accept the slot as high-rep work judged on reps rather than load. Stepping to 110 kg
   (+22 %) remains available.
 - **How far down does the pushdown have to come, and on which grid?** `[since: 2026-12-28]` —
-  **OPEN, and the grid half is BLOCKING the load half.** 18.75 kg was measured above a 10–15 rep
+  **STILL OPEN, but the LOAD half may have answered itself on 2027-01-01.** Both sets reached 10 at
+  an unchanged 17.5 kg (against 10/8 on 2026-12-28), i.e. the load is now at the range floor rather
+  than above it, so the premise quoted below — "17.5 kg is **also** above the range" — no longer
+  describes the data and a further step down may no longer be wanted at all. The **grid half is
+  untouched and still blocking**: the tower's printed pin steps and add-on inventory were asked at
+  the machine on 2026-12-28 and remain unread, so no downward figure can be quoted regardless. One
+  photo of the plate and the add-on pins closes it, and it is now the cheaper question rather than a
+  formality. The original reasoning is kept because it records why the hold was taken.
+  18.75 kg was measured above a 10–15 rep
   load on 2026-12-23 (both sets failing below the range bottom); the first downward step in this
   plan, to 17.5 kg, bought one rep on set 1 and nothing on set 2, which still failed below the
   bottom — so 17.5 kg is **also** above the range. The direction is vindicated and the size was a

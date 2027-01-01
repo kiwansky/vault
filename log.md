@@ -8593,3 +8593,92 @@ have tagged them `reported` and claimed an hour he never gave. The protein serie
 `data/training/sessions.csv` (today's workout A, 12 uncommitted rows) and was left untouched, and
 `foods.json` already carried an uncommitted `gewuerzgurke` entry from 2026-12-31 — that entry rides
 along in this commit because it lives in the same file and is not this session's work.
+
+## [2027-01-01] data | The salami pack emptied, and the audit confirmed the stand-in to 0.6 %
+
+He reported breakfast — 2 slices of bread with vegan Bresso and **14 slices of the Billie Green
+Klassik, pack now empty** — plus a coffee with vly Barista and two 600 ml Holy Energy windows.
+The empty pack is the finding.
+
+**The pack-emptying audit made the slice weight a measurement.** He confirmed one pack, so 8 slices
+(2026-12-31) + 14 = **22 out of a declared 70 g = 3.182 g a slice**. That *confirms* rather than
+refutes the 3.2 g carried on 2026-12-31 from the Pfeffer formulation twin — 0.6 % apart. What makes
+it evidence rather than coincidence is that **the prediction was published in advance**: the
+registry entry written on 2026-12-31 stated that ~14 slices remaining would mean the thin calibre
+and ~4 the thick one, and he reported exactly 14. The rivals are excluded by arithmetic — 12 slices
+a pack at the Baguette-Style's 5.83 g, 8 at the 8.75 g ceiling.
+
+**The enumeration was run over the whole series rather than a tailed listing**, because a partial
+sum lands low and would have read as the pack closing neatly from the other end. Exactly one earlier
+row mentions the product.
+
+**The 2026-12-31 lunch row's figures were deliberately not recomputed; its confidence was.** The
+delta is 0.05 g of protein, far inside the row's stated error, so recomputing would have printed a
+before/after diff in which nothing meaningfully changed. What moved is the class: `guessed` →
+`estimated`, because the extra demotion existed *solely* for the slice weight being a cross-product
+inference. Its band — which ran entirely upward to +46 % on protein and described the row as a floor
+— is superseded, and the row note says so above the original reasoning, which is kept. Reported as a
+0.05 g edit this is pedantry; reported as the row ceasing to be a guess it is the point.
+
+**That pack is gone, so the next report of this product is a question and not a lookup** — a new
+pack may be a different calibre or a different variant of the brand's family. The registry's
+`typical_serving` was rewritten accordingly, and records that one pack is one observation.
+
+**Three hydration corrections did NOT land and the rows are known-wrong as they stand.** The
+approval for the note-composing step timed out; it was not retried, and nothing was routed around
+it. On file right now: the morning Holy window carries a **modelled 09:00 start** where he has since
+answered ~11:00, and sits at `guessed` for exactly that reason; the 13:45 window sits at
+`estimated`; the coffee carries 09:00. He also confirmed the two 600 ml were **bottle/shaker fills**,
+which is this series' documented criterion for `measured`. Volumes and totals are unaffected — only
+the clocks and the confidence column. The amends are composed and need re-issuing.
+
+**A clocked fact arrived late and re-read one of those rows:** the dashboard recorded the training
+session at 13:46–14:41, which is almost exactly the second Holy window (13:45 → the report clock).
+That row is the training drink, not a second sitting.
+
+## [2027-01-01] training | Workout A: two ranges close, and the calf raise moves without a load step
+
+Seventh full A session, **18 sets, 55 min clocked**, logged entirely on `/train` — the rows were
+already on file, so none were written again. Recap produced on his request.
+
+**Chest press closes cleanly**: 8/8/9 against 8/7/5 at an identical 49.5 kg → **52 kg**, settable as
+pin 47 plus both add-ons. **Seated row closes too, and the load grid earned its keep**: the rule
+computes 47.5 kg, which *cannot be set* because the add-ons are spent at 45, so the next reachable
+load is a whole pin at **47 kg** (+2.0, +4.4 %). The machine's raster was reconstructed
+independently and compared against what the dashboard publishes — they agree, so there is no
+code/spec drift, and the grid prevented sending him to the machine with a number that fails
+silently rather than loudly.
+
+**The calf raise is the real result, and it answers the plan's most consequential open question.**
+Set 2 fell **19 → 15 reps at an unchanged 90 kg**. Asked at recap time, he confirmed he had
+deliberately slowed the eccentric and paused at the bottom — the first of the two options the slot
+had been held on since 2026-12-28. Three load steps across a 29 % increase could not move this slot
+downward; one tempo change did, which **supports** the local-endurance reading recorded in advance
+on 2026-12-19 and -23 rather than refuting it: the slot was never load-limited, it was limited by
+how cheap each repetition was.
+
+**Tempo is now load-bearing and the series has no column for it.** `sessions.csv` stores date,
+workout, exercise, set, weight_kg, reps, rpe, stop_reason and note — nothing else — so the standing
+instruction went into `plan.json` under the slot's hold as `tempo_is_now_load_bearing`, with the
+per-session confirmation in the row note. Without it a future 19 reps at 90 kg reads as progress
+when it is a return to the cheaper execution. The old-tempo rows are a **closed segment**.
+
+**The hold stays on the load, for a narrower reason**: 15/15 formally closes the range and the rule
+wants 95 kg, but that rests on one session under a brand-new execution standard, and stepping now
+would confound tempo with load so that neither could be read afterwards. Next session repeats 90 kg
+at the same tempo; if it reproduces, the step is **92.5 kg** (pin 90 + one add-on), not the 95 the
+rule computes — `increment_kg` is 5.0 while the stack's finest step is 2.5.
+
+**A second hold's stated reason has expired.** The cable pushdown was held because 17.5 kg sat
+*above* the 10–15 range, evidenced by set 2 failing at 8. Today both sets reached 10 — the floor.
+The hold stands anyway because its `blocked_on` is untouched: the tower's pin steps and add-on
+inventory, asked at the machine on 2026-12-28 and still unread. One photo closes it, and on today's
+evidence a further step down may no longer be wanted at all.
+
+**Two negative e1RM deltas are artefacts and were reported as such rather than as regressions.** Leg
+press −1.2 % is the *old* row flattering itself — 125 kg returned a 10-rep AMRAP, two past the
+8-rep top, so the load was too light and 130 kg is the first honest reading. Ab crunch −2.4 % is
+worse as a statistic: his best set today was 15 reps, which Epley excludes above 12, so the figure
+fell *because* the slot improved enough to push its best set out of the estimator's range. That slot
+went 12/12/9 → 15/13/11, the largest rep gain of the session. Tonnage fell 2 % while reps rose, so
+it carries no signal here either.
