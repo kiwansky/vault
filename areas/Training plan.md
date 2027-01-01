@@ -153,10 +153,28 @@ lab's 130 bpm LT1 heart rate. The earlier four observations (2026-12-11, -17, -1
 **120–122 bpm at this identical speed**. This block followed a complete 18-set lifting session where
 several of those did not, and 5 bpm is inside the noise of strap placement, hydration state and a
 post-lifting heart rate — so it is recorded because the direction matters *if it repeats on a fresh
-day*, not because one reading means anything. **The step test still has not happened**: instructed
-on 2026-12-21 to raise the speed in 0.5 km/h steps until the watch reads 130 and record it, he
-stopped at 6.5 km/h then and again today. Five observations cannot become a number by repetition;
-only the retest settles it, and it should be prescribed outright rather than as a conditional.
+day*, not because one reading means anything.
+
+**What is outstanding is the AEROBIC half of a RETEST — corrected 2027-01-01, after this section
+first said "the step test still has not happened", which was too broad.** A full lab test exists and
+is the source of every figure above ([[Leistungsdiagnostik KIT IfSS 2025]], 2025-09-09). And the
+**threshold end has already been revalidated post-cessation and agrees with the lab**: 8.0 km/h gave
+153 then 158 bpm on 2026-12-20 against a predicted 155, and 8.5 km/h held 158/161/163 on 2026-12-29,
+so LT2 needs nothing. The 2026-12-21 note had already reached exactly that conclusion — *"the
+aerobic end has moved and the threshold has not"* — so the broad claim ignored the series' own
+finding.
+
+**Why five sessions still cannot answer the aerobic half**: every ramp has jumped straight over the
+band where LT1 sits — 2026-12-20 went 5.5 → 5.5 → **7.5** km/h, 2026-12-29 went 5.5 → 6.5 → **7.5** —
+and on easy days he stops at 6.5 km/h, where he reads 120–127 rather than the 130 he is meant to
+climb to. **The missing observation is one single step: 7.0 km/h on a fresh day, heart rate
+recorded.** Prescribe that outright rather than as a conditional.
+
+**The near-miss that looks like the answer and is not:** 2026-12-20 segment 7 ran 6.50 km/h at
+exactly **130 bpm**, the lab's LT1 heart rate to the digit — but directly after the threshold block
+(8.49 km/h / 164 bpm, then 8.0 / 158), so the heart rate was decaying *from above* rather than
+settling from below. A reading taken on the way down from a hard effort cannot establish a threshold
+approached from underneath.
 
 **Week 2026-W53 is over-delivered on cardio**: four sessions against two prescribed — easy 12-28
 (25 min, peak 134), **hard 12-29** (45 min, peak 171), easy 12-30 (25 min, peak 129) and this one.

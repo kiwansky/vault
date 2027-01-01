@@ -8740,3 +8740,46 @@ can be checked if it repeats on a fresh day. **The step test still has not happe
 on 2026-12-21, and he stopped at 6.5 km/h then and again today. Five observations of "above the
 pace, below the heart rate" cannot become a number by repetition, so the retest should be prescribed
 outright rather than as a conditional.
+
+## [2027-01-01] correction | "The step test has not happened" was too broad — half of it has, and it confirmed the lab
+
+He challenged the closing line of the recap above (*"Hatten wir den Test nicht schonmal?"*) and was
+right on both counts. The claim is corrected in the 2027-01-01 cardio row note and on
+[[Training plan]]; the entry above stays as written, because this file records what was known when.
+
+**A full lab test exists, and it is the source of every figure that recap reasoned from.** KIT/IfSS
+treadmill test, 2025-09-09, 1.0 % incline, 2-minute steps — [[Leistungsdiagnostik KIT IfSS 2025]]
+with the raw PDF in `raw/assets/`: LT1 6.3 km/h at 130 bpm (2.16 mmol/l), LT2/IAS 8.0 km/h at 155 bpm
+(3.66 mmol/l), peak HR 190 (not a true max), resting 78, V̇O₂max 41.1. Calling the outstanding item
+"the test" rather than "the retest" invited exactly the reply it got.
+
+**The substantive half: the threshold end has already been revalidated post-cessation, and it agrees
+with the lab.** 8.0 km/h gave 153 then 158 bpm on 2026-12-20 against a predicted 155; 8.5 km/h held
+158 / 161 / 163 on 2026-12-29. LT2 needs nothing. **The vault had already reached this conclusion** —
+the 2026-12-21 cardio note says it outright: *"the aerobic end has moved and the threshold has not —
+that is one coherent picture, not a broken model, and it is why the easy ceiling and the hard floor
+should be retested separately."* So the broad claim did not merely overstate; it ignored a finding
+this series had already recorded, which is the worse of the two errors.
+
+**What is actually outstanding is narrow: the aerobic half only** — a clean ascending approach to LT1
+inside an easy session, from below, on a day with no prior hard work.
+
+**Why five sessions of data still cannot answer it, which is the useful part.** Every ramp has jumped
+straight over the band where LT1 sits: 2026-12-20 went 5.5 → 5.5 → **7.5** km/h, 2026-12-29 went
+5.5 → 6.5 → **7.5**. And on easy days he stops at 6.5 km/h, where he reads 120–127 — below the 130 he
+is meant to climb to. **The missing observation is one single step: 7.0 km/h on a fresh day with the
+heart rate recorded.** That is a sharper instruction than "raise in 0.5 km/h steps until the watch
+reads 130", which has now failed to produce the reading twice.
+
+**The near-miss that looks like the answer and is not:** 2026-12-20 segment 7 ran 6.50 km/h at
+exactly **130 bpm**, the lab's LT1 heart rate to the digit — but directly after the threshold block
+(8.49 km/h / 164 bpm, then 8.0 / 158), so the heart rate was decaying *from above* rather than
+settling from below. The 2026-12-21 note makes the same argument about a 6.5 km/h segment at 122 bpm.
+A reading taken on the way down from a hard effort cannot establish a threshold approached from
+underneath — worth recording explicitly, because it is the data point a future session is most likely
+to mistake for the resolution.
+
+**The lesson, and it is the second time today a too-broad sentence of mine needed withdrawing:**
+before writing that something has not happened, grep the series for the conclusion it may already
+have reached. Both of today's errors were claims about the vault's own contents made without reading
+them — the first about the amends, this one about the retest.
