@@ -8521,3 +8521,75 @@ rewritten before anyone asked whether the two versions actually disagreed. The s
 recording both sides of a contradiction assumes there *is* one; the cheaper move when his own words
 appear to contradict his own earlier words is one question, because the usual answer — as here — is
 that they do not.
+
+## [2027-01-01] data | New Year's Eve raclette and an evening shake, backfilled to 2026-12-31
+
+He reported both the next morning. Filed under the day they were eaten, per the schema: the day a
+meal is mentioned is not the day it was eaten. Two protein rows and one hydration row, plus four
+new `foods.json` entries, because not a single raclette component was registered.
+
+**The shake computes to an exact repeat**, 54.0 g protein and 374 kcal from 30 g Rocka Pro Protein
+Vanilla in 600 ml vly High Protein — identical to 2026-12-23 and 2026-12-28 because the stated
+components are identical. A registry computation rather than a figure carried over, so the two rows
+agree by construction. `tracked`, with its fluid half (600 ml) as its own row at `measured`. The
+carton fork is named on the row: vly Barista would have made it 36 g, the vly BIO sibling 48 g.
+
+**The raclette row is `guessed` and the cheese is the reason.** He described the Pfännchen by their
+fillings and never mentioned the cheese at all — the single largest component of the meal, and the
+difference between a cow's-milk slice (~25 g protein/100 g) and a vegan analogue (0.1–2 g) is more
+than a factor of ten. Asked, he settled it as cow's-milk slices from a pack, one per Pfännchen,
+~350 g, chosen from offered options. Varying that alone across the band he was shown (175–500 g)
+moves the row between **1,727 and 2,851 kcal** and **83 and 164 g of protein**, where the baguette's
+entire cut band moves energy by ±6 %. Priced at every soft term's extremes the row spans
+1,427–3,244 kcal, i.e. ±39 % around the logged 2,332 — far outside what `estimated` claims.
+
+**Five questions were asked and the ranking was the work.** The cheese identity and amount, the
+baguette cut, what else was on the pans, and the Like Chicken amount each earned one because each
+multiplies a component; the Kräuterbutter was taken at his own stated 80 g and the corn resolved
+through a pack unit. His free-text answer ("etwa eine kleine Dose Mais und ~200 g Champignons")
+overrode the option he clicked, and the free text is what was logged.
+
+**Four new registry entries, all German retail class medians** with member counts, cleaning
+criteria, spreads and 4/4/9 consistency tests recorded in `source`: `raclette cheese` (35 of 68
+members, +0.5 %), `baguette white` (55 of 220, +0.1 %), `kraeuterbutter` (23 members, −0.4 %) and
+`sweetcorn canned` (39 members, **−6.9 %, recorded as a discrepancy rather than used to override the
+declared energy** — the class likely mixes drained and whole-tin bases, which no column in the pull
+can settle). Sweetcorn has **no usable Open Food Facts category tag at all**: eleven candidate
+strings returned 0 or 1 record for Germany, so the class was assembled from `en:canned-vegetables`
+plus brand pulls and name-filtered. Registry 120 → 124, verified against `HEAD`, nothing lost or
+changed.
+
+**`baguette` was deliberately left resolving to nothing, and that is a decision, not an omission.**
+The bare word names two registered products — the new plain entry at 249 kcal and 0.3 g saturated,
+and `garlic baguette` at 309 and 8.3 — so per the registry's own ambiguous-alias rule the lookup
+must fail rather than pick by file order. The resolver was driven over every word introduced
+afterwards: `butter` still reaches plain butter rather than the new Kräuterbutter, `mais`,
+`raclette` and the Kräuterbutter spellings reach the new entries, and `white`, `drained`, `corn`
+and `maiskölbchen` all raise.
+
+**Raclette cheese carries `vegetarian: false` as the conservative default, and the evidence runs the
+other way for the packs he actually buys** — which is worth stating because the default alone reads
+as a finding. Of the class members whose ingredient list is recorded, **seven of seven** declare a
+microbial coagulant (Milbona/Chêne d'Argent, Le Rustique, Chêne d'Argent FR, Petit Paris/Sodiaal,
+ja!, Milbona Classic, Deluxe Ofen Raclette). The exception runs the opposite way: Raclette du Valais
+AOP is reported by two independent sources to permit calf rennet only, so the Swiss AOP has no
+vegetarian version — the specification itself was not read, so that is a strong report rather than a
+verified spec. He offered a photo of the pack; its back settles the coagulant and would replace the
+class median with that product's own declaration, lifting the entry from reference to label class.
+It would **not** lift the row, whose amount is still a stand-in.
+
+**The columns worth reading on this meal are salt and saturated fat, not protein**: 12.1 g and 96 g
+in one sitting, against a 5 g and 20 g daily reference, overwhelmingly from the cheese and the
+Kräuterbutter. The day closes at 240 g protein and 3,827 kcal, with **no fibre total at all**
+because the dinner row's cell is empty — Kräuterbutter declares none and a part-sum would read as a
+measurement.
+
+**Both evening clocks are nominal.** He said only "gestern abend", so the shake took the writer's
+11:00 slot stand-in and the raclette 19:00, while both happened after dark; passing `--time` would
+have tagged them `reported` and claimed an hour he never gave. The protein series has no
+`amend --time`, so the ordering in that day's view is permanent and is not evidence.
+
+**Concurrency, recorded because the commit shows it:** a parallel session was mid-write in
+`data/training/sessions.csv` (today's workout A, 12 uncommitted rows) and was left untouched, and
+`foods.json` already carried an uncommitted `gewuerzgurke` entry from 2026-12-31 — that entry rides
+along in this commit because it lives in the same file and is not this session's work.
