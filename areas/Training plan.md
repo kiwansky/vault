@@ -132,6 +132,41 @@ One photo of the tower's plate and its add-on pins closes it — and on today's 
 step **down** may no longer be wanted at all, which makes reading the stack the cheaper question
 rather than a formality.
 
+#### The easy cardio block that followed — and the clock defect that did not recur
+
+**25 min, 2.500 km, mean 6.00 km/h, duration-weighted mean HR 118.4 bpm**, five 5-minute segments at
+6.0 / 6.5 / 6.5 / 6.0 / 5.0 km/h and 113 / 125 / 127 / 120 / 107 bpm. Every segment at or under the
+129 bpm easy ceiling, duration inside the 15–30 min window, nothing within 28 bpm of the hard floor:
+the prescription is met on every term and this is unambiguously the easy session. Placement is
+compliant — the 2026-12-07 rewording forbids a *hard* run before leg work, not an easy one after it,
+and Workout A is a leg day.
+
+**The cumulative-treadmill-clock defect did not recur, which is the structural finding.** Durations
+stored as 5/5/5/5/5 rather than the 5/10/15/20/25 that eight consecutive earlier sessions had to be
+converted out of. The arithmetic check was run before anything was read off the rows. The `/train`
+cardio form's basis select — added 2026-12-29 precisely because the chat path's conversion habit is
+a judgement check a second caller does not inherit — is doing its job.
+
+**The LT1 question repeats for a fifth time, with a wrinkle that is not a decline.** Segments 2 and
+3 ran at 6.5 km/h, above his measured LT1 pace of 6.3 km/h, at 125 and 127 bpm — 3–5 bpm *below* the
+lab's 130 bpm LT1 heart rate. The earlier four observations (2026-12-11, -17, -19, -21) all sat at
+**120–122 bpm at this identical speed**. This block followed a complete 18-set lifting session where
+several of those did not, and 5 bpm is inside the noise of strap placement, hydration state and a
+post-lifting heart rate — so it is recorded because the direction matters *if it repeats on a fresh
+day*, not because one reading means anything. **The step test still has not happened**: instructed
+on 2026-12-21 to raise the speed in 0.5 km/h steps until the watch reads 130 and record it, he
+stopped at 6.5 km/h then and again today. Five observations cannot become a number by repetition;
+only the retest settles it, and it should be prescribed outright rather than as a conditional.
+
+**Week 2026-W53 is over-delivered on cardio**: four sessions against two prescribed — easy 12-28
+(25 min, peak 134), **hard 12-29** (45 min, peak 171), easy 12-30 (25 min, peak 129) and this one.
+Nothing is owed.
+
+**He sat 5 minutes in the Finnish sauna afterwards.** Uncounted fluid loss, in no series by standing
+decision, so today's hydration figure is a **floor rather than a pass** — the same treatment as
+2026-12-19, -20 and -21. His sweat rate has never been measured and the literature spans 0.5–2.0 L/h,
+so no allowance is computed.
+
 ### Workout B, 2026-12-30 — four ranges close at once, and the dashboard published a load the page had ruled out
 
 The sixth full B session: **19 sets across seven slots, 18:23–19:32 (69 min, clocked)**, followed by

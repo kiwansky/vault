@@ -8682,3 +8682,61 @@ worse as a statistic: his best set today was 15 reps, which Epley excludes above
 fell *because* the slot improved enough to push its best set out of the estimator's range. That slot
 went 12/12/9 → 15/13/11, the largest rep gain of the session. Tonnage fell 2 % while reps rose, so
 it carries no signal here either.
+
+## [2027-01-01] correction | The three hydration amends landed, and the cardio block got the recap it was missing
+
+Two gaps from earlier today, both closed on his instruction (*"Passe die hydration punkte jetzt
+an"*). The entry above that reports the amends as NOT landed stays as written — it was true when
+written, and this file is the record of what was known when.
+
+**The three amends applied, with no millilitre moving in any of them.** The morning Holy Energy
+window went from a **modelled 09:00 to his own ~11:00** and from `guessed` to **`measured`** — two
+classes at once, because both reasons for the demotion were removed in the same turn: the assumed
+start and the unresolved volume provenance. The 13:45 window went `estimated` → **`measured`** on his
+confirmation that the two 600 ml were bottle/shaker fills, which is this series' documented criterion
+for the top class. The coffee's clock went 09:00 → 11:00 with volume and class **untouched**, because
+he said nothing about the mug — which is still unmeasured and still the highest-leverage open item
+here, and is a volume rather than a weight, so the absent kitchen scale is no obstacle. Each note
+keeps its original text beneath an amendment block.
+
+**The breakfast protein row's clock could not be corrected and the two rows now disagree on
+purpose.** It is stamped at the write instant and `amend --time` is hydration-only, so it still
+reads hours after the meal while the coffee row reads 11:00. Both notes say so.
+
+**600 ml of water, as a period from the cardio onwards (14:45–15:56), with the start marked as
+mine.** He anchored the window to an activity and `cardio.csv` has **no time column at all**, so
+nothing in that series can place the block; what bounds it is the adjacent strength session the
+dashboard clocked to 14:41 — a hard floor, plus a short transition that is my figure. Logged
+`estimated`: 600 ml is almost certainly the bottle he had just confirmed, but deducing a vessel
+capacity is not the same as being told one, and one clause lifts it.
+
+**The sauna stays out of every series, which is the standing decision rather than an omission.**
+Five minutes in the Finnish sauna after the cardio. `durations.csv` holds recurring household
+activities, not this, and a fluid *loss* cannot go into an intake series — the same call as
+2026-12-19, -20 and -21. **Its consequence is a direction, not a figure:** his sweat rate has never
+been measured and the literature spans 0.5–2.0 L/h, so no allowance is computed and inventing one
+would manufacture a deficit. The day closes at **2,050 ml against a 2,500–3,000 ml band**, at least
+450 ml short — and with the sauna on top that shortfall is a **floor rather than a verdict**.
+
+**The cardio block was absent from this morning's recap and has now been read back and annotated.**
+25 min, 2.500 km, mean 6.00 km/h, duration-weighted mean HR 118.4 bpm, every segment at or under the
+129 bpm easy ceiling, duration inside the 15–30 min window. Prescription met on every term. The
+omission is worth recording rather than quietly fixing: he asked for *the training recap*, and a
+session has two halves whenever cardio follows the lifting — the strength rows and the cardio rows
+are different files and only one of them was read.
+
+**The cumulative-treadmill-clock defect did not recur, which is the finding of that block.**
+Durations stored as 5/5/5/5/5 rather than the 5/10/15/20/25 that eight consecutive earlier sessions
+needed converting out of; the arithmetic check was run before anything was read off the rows. The
+`/train` cardio form's basis select, added 2026-12-29 because the chat path's conversion habit was a
+judgement check a second caller does not inherit, is working.
+
+**The LT1 question repeats for a fifth time, and the wrinkle was deliberately not read as a
+decline.** Segments 2 and 3 at 6.5 km/h — above his measured 6.3 km/h LT1 pace — came in at 125 and
+127 bpm, 3–5 bpm below the lab's 130 bpm LT1 heart rate, where the four earlier observations all sat
+at 120–122 bpm at the identical speed. That block followed a complete 18-set lifting session where
+several of the earlier ones did not, and 5 bpm is inside the noise; it is recorded so the direction
+can be checked if it repeats on a fresh day. **The step test still has not happened** — instructed
+on 2026-12-21, and he stopped at 6.5 km/h then and again today. Five observations of "above the
+pace, below the heart rate" cannot become a number by repetition, so the retest should be prescribed
+outright rather than as a conditional.
