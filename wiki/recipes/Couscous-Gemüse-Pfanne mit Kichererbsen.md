@@ -58,17 +58,29 @@ here too.
 
 ## Nutrient figures
 
-**No registry entry, so this cannot be logged with `--from '@<key>'` yet.** Four material components
-are absent from `data/nutrition/foods.json`: Couscous, Kichererbsen, Zucchini and Kirschtomaten —
-the first two are the energy and protein of the dish, so a row cannot be computed around them. Four
-further misses are immaterial or optional (Pfeffer, Petersilie, Hanfsamen, Minze). The rest resolve
-already: Olivenöl, Knoblauch, Zwiebel, Karotte, Paprika, Gemüsebrühe, Currypulver, Salz,
-Frühlingszwiebeln.
+**Every component now resolves** — Couscous, Kichererbsen, Zucchini, Pfeffer, Petersilie, Hanfsamen
+and Minze were researched and registered on 2027-01-02, and Kirschtomaten became an alias on
+`tomato raw` rather than its own entry (USDA has no cherry row, and the nearest one carries neither
+energy nor sugar; at ~50 g a portion the variety is not worth a separate figure). As everywhere in
+`wiki/recipes/`, no nutrient figure is written onto this page; totals are computed from the registry.
 
-**The author publishes her own per-portion nutrition block. It is deliberately not recorded here**
-— it is a blog calculation with no basis statement and no way to audit it, so it ranks below
-`reference` class and may not stand in for the dense components of a main dish. As everywhere in
-`wiki/recipes/`, no nutrient figure goes on the page; totals are computed from the registry.
+**There is still no `recipes` key, so `--from '@<key>'` does not work yet.** What is missing is
+quantities, not figures: the pepper is "nach Geschmack", the toppings are optional, and the onion,
+carrot, pepper and courgette are pieces rather than grams. A component list passed in by hand
+computes fine.
+
+**Two basis traps this dish walks straight into, both now documented in the registry.** The
+**couscous figure is DRY** — couscous roughly triples in weight as it takes up the broth, so the
+recipe's 200 g packet weight is the right basis and a cooked weight would overstate the portion
+about threefold. And the **chickpeas are canned-and-drained**, a third of the density of dry ones;
+the recipe's 240 g drained is exactly one standard 400 g German tin. Its stored salt figure is for
+unrinsed product, while this recipe rinses, so the salt column reads high by design.
+
+**The author's own per-portion nutrition block is still deliberately not transcribed** — a blog
+calculation has no basis statement and no audit trail. It is worth recording that an independent
+derivation from the registry lands close to it, which is a check on both: ~372 kcal and ~12.9 g
+protein a portion against her 340 kcal and 11.7 g, about 9 % apart, with the gap plausibly the
+2 EL of olive oil and the piece weights assumed here.
 
 ## Source
 

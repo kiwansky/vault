@@ -166,24 +166,24 @@ other. Eight pages came out of the household planner on 2026-12-29, when Yuvomi 
 - [[Bananen Porridge]] — 1 serving, breakfast. The standing breakfast; logged most days, often
   without the banana.
 - [[Couscous-Gemüse-Pfanne mit Kichererbsen]] — 4 servings, Bianca Zapatka, added 2027-01-02 from a
-  URL he supplied; not cooked yet. **No registry entry**: Couscous, Kichererbsen, Zucchini and
-  Kirschtomaten are unregistered.
+  URL he supplied; not cooked yet. **All components registered 2027-01-02**; no `recipes` key yet
+  because several amounts are pieces rather than grams.
 - [[Guacamole]] — 2 servings. Registered, so a portion computes.
-- [[Hummus]] — **no registry entry**: Tahin and Kreuzkümmel are unregistered, so it can be cooked
-  from the page but not logged with `--from`.
+- [[Hummus]] — **no registry entry, but only Tahin is still missing** since 2027-01-02, when
+  Kreuzkümmel was registered alongside the raita's components.
 - [[Indisches Butter Chicken]] — 4 servings, vegan despite the name (tofu and coconut milk), after
   Bianca Zapatka. Cooked 2026-12-23 with 350 g of rice instead of 250.
 - [[Limetten-Koriander-Reis]] — side dish.
 - [[Schnelle Cashew-Gemüse-Pfanne mit Reis]] — 4 servings, Zucker&Jagdwurst, added 2027-01-02 from
-  a URL he supplied; not cooked yet. **No registry entry**: Brokkoli, Pak Choi, Cashewkerne, Sesam
-  and Reisessig are unregistered.
+  a URL he supplied; not cooked yet. **All components registered 2027-01-02**; no `recipes` key yet
+  — the pak choi head weight and the frying oil are unresolved.
 - [[Vegane Fajitas mit Gemüse]] — the Like-Chicken version.
 - [[Vegane Pasta mit Zitronensoße]] — 2 servings, Zucker&Jagdwurst. **The one recipe that was never
   in the planner**: added 2026-12-29 from the URL he supplied, a day after he cooked it. He runs it
   as a double batch for 4, with spaghetti and Mandelmus, and a vegan steak alongside.
 - [[Vegane Raita]] — 4 servings, Bianca Zapatka, added 2027-01-02; the `Minz-Joghurt-Dip` the
-  couscous pan serves with. **No registry entry**: the dairy-free yoghurt and the cucumber are
-  unregistered, and the yoghurt needs the actual product, not a class median.
+  couscous pan serves with. **Blocked on the dairy-free yoghurt alone** since 2027-01-02: it is
+  ~3/4 of the dip's energy and needs the actual pack, which no class median can supply.
 - [[Vegane Winter-Grain-Bowl mit Ingwer-Kurkuma-Dressing]] — 2 servings.
 - [[Veganes Cordon Bleu mit Spätzle in Champignon-Rahmsauce]] — 2 servings, cooked as a double
   batch on 2026-12-15.

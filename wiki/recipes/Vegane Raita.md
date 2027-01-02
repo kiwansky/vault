@@ -52,16 +52,28 @@ As published, for 4 serving(s):
 
 ## Nutrient figures
 
-**No registry entry, so this cannot be logged with `--from '@<key>'` yet.** Two components carry the
-dip and both are missing from `data/nutrition/foods.json`: the 350 g of dairy-free yoghurt and the
-half cucumber. The yoghurt is also the one that cannot be resolved generically — soy and coconut
-yoghurt differ by a factor on protein and on saturated fat, so it needs the actual product rather
-than a class median, and the same applies to any of the thickeners above if one is used. Minze,
-Kreuzkümmel, Petersilie and Pfeffer are further misses but immaterial at these amounts. Knoblauch,
-Ingwer, Koriander, Salz and both juices already resolve.
+**Every component except the yoghurt now resolves.** Gurke, Minze, Kreuzkümmel, Petersilie and
+Pfeffer were researched and registered on 2027-01-02; Knoblauch, Ingwer, Koriander, Salz and both
+juices already did. As everywhere in `wiki/recipes/`, no nutrient figure is written onto this page;
+totals are computed from the registry.
 
-**The author's per-portion nutrition block is deliberately not transcribed**, as on every page here:
-a blog calculation has no basis statement and no audit trail. Totals are computed from the registry.
+**THE DAIRY-FREE YOGHURT IS THE ONE REAL BLOCKER, AND IT CANNOT BE CLOSED BY RESEARCH.** A class
+median is not available to it the way it was to the couscous or the cashews: soy and coconut yoghurt
+differ by a factor on protein and on saturated fat, and the author's own thickener suggestions
+(Sojaquark, Seidentofu, veganer Schmand, Kokos-Creme, Cashewmus, Tahini) each move the row again. It
+needs the actual pack, so **a photo of whatever carton is in the fridge settles it and nothing else
+will**.
+
+**The arithmetic shows why that matters more here than on the pans.** Everything except the yoghurt
+sums to about **55 kcal and 2.4 g of protein for the whole bowl** — so the 350 g of yoghurt is
+roughly three quarters of the dip's energy and the overwhelming majority of its protein. A row
+computed without it would not be a floor anyone could use; it would not describe the dish at all.
+
+**The cumin registered for this recipe also closes half of [[Hummus]]'s gap** — Kreuzkümmel was one
+of its two blocking components. Tahin is still unregistered, so that page stays unloggable.
+
+**The author's per-portion nutrition block is still deliberately not transcribed**, as on every page
+here: a blog calculation has no basis statement and no audit trail.
 
 ## Source
 

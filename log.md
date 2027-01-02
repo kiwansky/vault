@@ -8945,3 +8945,105 @@ one — `[[Vegane Pasta mit Zitronensoße]]` vanished and its description grafte
 The tool returned success and the diff read as an ordinary edit. Repaired in two further patches and
 confirmed by the linter (115 -> 116 pages, no new findings); exactly the anchor-re-emission failure
 the careful-file-edits skill names, hit with the rule already loaded.
+
+## [2027-01-02] data | Fifteen registry entries for the three new recipes: 125 -> 140 foods
+
+He asked for the nutrients of the unknown ingredients across the cashew pan, the couscous pan and
+the raita. **`foods.json` 125 -> 140 foods, 11 recipes unchanged; four existing entries gained
+aliases and nothing else.** Verified entry-by-entry against `HEAD` (`LOST: none`, `CHANGED` exactly
+the four alias sets and nothing beyond their `aliases` arrays, `duplicate keys: none`,
+`RESULT: clean`), and every new key's indentation asserted against a sibling before the write.
+
+### Two sources, split by what each is good for
+
+**USDA FoodData Central SR Legacy, 8 entries** (raw produce and spices): broccoli, pak choi,
+zucchini, cucumber-with-peel, parsley, mint, black pepper, cumin. **The api.nal.usda.gov DEMO_KEY
+rate-limits after nine queries**, which killed the first pass mid-run; `fdc.nal.usda.gov/portal-data/
+external/<id>` serves the same full records with no key and no cap, and is the endpoint to use. Its
+value field is `value`, NOT `amount` — reading the api.nal.usda.gov key returns a complete set of
+`None`s that looks exactly like an empty record rather than a wrong path, which cost one run.
+
+**Open Food Facts German retail class medians, 7 entries**: cashews raw (n=132), cashews roasted and
+salted (n=28), hulled sesame (n=10), hulled hemp (n=18 German / 112 worldwide), couscous dry (n=91),
+canned chickpeas drained (n=79), rice vinegar (n=37). Delegated as three parallel research passes;
+each reported per-stage counts, what its filters excluded, and an energy reconstruction.
+
+**Every USDA carbohydrate was restated to the EU basis** (by-difference minus fibre) because USDA
+includes fibre and a German label does not; salt derived from sodium x 2.5 / 1000. The OFF figures
+needed no restatement and **that was checked rather than assumed** — on the chickpea class the two
+readings differ by 10 percentage points in the energy reconstruction and the fibre-exclusive one
+wins decisively, which settles it for every class drawn from the same `carbohydrates_100g` field.
+
+### What the research actually found, beyond the numbers
+
+- **`world.openfoodfacts.net` is a DIFFERENT DATABASE, not a mirror** — count 77 against .org's 107
+  for the same chickpea query, 36 against 72 for rice vinegar, 52 against 106 for hemp. One child
+  caught itself having spliced page 1 from .net with page 2 from .org and re-pulled the whole class.
+  Treat .net as a separate source, never as a retry target; the skill's host-fallback advice needs
+  that qualification.
+- **The German hemp class is not mis-tagged, the products are UNCATEGORISED.** `en:hemp-seeds` +
+  Germany returns 7 and `de:hanfsamen` returns 1, while 18 German hulled-hemp packs demonstrably
+  exist — KoRo, Rapunzel, dmBio, Clasen Bio, Alnatura and the rest all carry an empty
+  `categories_tags`. No tag string recovers them; only brand pulls and free-text search do.
+- **Two class medians had to be CORRECTED rather than quoted.** The cashew saturated-fat median
+  carried a record declaring 46.7 g saturated against 47.1 g total fat (total typed into the
+  saturated field); with it and four sugar typos removed the figure is 8.5 g, and that is what is
+  stored. Rice vinegar's fibre median of 0.5 g rests on 11 of 37 members and is not credible for a
+  clear liquid, so it is stored as NOT DECLARED.
+- **Rice vinegar's energy cannot be reconstructed from its macros and that is correct** — the
+  -85 % Atwater gap is acetic acid, which is not a counted macro. Written into the entry's note so
+  no later session "fixes" a sound row.
+- **Hulled sesame's fibre declarations do not show the hulling difference they should** (11.0 g
+  hulled against 11.2 g unhulled, while USDA's decorticated row gives 16.9 g). They look like
+  generic sesame tables copied onto hulled packs; stored as indicative, flagged as not evidence
+  about hulling. Calcium — the nutrient hulling actually strips — is declared by 3 of 80 members
+  and therefore cannot be carried at all.
+- **Zucchini's sugar exceeds its available carbohydrate after the EU restatement** (2.5 g against
+  2.11 g), which is impossible on a real label. Stored UNALTERED with the contradiction named: it is
+  USDA's, arising because its sugar and fibre figures come from different sample sets, and at
+  0.4 g/100 g it cannot move a row.
+
+### Where the German retail class disagrees with USDA, the German pack wins
+
+Three entries carry both figures deliberately, following the cornstarch precedent: cashews 599.5 vs
+553 kcal, hemp 610 vs 553, sesame 635.5 vs 567 — USDA running 8-12 % low each time. The German class
+is stored because the pack he cooks from is a German pack, and the USDA row sits in `source` so the
+gap is visible rather than discovered later.
+
+### The three dishes now compute, and the arithmetic said things the pages did not
+
+All three were driven through `nutrition.py foods --compute` as a read-only check.
+
+- **Cashew pan, ~2816 kcal / 89.3 g protein for 4** (pak choi and frying oil aside): the cashews and
+  the rice are three quarters of it, and **75 ml of soy sauce makes it a salt-heavy dish** at roughly
+  2.7 g a portion before the rice water.
+- **Couscous pan, ~1487 kcal / 51.4 g protein for 4 = ~372 kcal / 12.9 g a portion.** Zapatka's own
+  block says 340 kcal / 11.7 g, so an independent derivation lands **9 % apart** — recorded on the
+  page as a mutual check, without transcribing her figures, since the rule against using a blog's
+  arithmetic stands.
+- **Raita minus the yoghurt is 55 kcal / 2.4 g protein for the whole bowl**, which is the argument
+  the page now makes: the 350 g of yoghurt is ~3/4 of the energy and nearly all the protein, so a
+  row without it would not describe the dish at all. **Soy against coconut differs by a factor on
+  protein and saturated fat, so no class median is honest here** — it needs the carton.
+
+### Propagation
+
+All three recipe pages rewritten: components resolve, **but none has a `recipes` key yet and the
+blocker is QUANTITIES, not figures** — pieces rather than grams, the pak choi head (USDA's 840 g is a
+US head; German retail is 200-400 g), and the unsized frying oil. Said plainly on each page so
+`--from` is not assumed to work. `index.md` lines corrected on all three.
+
+**[[Hummus]] dropped from two blockers to one as a by-product**: Kreuzkümmel came in with the raita's
+components, leaving only Tahin. Its page and index line now say so, and its 265 g of Kichererbsen is
+recorded as resolving to the canned-drained entry — exactly the drained weight of a 425 g tin, and
+a line that would nearly triple the dish if read as dry chickpeas.
+
+**Kirschtomaten deliberately got NO entry**: USDA has no cherry row and the nearest (grape, Foundation
+321360) declares neither energy nor sugar, so it is an alias on `tomato raw` at ~50 g a portion.
+`pflanzenoel`, `basmatireis` and `chilischote` likewise became aliases. **`chilischote` resolves to
+the jalapeño row, which is a green chile where the recipe says a red one** — immaterial at one pod,
+named here because the entry's own name does not warn about it.
+
+Alias collisions checked (`no collisions`) and the resolver driven over all 27 new words plus the
+class words they could shadow: `cashewkerne` correctly reaches the RAW class and not the salted one,
+`sesam` the hulled entry, `tahin` and `sesammus` still RAISE rather than resolving to sesame seeds.

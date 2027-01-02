@@ -66,11 +66,25 @@ Also:
 
 ## Nutrient figures
 
-**No registry entry, so this cannot be logged with `--from '@<key>'` yet.** Five components are
-absent from `data/nutrition/foods.json`: Brokkoli, Pak Choi, Cashewkerne, Sesam and Reisessig — and
-the cashews alone carry most of the dish's energy and protein, so the row cannot be computed around
-them. The other twelve components resolve already. As everywhere else here, no nutrient figure is
-written onto this page; totals are computed from the registry.
+**Every component now resolves** — the five that were missing (Brokkoli, Pak Choi, Cashewkerne,
+Sesam, Reisessig) were researched and registered on 2027-01-02, and `pflanzenoel`, `basmatireis` and
+`chilischote` gained aliases in the same pass. As everywhere in `wiki/recipes/`, no nutrient figure
+is written onto this page; totals are computed from the registry.
+
+**There is still no `recipes` key, so `--from '@<key>'` does not work yet**, and the reason is
+quantities rather than figures. Three amounts are unresolved: the **Pak Choi head** (USDA's 840 g is
+a US head; a German retail pak choi is nearer 200–400 g and the recipe just says "1"), the **frying
+oil**, which the source leaves unsized, and the pepper, onion and chilli, which are pieces rather
+than grams. A component list passed in by hand computes fine.
+
+**Two things the arithmetic exposes about this dish, both from the registry rather than the page's
+own figures.** The cashews and the rice carry it: 200 g of cashews is ~1199 kcal and 41.6 g protein,
+250 g of dry basmati another ~912 kcal, which is three quarters of the pan between them. And the
+**75 ml of soy sauce makes this a salt-heavy dish** — it alone is most of ~10.8 g of salt across four
+plates, i.e. roughly 2.7 g a portion against the WHO's 5 g day, before any salt in the rice water.
+
+**Cashewkerne resolve to the RAW, unsalted class.** A roasted-and-salted bag is a separate registry
+entry at 40 times the salt, so if that is what went in the pan it has to be named.
 
 ## Source
 
