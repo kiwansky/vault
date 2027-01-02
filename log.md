@@ -8876,3 +8876,35 @@ entries they belong to.
 
 Registration was offered, not performed: it needs five new reference-class entries sourced properly,
 and he asked for the recipe, not for the arithmetic. Hummus is now not the only unloggable page.
+
+## [2027-01-02] ingest | Recipe page: Couscous-Gemüse-Pfanne mit Kichererbsen
+
+Second recipe URL of the day, same request shape as the cashew pan an hour earlier:
+<https://biancazapatka.com/de/couscous-gemuese-pfanne/> (Bianca Zapatka, 4 Portionen, 20 Minuten).
+New page `wiki/recipes/Couscous-Gemüse-Pfanne mit Kichererbsen.md`, catalogued in `index.md`.
+**He has not cooked it** — the quantities are the published ones and there is no meal row.
+
+**This site DOES run WP Recipe Maker**, unlike zuckerjagdwurst: `.wprm-recipe-container` returned the
+whole card — times, serving count, the ingredient list with its optional-toppings group, the method
+and the notes — in one element, which is the documented fast path. The `#recipe` fragment was
+stripped from the URL first; it only scrolls.
+
+**No registry entry, so not loggable with `--from`. Four material components are missing from
+`data/nutrition/foods.json`:** Couscous, Kichererbsen, Zucchini, Kirschtomaten — 200 g of couscous
+and a 240 g tin of chickpeas are the energy and the protein of the dish, so the row has no spine
+without them. Four further misses are immaterial or optional and would not hold a row back:
+Pfeffer, Petersilie, Hanfsamen, Minze. Nine components already resolve: Olivenöl, Knoblauch,
+Zwiebel, Karotte, Paprika, Gemüsebrühe, Currypulver, Salz, Frühlingszwiebeln — `vegetable broth
+instant prepared` and `curry powder` both came in with the Butter Chicken registration and pay off
+here. Two alias gaps rather than missing foods: `rote paprika` and `kirschtomaten` do not resolve
+although `bell pepper red raw` and `tomato raw` are the entries they point at — and cherry tomatoes
+are a variety rather than a different food, so that one is an alias decision, not research.
+
+**Her per-portion nutrition block was deliberately left off the page.** A blog's own calculation has
+no basis statement and no audit trail, so it ranks below `reference` class and may not stand in for
+the dense components of a main dish — and a figure on a recipe page would be a second, drifting
+answer to a question `foods.json` already owns. Noted as existing, figures not transcribed.
+
+**Two unloggable recipe pages were added today, so the registry gap is now the standing theme of
+this directory**: Hummus, the cashew pan and this one. Registration was offered both times and not
+performed — he asked for the recipes, not the arithmetic.

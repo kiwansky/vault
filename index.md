@@ -165,6 +165,9 @@ other. Eight pages came out of the household planner on 2026-12-29, when Yuvomi 
 
 - [[Bananen Porridge]] — 1 serving, breakfast. The standing breakfast; logged most days, often
   without the banana.
+- [[Couscous-Gemüse-Pfanne mit Kichererbsen]] — 4 servings, Bianca Zapatka, added 2027-01-02 from a
+  URL he supplied; not cooked yet. **No registry entry**: Couscous, Kichererbsen, Zucchini and
+  Kirschtomaten are unregistered.
 - [[Guacamole]] — 2 servings. Registered, so a portion computes.
 - [[Hummus]] — **no registry entry**: Tahin and Kreuzkümmel are unregistered, so it can be cooked
   from the page but not logged with `--from`.
