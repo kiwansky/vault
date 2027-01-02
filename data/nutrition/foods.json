@@ -183,7 +183,38 @@
       "salt_g": 2.6,
       "fiber_g": null,
       "source": "Open Food Facts EAN 4002468223454 ('patros pflanzlich natur', 150 g), label transcription per 100 g, read 2026-12-15. Its ingredient list is corroborated by Hochland's own patros.de FAQ, which states the product is made on a basis of Mandelmehl and Kokosnussöl and names Carrageen and Natriumascorbat - the same four markers. Fibre is not declared, so it stays null and any row containing this entry carries no fibre total.",
-      "note": "Ingredients: Wasser, 19 % Kokosnussöl, 9 % Mandelmehl teilentölt, Speisesalz, Geliermittel Carrageen, Säuerungsmittel Milchsäure, Säureregulator Calciumlactat, Antioxidationsmittel Natriumascorbat, natürliches Aroma. The protein cell (5.3) equals the carbohydrate cell, which is the duplicated-cell tell for a faulty crowd entry - but this record is internally coherent and was kept for that reason: 19 % coconut oil implies ~16.5 g saturated out of the 20 g total fat it declares, and 9 % partially defatted almond flour supports roughly 4-5 g protein. Re-read the pack when one is in the fridge and amend if it differs. NOT Patros Natur, the dairy original (279 kcal, 15 g protein) - a different food with three times the protein, so a report of 'Patros' alone must be resolved before use. Some 2026 listings show a plant formulation with Mandelmark and Ackerbohnenprotein instead; if the pack names fava bean protein, this is the wrong run."
+      "note": "Ingredients: Wasser, 19 % Kokosnussöl, 9 % Mandelmehl teilentölt, Speisesalz, Geliermittel Carrageen, Säuerungsmittel Milchsäure, Säureregulator Calciumlactat, Antioxidationsmittel Natriumascorbat, natürliches Aroma. The protein cell (5.3) equals the carbohydrate cell, which is the duplicated-cell tell for a faulty crowd entry - but this record is internally coherent and was kept for that reason: 19 % coconut oil implies ~16.5 g saturated out of the 20 g total fat it declares, and 9 % partially defatted almond flour supports roughly 4-5 g protein. Re-read the pack when one is in the fridge and amend if it differs. NOT Patros Natur, the dairy original (279 kcal, 15 g protein) - a different food with three times the protein, so a report of 'Patros' alone must be resolved before use. THE DAIRY HERB VARIANT IS NOW REGISTERED AS 'patros kraeuter' (added 2027-01-02, 278 kcal, 15.0 g protein, microbial rennet): that is where a report naming Patros AND herbs resolves, because Hochland's plant-based line exists only as Pflanzlich Natur and has no herb variant, so the word 'Kräuter' discriminates the two on its own. A bare 'patros' still resolves to NEITHER and raises by design - verified against canon_food on 2027-01-02, along with bare 'feta' and bare 'kräuter' - so no bare 'patros' alias may be added to this entry or to that one. Some 2026 listings show a plant formulation with Mandelmark and Ackerbohnenprotein instead; if the pack names fava bean protein, this is the wrong run."
+    },
+    "patros kraeuter": {
+      "name": "Patros Kräuter (Hirtenkäse aus Kuhmilch in Salzlake gereift, 52 % Fett i.Tr., 150 g)",
+      "basis": "100 g",
+      "source_class": "label",
+      "prepared_basis": false,
+      "vegetarian": true,
+      "vegan": false,
+      "aliases": [
+        "patros kräuter",
+        "patros kraeuter",
+        "patros hirtenkräuter",
+        "patros hirtenkraeuter",
+        "patros feta kräuter",
+        "patros feta kraeuter",
+        "patros mit kräutern",
+        "patros mit kraeutern",
+        "patros hirtenkäse kräuter",
+        "patros hirtenkaese kraeuter"
+      ],
+      "typical_serving": "150 g block, sold as a piece ('Am Stück') in brine; it is cut or crumbled to taste, so there is no declared piece or slice weight and no portion figure is published anywhere. HIS REPORT 2027-01-01: ~60 g across 12 raclette Pfännchen, i.e. ~5 g a pan - HIS OWN figure for the total, hedged with '~', so it is a report rather than a measurement, and it is a TOPPING amount rather than the melting cheese of such a meal. For reference, 60 g is 40 % of the block. At 60 g this entry contributes 9.0 g protein, 167 kcal and 1.62 g salt.",
+      "energy_kcal": 278,
+      "fat_g": 24.0,
+      "saturated_fat_g": 16.0,
+      "carbs_g": 0.6,
+      "sugar_g": 0.6,
+      "protein_g": 15.0,
+      "salt_g": 2.7,
+      "fiber_g": 0.0,
+      "source": "Hochland's own product page patros.de/produkt/patros-kraeuter/ (read 2027-01-02), corroborated cell for cell by four independent retail listings of the 150 g pack: rewe.de/shop/p/patros-hirtenkraeuter-150g/830127, combi.de, flaschenpost.de and gesund-score.de (the last via Open Food Facts, 19.09.2026). Every source agrees exactly on fat 24 g, saturated 16 g, carbohydrate 0.6 g, sugar 0.6 g, protein 15 g and salt 2.7 g per 100 g; the product is declared 'Käse aus pasteurisierter Kuhmilch in Salzlake gereift, 52 % Fett i.Tr.'. THE ENERGY CELL IS THE ONE THE SOURCES DISAGREE ON, AND TWO INDEPENDENT CHECKS SETTLE IT AT 278 kcal: the Atwater reconstruction gives 15x4 + 0.6x4 + 24x9 = 278.4 kcal, and 1165 kJ / 4.184 = 278.4 kcal, so the coherent pair is 1165 kJ / 278 kcal. patros.de prints '1153 kJ / 278 kcal' - its kcal matches the reconstruction to 0.1 % while its kJ is 1.0 % low; REWE, combi and flaschenpost print 1165 kJ with 281 kcal (278 at flaschenpost), so their kJ matches and their kcal is 0.9 % high; gesund-score pairs 1153 kJ with 281 kcal, i.e. the wrong half of each. 278 is therefore stored as the figure BOTH checks reproduce and the manufacturer itself prints, not as an override of a declaration - the spread across all five sources is only 275.6-281 kcal (+-1 %), which moves a 60 g portion by under 2 kcal and is immaterial to any row.",
+      "note": "Ingredients (patros.de and REWE agree verbatim): Kuhmilch/MILCH, Speisesalz, mikrobielles Lab, Käsereikulturen, Kräuter, Gewürze. VEGETARIAN AND THE MECHANISM IS WHY, which is the part worth carrying rather than the verdict: the coagulant is declared 'mikrobielles Lab', a microbial rennet, so this specific product is clear for Keven - but Hirtenkäse and feta-style cheeses are exactly the class where a bare 'Lab' (animal rennet) turns up, and that is a per-producer fact. The clearance covers the Patros line as labelled, never the category; read the coagulant on any other white cheese. The pack also states 'ohne Gentechnik'. NOT FETA, and the distinction is legal rather than pedantic: Feta is a PDO name reserved for Greek sheep's/goat's milk cheese, while this is cow's milk Hirtenkäse - Keven calls it 'Patros Feta Kräuter', which is the household name for it and resolves here. THE 'KRÄUTER' WORD IS WHAT DISCRIMINATES IT FROM THE VEGAN SIBLING, checked on 2027-01-02: Hochland's plant-based line exists only as 'Patros Pflanzlich Natur', with no herb variant, so a report naming Patros AND herbs can only be this dairy product. The fork matters - 'patros pflanzlich natur' declares 5.3 g protein and 232 kcal against 15.0 g and 278 kcal here, so 60 g reads 9.0 g protein here against 3.2 g there, nearly three times. A report of 'Patros' ALONE still resolves to neither and must be asked, which is why no bare 'patros' alias sits on either entry; the generic words 'feta', 'hirtenkaese' and 'kraeuter' are deliberately absent for the same reason. Sister dairy variants not registered: Patros Natur (the plain classic) and the flavoured pieces - they share this nutrient table closely but have not been reported, so they are not inferred from here. FIBRE IS STORED 0.0 RATHER THAN NULL, matching 'raclette cheese': the German pack table omits a fibre row, but a rennet cheese declaring 0.6 g of carbohydrate contains none compositionally, and both fddb and Open Food Facts state 0 g outright."
     },
     "ruegenwalder veganes muehlen cordon bleu": {
       "name": "Rügenwalder Mühle Veganes Mühlen Cordon Bleu",

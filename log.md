@@ -8783,3 +8783,69 @@ to mistake for the resolution.
 before writing that something has not happened, grep the series for the conclusion it may already
 have reached. Both of today's errors were claims about the vault's own contents made without reading
 them — the first about the amends, this one about the retest.
+
+## [2027-01-02] data | A second raclette, the entailed cheese asked for again, and Patros Kräuter enters the registry
+
+Keven reported a 83.3 kg weigh-in and, as a `Nachtrag`, the previous evening's dinner: 12 raclette
+Pfännchen with ~150 g corn, ~200 g champignons, ~60 g "Patros Feta Kräuter" and ~5 slices of
+baguette with herb butter. Three writes: the bodyweight row, the dinner row backfilled to
+2027-01-01, and one new `foods.json` entry. Day files for both dates updated.
+
+**The melting cheese was absent from his report for the second raclette running, and asking for it
+was effectively the whole row.** He named the fillings and the 60 g of Patros — which at ~5 g a pan
+is a topping amount, not the cheese of the dish — exactly as on 2026-12-31. Logged as reported, the
+row would have read **814 kcal / 25.7 g protein**; with one slice per pan it reads **1,852 kcal /
+100.7 g protein**. A factor of 2.3 on energy and 3.9 on protein is the standing argument for
+treating a component the dish's own NAME entails as a question rather than an omission.
+
+**His answer matched the New Year's Eve answer in shape, and that is explicitly not corroboration.**
+He was not shown the earlier figure and no option was labelled with it — but both option lists were
+built to the same shape and priced off the same ~25 g class median, so what the two rows share is my
+arithmetic, not two independent observations. **One unconfirmed slice weight now stands under both
+rows**, which is a materially different thing from a figure confirmed twice, and both row notes say
+so. This is the anchoring trap the series rules warn about arriving in its subtler form: the options
+were clean, and the convergence is still not evidence.
+
+**`patros kraeuter` registered** — 278 kcal, 15.0 g protein, 24 g fat (16 g saturated), 2.7 g salt
+per 100 g, label-class, from Hochland's own page plus four retail listings in exact agreement on
+every cell but energy. The energy cell was settled by two independent checks converging: Atwater
+gives 15×4 + 0.6×4 + 24×9 = 278.4 kcal and 1165 kJ ÷ 4.184 = 278.4, so 1165 kJ / 278 kcal is the
+coherent pair; the sources split the halves between them (patros.de prints the right kcal with a low
+kJ, the retailers the right kJ with a high kcal). The spread across all five is ±1 %, immaterial to
+any row — recorded because the *method* is what a later entry reuses, not the number.
+
+**The variant was resolved rather than asked, and the resolution is load-bearing.** "Patros Feta
+Kräuter" is the dairy Hirtenkäse, not the vegan block already in the registry: Hochland's
+plant-based line exists only as "Pflanzlich Natur" and has no herb variant, so the word *Kräuter*
+discriminates on its own. The fork was worth 5.8 g of protein on this row — small enough that it
+would not have justified a question even had it stayed open. **A bare "Patros" still resolves to
+neither entry and raises by design**, as do bare "feta" and bare "kräuter"; all three were driven
+through `canon_food` to prove it rather than inferred from the collision checker's "no collisions",
+which reports shared words without saying which entry a lookup would hit. Reciprocal warnings sit on
+both entries.
+
+**Vegetarian on a declared `mikrobielles Lab`, and the mechanism is recorded beside the clearance** —
+Hirtenkäse and feta-style cheeses are precisely the class where a bare `Lab` appears, so the
+clearance covers the Patros line as labelled and never the category.
+
+**The onions are reported and deliberately absent from the row.** Asked what else was in the pans he
+answered "Zwiebeln" as free text, with no amount, so the row is a floor by ~20–40 kcal, 0.6–1.1 g
+protein and 0.8–1.7 g fibre — under 2 % of its energy, which is why it did not earn a second
+question.
+
+**Two figures worth carrying off this pair of days.** Salt and saturated fat, not protein, are the
+columns these rows are about: 9.64 g and 82.5 g here, 12.08 g and 96.3 g on 12-31, i.e. roughly
+1.9× and 4.1× the WHO and EU daily references in a single meal, twice in three days. And the
+**pack audit is now the highest-leverage measurement on the series** — he says cheese is left over
+and will count the slices, which fixes the slice weight by arithmetic and retro-lifts both rows at
+once, covering ~650 g of cheese where no other refinement moves either by more than a few percent.
+
+**A correction of my own, caught before it settled.** The weight row's first note quoted the
+four-week trend as "+0.13 kg/week"; it is **+0.147**, and it was amended the same morning with no
+stored figure moved. The related trap is worth writing down because the tool itself invites it:
+`training.py weight` printed "~+0.43 kg/week over 4 week(s) of averages", which is an **endpoint
+slope over a 28-day window** that from today reaches back to 2026-W49 — a week holding only the
+first two readings ever taken — and anchors the whole slope on them. Over the four full weeks
+W50–W53 both endpoint arithmetic and a least-squares fit give +0.147. The printed figure is not
+wrong, it answers a different question, and a note that quotes it without saying which window it
+spans will be read as the trend.
