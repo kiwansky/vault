@@ -8849,3 +8849,30 @@ first two readings ever taken — and anchors the whole slope on them. Over the 
 W50–W53 both endpoint arithmetic and a least-squares fit give +0.147. The printed figure is not
 wrong, it answers a different question, and a note that quotes it without saying which window it
 spans will be read as the trend.
+
+## [2027-01-02] ingest | Recipe page: Schnelle Cashew-Gemüse-Pfanne mit Reis
+
+Keven sent the URL and asked for it to be added to the recipes:
+<https://www.zuckerjagdwurst.com/de/rezepte/schnelle-cashew-gemuese-pfanne-mit-reis> (Isa Zucker,
+Zucker&Jagdwurst, 4 Portionen, 30 Minuten). New page
+`wiki/recipes/Schnelle Cashew-Gemüse-Pfanne mit Reis.md`, catalogued in `index.md` under Recipes.
+**He has not cooked it** — nothing on the page is a record of how he makes it, and there is no meal
+row.
+
+**`web_extract` is still dead for recipe URLs on this backend** (`ddgs` is search-only), so the card
+came out of the browser, and zuckerjagdwurst still serves no `.wprm-recipe-container` — the
+`document.body.innerText` fallback carried the whole card contiguously, exactly as the recipe-sources
+reference predicts. Second confirmation of that path on this site after 2026-12-29.
+
+**No registry entry, so the dish is not loggable with `--from` — five components are missing from
+`data/nutrition/foods.json`:** Brokkoli, Pak Choi, Cashewkerne, Sesam, Reisessig. The remaining
+twelve resolve: Paprika, rote Zwiebel, Ingwer, Knoblauch, Sojasoße, Agavendicksaft, Apfelessig (the
+published alternative to the rice vinegar), Speisestärke, Basmatireis, Frühlingszwiebel, plus the
+frying oil and the water. **The gap is not cosmetic**: 200 g of cashews is the dominant energy and
+protein term of the whole pan, so a row computed without it would be a floor, not an estimate. Also
+worth noting as alias gaps rather than missing foods — `pflanzenoel`, `basmatireis` (one word) and
+`chilischote` do not resolve, although `rapeseed oil`, `basmati rice raw` and `jalapeno raw` are the
+entries they belong to.
+
+Registration was offered, not performed: it needs five new reference-class entries sourced properly,
+and he asked for the recipe, not for the arithmetic. Hummus is now not the only unloggable page.

@@ -171,6 +171,9 @@ other. Eight pages came out of the household planner on 2026-12-29, when Yuvomi 
 - [[Indisches Butter Chicken]] — 4 servings, vegan despite the name (tofu and coconut milk), after
   Bianca Zapatka. Cooked 2026-12-23 with 350 g of rice instead of 250.
 - [[Limetten-Koriander-Reis]] — side dish.
+- [[Schnelle Cashew-Gemüse-Pfanne mit Reis]] — 4 servings, Zucker&Jagdwurst, added 2027-01-02 from
+  a URL he supplied; not cooked yet. **No registry entry**: Brokkoli, Pak Choi, Cashewkerne, Sesam
+  and Reisessig are unregistered.
 - [[Vegane Fajitas mit Gemüse]] — the Like-Chicken version.
 - [[Vegane Pasta mit Zitronensoße]] — 2 servings, Zucker&Jagdwurst. **The one recipe that was never
   in the planner**: added 2026-12-29 from the URL he supplied, a day after he cooked it. He runs it
