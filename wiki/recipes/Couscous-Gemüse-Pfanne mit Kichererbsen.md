@@ -37,7 +37,8 @@ Toppings (optional):
 - Hanfsamen
 - Minze
 
-To serve: Minz-Joghurt-Dip (the author's own, a separate recipe).
+To serve: [[Vegane Raita]] — the author's `Minz-Joghurt-Dip`, a separate recipe of hers, now a page
+here too.
 
 ## Method
 

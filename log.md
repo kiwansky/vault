@@ -8908,3 +8908,40 @@ answer to a question `foods.json` already owns. Noted as existing, figures not t
 **Two unloggable recipe pages were added today, so the registry gap is now the standing theme of
 this directory**: Hummus, the cashew pan and this one. Registration was offered both times and not
 performed — he asked for the recipes, not the arithmetic.
+
+## [2027-01-02] ingest | Recipe page: Vegane Raita, and the couscous pan's dip link confirmed
+
+Third recipe URL of the day: <https://biancazapatka.com/de/raita-rezept/> (Bianca Zapatka, 4
+Portionen, 5 Minuten, no cooking). New page `wiki/recipes/Vegane Raita.md`, catalogued in
+`index.md`. Not cooked; the quantities are the published ones.
+
+**He called it "the referenced recipe", and that premise was CHECKED rather than accepted.** The
+couscous pan's card lists its accompaniment as `Minz-Joghurt-Dip`, which is not the title of this
+page, so the identity rested on a name rather than on a link. Reading the anchors out of that card
+(`[...r.querySelectorAll('a')].map(a => a.innerText + ' -> ' + a.href)`) shows
+`Minz-Joghurt-Dip -> https://biancazapatka.com/de/raita-rezept/`, twice — in the ingredient list and
+again in the method. So the cross-reference on both pages is the site's own, not an inference from
+two recipes happening to contain mint. The same read turned up `Ajvar -> /de/ajvar-paprika-dip/` and
+`Salat -> /de/couscous-salat/` as further internal links of that recipe, neither requested.
+
+**`wiki/recipes/Couscous-Gemüse-Pfanne mit Kichererbsen.md` now links here**, replacing the line
+that described the dip as "a separate recipe" without naming it — the propagation half of this
+ingest, and the only reason the pair is navigable.
+
+**No registry entry, and the blocking component is a product rather than a food.** Missing from
+`data/nutrition/foods.json`: the 350 g of dairy-free yoghurt and the half cucumber, plus Minze,
+Kreuzkümmel, Petersilie and Pfeffer, which are immaterial at these amounts. **The yoghurt cannot be
+resolved by a class median at all** — soy and coconut yoghurt differ by a factor on protein and on
+saturated fat, and the author's own thickener suggestions (Sojaquark, Seidentofu, veganer Schmand,
+Kokos-Creme, Cashewmus, Tahini) each move the row again. That is a pack photo when he buys one, not
+research. Resolving already: Knoblauch, Ingwer, Koriander, Salz, Limetten- and Zitronensaft — and
+`coriander leaves fresh`, `lime juice raw` and `lemon juice raw` all arrived with earlier
+registrations.
+
+**A patch seam was broken and repaired inside this pass, worth recording because it reported
+success.** Anchoring an `index.md` insert on the Fajitas bullet plus the opening of the next one,
+with the Pasta link left out of `new_string`, had `patch` fuzzy-match and splice the two bullets into
+one — `[[Vegane Pasta mit Zitronensoße]]` vanished and its description grafted onto the Fajitas line.
+The tool returned success and the diff read as an ordinary edit. Repaired in two further patches and
+confirmed by the linter (115 -> 116 pages, no new findings); exactly the anchor-re-emission failure
+the careful-file-edits skill names, hit with the rule already loaded.

@@ -181,6 +181,9 @@ other. Eight pages came out of the household planner on 2026-12-29, when Yuvomi 
 - [[Vegane Pasta mit Zitronensoße]] — 2 servings, Zucker&Jagdwurst. **The one recipe that was never
   in the planner**: added 2026-12-29 from the URL he supplied, a day after he cooked it. He runs it
   as a double batch for 4, with spaghetti and Mandelmus, and a vegan steak alongside.
+- [[Vegane Raita]] — 4 servings, Bianca Zapatka, added 2027-01-02; the `Minz-Joghurt-Dip` the
+  couscous pan serves with. **No registry entry**: the dairy-free yoghurt and the cucumber are
+  unregistered, and the yoghurt needs the actual product, not a class median.
 - [[Vegane Winter-Grain-Bowl mit Ingwer-Kurkuma-Dressing]] — 2 servings.
 - [[Veganes Cordon Bleu mit Spätzle in Champignon-Rahmsauce]] — 2 servings, cooked as a double
   batch on 2026-12-15.
